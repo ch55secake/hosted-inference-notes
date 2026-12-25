@@ -13,6 +13,15 @@ controlled examples. Each paper includes its own methods and references.
 and internal links work offline. The [earlier ZIP](https://github.com/ch55secake/hosted-inference-notes/releases/download/latex-2026/boxing-day-2026.zip)
 contains papers 01–07. The build below creates the ZIP for this edition.
 
+## In progress
+
+[Line numbers in clipped files](supplement/research-address/README.md).
+On temporary copies of 96 public Python files, a correction to the OpenHands
+file editor placed all 192 insertion markers at the intended address. The
+original placed 96 correctly. Each file supplied one probe on either side
+of a middle cut. The [follow-up protocol](supplement/research-address/protocol.md)
+tests how often a coding model selects the correct lines from those views.
+
 ## Contents
 
 | PDF | Question |
