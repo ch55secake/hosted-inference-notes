@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-25",
+  "source": "https://github.com/ironbee-ai/code-review-benchmarks/tree/d7300e86b568dad527f501f50510ab5bdbff3bb5",
+  "observed_whole_pr": {
+    "argon-low": {
+      "n": 150,
+      "output_per_file": 60.77266,
+      "median_s": 14.4105,
+      "complete": 34,
+      "strict": 3
+    },
+    "argon-xhigh": {
+      "n": 150,
+      "output_per_file": 994.96979,
+      "median_s": 132.014,
+      "complete": 46,
+      "strict": 12
+    },
+    "sol-low": {
+      "n": 150,
+      "output_per_file": 29.0416,
+      "median_s": 6.91,
+      "complete": 18,
+      "strict": 7
+    },
+    "sol-xhigh": {
+      "n": 150,
+      "output_per_file": 525.01387,
+      "median_s": 104.604,
+      "complete": 27,
+      "strict": 8
+    },
+    "sonnet-low": {
+      "n": 150,
+      "output_per_file": 72.56711,
+      "median_s": 8.8855,
+      "complete": 58,
+      "strict": 5
+    },
+    "sonnet-xhigh": {
+      "n": 150,
+      "output_per_file": 591.29272,
+      "median_s": 54.4785,
+      "complete": 70,
+      "strict": 2
+    }
+  },
+  "simulated_launches_sonnet_low": {
+    "8s": {
+      "PRs": 48,
+      "usd": 11.27212,
+      "p50_s": 24.8275,
+      "p50_first_all_core_if_any": 9.4185,
+      "core_fraction_returned_by_15s": 0.6568
+    },
+    "full": {
+      "PRs": 48,
+      "usd": 10.15213,
+      "p50_s": 17.957,
+      "p50_first_all_core_if_any": 9.4185,
+      "core_fraction_returned_by_15s": 0.66886
+    },
+    "start": {
+      "PRs": 48,
+      "usd": 10.15213,
+      "p50_s": 11.8945,
+      "p50_first_all_core_if_any": 9.265,
+      "core_fraction_returned_by_15s": 0.72368
+    },
+    "zero": {
+      "PRs": 48,
+      "usd": 20.84308,
+      "p50_s": 9.3975,
+      "p50_first_all_core_if_any": 8.478,
+      "core_fraction_returned_by_15s": 0.77632
+    },
+    "prewarm": {
+      "PRs": 48,
+      "usd": 10.4761,
+      "p50_s": 11.9975,
+      "p50_first_all_core_if_any": 11.08,
+      "core_fraction_returned_by_15s": 0.51974
+    }
+  },
+  "simulated_partitions": {
+    "held-long": {
+      "changes": 30,
+      "jobs": 372,
+      "usd": 4.73146,
+      "simple": {
+        "mean_s": 94.134,
+        "p50_s": 91.98307,
+        "p95_s": 196.715
+      },
+      "canopy": {
+        "mean_s": 89.364,
+        "p50_s": 83.60354,
+        "p95_s": 188.002
+      },
+      "mean_pct": 5.06689,
+      "p50_pct": 9.10986,
+      "paired_median_pct": 0.0,
+      "wins": 8,
+      "losses": 2,
+      "best_mean_pct_vs_simple": 16.30126,
+      "best_mean_pct_vs_oracle_simple": 1.57507
+    },
+    "held-short": {
+      "changes": 30,
+      "jobs": 372,
+      "usd": 2.83426,
+      "simple": {
+        "mean_s": 7.919,
+        "p50_s": 7.623,
+        "p95_s": 12.126
+      },
+      "canopy": {
+        "mean_s": 7.843,
+        "p50_s": 7.575,
+        "p95_s": 12.11422
+      },
+      "mean_pct": 0.96177,
+      "p50_pct": 0.62967,
+      "paired_median_pct": 0.0,
+      "wins": 4,
+      "losses": 1,
+      "best_mean_pct_vs_simple": 4.36148,
+      "best_mean_pct_vs_oracle_simple": 1.07652
+    },
+    "long": {
+      "changes": 50,
+      "jobs": 673,
+      "usd": 8.18598,
+      "simple": {
+        "mean_s": 100.392,
+        "p50_s": 94.85595,
+        "p95_s": 196.715
+      },
+      "canopy": {
+        "mean_s": 95.768,
+        "p50_s": 89.14,
+        "p95_s": 188.002
+      },
+      "mean_pct": 4.60595,
+      "p50_pct": 6.02593,
+      "paired_median_pct": 0.0,
+      "wins": 10,
+      "losses": 2,
+      "best_mean_pct_vs_simple": 13.35695,
+      "best_mean_pct_vs_oracle_simple": 1.91085
+    },
+    "short": {
+      "changes": 50,
+      "jobs": 673,
+      "usd": 4.81471,
+      "simple": {
+        "mean_s": 8.563,
+        "p50_s": 8.176,
+        "p95_s": 14.558
+      },
+      "canopy": {
+        "mean_s": 8.405,
+        "p50_s": 8.115,
+        "p95_s": 13.5661
+      },
+      "mean_pct": 1.84562,
+      "p50_pct": 0.74609,
+      "paired_median_pct": 0.0,
+      "wins": 6,
+      "losses": 2,
+      "best_mean_pct_vs_simple": 5.10448,
+      "best_mean_pct_vs_oracle_simple": 1.43968
+    },
+    "superset-loose": {
+      "changes": 50,
+      "jobs": 673,
+      "usd": 8.81561,
+      "simple": {
+        "mean_s": 79.78,
+        "p50_s": 73.01,
+        "p95_s": 168.949
+      },
+      "canopy": {
+        "mean_s": 78.681,
+        "p50_s": 74.17178,
+        "p95_s": 155.777
+      },
+      "mean_pct": 1.3776,
+      "p50_pct": -1.59127,
+      "paired_median_pct": 0.0,
+      "wins": 11,
+      "losses": 10
+    },
+    "variable": {
+      "changes": 380,
+      "jobs": 4751,
+      "usd": 454.53088,
+      "simple": {
+        "mean_s": 56.389,
+        "p50_s": 38.46197,
+        "p95_s": 158.49727
+      },
+      "canopy": {
+        "mean_s": 54.464,
+        "p50_s": 37.11464,
+        "p95_s": 155.59678
+      },
+      "mean_pct": 3.41372,
+      "p50_pct": 3.50302,
+      "paired_median_pct": 0.0,
+      "wins": 118,
+      "losses": 38
+    }
+  },
+  "notes": "No live split tests. USD per portfolio, expected. Held = Grafana/Keycloak/Sentry. Quality diagnostic inherits whole-PR labels; see README.md."
+}

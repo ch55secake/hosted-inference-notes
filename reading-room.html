@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hosted Inference Notes · Reading room</title>
+<style>
+:root{--ink:#182c38;--sea:#005d62;--rust:#9f4529;--line:#cbd6d5;--muted:#48616b;--mist:#e7f1ee;--paper:#faf9f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
+header,footer,.entry,.row,.control{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:23px 0;border-bottom:1px solid var(--sea);font-size:14px}
+.kicker,.number{color:var(--sea);font:bold 12px/1.4 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.1;letter-spacing:-.036em;margin:0;text-wrap:balance}
+h1{font-size:clamp(43px,6.4vw,74px)}h2{font-size:clamp(29px,4vw,42px)}h3{font-size:24px}
+p{margin:14px 0 0;max-width:74ch;color:var(--muted)}
+a{color:var(--sea);text-underline-offset:3px}
+.lead{padding:42px 0 33px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+.lead p{font-family:Georgia,serif;font-size:21px}
+.lead svg{width:100%;height:auto}
+.btn{display:inline-block;background:var(--sea);color:white;text-decoration:none;padding:12px 19px;border-radius:6px;margin-top:22px;font-size:16px;font-weight:600}
+.btn:hover{background:var(--ink)}
+.list{border-top:1px solid var(--line)}.entry{padding:16px 4px;text-decoration:none;border-bottom:1px solid var(--line);gap:18px}
+.entry:hover{background:var(--mist)}.number{color:var(--rust);flex:none}
+.entry strong{color:var(--ink);font:600 20px/1.3 Georgia,serif;flex:1}.entry small{font-size:14px}
+section{margin:55px 0}.kicker+h2{margin-top:10px}
+.grid{margin-top:22px;display:grid;gap:16px;grid-template-columns:1fr 1fr}
+article{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(17px,2.4vw,28px);min-width:0}
+.dark{background:var(--ink);color:white;border-color:var(--ink)}.dark p{color:#d4dedf}
+.dark .kicker{color:#a6e1d9}
+.control{font-size:14px;margin-top:17px;flex-wrap:wrap;gap:5px}
+input{display:block;width:100%;accent-color:var(--sea);margin:10px 0 0;cursor:pointer}
+output{font:600 15px ui-monospace,monospace;color:var(--sea)}
+select{font:inherit;padding:6px 12px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:4px;margin-left:4px}
+.bars{margin:18px 0}.scale{display:block;height:10px;background:#e7efee;border-radius:2px;margin:6px 0 12px}
+.dark .scale{background:#324956}.scale i{display:block;background:var(--sea);height:100%;border-radius:2px}
+.dark .scale i{background:#8ad8c7}.scale i.alt{background:var(--rust)}.dark .scale i.alt{background:#f5b58c}
+.row{font-size:14px}.big{font:600 44px/1.25 Georgia,serif;letter-spacing:-.03em;margin-top:10px}
+.note,summary,footer{font-size:14px}summary{cursor:pointer;color:var(--sea);font-weight:600}
+.callout{margin-top:18px;padding:13px 15px;border-left:3px solid var(--sea);background:var(--mist);font-size:15px}
+details{margin-top:18px}footer{padding:22px 0 32px;border-top:1px solid var(--sea);flex-wrap:wrap}
+@media(max-width:760px){.grid,.lead{grid-template-columns:1fr}.lead{gap:18px;padding:30px 0 26px}
+.lead svg{width:100%;max-height:124px}.entry strong{font-size:17px}.entry{gap:11px}.entry small{font-size:13px}.lead p{font-size:19px}header{font-size:12px}section{margin:38px 0}header .kicker{max-width:52%}}
+</style>
+<main>
+<header><span class="kicker">Working papers / 01–07</span><span>26 December 2026</span></header>
+<div class="lead">
+<div><h1>Hosted<br>Inference Notes</h1>
+<p>The economics of reasoning with code</p>
+<a class="btn" href="pdf/hosted-inference-notes.pdf">Read the collection · 56 pages →</a></div>
+<svg role="img" aria-label="Seven strands fan out from a common prefix" viewBox="0 0 408 218" id="ribbons"></svg>
+</div>
+<nav class="list" aria-label="Individual papers"><a class="entry" href="pdf/01-canopy.pdf"><span class="number">01</span><strong>Canopy: buying time with a shared prefix</strong><small>8 pp. ↗</small></a>
+<a class="entry" href="pdf/02-second-window.pdf"><span class="number">02</span><strong>The price of a second window</strong><small>8 pp. ↗</small></a>
+<a class="entry" href="pdf/03-expired-prefix.pdf"><span class="number">03</span><strong>Reasoning across an expired prefix</strong><small>7 pp. ↗</small></a>
+<a class="entry" href="pdf/04-second-trajectory.pdf"><span class="number">04</span><strong>What is a second trajectory worth?</strong><small>7 pp. ↗</small></a>
+<a class="entry" href="pdf/05-coverage-ceiling.pdf"><span class="number">05</span><strong>The coverage ceiling</strong><small>7 pp. ↗</small></a>
+<a class="entry" href="pdf/06-missing-import.pdf"><span class="number">06</span><strong>One missing import</strong><small>8 pp. ↗</small></a>
+<a class="entry" href="pdf/07-passing-patch.pdf"><span class="number">07</span><strong>The price of a passing patch</strong><small>9 pp. ↗</small></a></nav>
+<section>
+<div class="kicker">Paper 07 / Reprice a passing patch</div>
+<h2>When does the extra context pay?</h2>
+<p>With edit locations supplied, adding repository-graph evidence increased passing repairs from 227 to 253 out of 411. What if the editor tries the other prompt only when it gets no patch? Both orders produce 386 patches, but one fixes 17 more issues.</p>
+<div class="grid">
+<article>
+<h3>Change the bill</h3>
+<label for="common" class="control">Shared work per task <output id="shared" for="common"></output></label>
+<input type="range" id="common" min="0" max="10" step=".1" value="0">
+<label for="hours" class="control">Cost per test-worker hour <output id="hourly" for="hours"></output></label>
+<input type="range" id="hours" min="0" max="10" step=".25" value="0">
+<label for="overhead" class="control">Preparation per graph prompt <output id="prep" for="overhead"></output></label>
+<input type="range" id="overhead" min="0" max="2" step=".05" value="0">
+<p class="note">Every task pays for shared work once. Only the graph prompt pays for preparation. Try 2¢ of shared work, then 3¢, with the other sliders at zero.</p>
+</article>
+<article class="dark" aria-live="polite"><div class="kicker">Estimated cost per passing repair</div>
+<div class="bars" id="priceBars"></div>
+<div class="kicker">Cheapest per pass</div>
+<h3 id="winner"></h3>
+<p id="threshold"></p>
+</article>
+</div>
+<details><summary>How the estimates work</summary>
+<p class="note">We reprice saved runs by the authors of <i>Beyond Localization</i> at $0.15 and $0.60 per million estimated input and output tokens, plus the reported test seconds at your hourly price. Each retry reuses the other saved response to the same issue. Original first buys 56 graph prompts. Graph first buys 411 graph prompts and 52 ordinary retries. Only the absence of a patch triggers a retry. Serial delay is excluded. See <a href="pdf/07-passing-patch.pdf#page=5">paper 07, sections 5–8</a>.</p>
+</details>
+</section>
+<section>
+<div class="kicker">Paper 06 / Source availability</div>
+<h2>Which files need to meet?</h2>
+<p>For 110 coding questions, count a success if one reader sees all the lines cited in the reference answer. This is an evidence test, not a score for model answers.</p>
+<div class="grid">
+<article>
+<label>Source cap per reader <select id="cap"><option value="4">4,096</option><option value="8">8,192</option><option value="16">16,384</option><option value="32" selected>32,768</option><option value="64">65,536</option></select></label>
+<div id="coverage" class="bars"></div>
+<p class="note">The last option gets the combined source allowance of the two editions in a single larger window. The others respect the selected cap.</p>
+</article>
+<article>
+<h3>What did the copy buy?</h3>
+<div class="callout" id="delta" aria-live="polite"></div>
+<p class="note">The first reader gets highly ranked code. Its partner repeats the best items up to half the cap, then reads the next unseen code. Delete the copy while keeping the new material fixed to isolate the contribution of the shared prefix.</p>
+<p class="note">The two editions instead pair the first view with code stripped of tests, comments and docstrings. They have different blind spots.</p>
+<p class="note"><a href="pdf/06-missing-import.pdf#page=6">See the blind fact probes →</a></p>
+</article>
+</div>
+</section>
+<footer><span>Boxing Day edition · Offline reading room</span><a href="pdf/hosted-inference-notes.pdf#page=2">Contents of the PDF ↑</a></footer>
+</main>
+<script>
+const D={"base": {"n": 411, "solved": 227, "input": 584493, "output": 846563, "tests": 4133.14, "tested": 355, "unit_cost_at_4x": 17492.26872246696}, "extra": {"n": 411, "solved": 253, "input": 6940198, "output": 712821, "tests": 5113.53, "tested": 359, "unit_cost_at_4x": 38701.50988142293}, "windows": {"4": {"coverage": {"first": 25, "second": 17, "union": 28, "long": 28, "runtime": 23, "strip": 23, "compact": 26, "matched": 30, "overlap": 27, "different": 31}, "disjoint": 26, "copies": 2}, "8": {"coverage": {"first": 30, "second": 30, "union": 41, "long": 39, "runtime": 38, "strip": 36, "compact": 42, "matched": 48, "overlap": 36, "different": 48}, "disjoint": 33, "copies": 4}, "16": {"coverage": {"first": 50, "second": 38, "union": 63, "long": 61, "runtime": 56, "strip": 51, "compact": 55, "matched": 68, "overlap": 57, "different": 66}, "disjoint": 53, "copies": 6}, "32": {"coverage": {"first": 68, "second": 38, "union": 79, "long": 78, "runtime": 72, "strip": 66, "compact": 66, "matched": 86, "overlap": 75, "different": 82}, "disjoint": 69, "copies": 6}, "64": {"coverage": {"first": 85, "second": 36, "union": 95, "long": 95, "runtime": 89, "strip": 80, "compact": 79, "matched": 100, "overlap": 89, "different": 97}, "disjoint": 85, "copies": 4}}, "add": {"solved": 245, "input": 1619229, "output": 1065865, "tested": 386, "tests": 4592.37, "calls": 467, "n": 411, "graph_calls": 56, "rescued": 18, "unit_cost_at_4x": 24010.97551020408}, "remove": {"solved": 262, "input": 7025192, "output": 958834, "tested": 386, "tests": 5547.12, "calls": 463, "n": 411, "graph_calls": 411, "rescued": 9, "unit_cost_at_4x": 41452.396946564884}}, $=id=>document.getElementById(id),cents=v=>(v*100).toFixed(2)+'¢';
+let art='';
+for(let k=0;k<7;k++)for(let i=0;i<13;i++){
+ const a=84+k*8.6+i*.56,b=11+k*31+i*1.38,c=8+[0,5,3,6,2,1,4][k]*31+i*1.38,d=23+(6-k)*27+i*1.38;
+ art+=`<path d="M0 ${a} C65 ${a} 60 ${b} 135 ${b} S215 ${c} 272 ${c} S350 ${d} 408 ${d}" fill="none" stroke-width=".54" stroke="${['#005d62','#182c38','#9f4529'][k%3]}"/>`;
+}
+$('ribbons').innerHTML=art;
+function bars(id,items,max,format){
+ $(id).innerHTML=items.map(([key,value,alt])=>`<div class="row"><span>${key}</span><strong>${format(value)}</strong></div><div class="scale"><i style="width:${value/max*100}%" class="${alt?'alt':''}"></i></div>`).join('');
+}
+function update(){
+ const a=D.base,b=D.extra,l=Number($('common').value)/100,h=Number($('hours').value),e=Number($('overhead').value)/100;
+ const variable=r=>(.15*r.input+.60*r.output)/1e6+h*r.tests/3600;
+ const x=variable(a),y=variable(b)+e*b.n,ratio=b.solved/a.solved;
+ const prices=[['Original',a,0],['Original then graph',D.add,D.add.graph_calls],['Graph',b,b.n],['Graph then original',D.remove,D.remove.graph_calls]]
+   .map(([label,r,uses])=>[label,(variable(r)+e*uses+l*r.n)/r.solved,r.solved]);
+ const best=prices.reduce((p,q)=>p[1]<=q[1]?p:q);
+ $('shared').textContent=cents(l);$('hourly').textContent='$'+h.toFixed(2);$('prep').textContent=cents(e);
+ bars('priceBars',prices.map(([label,price,count])=>[`${label} · ${count}`,price,label===best[0]]),Math.max(...prices.map(p=>p[1])),v=>(100*v).toFixed(3)+'¢');
+ $('winner').textContent=best[0];
+ $('threshold').textContent='Without retries, the two single prompts break even at '+cents((y-ratio*x)/(a.n*(ratio-1)))+' of shared work per task.';
+ const r=D.windows[$('cap').value],a1=r.coverage;
+ bars('coverage',[['One ranked view',a1.first],['Two, no copied items',r.disjoint],['Two, half-prefix target',a1.overlap,true],['Two different editions',a1.different],['One wider view',a1.matched]],110,n=>n+' / 110');
+ $('delta').textContent=`Of ${a1.overlap-a1.first} extra complete views, ${r.copies} needed the copied material. The other ${a1.overlap-a1.first-r.copies} could be covered by the new tail alone.`;
+}
+for(const id of ['common','hours','overhead','cap'])$(id).addEventListener('input',update);
+update();
+</script>
+</html>
