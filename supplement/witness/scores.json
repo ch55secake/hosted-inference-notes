@@ -1,0 +1,326 @@
+{
+  "first": {
+    "correct": 7,
+    "wrong": 1,
+    "null": 4,
+    "complete": 0,
+    "ms": 22640,
+    "usd": 0.469244,
+    "usage": [
+      44151,
+      9536,
+      410,
+      188
+    ],
+    "labels": {
+      "P": [
+        "wrong",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "unknown",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "unknown",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "unknown",
+        "unknown"
+      ]
+    }
+  },
+  "disjoint": {
+    "correct": 4,
+    "wrong": 0,
+    "null": 8,
+    "complete": 0,
+    "ms": 15136,
+    "usd": 0.459875,
+    "usage": [
+      43682,
+      9537,
+      370,
+      111
+    ],
+    "labels": {
+      "P": [
+        "correct",
+        "unknown",
+        "unknown"
+      ],
+      "M": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "F": [
+        "unknown",
+        "correct",
+        "unknown"
+      ],
+      "U": [
+        "unknown",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "overlap": {
+    "correct": 12,
+    "wrong": 0,
+    "null": 0,
+    "complete": 4,
+    "ms": 15774,
+    "usd": 0.465425,
+    "usage": [
+      44225,
+      9537,
+      437,
+      47
+    ],
+    "labels": {
+      "P": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "first+disjoint": {
+    "correct": 10,
+    "wrong": 0,
+    "null": 2,
+    "complete": 2,
+    "ms": 22640,
+    "usd": 0.929119,
+    "usage": [
+      87833,
+      19073,
+      780,
+      299
+    ],
+    "labels": {
+      "P": [
+        "unknown",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "unknown",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "first+overlap": {
+    "correct": 11,
+    "wrong": 0,
+    "null": 1,
+    "complete": 3,
+    "ms": 22640,
+    "usd": 0.934669,
+    "usage": [
+      88376,
+      19073,
+      847,
+      235
+    ],
+    "labels": {
+      "P": [
+        "unknown",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "union": {
+    "correct": 12,
+    "wrong": 0,
+    "null": 0,
+    "complete": 4,
+    "ms": 23359,
+    "usd": 0.713455,
+    "usage": [
+      68412,
+      9537,
+      587,
+      51
+    ],
+    "labels": {
+      "P": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "compact": {
+    "correct": 11,
+    "wrong": 0,
+    "null": 1,
+    "complete": 3,
+    "ms": 27198,
+    "usd": 0.537394,
+    "usage": [
+      50758,
+      9536,
+      525,
+      125
+    ],
+    "labels": {
+      "P": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "unknown",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "probe": {
+    "correct": 11,
+    "wrong": 0,
+    "null": 1,
+    "complete": 3,
+    "ms": 17580,
+    "usd": 0.465144,
+    "usage": [
+      44037,
+      9536,
+      427,
+      97
+    ],
+    "labels": {
+      "P": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "unknown",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "probe+read": {
+    "correct": 12,
+    "wrong": 0,
+    "null": 0,
+    "complete": 4,
+    "ms": 24060,
+    "usd": 0.516853,
+    "usage": [
+      44801,
+      107108,
+      553,
+      97
+    ],
+    "labels": {
+      "P": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "M": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "F": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "U": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  }
+}

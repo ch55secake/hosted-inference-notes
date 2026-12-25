@@ -1,0 +1,1712 @@
+{
+  "4": {
+    "coverage": {
+      "first": 25,
+      "second": 17,
+      "union": 28,
+      "long": 28,
+      "runtime": 23,
+      "strip": 23,
+      "compact": 26,
+      "matched": 30,
+      "overlap": 27,
+      "different": 31
+    },
+    "tokens": {
+      "first": 448573,
+      "second": 448475,
+      "union": 697052,
+      "long": 673888,
+      "runtime": 448335,
+      "strip": 449041,
+      "compact": 448733,
+      "matched": 894660,
+      "overlap": 897048,
+      "different": 897306
+    },
+    "wins": 6,
+    "losses": 2,
+    "ci_points": [
+      -2.73,
+      10.1
+    ],
+    "common": 199996,
+    "best_of_15": 27,
+    "prices": {
+      "256-0": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 5.165544,
+          "long": 6.968064,
+          "union": 7.153376,
+          "compact": 5.166824,
+          "runtime": 5.16364,
+          "matched": 8.73424
+        },
+        "ceiling": 0.41324352000000036,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 4.0859760000000005,
+            "late": 4.0859760000000005,
+            "no_cache": 5.16476
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 3.1632464000000002,
+            "late": 3.2523344,
+            "no_cache": 3.992584
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.07404160000000001,
+            "late": 0.45215360000000004,
+            "no_cache": 0.094112
+          }
+        },
+        "different": 10.332367999999999
+      },
+      "256-0.05": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 5.165544,
+          "long": 6.968064,
+          "union": 7.153376,
+          "compact": 5.166824,
+          "runtime": 5.16364,
+          "matched": 8.73424
+        },
+        "ceiling": 0.41324352000000036,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 4.1784432,
+            "late": 4.1784432,
+            "no_cache": 5.16476
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 3.23433248,
+            "late": 3.32342048,
+            "no_cache": 3.992584
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.07576192000000001,
+            "late": 0.45387392000000004,
+            "no_cache": 0.094112
+          }
+        },
+        "different": 10.332367999999999
+      },
+      "256-0.25": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 5.165544,
+          "long": 6.968064,
+          "union": 7.153376,
+          "compact": 5.166824,
+          "runtime": 5.16364,
+          "matched": 8.73424
+        },
+        "ceiling": 0.41324352000000036,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 4.548312,
+            "late": 4.548312,
+            "no_cache": 5.16476
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 3.5186768,
+            "late": 3.6077648,
+            "no_cache": 3.992584
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.0826432,
+            "late": 0.46075520000000003,
+            "no_cache": 0.094112
+          }
+        },
+        "different": 10.332367999999999
+      },
+      "1024-0": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 8.544744,
+          "long": 10.347264,
+          "union": 10.532576,
+          "compact": 8.546024,
+          "runtime": 8.54284,
+          "matched": 12.11344
+        },
+        "ceiling": 0.6835795200000006,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 7.465176,
+            "late": 7.465176,
+            "no_cache": 8.54396
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 5.7744464,
+            "late": 5.863534400000001,
+            "no_cache": 6.603784
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.1354816,
+            "late": 0.5135936,
+            "no_cache": 0.15555200000000002
+          }
+        },
+        "different": 17.090767999999997
+      },
+      "1024-0.05": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 8.544744,
+          "long": 10.347264,
+          "union": 10.532576,
+          "compact": 8.546024,
+          "runtime": 8.54284,
+          "matched": 12.11344
+        },
+        "ceiling": 0.6835795200000006,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 7.5576432,
+            "late": 7.5576432,
+            "no_cache": 8.54396
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 5.84553248,
+            "late": 5.93462048,
+            "no_cache": 6.603784
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.13720192,
+            "late": 0.51531392,
+            "no_cache": 0.15555200000000002
+          }
+        },
+        "different": 17.090767999999997
+      },
+      "1024-0.25": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 8.544744,
+          "long": 10.347264,
+          "union": 10.532576,
+          "compact": 8.546024,
+          "runtime": 8.54284,
+          "matched": 12.11344
+        },
+        "ceiling": 0.6835795200000006,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 7.927512,
+            "late": 7.927512,
+            "no_cache": 8.54396
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 6.1298768,
+            "late": 6.2189648,
+            "no_cache": 6.603784
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.14408320000000002,
+            "late": 0.5221952000000001,
+            "no_cache": 0.15555200000000002
+          }
+        },
+        "different": 17.090767999999997
+      },
+      "4096-0": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 22.061544,
+          "long": 23.864064,
+          "union": 24.049376,
+          "compact": 22.062824,
+          "runtime": 22.05964,
+          "matched": 25.63024
+        },
+        "ceiling": 1.7649235200000017,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 20.981976,
+            "late": 20.981976,
+            "no_cache": 22.06076
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 16.2192464,
+            "late": 16.3083344,
+            "no_cache": 17.048584
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.38124159999999996,
+            "late": 0.7593536,
+            "no_cache": 0.401312
+          }
+        },
+        "different": 44.124368000000004
+      },
+      "4096-0.05": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 22.061544,
+          "long": 23.864064,
+          "union": 24.049376,
+          "compact": 22.062824,
+          "runtime": 22.05964,
+          "matched": 25.63024
+        },
+        "ceiling": 1.7649235200000017,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 21.0744432,
+            "late": 21.0744432,
+            "no_cache": 22.06076
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 16.29033248,
+            "late": 16.37942048,
+            "no_cache": 17.048584
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.38296192,
+            "late": 0.7610739200000001,
+            "no_cache": 0.401312
+          }
+        },
+        "different": 44.124368000000004
+      },
+      "4096-0.25": {
+        "complete_first": 25,
+        "complete_pair": 27,
+        "singles": {
+          "first": 22.061544,
+          "long": 23.864064,
+          "union": 24.049376,
+          "compact": 22.062824,
+          "runtime": 22.05964,
+          "matched": 25.63024
+        },
+        "ceiling": 1.7649235200000017,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 21.444312,
+            "late": 21.444312,
+            "no_cache": 22.06076
+          },
+          "misses": {
+            "calls": 85,
+            "ideal": 16.5746768,
+            "late": 16.6637648,
+            "no_cache": 17.048584
+          },
+          "gains": {
+            "calls": 2,
+            "ideal": 0.3898432,
+            "late": 0.7679552000000001,
+            "no_cache": 0.401312
+          }
+        },
+        "different": 44.124368000000004
+      }
+    }
+  },
+  "8": {
+    "coverage": {
+      "first": 30,
+      "second": 30,
+      "union": 41,
+      "long": 39,
+      "runtime": 38,
+      "strip": 36,
+      "compact": 42,
+      "matched": 48,
+      "overlap": 36,
+      "different": 48
+    },
+    "tokens": {
+      "first": 898672,
+      "second": 897869,
+      "union": 1386851,
+      "long": 1349015,
+      "runtime": 897324,
+      "strip": 899242,
+      "compact": 896884,
+      "matched": 1793049,
+      "overlap": 1796541,
+      "different": 1795556
+    },
+    "wins": 13,
+    "losses": 1,
+    "ci_points": [
+      5.56,
+      16.35
+    ],
+    "common": 409690,
+    "best_of_15": 41,
+    "prices": {
+      "256-0": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 8.766335999999999,
+          "long": 12.36908,
+          "union": 12.671768,
+          "compact": 8.752032,
+          "runtime": 8.755552,
+          "matched": 15.921352
+        },
+        "ceiling": 1.7532671999999994,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 6.5062928,
+            "late": 6.5062928,
+            "no_cache": 8.759912
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 4.7313904,
+            "late": 4.9495024,
+            "no_cache": 6.374296
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 0.3510816,
+            "late": 1.1103776,
+            "no_cache": 0.478672
+          }
+        },
+        "different": 17.518368
+      },
+      "256-0.05": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 8.766335999999999,
+          "long": 12.36908,
+          "union": 12.671768,
+          "compact": 8.752032,
+          "runtime": 8.755552,
+          "matched": 15.921352
+        },
+        "ceiling": 1.7532671999999994,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 6.69946016,
+            "late": 6.69946016,
+            "no_cache": 8.759912
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 4.87221088,
+            "late": 5.0903228799999996,
+            "no_cache": 6.374296
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 0.36201792,
+            "late": 1.12131392,
+            "no_cache": 0.478672
+          }
+        },
+        "different": 17.518368
+      },
+      "256-0.25": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 8.766335999999999,
+          "long": 12.36908,
+          "union": 12.671768,
+          "compact": 8.752032,
+          "runtime": 8.755552,
+          "matched": 15.921352
+        },
+        "ceiling": 1.7532671999999994,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 7.4721296,
+            "late": 7.4721296,
+            "no_cache": 8.759912
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 5.4354928,
+            "late": 5.653604799999999,
+            "no_cache": 6.374296
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 0.4057632,
+            "late": 1.1650592,
+            "no_cache": 0.478672
+          }
+        },
+        "different": 17.518368
+      },
+      "1024-0": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 12.145536,
+          "long": 15.74828,
+          "union": 16.050968,
+          "compact": 12.131232,
+          "runtime": 12.134752,
+          "matched": 19.300552
+        },
+        "ceiling": 2.4291071999999994,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 9.8854928,
+            "late": 9.8854928,
+            "no_cache": 12.139112
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 7.1889904,
+            "late": 7.407102399999999,
+            "no_cache": 8.831896
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 0.5354016,
+            "late": 1.2946976000000001,
+            "no_cache": 0.662992
+          }
+        },
+        "different": 24.276768
+      },
+      "1024-0.05": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 12.145536,
+          "long": 15.74828,
+          "union": 16.050968,
+          "compact": 12.131232,
+          "runtime": 12.134752,
+          "matched": 19.300552
+        },
+        "ceiling": 2.4291071999999994,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 10.07866016,
+            "late": 10.07866016,
+            "no_cache": 12.139112
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 7.32981088,
+            "late": 7.54792288,
+            "no_cache": 8.831896
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 0.54633792,
+            "late": 1.30563392,
+            "no_cache": 0.662992
+          }
+        },
+        "different": 24.276768
+      },
+      "1024-0.25": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 12.145536,
+          "long": 15.74828,
+          "union": 16.050968,
+          "compact": 12.131232,
+          "runtime": 12.134752,
+          "matched": 19.300552
+        },
+        "ceiling": 2.4291071999999994,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 10.8513296,
+            "late": 10.8513296,
+            "no_cache": 12.139112
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 7.8930928,
+            "late": 8.1112048,
+            "no_cache": 8.831896
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 0.5900832,
+            "late": 1.3493792,
+            "no_cache": 0.662992
+          }
+        },
+        "different": 24.276768
+      },
+      "4096-0": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 25.662336,
+          "long": 29.26508,
+          "union": 29.567768,
+          "compact": 25.648032,
+          "runtime": 25.651552,
+          "matched": 32.817352
+        },
+        "ceiling": 5.132467199999999,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 23.4022928,
+            "late": 23.4022928,
+            "no_cache": 25.655912
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 17.0193904,
+            "late": 17.2375024,
+            "no_cache": 18.662296
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 1.2726816,
+            "late": 2.0319776000000003,
+            "no_cache": 1.400272
+          }
+        },
+        "different": 51.310368
+      },
+      "4096-0.05": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 25.662336,
+          "long": 29.26508,
+          "union": 29.567768,
+          "compact": 25.648032,
+          "runtime": 25.651552,
+          "matched": 32.817352
+        },
+        "ceiling": 5.132467199999999,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 23.59546016,
+            "late": 23.59546016,
+            "no_cache": 25.655912
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 17.16021088,
+            "late": 17.378322880000002,
+            "no_cache": 18.662296
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 1.28361792,
+            "late": 2.04291392,
+            "no_cache": 1.400272
+          }
+        },
+        "different": 51.310368
+      },
+      "4096-0.25": {
+        "complete_first": 30,
+        "complete_pair": 36,
+        "singles": {
+          "first": 25.662336,
+          "long": 29.26508,
+          "union": 29.567768,
+          "compact": 25.648032,
+          "runtime": 25.651552,
+          "matched": 32.817352
+        },
+        "ceiling": 5.132467199999999,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 24.3681296,
+            "late": 24.3681296,
+            "no_cache": 25.655912
+          },
+          "misses": {
+            "calls": 80,
+            "ideal": 17.7234928,
+            "late": 17.9416048,
+            "no_cache": 18.662296
+          },
+          "gains": {
+            "calls": 6,
+            "ideal": 1.3273632,
+            "late": 2.0866591999999997,
+            "no_cache": 1.400272
+          }
+        },
+        "different": 51.310368
+      }
+    }
+  },
+  "16": {
+    "coverage": {
+      "first": 50,
+      "second": 38,
+      "union": 63,
+      "long": 61,
+      "runtime": 56,
+      "strip": 51,
+      "compact": 55,
+      "matched": 68,
+      "overlap": 57,
+      "different": 66
+    },
+    "tokens": {
+      "first": 1799227,
+      "second": 1744985,
+      "union": 2731990,
+      "long": 2652589,
+      "runtime": 1692981,
+      "strip": 1797475,
+      "compact": 1642903,
+      "matched": 3387866,
+      "overlap": 3544212,
+      "different": 3442130
+    },
+    "wins": 10,
+    "losses": 1,
+    "ci_points": [
+      1.83,
+      17.12
+    ],
+    "common": 812222,
+    "best_of_15": 57,
+    "prices": {
+      "256-0": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 15.970776,
+          "long": 22.797672,
+          "union": 23.43288,
+          "compact": 14.720184,
+          "runtime": 15.120808,
+          "matched": 28.679888
+        },
+        "ceiling": 2.2359086399999986,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 11.0303184,
+            "late": 11.0303184,
+            "no_cache": 15.53684
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 6.2822832,
+            "late": 7.0223792000000005,
+            "no_cache": 8.716536
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 0.7316448000000001,
+            "late": 2.2389728,
+            "no_cache": 1.017648
+          }
+        },
+        "different": 30.69096
+      },
+      "256-0.05": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 15.970776,
+          "long": 22.797672,
+          "union": 23.43288,
+          "compact": 14.720184,
+          "runtime": 15.120808,
+          "matched": 28.679888
+        },
+        "ceiling": 2.2359086399999986,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 11.41659168,
+            "late": 11.41659168,
+            "no_cache": 15.53684
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 6.49093344,
+            "late": 7.23102944,
+            "no_cache": 8.716536
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 0.7561593600000001,
+            "late": 2.26348736,
+            "no_cache": 1.017648
+          }
+        },
+        "different": 30.69096
+      },
+      "256-0.25": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 15.970776,
+          "long": 22.797672,
+          "union": 23.43288,
+          "compact": 14.720184,
+          "runtime": 15.120808,
+          "matched": 28.679888
+        },
+        "ceiling": 2.2359086399999986,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 12.9616848,
+            "late": 12.9616848,
+            "no_cache": 15.53684
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 7.3255344,
+            "late": 8.0656304,
+            "no_cache": 8.716536
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 0.8542176,
+            "late": 2.3615456,
+            "no_cache": 1.017648
+          }
+        },
+        "different": 30.69096
+      },
+      "1024-0": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 19.349976,
+          "long": 26.176872,
+          "union": 26.812079999999998,
+          "compact": 18.099384,
+          "runtime": 18.500008,
+          "matched": 32.059088
+        },
+        "ceiling": 2.7089966399999983,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 14.409518400000001,
+            "late": 14.409518400000001,
+            "no_cache": 18.91604
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 8.1254832,
+            "late": 8.865579199999999,
+            "no_cache": 10.559736000000001
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 0.9466848,
+            "late": 2.4540128,
+            "no_cache": 1.232688
+          }
+        },
+        "different": 37.44936
+      },
+      "1024-0.05": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 19.349976,
+          "long": 26.176872,
+          "union": 26.812079999999998,
+          "compact": 18.099384,
+          "runtime": 18.500008,
+          "matched": 32.059088
+        },
+        "ceiling": 2.7089966399999983,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 14.79579168,
+            "late": 14.79579168,
+            "no_cache": 18.91604
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 8.33413344,
+            "late": 9.07422944,
+            "no_cache": 10.559736000000001
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 0.97119936,
+            "late": 2.47852736,
+            "no_cache": 1.232688
+          }
+        },
+        "different": 37.44936
+      },
+      "1024-0.25": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 19.349976,
+          "long": 26.176872,
+          "union": 26.812079999999998,
+          "compact": 18.099384,
+          "runtime": 18.500008,
+          "matched": 32.059088
+        },
+        "ceiling": 2.7089966399999983,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 16.3408848,
+            "late": 16.3408848,
+            "no_cache": 18.91604
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 9.1687344,
+            "late": 9.9088304,
+            "no_cache": 10.559736000000001
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.0692576,
+            "late": 2.5765856,
+            "no_cache": 1.232688
+          }
+        },
+        "different": 37.44936
+      },
+      "4096-0": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 32.866776,
+          "long": 39.693672,
+          "union": 40.32888,
+          "compact": 31.616184,
+          "runtime": 32.016808,
+          "matched": 45.575888
+        },
+        "ceiling": 4.601348639999997,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 27.9263184,
+            "late": 27.9263184,
+            "no_cache": 32.43284
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 15.4982832,
+            "late": 16.2383792,
+            "no_cache": 17.932536
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.8068448,
+            "late": 3.3141727999999997,
+            "no_cache": 2.092848
+          }
+        },
+        "different": 64.48296
+      },
+      "4096-0.05": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 32.866776,
+          "long": 39.693672,
+          "union": 40.32888,
+          "compact": 31.616184,
+          "runtime": 32.016808,
+          "matched": 45.575888
+        },
+        "ceiling": 4.601348639999997,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 28.31259168,
+            "late": 28.31259168,
+            "no_cache": 32.43284
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 15.70693344,
+            "late": 16.44702944,
+            "no_cache": 17.932536
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.83135936,
+            "late": 3.3386873599999998,
+            "no_cache": 2.092848
+          }
+        },
+        "different": 64.48296
+      },
+      "4096-0.25": {
+        "complete_first": 50,
+        "complete_pair": 57,
+        "singles": {
+          "first": 32.866776,
+          "long": 39.693672,
+          "union": 40.32888,
+          "compact": 31.616184,
+          "runtime": 32.016808,
+          "matched": 45.575888
+        },
+        "ceiling": 4.601348639999997,
+        "second": {
+          "all": {
+            "calls": 110,
+            "ideal": 29.8576848,
+            "late": 29.8576848,
+            "no_cache": 32.43284
+          },
+          "misses": {
+            "calls": 60,
+            "ideal": 16.5415344,
+            "late": 17.2816304,
+            "no_cache": 17.932536
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.9294175999999998,
+            "late": 3.4367456,
+            "no_cache": 2.092848
+          }
+        },
+        "different": 64.48296
+      }
+    }
+  },
+  "32": {
+    "coverage": {
+      "first": 68,
+      "second": 38,
+      "union": 79,
+      "long": 78,
+      "runtime": 72,
+      "strip": 66,
+      "compact": 66,
+      "matched": 86,
+      "overlap": 75,
+      "different": 82
+    },
+    "tokens": {
+      "first": 3423212,
+      "second": 2945961,
+      "union": 5041845,
+      "long": 4897270,
+      "runtime": 3137629,
+      "strip": 3363380,
+      "compact": 2912077,
+      "matched": 6173028,
+      "overlap": 6369173,
+      "different": 6335289
+    },
+    "wins": 8,
+    "losses": 1,
+    "ci_points": [
+      0.78,
+      14.77
+    ],
+    "common": 1327328,
+    "best_of_15": 75,
+    "prices": {
+      "256-0": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 28.962656,
+          "long": 40.75512,
+          "union": 41.91172,
+          "compact": 24.873576,
+          "runtime": 26.677992,
+          "matched": 50.961184
+        },
+        "ceiling": 2.981449882352943,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 17.4555344,
+            "late": 17.4555344,
+            "no_cache": 24.857928
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 8.1827632,
+            "late": 9.6050992,
+            "no_cache": 11.602616
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.3653248,
+            "late": 3.8057727999999997,
+            "no_cache": 1.934464
+          }
+        },
+        "different": 53.836231999999995
+      },
+      "256-0.05": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 28.962656,
+          "long": 40.75512,
+          "union": 41.91172,
+          "compact": 24.873576,
+          "runtime": 26.677992,
+          "matched": 50.961184
+        },
+        "ceiling": 2.981449882352943,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 18.09002528,
+            "late": 18.09002528,
+            "no_cache": 24.857928
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 8.47589344,
+            "late": 9.89822944,
+            "no_cache": 11.602616
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.41410816,
+            "late": 3.85455616,
+            "no_cache": 1.934464
+          }
+        },
+        "different": 53.836231999999995
+      },
+      "256-0.25": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 28.962656,
+          "long": 40.75512,
+          "union": 41.91172,
+          "compact": 24.873576,
+          "runtime": 26.677992,
+          "matched": 50.961184
+        },
+        "ceiling": 2.981449882352943,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 20.6279888,
+            "late": 20.6279888,
+            "no_cache": 24.857928
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 9.6484144,
+            "late": 11.0707504,
+            "no_cache": 11.602616
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.6092416,
+            "late": 4.0496896,
+            "no_cache": 1.934464
+          }
+        },
+        "different": 53.836231999999995
+      },
+      "1024-0": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 32.341856,
+          "long": 44.13432,
+          "union": 45.29092,
+          "compact": 28.252776,
+          "runtime": 30.057192,
+          "matched": 54.340384
+        },
+        "ceiling": 3.3293087058823554,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 20.2203344,
+            "late": 20.2203344,
+            "no_cache": 27.622728
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 9.4730032,
+            "late": 10.8953392,
+            "no_cache": 12.892856
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.5803648,
+            "late": 4.0208128,
+            "no_cache": 2.149504
+          }
+        },
+        "different": 60.594632000000004
+      },
+      "1024-0.05": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 32.341856,
+          "long": 44.13432,
+          "union": 45.29092,
+          "compact": 28.252776,
+          "runtime": 30.057192,
+          "matched": 54.340384
+        },
+        "ceiling": 3.3293087058823554,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 20.85482528,
+            "late": 20.85482528,
+            "no_cache": 27.622728
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 9.766133439999999,
+            "late": 11.188469439999999,
+            "no_cache": 12.892856
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.62914816,
+            "late": 4.06959616,
+            "no_cache": 2.149504
+          }
+        },
+        "different": 60.594632000000004
+      },
+      "1024-0.25": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 32.341856,
+          "long": 44.13432,
+          "union": 45.29092,
+          "compact": 28.252776,
+          "runtime": 30.057192,
+          "matched": 54.340384
+        },
+        "ceiling": 3.3293087058823554,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 23.392788799999998,
+            "late": 23.392788799999998,
+            "no_cache": 27.622728
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 10.938654399999999,
+            "late": 12.360990399999999,
+            "no_cache": 12.892856
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 1.8242816,
+            "late": 4.2647296,
+            "no_cache": 2.149504
+          }
+        },
+        "different": 60.594632000000004
+      },
+      "4096-0": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 45.858656,
+          "long": 57.65112,
+          "union": 58.807719999999996,
+          "compact": 41.769576,
+          "runtime": 43.573992,
+          "matched": 67.857184
+        },
+        "ceiling": 4.720744000000004,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 31.2795344,
+            "late": 31.2795344,
+            "no_cache": 38.681928
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 14.6339632,
+            "late": 16.0562992,
+            "no_cache": 18.053816
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 2.4405248,
+            "late": 4.8809728,
+            "no_cache": 3.009664
+          }
+        },
+        "different": 87.628232
+      },
+      "4096-0.05": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 45.858656,
+          "long": 57.65112,
+          "union": 58.807719999999996,
+          "compact": 41.769576,
+          "runtime": 43.573992,
+          "matched": 67.857184
+        },
+        "ceiling": 4.720744000000004,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 31.91402528,
+            "late": 31.91402528,
+            "no_cache": 38.681928
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 14.92709344,
+            "late": 16.34942944,
+            "no_cache": 18.053816
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 2.48930816,
+            "late": 4.92975616,
+            "no_cache": 3.009664
+          }
+        },
+        "different": 87.628232
+      },
+      "4096-0.25": {
+        "complete_first": 68,
+        "complete_pair": 75,
+        "singles": {
+          "first": 45.858656,
+          "long": 57.65112,
+          "union": 58.807719999999996,
+          "compact": 41.769576,
+          "runtime": 43.573992,
+          "matched": 67.857184
+        },
+        "ceiling": 4.720744000000004,
+        "second": {
+          "all": {
+            "calls": 90,
+            "ideal": 34.4519888,
+            "late": 34.4519888,
+            "no_cache": 38.681928
+          },
+          "misses": {
+            "calls": 42,
+            "ideal": 16.0996144,
+            "late": 17.5219504,
+            "no_cache": 18.053816
+          },
+          "gains": {
+            "calls": 7,
+            "ideal": 2.6844416,
+            "late": 5.1248895999999995,
+            "no_cache": 3.009664
+          }
+        },
+        "different": 87.628232
+      }
+    }
+  },
+  "64": {
+    "coverage": {
+      "first": 85,
+      "second": 36,
+      "union": 95,
+      "long": 95,
+      "runtime": 89,
+      "strip": 80,
+      "compact": 79,
+      "matched": 100,
+      "overlap": 89,
+      "different": 97
+    },
+    "tokens": {
+      "first": 6198099,
+      "second": 4777283,
+      "union": 8596651,
+      "long": 8434797,
+      "runtime": 5349343,
+      "strip": 5960369,
+      "compact": 4651167,
+      "matched": 10095471,
+      "overlap": 10975382,
+      "different": 10849266
+    },
+    "wins": 8,
+    "losses": 0,
+    "ci_points": [
+      1.83,
+      13.64
+    ],
+    "common": 2378731,
+    "best_of_15": 90,
+    "prices": {
+      "256-0": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 51.161752,
+          "long": 69.055336,
+          "union": 70.350168,
+          "compact": 38.786296,
+          "runtime": 44.371704,
+          "matched": 82.340728
+        },
+        "ceiling": 2.407611858823532,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 26.073521600000003,
+            "late": 26.073521600000003,
+            "no_cache": 39.365144
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 9.0631936,
+            "late": 12.2939136,
+            "no_cache": 13.3088
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.3201872000000001,
+            "late": 5.8237392,
+            "no_cache": 2.001864
+          }
+        },
+        "different": 89.948048
+      },
+      "256-0.05": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 51.161752,
+          "long": 69.055336,
+          "union": 70.350168,
+          "compact": 38.786296,
+          "runtime": 44.371704,
+          "matched": 82.340728
+        },
+        "ceiling": 2.407611858823532,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 27.21280352,
+            "late": 27.21280352,
+            "no_cache": 39.365144
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 9.42710272,
+            "late": 12.65782272,
+            "no_cache": 13.3088
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.37861664,
+            "late": 5.88216864,
+            "no_cache": 2.001864
+          }
+        },
+        "different": 89.948048
+      },
+      "256-0.25": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 51.161752,
+          "long": 69.055336,
+          "union": 70.350168,
+          "compact": 38.786296,
+          "runtime": 44.371704,
+          "matched": 82.340728
+        },
+        "ceiling": 2.407611858823532,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 31.7699312,
+            "late": 31.7699312,
+            "no_cache": 39.365144
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 10.8827392,
+            "late": 14.1134592,
+            "no_cache": 13.3088
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.6123344,
+            "late": 6.1158864,
+            "no_cache": 2.001864
+          }
+        },
+        "different": 89.948048
+      },
+      "1024-0": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 54.540952,
+          "long": 72.434536,
+          "union": 73.729368,
+          "compact": 42.165496,
+          "runtime": 47.750904,
+          "matched": 85.719928
+        },
+        "ceiling": 2.5666330352941205,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 28.531121600000002,
+            "late": 28.531121600000002,
+            "no_cache": 41.822744
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 9.8311936,
+            "late": 13.0619136,
+            "no_cache": 14.0768
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.4430672,
+            "late": 5.9466192,
+            "no_cache": 2.1247439999999997
+          }
+        },
+        "different": 96.706448
+      },
+      "1024-0.05": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 54.540952,
+          "long": 72.434536,
+          "union": 73.729368,
+          "compact": 42.165496,
+          "runtime": 47.750904,
+          "matched": 85.719928
+        },
+        "ceiling": 2.5666330352941205,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 29.67040352,
+            "late": 29.67040352,
+            "no_cache": 41.822744
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 10.19510272,
+            "late": 13.42582272,
+            "no_cache": 14.0768
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.50149664,
+            "late": 6.00504864,
+            "no_cache": 2.1247439999999997
+          }
+        },
+        "different": 96.706448
+      },
+      "1024-0.25": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 54.540952,
+          "long": 72.434536,
+          "union": 73.729368,
+          "compact": 42.165496,
+          "runtime": 47.750904,
+          "matched": 85.719928
+        },
+        "ceiling": 2.5666330352941205,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 34.2275312,
+            "late": 34.2275312,
+            "no_cache": 41.822744
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 11.6507392,
+            "late": 14.8814592,
+            "no_cache": 14.0768
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.7352143999999998,
+            "late": 6.238766399999999,
+            "no_cache": 2.1247439999999997
+          }
+        },
+        "different": 96.706448
+      },
+      "4096-0": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 68.057752,
+          "long": 85.951336,
+          "union": 87.246168,
+          "compact": 55.682296,
+          "runtime": 61.267704,
+          "matched": 99.236728
+        },
+        "ceiling": 3.2027177411764742,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 38.3615216,
+            "late": 38.3615216,
+            "no_cache": 51.653144
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 12.903193600000002,
+            "late": 16.1339136,
+            "no_cache": 17.1488
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.9345872,
+            "late": 6.4381392,
+            "no_cache": 2.616264
+          }
+        },
+        "different": 123.740048
+      },
+      "4096-0.05": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 68.057752,
+          "long": 85.951336,
+          "union": 87.246168,
+          "compact": 55.682296,
+          "runtime": 61.267704,
+          "matched": 99.236728
+        },
+        "ceiling": 3.2027177411764742,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 39.50080352,
+            "late": 39.50080352,
+            "no_cache": 51.653144
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 13.26710272,
+            "late": 16.497822720000002,
+            "no_cache": 17.1488
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 1.99301664,
+            "late": 6.49656864,
+            "no_cache": 2.616264
+          }
+        },
+        "different": 123.740048
+      },
+      "4096-0.25": {
+        "complete_first": 85,
+        "complete_pair": 89,
+        "singles": {
+          "first": 68.057752,
+          "long": 85.951336,
+          "union": 87.246168,
+          "compact": 55.682296,
+          "runtime": 61.267704,
+          "matched": 99.236728
+        },
+        "ceiling": 3.2027177411764742,
+        "second": {
+          "all": {
+            "calls": 80,
+            "ideal": 44.0579312,
+            "late": 44.0579312,
+            "no_cache": 51.653144
+          },
+          "misses": {
+            "calls": 25,
+            "ideal": 14.7227392,
+            "late": 17.953459199999998,
+            "no_cache": 17.1488
+          },
+          "gains": {
+            "calls": 4,
+            "ideal": 2.2267344,
+            "late": 6.7302864,
+            "no_cache": 2.616264
+          }
+        },
+        "different": 123.740048
+      }
+    }
+  }
+}
