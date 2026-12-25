@@ -1,0 +1,564 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Canopy: buying time with a shared prefix},
+  pdfauthor={},
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\urlstyle{same}
+
+% Native page layout: 6 in x 9 in text block, centred on US Letter.
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\topmargin}{\dimexpr-\headheight-\headsep\relax}
+\setlength{\parindent}{15pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{plain}
+
+\title{Canopy: buying time with a shared prefix\\[0.35em]
+  {\large\normalfont The economics of parallel generation in hosted code review}}
+\author{}
+\date{26 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Combining reviews saves input tokens, but one worker must then write several
+answers in sequence. Canopy spends some of those savings on concurrent
+generation. In a replay of 30 held-out pull requests, its richer search cut
+mean completion time by 5.1\% against adaptive batching with exact prefix
+reuse at equal expected cost. Twenty requests tied. A simpler change mattered
+more where launches were staggered: releasing workers when the first response
+started cut simulated median time to all three reviews from 24.83 to 11.89
+seconds. A dedicated warmup took 12.00 seconds. Neither replay establishes
+that splitting preserves review quality.
+\end{abstract}
+
+\section{The queue and the exporter}
+
+Three reviewers work on the same revision. X needs both a queue and a telemetry
+exporter, Y only the queue, Z only the exporter. If X puts the queue first, Y
+can reuse it. Z cannot skip over the queue to pick up a cached exporter. What
+appears to be a question of file overlap is a question of \emph{order}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=0.034cm,y=0.034cm,font=\footnotesize]
+  \node[anchor=west,font=\small\bfseries] at (19,102) {Exact inputs};
+  \node[anchor=west,font=\small\bfseries] at (224,102) {Common superset};
+  \foreach \i/\id in {0/X,1/Y,2/Z} {
+    \pgfmathsetmacro{\yc}{74.5-25*\i}
+    \node[anchor=west,font=\small\bfseries] at (1,\yc) {\id};
+    % Common superset: every worker receives both files.
+    \filldraw[fill=black,draw=black] (224,\yc-9.5) rectangle (280,\yc+9.5);
+    \node[text=white] at (252,\yc) {Queue};
+    \filldraw[pattern=north east lines,draw=black] (281,\yc-9.5) rectangle (346,\yc+9.5);
+    \node[fill=white,inner sep=1pt] at (313.5,\yc) {Exporter};
+    \draw[dashed,fill=white] (347,\yc-9.5) rectangle (398,\yc+9.5);
+    \node at (372.5,\yc) {Tail \id};
+    % Exact inputs: each worker receives only the files it needs.
+    \ifnum\i<2
+      \filldraw[fill=black,draw=black] (19,\yc-9.5) rectangle (75,\yc+9.5);
+      \node[text=white] at (47,\yc) {Queue};
+    \fi
+    \ifnum\i=0
+      \filldraw[pattern=north east lines,draw=black] (76,\yc-9.5) rectangle (141,\yc+9.5);
+      \node[fill=white,inner sep=1pt] at (108.5,\yc) {Exporter};
+      \draw[dashed,fill=white] (142,\yc-9.5) rectangle (193,\yc+9.5);
+      \node at (167.5,\yc) {Tail X};
+    \fi
+    \ifnum\i=1
+      \draw[dashed,fill=white] (76,\yc-9.5) rectangle (127,\yc+9.5);
+      \node at (101.5,\yc) {Tail Y};
+    \fi
+    \ifnum\i=2
+      \filldraw[pattern=north east lines,draw=black] (19,\yc-9.5) rectangle (84,\yc+9.5);
+      \node[fill=white,inner sep=1pt] at (51.5,\yc) {Exporter};
+      \draw[dashed,fill=white] (85,\yc-9.5) rectangle (136,\yc+9.5);
+      \node at (110.5,\yc) {Tail Z};
+    \fi
+  }
+\end{tikzpicture}
+\caption{Two ways to serve three workers. Aligned solid segments share an exact
+prefix. The hatched exporter on the left is paid for twice. The extra files on
+the right make the entire prefix reusable. Private tails carry each
+assignment.}
+\label{fig:two-ways}
+\end{figure}
+
+An alternative is to give X and Y to one worker. It reads the queue once,
+without a cache, and produces two judgements. If each judgement is a line or
+two, this is attractive. If each takes a minute to generate, the second has
+to wait almost a minute to begin.
+
+Canopy chooses which assignments share an answer and which answers share a
+prefix. The objective is the time until the \emph{last} required answer arrives.
+All work must be ready together: a review that depends on an unwritten patch
+cannot be moved forward by rearranging the prompt.
+
+\section{The price of an extra reader}
+
+At GPT-6.3 Astra short-context rates we pay US\$8 per million fresh tokens,
+\$10 for a cache write, \$0.40 for a read and \$40 for generation, including
+reasoning \cite{openai-pricing,openai-caching}. A thousand tokens of exporter
+code cost 1.60\textcent{} for two fresh copies. A separate warmup and three
+reads cost 1.12\textcent. In general, if $k$ workers need a block but $n$
+receive it, a write pays for itself when
+\begin{equation}
+  w + nr < ku, \quad \text{or} \quad n < \frac{ku - w}{r}.
+  \label{eq:break-even}
+\end{equation}
+Here $w$, $r$ and $u$ are the write, read and fresh rates. For $k=2$ the
+fifteenth reader breaks even. But at three readers the saving on the block
+is only \$0.0048: 120 additional generated tokens would spend it.
+
+\section{Six files, four planted faults}
+
+We copied the six changed Go files in Nova pull request (PR) 75
+\cite{nova-pr75} and introduced four single-line faults: a background-mode
+condition, a counter reset, an off-by-one test expectation and a percentile
+index. Two files remained clean. These were changes to a fixture, not defects
+attributed to the shipped patch. GPT-6.3 Astra Max workers saw the contract,
+changed lines and numbered source. Each file could contain at most one faulty
+added line.
+
+\begin{table}[htbp]
+\centering
+\caption{Live fixture. Tokens cover final generation only. Span runs from the
+first worker request to the last streamed answer. Tool-loop prices apply list
+rates to both recorded calls, treating fresh input as writes. Upfront prices
+are hypothetical.}
+\label{tab:fixture}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Arrangement} & \textbf{Right} & \textbf{Tokens} & \textbf{Span} & \textbf{Tool loop} & \textbf{Upfront} \\
+\midrule
+One answer     & 6/6 & 235 & 13.52 s & \$0.429 & \$0.331 \\
+Three, exact   & 6/6 & 280 & 14.52 s & \$0.621 & \$0.387 \\
+Three, padded  & 6/6 & 295 & 14.52 s & \$0.694 & \$0.376 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Six workers started together. Each read its files in parallel, then answered.
+Both splits reused X, the slowest worker, hence the identical times. We scored
+the faulty and corrected lines, accepting an equivalent percentile formula
+after checking all permitted sample sizes, 1--256. No build was run.
+
+The last column removes the read round, supplies the files upfront and holds
+final generation fixed. It assumes a warm 2,048-token header, 128 private
+tokens per answer and one prewarm for either split. The exact prewarm marks
+4,823 common tokens and another 4,216 for X and Y. Padding adds the 2,831
+tokens needed by X and Z. It wins a cent over the exact split. Neither beats
+the single short answer.
+
+\section{A ceiling on the input saving}
+
+How much is left to optimise after ordinary batching? We took first-parent
+changes from 25 November to 24 December 2026 UTC with nonempty Go or Rust
+edits: Caelum contributed 288 changes, Nova 45 and Conflux 47. The 4,751
+assignments each contain a changed file's diff, its new source where
+available, and up to four files defining identifiers in the edit. Rare names
+rank first; these are lexical matches, not resolved dependencies. The review
+requests are constructed. Before deduplication they use 61.67 million source
+tokens.
+
+We allow 32,768 source tokens per assignment and 65,536 per group, plus
+private diffs and 128 instruction tokens per assignment. Each assignment
+generates exactly 512 tokens. The header is warm; each new cache level, up
+to three, pays for its ancestors. Table~\ref{tab:ceiling} assumes every
+planned read hits.
+
+\begin{table}[htbp]
+\centering
+\caption{Simulated Astra prices. Greedy grouping starts with the next file in
+revision order, then takes the assignment sharing the most source. Pair search
+also tries merging the two groups with the largest overlap first.}
+\label{tab:ceiling}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Plan on 380 revisions} & \textbf{Answers} & \textbf{Warmups} & \textbf{USD} \\
+\midrule
+Separate, no shared source           & 4,751 & 0    & 632.67 \\
+Separate, exact prefixes             & 4,751 & 1,844 & 505.34 \\
+Separate, padding allowed            & 4,751 & 716  & 482.98 \\
+Greedy groups of up to four          & 1,330 & 0    & 482.08 \\
+\textbf{Greedy groups of up to sixteen} & \textbf{819} & \textbf{0} & \textbf{447.96} \\
+\textbf{Up to sixteen, pair search and exact reuse} & \textbf{1,004} & \textbf{278} & \textbf{420.75} \\
+One copy per revision, limits relaxed & 380   & 0    & 379.86 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The last row charges once per distinct file per revision at the cheapest fresh
+rate, retains all private work and output, and removes the context and group
+limits. Under these assumptions even a perfect planner could trim only 9.7\%
+from \$420.75. Adding exact reuse to greedy groups already reaches \$427.59.
+The extra search saves 1.6\% against this control.
+
+Padding adds 44.95 million tokens. Repricing just 5\% of shared reads as
+writes reverses its lead over the separate exact plan: \$521.17 versus
+\$520.11.
+
+\textbf{Spending the difference.} At roughly \$448, eight slots, 5\% missed
+reads and three-second warmups, varying the group cap reduces summed simulated
+completion times from 6.98 to 6.14 hours. Exact reuse permits shorter answers
+in parallel: 3.67 hours. Pair search brings that to 3.28. This first timing
+model waits for all warmups and gives every assignment the same length. A
+call generating $g$ tokens takes $3+10.5g/512$ seconds. A stronger test needs
+the variation real reviews exhibit.
+
+\section{How long is a review?}
+
+IronBee's published runs on CodeReviewBench \cite{ironbee-bench,codeReviewBench}
+let us measure whole answers. We joined usage, durations, finding lengths and
+judge decisions for 50 PRs across five projects, 673 changed files and 158
+core issues. Three models, three effort settings and three repeats yield
+1,350 reviews. Each reviewer saw the whole change in one prompt.
+
+\begin{table}[htbp]
+\centering
+\caption{Observed whole-PR results, 150 reviews per row; outer effort levels
+shown. Complete means every core issue found. Strict also requires zero panel
+false positives. Tokens/file divides total generation by total file
+appearances.}
+\label{tab:effort}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Model and effort} & \textbf{Tokens/file} & \textbf{Median} & \textbf{Complete} & \textbf{Strict} \\
+\midrule
+GPT-6.1 Sol $\cdot$ low        & 29  & 6.91 s   & 18 & 7  \\
+GPT-6.1 Sol $\cdot$ xhigh      & 525 & 104.60 s & 27 & 8  \\
+Claude Sonnet 5.5 $\cdot$ low  & 73  & 8.89 s   & 58 & 5  \\
+Claude Sonnet 5.5 $\cdot$ xhigh & 591 & 54.48 s & 70 & 2  \\
+Gemini 4 Argon $\cdot$ low     & 61  & 14.41 s  & 34 & 3  \\
+Gemini 4 Argon $\cdot$ high    & 995 & 132.01 s & 46 & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Sol at high effort makes the original 512-token assumption look reasonable
+in aggregate. Across individual runs, however, output divided by file count
+ranges from 235 at the tenth percentile to 2,077 at the ninetieth. Worse for
+a scheduler, 91.6\% of generation consists of reasoning tokens with no file
+labels. There is no observed per-file service time.
+
+Repeated attempts do little for the strict measure. Even a perfect judge
+stopping at the first strict Sol xhigh answer in three attempts succeeds
+on just four of 50 PRs. Incomplete reference lists also make this a severe
+test of potentially useful findings.
+
+\textbf{Forecast.} For each file $i$ with diff length $d_i$, define a positive
+weight $a_i$. For a PR with $N$ files, forecast its generation $\hat{g}_i$ as
+\begin{equation}
+  a_i = \sqrt{\min(8192, d_i + 64)}, \quad
+  \hat{g}_i = g_0 N \frac{a_i}{\sum_j a_j}.
+  \label{eq:forecast}
+\end{equation}
+The effort prior $g_0$ is 512 for Sol xhigh and 32 for low; forecast speed
+is 64 tokens per second. The scheduler never sees the eventual review.
+
+\textbf{Replay.} Once the plan is fixed, allocate visible generation in
+proportion to the characters in findings attributed to each file. Divide
+reasoning equally between that distribution and the diff weights. If there
+are no located findings, use diff weights alone. This conserves the measured
+total before a 128-token overhead per additional answer. It cannot recover
+the reasoning that different prompts would actually induce.
+
+\section{Giving the control a fair chance}
+
+We reserve Grafana, Keycloak and Sentry for comparison: 30 PRs and 372 files,
+separate from Cal.com and Discourse. Aggregate statistics were visible
+during design. Each job receives its diff, 128 tokens of framing, its numbered
+post-change file where available and up to four changed neighbours by shared
+rare names. Reconstructed source plus diff lengths differ from reported Sol
+inputs by a median absolute 1.03\% across all 50 PRs.
+
+\textbf{The control} tries greedy overlap at multiple group caps and balances
+longest forecast jobs first across candidate group counts. \textbf{Canopy}
+also tries pair-first merges and packs for overlap under a soft generation
+ceiling. Both can send one prompt, skip caching, or order exact shared
+prefixes by reader count or duplicated tokens. A parent and its first child
+can be written in one warmup. Each branch proceeds as soon as its own prefix
+is ready.
+
+All PRs fit under Sol's 272,000-token short-price threshold \cite{gpt61-sol}.
+A whole review buys each file once. At precisely that price, conserved output
+leaves no room even for extra header reads. Give each scheduler 10\% more
+\emph{input} money across the portfolio. From each PR's lower convex
+cost--time envelope, buy incremental forecast seconds saved per dollar in
+descending order. Randomise at most one marginal choice. Equal spend is an
+expectation, not a per-run guarantee.
+
+\begin{table}[htbp]
+\centering
+\caption{Simulated times and expected calls for one pass. Sol rates per
+million: \$2 fresh, \$2.50 write, \$0.10 read, \$10 generated. Each PR runs in
+isolation with eight slots and a full one-million-input-token bucket refilling
+each minute.}
+\label{tab:control}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Sol xhigh, 30 PRs} & \textbf{USD} & \textbf{Answers} & \textbf{Warms} & \textbf{Mean/PR} \\
+\midrule
+One answer per PR            & 4.483 & 30.0 & 0.0  & 106.43 s \\
+Adaptive, no source cache    & 4.731 & 36.8 & 0.0  & 99.39 s  \\
+\textbf{Adaptive with exact reuse} & \textbf{4.731} & \textbf{40.8} & \textbf{6.8} & \textbf{94.13 s} \\
+\textbf{Canopy}              & \textbf{4.731} & \textbf{49.7} & \textbf{11.0} & \textbf{89.36 s} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Service starts at 1.55 seconds plus one second per 25,000 input tokens,
+counting hits at a tenth. The remainder of each observed duration sets the
+replay decode rate, floored at 1 ms per token. We charge 5\% of shared reads
+as rewrites, allow one full paid retry after one second for 1\% of answers
+and 2\% of warms, and add 1.25 seconds locally plus 20 ms per request. Each
+published repeat encounters 16 simulated combinations of misses and retries.
+
+For both schedulers a ready request with the longest predicted remaining
+chain has priority. No work on a different PR competes for its slots. Mean
+completion time therefore measures user wait, not saturated service throughput.
+
+\section{An average that almost nobody saw}
+
+Mean time falls by 4.77 seconds per PR, or 5.07\%. The median across the
+weighted replay outcomes falls from 91.98 to 83.60 seconds, a 9.11\% saving.
+Yet the median \emph{paired} improvement is zero. The first median comparison
+asks where the middle of each distribution lands. The second compares each
+PR's mean time under both policies, then takes the middle change.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=0.42cm,y=0.06cm,font=\footnotesize]
+  \foreach \y in {-20,0,20,40} {
+    \ifnum\y=0
+      \draw[line width=0.7pt] (0.45,\y) -- (30.55,\y);
+    \else
+      \draw[line width=0.3pt] (0.45,\y) -- (30.55,\y);
+    \fi
+    \node[anchor=east] at (0.25,\y) {$\y\%$};
+  }
+  % Two slowed PRs.
+  \filldraw[pattern=north east lines,draw=black,line width=0.3pt]
+    (0.69,-31.71) rectangle (1.31,0);
+  \filldraw[pattern=north east lines,draw=black,line width=0.3pt]
+    (1.69,-0.61) rectangle (2.31,0);
+  % Twenty tied PRs.
+  \foreach \i in {3,...,22} {
+    \fill[black] (\i,0) circle (1.4pt);
+  }
+  % Eight faster PRs.
+  \foreach \i/\v in {23/7.46,24/8.10,25/11.61,26/17.04,27/18.74,28/32.88,29/38.18,30/46.52} {
+    \filldraw[fill=black,draw=black,line width=0.3pt]
+      (\i-0.31,0) rectangle (\i+0.31,\v);
+  }
+  \node[anchor=north,font=\small] at (1.5,-35) {2 slower};
+  \node[anchor=north,font=\small] at (12.5,-35) {20 tied};
+  \node[anchor=north,font=\small] at (26.5,-35) {8 faster};
+\end{tikzpicture}
+\caption{Per-PR reduction in mean time, sorted. Each bar or dot is one held-out
+PR. Three reach a 20\% improvement. The longest regression, on a 106-file
+change, takes 130.1 seconds instead of 98.8.}
+\label{fig:paired}
+\end{figure}
+
+Resampling paired PRs 1,500 times gives a descriptive 95\% interval of
+$-0.07\%$ to $+11.91\%$ for the reduction in mean time. The three projects are
+not a random sample. On low effort the means are 7.92 and 7.84 seconds; the
+adaptive control without source caching also takes 7.84 seconds.
+
+\textbf{What would perfect forecasts buy?} Let both schedulers choose with
+hindsight, using each candidate's realised mean time across repeats and risk
+scenarios. Canopy beats the ordinary control by 16.3\% but the equally
+informed control by only 1.58\%. This bounds the value of choosing among the
+tested options with one decision per PR, not all possible schedules.
+
+\textbf{What would change the result?} On all 50 PRs the mean advantage is
+4.61\%. It shrinks to 1.59\% with two slots and 1.51\% with a separate budget
+per PR. Moving the fraction of reasoning assigned by finding length from zero
+to 90\% shifts it from 5.58\% to 3.88\%. Raising the cost of extra answers
+from zero to 512 generated tokens takes it from 5.46\% to 2.95\%. On the
+original 380 changes, two draws of uneven synthetic lengths and service risks
+give 2.81\% and 3.41\%. The earlier 10.8\% used a simpler control.
+
+This distinction matters for engineering effort. A planner that knew which
+file would dominate generation could improve the simple schedule too. Giving
+only the richer planner that information would misprice its search.
+
+\section{The first response is a clock}
+
+Suppose three independent reviewers already receive the same prompt. The
+text need not change at all. Claude makes a cache entry available when the
+first response starts \cite{anthropic-caching}. One reviewer can therefore do
+useful work while the other two read the prefix it has just written.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+  \node[font=\small\bfseries] at (3.7,3.15) {Input};
+  \node[font=\small\bfseries] at (8.1,3.15) {Leader's generation};
+  \node[anchor=east,font=\small] at (1.85,2.40) {Leader};
+  \node[anchor=east,font=\small] at (1.85,1.65) {Peer 1};
+  \node[anchor=east,font=\small] at (1.85,0.90) {Peer 2};
+  % Leader: input processing, then generation.
+  \filldraw[pattern=north east lines,draw=black] (2.2,2.17) rectangle (5.2,2.63);
+  \filldraw[fill=black,draw=black] (5.2,2.17) rectangle (11.0,2.63);
+  % Peers: short read of the released prefix, then generation.
+  \filldraw[pattern=north east lines,draw=black] (5.2,1.42) rectangle (6.2,1.88);
+  \filldraw[fill=black,draw=black] (6.2,1.42) rectangle (14.3,1.88);
+  \filldraw[pattern=north east lines,draw=black] (5.2,0.67) rectangle (6.2,1.13);
+  \filldraw[fill=black,draw=black] (6.2,0.67) rectangle (12.75,1.13);
+  % Release on stream start.
+  \draw[dashed,line width=0.6pt] (5.2,0.45) -- (5.2,2.95);
+  \filldraw[fill=black,draw=white,line width=0.8pt] (5.2,2.40) circle (2.1pt);
+  \node[anchor=west,font=\small] at (5.35,0.35) {Release on stream start};
+\end{tikzpicture}
+\caption{An illustrative three-worker launch. The leader's first stream event
+releases both peers. Waiting for its final token would postpone the same two
+answers by the length of the leader's generation segment.}
+\label{fig:launch}
+\end{figure}
+
+For 48 PRs we replay three Sonnet 5.5 low reviews in all six orders, excluding
+one missing signal and one retry. We keep durations and findings fixed, with
+three slots and no latency discount. The first event proxies readiness and
+the length of a separate warmup. All later readers hit; none do before.
+The eight-second stagger follows a public reviewer \cite{pr-review-server}.
+
+For worker durations $t_1,t_2,t_3$ and stream start $s$ on the first worker,
+the gate completes at $\max(t_1,s+t_2,s+t_3)$. A separate warmup takes
+$s+\max(t_1,t_2,t_3)$. The two tie whenever a follower runs longest.
+
+\begin{table}[htbp]
+\centering
+\caption{Simulated price for 48 triples and median times. First complete is
+conditional on the 24 PRs where any one answer found all core issues. The
+final column counts the fraction of all core issues returned in finished
+reviews by 15 seconds.}
+\label{tab:gate}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Launch rule} & \textbf{USD} & \textbf{All done} & \textbf{First complete} & \textbf{By 15 s} \\
+\midrule
+Together, uncached        & 20.84 & 9.40 s  & 8.48 s  & 77.6\% \\
+At 0, 8 and 16 seconds    & 11.27 & 24.83 s & 9.42 s  & 65.7\% \\
+After leader finishes     & 10.15 & 17.96 s & 9.42 s  & 66.9\% \\
+Dedicated warmup          & 10.48 & 12.00 s & 11.08 s & 52.0\% \\
+\textbf{After stream starts} & \textbf{10.15} & \textbf{11.89 s} & \textbf{9.27 s} & \textbf{72.4\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Per million tokens we charge \$2 for uncached input, \$2.50 for a write,
+\$0.10 for a hit and \$10 for output. The observed runs had no cache hits.
+
+The gate halves the staggered wait for \emph{all} answers but advances the
+first complete one by only 0.15 seconds. A service must still recognise it.
+Against dedicated warmup the median all-done advantage is just 0.11 seconds.
+
+\section{The deadline that matters}
+
+A reviewer is paid to catch defects. Even if each split reproduced exactly
+the findings of its original Sol xhigh review, just 17 of the 90 held-out
+reviews would be complete and five strict. Both policies would deliver an
+expected 14.94 complete reviews by 120 seconds, including all five strict
+ones. Incomplete reviews account for 82\% of control time and 85\% of the
+seconds saved. No split answers were generated in this replay. A changed
+partition could hide a dependency, duplicate a finding or improve focus.
+
+For an existing parallel reviewer, the first experiment should compare the
+event gate with a dedicated warmup. Match the exact marked prefix, model
+and settings. Wait outside the worker limit for \texttt{message\_start} with
+the expected cache usage; release peers on failure or timeout. On OpenAI use
+the documented prewarm completion signal \cite{openai-caching}. Loupe already
+groups files and coordinates warmup; both database and production review
+systems provide precedents for explicit reuse
+\cite{loupe,swan,roblox}.
+
+Only then should extra search face a live trial. Randomise whole PRs against
+adaptive batching with exact reuse at equal provider limits. Measure actual
+cache reads, generated tokens, retries, reconciliation time and the cost of
+triaging false alarms. Have independent judges check completeness. Require
+a 20\% lower median time to equally good results at equal total spend. The
+present evidence favours a small launch rule over a new scheduling system.
+
+The three comparisons answer different questions: the Nova fixture tests a
+short reply, the split replay prices an unobserved partition, and the gate
+replay changes only launch times. Their savings cannot be added.
+
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{11}
+\raggedright
+
+\bibitem{openai-pricing}
+OpenAI. \emph{API pricing.} Standard text rates, short-context tier. December
+2026. \url{https://developers.openai.com/api/docs/pricing}
+
+\bibitem{openai-caching}
+OpenAI. \emph{Prompt caching.} Responses API guide: explicit breakpoints and
+prewarming. \url{https://developers.openai.com/api/docs/guides/prompt-caching}
+
+\bibitem{nova-pr75}
+Nova. \emph{Report queue health on background trace requests.} Pull request
+75, source revision \texttt{9c4bf985f2}.
+\url{https://github.com/ch55secake/nova/pull/75}
+
+\bibitem{ironbee-bench}
+IronBee. \emph{Code review benchmarks.} Public runs, timings and panel
+decisions, revision \texttt{d7300e8}.
+\url{https://github.com/ironbee-ai/code-review-benchmarks/tree/d7300e86b568dad527f501f50510ab5bdbff3bb5}
+
+\bibitem{codeReviewBench}
+\emph{CodeReviewBench: An Automated Benchmark for Evaluating the Software
+Factory.} arXiv:2611.26942 (2026). \url{https://arxiv.org/abs/2611.26942}
+
+\bibitem{gpt61-sol}
+OpenAI. \emph{GPT-6.1 Sol.} Model specification and context pricing.
+\url{https://developers.openai.com/api/docs/models/gpt-6.1-sol}
+
+\bibitem{anthropic-caching}
+Anthropic. \emph{Prompt caching.} Claude API guide, ``When a cache entry is
+available''.
+\url{https://platform.claude.com/docs/en/build-with-claude/prompt-caching#when-a-cache-entry-is-available}
+
+\bibitem{pr-review-server}
+PR Review Server. \emph{Review helpers.} Staggered dispatch, revision
+\texttt{1af7ab5}, lines 173--205.
+\url{https://github.com/zbedforrest/pr-review-server/blob/1af7ab5904c61cf1d0bcbcc4452ec43005c5406c/pkg/reviewer/service/review_helpers.go#L173-L205}
+
+\bibitem{loupe}
+Context Labs. \emph{Loupe}, release 0.49.0. Review sharding and coordinated
+prewarming. \url{https://github.com/context-labs/loupe/releases/tag/v0.49.0}
+
+\bibitem{swan}
+\emph{SWAN-AISQL: Relational Techniques for Efficient Semantic Query
+Execution.} arXiv:2612.10198 (2026), \S\S3.4, 4.3.3.
+\url{https://arxiv.org/abs/2612.10198}
+
+\bibitem{roblox}
+\emph{Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI
+Code Review.} arXiv:2612.17494 (2026), \S7.3.
+\url{https://arxiv.org/abs/2612.17494}
+
+\end{thebibliography}
+
+\end{document}

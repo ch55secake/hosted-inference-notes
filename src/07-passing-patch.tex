@@ -1,0 +1,556 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{textcomp}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{hyperref}
+
+% Native page dimensions: 6 in x 9 in text block, 1.25 in side margins,
+% and 1 in from the top of the page to the first line of text.
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{\dimexpr-\headheight-\headsep\relax}
+\setlength{\footskip}{30pt}
+
+\hypersetup{
+  hidelinks,
+  pdftitle={The price of a passing patch},
+  pdfauthor={},
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+
+\title{The price of a passing patch\\[0.35em]
+\large\normalfont Changing the view, widening it, or adding evidence}
+\author{}
+\date{26 December 2026}
+
+\pagestyle{plain}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Does a second look at the repository change which repairs pass?
+We reanalyse public DeepSeek responses and test reports from two
+experiments. Among 354 tasks with partially overlapping views, retrying
+with a different view recovered seven repairs. Widening recovered seven
+too. A more encouraging result comes from changing the information in
+one prompt. With edit locations supplied, repository-graph evidence
+raised resolutions from 227 to 253 out of 411. Two control insertions
+reached 226 and 225. At four input tokens per output token in price,
+the estimated model cost per pass still rose by a factor of 2.21.
+Retrying only empty edits gives a cheaper middle ground. Even then,
+the order in which we buy the two prompts changes 17 net outcomes.
+\end{abstract}
+
+\section{The patch nobody would have asked for}
+
+A second view of a codebase produced 23 passing repairs where the first
+view failed. The tempting conclusion is to ask for the second view
+whenever something goes wrong. But what can the caller see? Only seven
+of those 23 successes followed a first answer from which the editor
+could extract no patch. In another fifteen, both answers produced
+testable patches and neither ran out of output tokens.
+
+The difference matters when the tests that decide the benchmark are
+hidden. Detecting the absence of a patch is cheap. Recognising that a
+plausible patch is wrong can require a second investigation. An estimate
+that always chooses the passing answer quietly gives the caller much
+of the information it was paying to discover.
+
+We study this gap using the 25 December snapshot of \emph{Beyond Localization}
+by Yang and colleagues \cite{ref1}. The original researchers ran the models
+and the tests. We pair the saved answers, reconstruct retry policies,
+and put a price on their extra work. We then ask a different question:
+if a second view has useful material, can we put that material into the
+first request instead?
+
+\section{What changed between the requests?}
+
+The release screens 413 tasks from SWE-bench Lite and Verified across
+twelve Python repositories. The two analyses below overlap in tasks.
+They use different editing interfaces and should not be pooled. In the
+first we compare three collections of functions shown to the same
+hosted DeepSeek model \cite{ref1,ref2}.
+
+The \textbf{starter} contains the functions changed in the developer patch,
+plus five others. The \textbf{wider} prompt adds ten functions. The
+\textbf{alternative} uses the five highest BM25 matches from a pool containing the target
+functions plus twenty others. No target is guaranteed to survive that
+last filter. All three pools use knowledge of the developer solution.
+They let us study how a reader uses selected evidence, not whether a
+deployed retriever can find the right starting point.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1pt,y=-1pt]
+  % Rows of function bodies
+  \foreach \i/\name/\list in {
+    0/Starter/{0,1,2,3,4,5},
+    1/Alternative/{0,2,4,8,10},
+    2/Wider/{0,...,15}} {
+    \pgfmathsetmacro{\y}{4+29*\i}
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,\y+9.5) {\name};
+    \foreach \n in \list {
+      \pgfmathsetmacro{\x}{81+\n*20}
+      \ifnum\n=0
+        \filldraw[fill=black,draw=black,line width=0.5pt]
+          (\x,\y) rectangle ++(17,19);
+        \node[text=white,font=\sffamily\footnotesize\bfseries]
+          at (\x+8.5,\y+9.5) {T};
+      \else\ifnum\n<6
+        \filldraw[fill=white,draw=black,line width=0.5pt,
+                  pattern=north east lines]
+          (\x,\y) rectangle ++(17,19);
+        \node[fill=white,inner sep=0.6pt,font=\sffamily\footnotesize]
+          at (\x+8.5,\y+9.5) {\n};
+      \else
+        \filldraw[fill=white,draw=black,line width=0.5pt,pattern=dots]
+          (\x,\y) rectangle ++(17,19);
+        \node[fill=white,inner sep=0.6pt,font=\sffamily\footnotesize]
+          at (\x+8.5,\y+9.5) {\n};
+      \fi\fi
+    }
+  }
+  % Legend
+  \filldraw[fill=black,draw=black,line width=0.5pt]
+    (0,101) rectangle ++(10,10);
+  \node[anchor=west,font=\sffamily\small] at (15,106) {Developer target};
+  \filldraw[fill=white,draw=black,line width=0.5pt,pattern=north east lines]
+    (127,101) rectangle ++(10,10);
+  \node[anchor=west,font=\sffamily\small] at (142,106) {Other starter code};
+  \filldraw[fill=white,draw=black,line width=0.5pt,pattern=dots]
+    (274,101) rectangle ++(10,10);
+  \node[anchor=west,font=\sffamily\small] at (289,106) {Additional code};
+\end{tikzpicture}
+\caption{A schematic example with one target function. Each square
+is a function body, not a fixed number of tokens. The alternative drops
+some bodies and adds others. The wider request contains the starter set,
+although it can reorder the functions.}
+\end{figure}
+
+We match functions on path, qualified name and source text, retaining
+multiplicity and ignoring position identifiers and trailing newlines.
+We require the surrounding instructions and issue to agree. Of 413
+starter--alternative pairs, 55 share no functions and four contain all
+five alternative functions in the starter. The remaining \textbf{354} have one
+to four common functions and unique code on both sides.
+
+Across the full five-condition archive, including two ordering controls,
+we matched 2,029 responses to their API records and 1,694 extracted
+patches to test reports \cite{ref7}. A passing patch fixes the required failing
+tests and preserves the passing tests. All 335 empty patches count as
+failures. The model was DeepSeek-V4.1-Flash-1017, temperature zero,
+thinking disabled, with an 8,192-token output cap.
+
+\section{When to ask again}
+
+The first retry rule keeps any extracted patch. Only an empty or rejected
+edit triggers another call, before the tests run. The second rule buys
+both answers and counts a resolution whenever either passes. This is an
+upper bound on selecting between the saved patches, not a working
+selector or a limit on a newly synthesised repair.
+
+\begin{table}[htbp]
+\centering
+\caption{Resolutions out of 354. Model costs reprice recorded API usage at
+\$0.15 per million inputs and \$0.60 per million outputs. Test seconds
+sum recorded wall times; they are neither model latency nor bills.}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Policy} & \textbf{Passes} & \textbf{Calls} & \textbf{USD} & \textbf{Test s} \\
+\midrule
+Starter                         & 217 & 354 & 0.513 & 4,145 \\
+Alternative                     & 187 & 354 & 0.658 & 3,875 \\
+Wider                           & 211 & 354 & 0.683 & 4,678 \\
+Retry with alternative          & 224 & 392 & 0.662 & 4,268 \\
+Retry with wider                & 224 & 392 & 0.676 & 4,321 \\
+Best of starter and alternative & 240 & 708 & 1.171 & 8,021 \\
+Best of starter and wider       & 243 & 708 & 1.196 & 8,823 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Among 38 starter failures to extract a patch, the two retries rescued
+four tasks in common and three different tasks each. Both reach 224.
+Subtracting the alternative from widening gives a difference of zero
+percentage points, with a descriptive 95\% interval from $-2.33$ to $+0.85$.
+We resampled the twelve repositories together with all their issues,
+10,000 times, weighting each task equally within each draw. On all 413
+tasks both retries reach 257 against 250 for the starter.
+
+Even perfect selection between the starter and alternative costs
+$(1.171/240)/(0.513/217)\allowbreak\approx 2.07$ times as much per resolution as
+the starter alone, excluding the work of choosing. The prices in this
+table are an off-peak, cold-input scenario \cite{ref3}. Repricing recorded hits
+at \$0.003 per million puts the alternative and wider retries at \$0.635
+and \$0.648 respectively. Historical invoices and model times are unknown.
+
+\section{A different answer is weak evidence}
+
+The alternative repaired 23 of the starter's 137 failures. All 23 came
+from the 102 cases where the alternative also contained every developer
+target. It recovered none of the 35 remaining cases. Conversely, the
+starter rescued 36 cases in which the alternative omitted a target.
+In 29 of those, the alternative already named every target \emph{file}.
+Knowing the file is not the same as reading the function body.
+
+This is a retrospective association. Harder tasks may have more targets,
+and the editor limits editable paths to the files shown \cite{ref4}. Fourteen
+tasks in the incomplete-target group passed with the alternative alone
+as a policy. The observation is about \emph{additional} wins over the starter,
+not a rule that an omitted function makes repair impossible.
+
+\subsection{Hold the code fixed}
+
+In another part of the same release, each prompt contains the developer
+targets and twenty other functions. One order puts the targets at the
+front. A second places them at the back. We remove 36 tasks with reused
+responses, leaving 377 with fresh replies to both orders.
+
+\begin{table}[htbp]
+\centering
+\caption{The same code, in a different order. Forty-two outcomes disagree.
+The target-first prompt passes 226 cases and the target-last prompt 214.}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Targets first} & \textbf{Last passes} & \textbf{Last fails} \\
+\midrule
+Pass & 199 & 27 \\
+Fail & 15 & 136 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Retrying an empty first-order edit with the other order gives 233
+resolutions, seven more, without adding a single function. This is a
+different sample and prompt size. It demonstrates why a complementary
+success is insufficient to identify the value of new evidence. With no
+same-order repeat we cannot separate order sensitivity from run-to-run
+variation, even at nominal temperature zero.
+
+There is a cleaner comparison available. Keep the original edit locations
+and supply relevant information, a placeholder or unrelated information
+in the same part of the prompt. If content matters, those controls should
+part company.
+
+\section{The content of the extra context matters}
+
+The second experiment changes the Agentless prompt, with the developer
+edit locations supplied in every condition \cite{ref5}. The KGCompass packet
+adds issue-specific material derived from a repository graph. A filler
+packet inserts repeated generic language. A third packet supplies
+material from another issue. We verified that removing the insertion
+and its accompanying format reminder recovers the original prompt on
+all 411 tasks. These are controls for adding text, not exact matches in
+length or composition.
+
+\begin{table}[htbp]
+\centering
+\caption{Recorded pass counts and summed test times. Tokens are estimates
+from re-encoding the saved prompt and response text with the public
+DeepSeek-V4-Flash tokenizer \cite{ref6}. One filler test timed out and counts as
+unresolved. No model weights were used.}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Added material} & \textbf{Passes} & \textbf{Inputs} & \textbf{Outputs} & \textbf{Test s} \\
+\midrule
+None         & 227 &   584,493 & 846,563 & 4,133 \\
+Graph packet & 253 & 6,940,198 & 712,821 & 5,114 \\
+Filler       & 226 & 6,557,164 & 722,515 & 4,804 \\
+Other issue  & 225 & 6,970,724 & 879,187 & 4,781 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The raw pass counts are the authors' Table 9. Pairing the results exposes
+what the difference of 26 conceals. Relative to no insertion, the graph
+packet won 55 tasks and lost 29. Its net gain is 6.33 percentage points
+(paired repository bootstrap, 95\% interval 1.05 to 9.51). Leaving out any
+one repository produces gains between 4.50 and 6.87 points. Relative to
+filler the graph packet wins 52 and loses 25; against another issue it
+wins 50 and loses 22.
+
+There is an encouraging change in generation: adding relevant material
+reduces the estimated answer volume by 15.8\%. Yet filler also shortens
+answers, without a comparable increase in repairs. The reported effect
+belongs to the supplied packet as a whole. We cannot identify which
+graph edges or repeated issue details did the useful work.
+
+\section{How small must the evidence become?}
+
+Let $I$ and $O$ be total input and output tokens, $r$ the price of an
+output token in input-token units, and $f=253/227$ the ratio of passing
+repairs. Use subscript 0 for the starting prompt and 1 for graph evidence.
+With the same rate for every input, the larger prompt wins on model cost
+per passing repair only if
+\begin{equation}
+  I_1 + r O_1 < f (I_0 + r O_0).
+\end{equation}
+
+The observed lengths require $r > 27.26$ approximately. At $r=4$, the
+model cost per pass rises from 0.262 to 0.581 US cents. Re-encoding with
+\texttt{o200k\_base} instead gives the same ratio to two decimals, \textbf{2.21}.
+Neither tokenizer reconstructs a vendor invoice. We exclude chat framing,
+graph construction and any earlier localisation calls.
+
+Now hold the outputs and resolutions fixed and charge only a fraction
+$q$ of the additional evidence tokens. This could represent a cheaper
+read, or an equally useful shorter representation. The ceiling is
+\begin{equation}
+  q < \frac{f (I_0 + 4 O_0) - I_0 - 4 O_1}{I_1 - I_0} \approx 0.156.
+\end{equation}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1pt,y=-1pt]
+  \node[anchor=west,font=\sffamily\small\bfseries] at (0,8)
+    {Added tokens per task};
+  \node[anchor=east,font=\sffamily\small\bfseries] at (408,8) {15,464};
+
+  \filldraw[fill=white,draw=black,line width=0.6pt]
+    (0,22) rectangle (408,38);
+  \filldraw[fill=white,draw=black,line width=0.6pt,
+            pattern=north east lines]
+    (0,22) rectangle (63.54,38);
+  \draw[black,line width=0.9pt,dashed] (63.54,17) -- (63.54,43);
+
+  \node[anchor=west,font=\sffamily\small\bfseries] at (0,56)
+    {2,408 at break-even};
+  \node[anchor=east,font=\sffamily\small\bfseries] at (408,56)
+    {84.4\% would have to go};
+\end{tikzpicture}
+\caption{The average graph insertion adds approximately 15,464 tokens.
+At full input rates the break-even allowance is about 2,408. It is a
+target for a new experiment, not evidence that shortening preserves the
+26 additional repairs.}
+\end{figure}
+
+The packet contains issue-specific text. Treating that text as already
+cached across unrelated tasks is unjustified. A compact packet of
+original lines around a dependency, with its caller and a discriminating
+test, is a more direct candidate to measure against the full insertion.
+
+\section{When an expensive prompt is cheaper}
+
+A repair attempt also consumes work common to both paths. Let $L$ be
+that fixed cost per task, $N=411$ and $C_j$ the total variable cost in
+arm $j$. If every task pays the same $L$, the graph packet has lower
+total cost per resolution when
+\begin{equation}
+  L > \frac{C_1 - f C_0}{N (f-1)}.
+\end{equation}
+
+At the illustrative cold prices, the model totals are \$0.596 and
+\$1.469. The crossover is just \textbf{1.71 cents per task}. At two cents of
+shared work the starting prompt costs 3.88 cents per resolution and
+the graph prompt 3.83. This reversal assumes graph preparation itself
+is free. Any preparation specific to the graph belongs in $C_1$, not $L$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=5.95in,
+  height=1.85in,
+  scale only axis=false,
+  xmin=0, xmax=5.15,
+  ymin=0, ymax=4.25,
+  axis lines=left,
+  axis line style={black,line width=0.6pt,-},
+  tick style={black,line width=0.5pt},
+  tick align=outside,
+  xtick={0,1,2,3,4,5},
+  xticklabels={$0$,$1$,$2$,$3$,$4$,$5$},
+  ytick={1,2,3,4},
+  yticklabels={1,2,3,4},
+  ymajorgrids=true,
+  xmajorgrids=false,
+  grid style={black,densely dotted,line width=0.35pt},
+  tick label style={font=\small,text=black},
+  label style={font=\small,text=black},
+  title={Required common spend per task $\cdot$ US cents},
+  title style={at={(0,1.04)},anchor=south west,font=\sffamily\small\bfseries,text=black},
+  xlabel={Cost per occupied worker hour},
+  xlabel style={at={(0.5,-0.19)},anchor=north,font=\small,text=black},
+  clip=false
+]
+\addplot[
+  black,
+  line width=1.1pt,
+  mark=*,
+  mark size=2.1pt,
+  mark options={fill=black,draw=black}
+] coordinates {
+  (0,1.709809)
+  (1,2.008972)
+  (2,2.308135)
+  (3,2.607298)
+  (4,2.906461)
+  (5,3.205624)
+};
+\node[anchor=south west,font=\sffamily\small\bfseries,text=black]
+  at (axis cs:0.10,1.80) {1.71\textcent};
+\node[anchor=south east,font=\sffamily\small\bfseries,text=black]
+  at (axis cs:4.95,3.30) {3.21\textcent};
+\end{axis}
+\end{tikzpicture}
+\caption{Break-even shared cost as a function of the price of one
+occupied test-worker hour. Each arm is charged its own measured sum of
+test times. The schedule ignores queueing, overlap and minimum billing.}
+\end{figure}
+
+At one dollar per test-worker hour, the crossover is 2.01 cents. The
+graph arm consumed 980 more test seconds in total. Counted at that rate,
+the twenty-six additional passing repairs cost 4.41 cents each in extra
+model and test work. The corresponding model-only figure is 3.36 cents.
+This marginal calculation answers a different question from average
+cost per resolution: what is another solved issue worth?
+
+\section{Which prompt should go first?}
+
+The two single-prompt curves cross at 1.71 cents. But a caller has
+another option. Start with one prompt, then buy the other only if the
+editor extracted no patch. We replay both orders. The retry starts
+from the same issue and checkout, without the failed answer. We spend
+nothing on a judge and never use test outcomes to decide when to retry.
+
+\begin{table}[htbp]
+\centering
+\caption{One result per task. Prices cover model use only. The original produced
+56 empty edits; the graph prompt produced 52. Both failed to produce an
+edit on the same 25 tasks.}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Policy} & \textbf{Calls} & \textbf{Passes} & \textbf{USD} & \textbf{\textcent{} / pass} \\
+\midrule
+Original            & 411 & 227 & 0.596 & 0.262 \\
+Original then graph & 467 & 245 & 0.882 & 0.360 \\
+Graph               & 411 & 253 & 1.469 & 0.581 \\
+Graph then original & 463 & 262 & 1.629 & 0.622 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two retry policies deliver patches on the \textbf{same 386 tasks}. Wherever
+only one edit exists, both keep it. The entire 17-pass difference comes
+from the 328 tasks with two edits: the graph patch alone passes 37 of
+them, the original alone 20. A better first choice matters precisely
+where the retry rule will never fire.
+
+After the 56 empty original edits, the graph retry recovered 18 repairs.
+Filler recovered 14 and another issue's evidence recovered 11. Against
+filler the graph retry won nine cases and lost five. This small subset
+gives little confidence that the gain over a plain retry is large.
+There is no unchanged-prompt repeat here.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1pt,y=-1pt]
+  \pgfmathsetmacro{\lo}{408*0.73507/5}
+  \pgfmathsetmacro{\hi}{408*2.40353/5}
+  % Bands
+  \filldraw[fill=black,draw=black,line width=0.5pt]
+    (0,21) rectangle (\lo,42);
+  \filldraw[fill=white,draw=black,line width=0.5pt,
+            pattern=north east lines]
+    (\lo,21) rectangle (\hi,42);
+  \filldraw[fill=white,draw=black,line width=0.5pt,pattern=dots]
+    (\hi,21) rectangle (408,42);
+  % Band labels
+  \node[text=white,font=\sffamily\small\bfseries] at ({\lo/2},31.5)
+    {Original};
+  \node[fill=white,inner sep=1.2pt,text=black,font=\sffamily\small\bfseries]
+    at ({(\lo+\hi)/2},31.5) {Original then graph};
+  \node[fill=white,inner sep=1.2pt,text=black,font=\sffamily\small\bfseries]
+    at ({(\hi+408)/2},31.5) {Graph then original};
+  % Breakpoint labels
+  \node[anchor=south,font=\sffamily\small\bfseries,text=black] at (\lo,17)
+    {0.74\textcent};
+  \node[anchor=south,font=\sffamily\small\bfseries,text=black] at (\hi,17)
+    {2.40\textcent};
+  % Bottom scale labels
+  \node[anchor=north west,font=\sffamily\small,text=black] at (0,49)
+    {0\textcent};
+  \node[anchor=north,font=\sffamily\small,text=black] at (204,49)
+    {Shared spend per task};
+  \node[anchor=north east,font=\sffamily\small,text=black] at (408,49)
+    {5\textcent};
+\end{tikzpicture}
+\caption{Cheapest of the four policies per passing repair as shared
+work rises. Assume free tests and graph preparation. The single graph
+prompt never leads. Bands end at five cents for display.}
+\end{figure}
+
+At two cents of shared work, buying the graph only on a retry costs
+3.72 cents per pass, beating both one-call options. At three cents the
+opposite order wins. Both retries add a serial step on some tasks.
+This comparison does not price delay or the risk that a live retry
+produces a different response from its archived counterpart.
+
+\section{A smaller packet is worth testing}
+
+These two experiments support different conclusions. The first comparison
+offers little reason to favour a partially overlapping view over widening.
+The graph comparison suggests that specific additional information can
+help even when the model already knows where to edit. A practical system
+would have to find those locations for itself. Neither experiment shows
+that constructing a graph is necessary.
+
+We would first compare three equally sized packets on unseen tasks:
+the best lexical matches, direct definitions and call sites, and a
+shortened graph packet. Give each the same imperfect localiser and the
+same editor. Include the unaugmented prompt and the full graph packet.
+Preserve the negative controls. Use the 2,408-token figure as an initial
+average budget, not a per-task law.
+
+Repeat unchanged prompts to estimate ordinary variation. Freeze a retry
+rule using observable failures before looking at the hidden tests.
+Measure the cost and time to one accepted patch, including indexing,
+retrieval, verification, retries and abandoned attempts. If direct
+references recover the same repairs, there is little reason to pay for
+graph construction. If a small packet preserves the gain, the interesting
+result is the information it kept.
+
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{7}
+
+\bibitem{ref1}
+\href{https://github.com/buaabarty/beyond-localization/tree/1d2eba147b25d167110114b775c2c85e04eebf43}{B.~Yang et al.\ \textit{Beyond Localization: Context Engineering for Repository-Level Program Repair.} Research artifact, 25 December 2026, revision 1d2eba1. MIT. Our contribution is a paired replay and price analysis of the released records.}
+
+\bibitem{ref2}
+\href{https://github.com/buaabarty/beyond-localization/blob/1d2eba147b25d167110114b775c2c85e04eebf43/archives/context_runs.tar.gz}{Yang et al. Candidate, pruning and order experiment archive. Generated 8 December 2026. Dataset and issue rights remain with their original authors.}
+
+\bibitem{ref3}
+\href{https://api-docs.deepseek.com/quick_start/pricing}{DeepSeek. API pricing. Off-peak sensitivity rates as of 25 December 2026.}
+
+\bibitem{ref4}
+\href{https://github.com/buaabarty/beyond-localization/blob/1d2eba147b25d167110114b775c2c85e04eebf43/rerun/extract.py\#L95-L108}{Yang et al. Patch extraction and path restrictions, lines 95--108.}
+
+\bibitem{ref5}
+\href{https://github.com/buaabarty/beyond-localization/blob/1d2eba147b25d167110114b775c2c85e04eebf43/tables/tab-evidence-transfer.tex}{Yang et al. Table 9, evidence transfer, paired here using the DeepSeek system archive.}
+
+\bibitem{ref6}
+\href{https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/tokenizer.json}{DeepSeek. DeepSeek-V4-Flash tokenizer, revision 60d8d70. Used as a length proxy for the archived system runs.}
+
+\bibitem{ref7}
+\href{https://github.com/SWE-bench/SWE-bench/tree/726c5461e2ef52d83cf1ea2107870a8bb3328d57}{SWE-bench. Evaluation harness used by the release, revision 726c546. We read the saved test reports rather than re-executing candidate code.}
+
+\end{thebibliography}
+
+\end{document}

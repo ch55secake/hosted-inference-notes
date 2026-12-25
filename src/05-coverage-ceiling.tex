@@ -1,0 +1,242 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{textcomp}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+\usepackage{hyperref}
+\hypersetup{hidelinks,pdftitle={The coverage ceiling},pdfauthor={}}
+
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{plain}
+
+\title{The coverage ceiling\\[0.5ex]\large How much hosted inference can a small program replace?}
+\author{}
+\date{26 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A program that reproduces tens of thousands of records may displace only pennies of hosted inference. We measure coverage by the share of baseline spending a method can replace. On 1,984 web pages, Aperture's structural reading windows cut estimated input by 63.8\% against full prompts but 16.7\% against fixed ranges. On three regular PDFs, Loom inferred programs from saved examples and reproduced 31,692 correct records. Those documents accounted for just 1.13\% of a 43-document bill. Charging for all attempts left a simulated saving of 0.31\%. Repeated code edits and source recovery illustrate how limited coverage and costly fallbacks constrain savings in coding.
+\end{abstract}
+
+\section{A very long list and a very small bill}
+
+The Oklahoma list of unclaimed property contains 26,722 reference records. Given the first sixteen rows of a coding agent's output, a small local program recovered 26,715 correct records, exactly the ones the agent got right. How much could that feat be worth in saved inference? At most 13.04 cents, the agent's entire bill.
+
+Once a table's grammar is known, reading the next thousand rows can be cheap. The economic question concerns the work that was expensive \textbf{before} we learned that grammar. A long answer in a file need never have been a long answer on the model's token meter.
+
+We study two forms of \textbf{programmatic inference}: using examples to turn part of a model's job into a repeatable procedure. \textbf{Aperture} learns where to read across many documents; the hosted model still answers. \textbf{Loom} learns what to emit within one document; a local program completes the list. Both need a way to recognise, early and cheaply, when the repetition has ended.
+
+The most revealing comparison nests four samples. Start with the three successful lists, then add the failed attempts. Finally put the documents that never qualified back into the denominator. A saving of 9.84 cents can look substantial or disappear into a rounding error.
+
+\section{A ceiling on the saving}
+
+Take a fixed workload with baseline cost $B$. Let $R$ be the baseline cost of the runs actually replaced, $Q$ the cost of trying the cheaper method on \textbf{all} candidates, and $K$ any additional checking, recovery or integration expense. Rejected cases still incur the ordinary baseline cost. With the same output contract and no change to unaffected work, the fraction saved is
+\begin{equation}
+s = \frac{R - Q - K}{B} \le \frac{R}{B}.
+\end{equation}
+
+Call $\frac{R}{B}$ \textbf{spend coverage}. If a substitution replaces only the input to a call, only that input belongs in $R$. An attempt that falls back contributes to $Q$ but nothing to $R$. This identity is conditional on the stated fallback policy. It does not bound the value of better answers.
+
+\section{Learning where to read}
+
+On repeated layouts, a verified value tells us something about where the next answer might be. Align the value with source text and use nearby recurring structure to define a reading window. On a new page, locate the anchors, preserve the selected passages in source order and widen the window when an anchor is missing or ambiguous. Compared with memorising line numbers, this lets a relevant section move down the page as earlier sections grow.
+
+An offline replay used 1,984 pages from the SWDE extraction split [\hyperlink{p05-ref-1}{1}]. Eight examples per site supplied 64 calibration pages, charged at full length. The other 1,920 pages tested the plan. We estimated prompt lengths with \texttt{o200k\_base} and checked whether each field's labelled text remained available. All three representations used the same calibration pages.
+
+\begin{table}[htbp]
+\centering
+\caption{SWDE input estimates including calibration. Both shorter versions remove boilerplate. Cuts are relative to full prompts; missing fields count held-out labels whose text disappeared.}
+\begin{tabular}{lrrr}
+\toprule
+Input & Tokens & Cut & Missing fields \\
+\midrule
+Full page & 2,120,968 & --- & 0 \\
+Fixed line ranges & 921,930 & 56.5\% & 3 \\
+Structural anchors & 768,316 & 63.8\% & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Across six calibration selections, the structural reduction ranged from 62.7\% to 64.2\%. The single missing field in the table was a film's directors. Their names extended beyond the window above the cast. A rule that expands only when it cannot find the landmark has no reason to look again.
+
+\subsection{How strong is the simple filter?}
+
+Against full prompts, a 63.8\% cut could save a quarter of the total bill if eligible input accounted for at least 39.2\% of spend, assuming uniform token prices and unchanged answers. Against fixed ranges, the incremental reduction is only 153,614 tokens, or 16.7\%. Even if input were the entire bill, that reduction alone could not save 25\%. Differential cache rates, fewer retries or more correct documents could alter the comparison. Finding the labelled string establishes none of those benefits: it may be the wrong occurrence, or its qualifying heading may be gone.
+
+\section{Learning what to emit}
+
+Loom aligns example values with text spans in a PDF. It infers how to recognise a record start, read across columns, join wrapped lines and convert numbers. This is programming by example [\hyperlink{p05-ref-2}{2}]. The model supplies ordinary records, rather than source code for a parser. That distinction matters because the baseline coding agent can itself write a script. ExtractBench's agent harness explicitly encourages scripting large tables [\hyperlink{p05-ref-3}{3}].
+
+\subsection{Sampling and scoring}
+
+Of the long ExtractBench documents, 16 had saved one-shot GPT-6 Astra predictions. Thirteen of those contained a top-level reference list of at least 20 records. We selected the largest such list per document. Together they contained 65,078 rows, of which the one-shot outputs returned 1,410 correctly. This identifies a hard setting for direct output. For the cost comparison we used the published Codex GPT-6.1 Sol coding-agent runs on these 13 documents and 30 additional ExtractBench Pro cases [\hyperlink{p05-ref-4}{4}, \hyperlink{p05-ref-5}{5}].
+
+We matched complete records one to one, ignoring order but preserving multiplicities. We flattened nested objects, equated absent and null values and compared numbers numerically. An extra duplicate therefore cannot compensate for an omitted record. This diagnostic differs from the official field and evidence evaluation. A document can have excellent row recall and still fail an exact-list contract.
+
+\subsection{The attempt, the check and the fallback}
+
+Before buying examples, inspect the first two pages for at least two recurring columns with 24 or more spans each, grouping by font, size and rounded horizontal position. Seven original and six Pro documents passed. For each attempt, use the agent's first 16 saved records as a proxy for a short request. Fit the program to 12 and require agreement on all 16. Missing or over-budget examples cause rejection.
+
+\subsection{Checking what the program left behind}
+
+Example agreement leaves real ambiguities. In a multi-column directory, a fixed horizontal window and a rule based on indentation both fit the opening records. The fixed window then quietly ignored the other columns. We therefore checked the source left unexplained. From the first record onward, at least 99.9\% of spans in the anchor's typeface and size had to match a selected value in their row. This check was developed on the original split. It can miss a column swap when values coincide.
+
+Three programs survived. The other ten attempts, including all six Pro attempts, reverted to the full coding agent.
+
+\begin{table}[htbp]
+\centering
+\caption{Reference rows and correct records, including examples. Agent and program matched the same records. Agent costs are published US dollars; probe costs are simulated.}
+\begin{tabular}{lrrrr}
+\toprule
+Accepted list & Rows & Matched & Agent & Probe \\
+\midrule
+Oklahoma property & 26,722 & 26,715 & 0.1304 & 0.0209 \\
+Renaissance 13F & 3,213 & 3,206 & 0.1317 & 0.0281 \\
+Brown Brothers 13F & 1,800 & 1,771 & 0.0982 & 0.0278 \\
+\midrule
+Total & 31,735 & 31,692 & 0.3603 & 0.0768 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The programs recovered 99.86\% of reference rows on the accepted lists. None of the three lists was exactly right. There were 43 missing records and 46 unmatched outputs among 31,738 returned. Oklahoma supplied 84\% of the reference rows. Substituting the first 16 published Opus 5.5 or Sonnet 5.5 records produced the same local records. All three agents could inspect the full document. A short text-only request might produce different examples.
+
+\section{Where the saving went}
+
+We charged each probe for two pages of plain text, the schema and 512 instruction tokens, then compact example JSON plus 256 overhead tokens, with a 2,048-token output cap. At \$2 per million input tokens and \$10 per million output tokens [\hyperlink{p05-ref-6}{6}], the 13 probes cost \$0.2619 for 54,658 input and 15,255 output tokens. Every rejection also paid the full published agent cost. We assigned no cost to local execution.
+
+\subsection{Zooming out}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+  \pgfmathsetmacro{\W}{14}
+  \pgfmathsetmacro{\smallw}{\W*0.3603/31.8089}
+  \pgfmathsetmacro{\accw}{\W*0.0768/0.3603}
+  \pgfmathsetmacro{\netw}{\W*0.0984/0.3603}
+  \pgfmathsetmacro{\rejw}{\W-\accw-\netw}
+
+  \draw[thick,fill=white] (0,3.95) rectangle (\W,4.50);
+  \fill[black] (0,3.95) rectangle (\smallw,4.50);
+  \node[anchor=west] at (0,4.85) {Displaced: 36.03\textcent};
+  \node[anchor=east] at (\W,4.85) {Retained agent runs: \$31.4486};
+  \draw[thin] (0,3.95) -- (0,2.40);
+  \draw[thin] (\smallw,3.95) -- (\W,2.40);
+
+  \filldraw[pattern=north east lines] (0,1.85) rectangle (\accw,2.40);
+  \filldraw[pattern=horizontal lines] (\accw,1.85) rectangle (\accw+\rejw,2.40);
+  \filldraw[pattern=dots] (\accw+\rejw,1.85) rectangle (\W,2.40);
+  \draw[thick] (0,1.85) rectangle (\W,2.40);
+
+  \node[anchor=north] at (\accw/2,1.68) {Accepted};
+  \node[anchor=north] at (\accw/2,1.25) {7.68\textcent};
+  \node[anchor=north] at (\accw+\rejw/2,1.68) {Rejected};
+  \node[anchor=north] at (\accw+\rejw/2,1.25) {18.51\textcent};
+  \node[anchor=north] at (\accw+\rejw+\netw/2,1.68) {Net saving};
+  \node[anchor=north] at (\accw+\rejw+\netw/2,1.25) {9.84\textcent};
+\end{tikzpicture}
+\caption{The top bar represents the \$31.8089 baseline. The lower bar magnifies the 1.13\% displaced by the three accepted programs. Probes on rejected documents consume more than half of that amount.}
+\end{figure}
+
+The apparent saving depends on when we choose the sample. Selecting after we know which programs worked gives 78.7\%. Selecting before paying for examples on the original split gives 19.6\%. Expanding to all attempts makes the six failed Pro probes visible. Adding the 30 documents screened out before the first call leaves the absolute saving unchanged but multiplies the denominator more than fivefold.
+
+\begin{table}[htbp]
+\centering
+\caption{Nested samples, US dollars. The ceiling makes every probe free but holds the accepted set fixed. Percentages use the displayed dollar amounts.}
+\begin{tabular}{lrrrr}
+\toprule
+Scope & Baseline & Replay & Ceiling & Saved \\
+\midrule
+3 accepted & 0.3603 & 0.0768 & 100.00\% & 78.68\% \\
+7 original attempts & 0.9662 & 0.7773 & 37.29\% & 19.55\% \\
+13 attempts & 5.7786 & 5.6802 & 6.24\% & 1.70\% \\
+43 documents & 31.8089 & 31.7105 & 1.13\% & 0.31\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The three accepted cases averaged 12 cents of baseline spend; the other forty averaged 79 cents. Even perfect advance knowledge of which probes to skip would save only \$0.2835, or 0.89\% overall, at the assumed successful-probe prices.
+
+The 1.13\% ceiling is itself generous. The local programs did not deliver every citation or metadata field. Where original filings are available, an existing 13F parser can also shrink the baseline before inference enters the comparison [\hyperlink{p05-ref-7}{7}]. Conversely, a business processing thousands of copies of a single layout could have much higher coverage. These 43 documents were selected for comparison, not sampled from a production queue.
+
+\section{Do code edits have the same structure?}
+
+A bulk migration resembles a long table: infer a transformation from two examples, then apply it everywhere. We examined 18,644 update hunks in 3,553 completed patch calls. We stripped shared prefixes and suffixes, tokenised both sides and compared changed segments while ignoring matching runs. After two examples of a transformation in a patch, we credited the \textbf{entire} token count of every subsequent match, granting free target selection and verification.
+
+That allowance reached 18,495 of 3,107,669 patch tokens, or 0.60\%. Grouping nearby calls within a session raised it to 0.71\%. This denominator covers patch text alone. A semantic rewrite system might recognise more transformations, and a workload selected for migrations might contain more of them.
+
+\subsection{The source is a larger target}
+
+Input offered more scope but exposed the cost of recovery. In a separate replay of 20,121 calls, Folio rendered numbered source as images. Across 13,677 eligible reads, estimated payload fell from 16.58 million tokens to 5.58 million. We used the documented GPT-6 Astra image rule as a proxy for GPT-6.3 [\hyperlink{p05-ref-6}{6}], preserved historical cache behaviour and carried the smaller inputs through later calls. At \$10, \$0.40 and \$40 per million fresh, cached and generated tokens respectively, the simulated \$1,895.87 bill fell by 14.06\%.
+
+Now restore the original text whenever a later patch quotes a previously imaged observation. Those 1,346 recovery calls consumed 80\% of the apparent saving, leaving 2.79\%. Simply removing line numbers saved 4.13\% with unchanged behaviour. Adding 100 reasoning tokens at each affected reading step alongside recovery left 0.93\%. A quotation indicates possible need, not a measured failure. These scenarios show how little extra work would reverse the ranking.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+  % Row 1
+  \node[anchor=west] at (0,3.0) {Images, no recovery};
+  \draw[thin] (4.3,2.79) rectangle (12.9,3.21);
+  \fill[black] (4.3,2.79) rectangle (12.361,3.21);
+  \node[anchor=west] at (13.15,3.0) {14.06\%};
+  % Row 2
+  \node[anchor=west] at (0,2.2) {Omit line numbers};
+  \draw[thin] (4.3,1.99) rectangle (12.9,2.41);
+  \fill[black] (4.3,1.99) rectangle (6.668,2.41);
+  \node[anchor=west] at (13.15,2.2) {4.13\%};
+  % Row 3
+  \node[anchor=west] at (0,1.4) {Images with recovery};
+  \draw[thin] (4.3,1.19) rectangle (12.9,1.61);
+  \fill[black] (4.3,1.19) rectangle (5.900,1.61);
+  \node[anchor=west] at (13.15,1.4) {2.79\%};
+  % Row 4
+  \node[anchor=west] at (0,0.6) {Also add 100 tokens};
+  \draw[thin] (4.3,0.39) rectangle (12.9,0.81);
+  \fill[black] (4.3,0.39) rectangle (4.833,0.81);
+  \node[anchor=west] at (13.15,0.6) {0.93\%};
+\end{tikzpicture}
+\caption{Estimated percentage of the full model bill saved. The plain-text control costs less than the image plan once missing source is restored.}
+\end{figure}
+
+\section{A test on unseen layouts}
+
+Suppose the cheaper path consumes one fifth of the expense it replaces. Even with perfect advance selection and free checks, saving a quarter of the whole bill requires reaching $\frac{0.25}{0.8} = 31.25\%$ of it. Counting the share of \textbf{documents} reached would give the same answer only if their mean cost matched the overall mean.
+
+Freeze the read plans, program checks and fallback rules before inspecting a new collection. Hold out whole layout families, then test later revisions separately. Compare full prompts, fixed ranges, retrieval and structural windows, each against direct parsing where available. Randomise the addition of Loom and obtain its examples through actual short calls. Audit accepted and rejected documents against complete records, metadata and evidence locations.
+
+Charge calibration at each family's observed frequency, plus expansions, retries, cache writes, verification and fallbacks. Report spend coverage, whole-document accuracy and total cost per correct document, with uncertainty resampled by family. The test is a 25\% reduction in that last quantity against the strongest practical control at equivalent accuracy. If a quarter of the bill cannot even be reached, making the accepted programs run faster cannot settle the matter. The next example worth studying is an expensive document the method turned away.
+
+\phantomsection
+\addcontentsline{toc}{section}{References}
+
+\begin{thebibliography}{99}
+
+\item \href{https://huggingface.co/datasets/Vikrantkhedkar/swde-extraction}{SWDE extraction split}\hypertarget{p05-ref-1}{}, Vikrantkhedkar on Hugging Face. Token estimates use OpenAI's \href{https://github.com/openai/tiktoken/blob/main/tiktoken_ext/openai_public.py}{public encoding definitions}.
+
+\item Microsoft PROSE. \href{https://github.com/microsoft/prose/tree/main/api-samples/Extraction.Text}{Text extraction from examples}\hypertarget{p05-ref-2}{}. For a contrasting approach, see the \href{https://arxiv.org/abs/2612.08326}{December 2026 study of model-generated programs for inference}.
+
+\item LlamaIndex. \href{https://github.com/run-llama/ExtractBench/blob/main/src/extract_bench/inference/providers/extract/codex_code_extract.py}{ExtractBench Codex extraction harness}\hypertarget{p05-ref-3}{} and \href{https://github.com/run-llama/ExtractBench/tree/main/src/extract_bench/inference/providers/extract/table_codegen}{table code-generation harness}.
+
+\item LlamaIndex. \href{https://huggingface.co/datasets/llamaindex/ExtractBench}{ExtractBench}\hypertarget{p05-ref-4}{}, \href{https://huggingface.co/datasets/llamaindex/ExtractBench-results}{released predictions} and \href{https://huggingface.co/datasets/llamaindex/ExtractBench-results/tree/main/results/codex_code_extract_gpt_6_1_sol_low_evidence}{Codex GPT-6.1 Sol results}.
+
+\item LlamaIndex. \href{https://huggingface.co/datasets/llamaindex/ExtractBenchPro}{ExtractBench Pro}\hypertarget{p05-ref-5}{} and \href{https://huggingface.co/datasets/llamaindex/ExtractBenchPro-results/tree/main/results/codex_code_extract_gpt_6_1_sol_low_evidence}{corresponding Codex results}.
+
+\item OpenAI. \href{https://developers.openai.com/api/docs/pricing}{API pricing}\hypertarget{p05-ref-6}{} and \href{https://developers.openai.com/api/docs/guides/images-vision}{image input accounting}. Price scenarios dated 25 December 2026.
+
+\item EdgarTools. \href{https://github.com/dgunning/edgartools/tree/main/edgar/thirteenf/parsers}{Form 13F parsers}\hypertarget{p05-ref-7}{} and \href{https://github.com/dgunning/edgartools/releases/tag/v6.7.0}{release 6.7.0}.
+
+\end{thebibliography}
+
+\end{document}
