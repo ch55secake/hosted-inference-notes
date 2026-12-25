@@ -1,0 +1,700 @@
+{
+  "seed": 1597177329583112430,
+  "tests_per_task": 127,
+  "tasks": 12,
+  "attempts": 8,
+  "total_priced_usd": 0.48264,
+  "unpriced": 0,
+  "token_order": [
+    "fresh",
+    "write",
+    "read",
+    "output",
+    "reasoning"
+  ],
+  "policies": {
+    "first": {
+      "packets": [
+        "AB",
+        "CD"
+      ],
+      "tasks": 7,
+      "passed": [
+        "t01",
+        "t03",
+        "t04",
+        "t06",
+        "t07",
+        "t11",
+        "t12"
+      ],
+      "tests": 1426,
+      "per_task": {
+        "t01": 127,
+        "t02": 111,
+        "t03": 127,
+        "t04": 127,
+        "t05": 85,
+        "t06": 127,
+        "t07": 127,
+        "t08": 111,
+        "t09": 119,
+        "t10": 111,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 1,
+      "priced_usd": 0.127496,
+      "unpriced": 0,
+      "usage": [
+        9192,
+        0,
+        0,
+        400,
+        949
+      ]
+    },
+    "repeat": {
+      "packets": [
+        "AB",
+        "CD",
+        "BA",
+        "DC"
+      ],
+      "tasks": 7,
+      "passed": [
+        "t01",
+        "t03",
+        "t04",
+        "t06",
+        "t07",
+        "t11",
+        "t12"
+      ],
+      "tests": 1426,
+      "per_task": {
+        "t01": 127,
+        "t02": 111,
+        "t03": 127,
+        "t04": 127,
+        "t05": 85,
+        "t06": 127,
+        "t07": 127,
+        "t08": 111,
+        "t09": 119,
+        "t10": 111,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 1,
+      "priced_usd": 0.251832,
+      "unpriced": 0,
+      "usage": [
+        18384,
+        0,
+        0,
+        800,
+        1819
+      ]
+    },
+    "cross": {
+      "packets": [
+        "AB",
+        "CD",
+        "DA",
+        "BC"
+      ],
+      "tasks": 12,
+      "passed": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "tests": 1524,
+      "per_task": {
+        "t01": 127,
+        "t02": 127,
+        "t03": 127,
+        "t04": 127,
+        "t05": 127,
+        "t06": 127,
+        "t07": 127,
+        "t08": 127,
+        "t09": 127,
+        "t10": 127,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 6,
+      "priced_usd": 0.248808,
+      "unpriced": 0,
+      "usage": [
+        18386,
+        0,
+        0,
+        800,
+        1743
+      ]
+    },
+    "split_drafts": {
+      "packets": [
+        "AB",
+        "CD",
+        "DA",
+        "BC"
+      ],
+      "tasks": 3,
+      "passed": [
+        "t01",
+        "t04",
+        "t07"
+      ],
+      "tests": 1346,
+      "per_task": {
+        "t01": 127,
+        "t02": 111,
+        "t03": 95,
+        "t04": 127,
+        "t05": 85,
+        "t06": 119,
+        "t07": 127,
+        "t08": 111,
+        "t09": 119,
+        "t10": 111,
+        "t11": 119,
+        "t12": 95
+      },
+      "invalid": 0,
+      "passed_initially_separated": 1,
+      "priced_usd": 0.248808,
+      "unpriced": 0,
+      "usage": [
+        18386,
+        0,
+        0,
+        800,
+        1743
+      ]
+    },
+    "first_interface": {
+      "packets": [
+        "AB",
+        "CD"
+      ],
+      "tasks": 12,
+      "passed": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "tests": 1524,
+      "per_task": {
+        "t01": 127,
+        "t02": 127,
+        "t03": 127,
+        "t04": 127,
+        "t05": 127,
+        "t06": 127,
+        "t07": 127,
+        "t08": 127,
+        "t09": 127,
+        "t10": 127,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 6,
+      "priced_usd": 0.127496,
+      "unpriced": 0,
+      "usage": [
+        9192,
+        0,
+        0,
+        400,
+        949
+      ]
+    },
+    "split_interface": {
+      "packets": [
+        "AB",
+        "CD",
+        "DA",
+        "BC"
+      ],
+      "tasks": 12,
+      "passed": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "tests": 1524,
+      "per_task": {
+        "t01": 127,
+        "t02": 127,
+        "t03": 127,
+        "t04": 127,
+        "t05": 127,
+        "t06": 127,
+        "t07": 127,
+        "t08": 127,
+        "t09": 127,
+        "t10": 127,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 6,
+      "priced_usd": 0.248808,
+      "unpriced": 0,
+      "usage": [
+        18386,
+        0,
+        0,
+        800,
+        1743
+      ]
+    },
+    "split_model": {
+      "packets": [
+        "AB",
+        "CD",
+        "DA",
+        "BC",
+        "merge"
+      ],
+      "tasks": 12,
+      "passed": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "tests": 1524,
+      "per_task": {
+        "t01": 127,
+        "t02": 127,
+        "t03": 127,
+        "t04": 127,
+        "t05": 127,
+        "t06": 127,
+        "t07": 127,
+        "t08": 127,
+        "t09": 127,
+        "t10": 127,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 6,
+      "priced_usd": 0.280368,
+      "unpriced": 0,
+      "usage": [
+        20341,
+        0,
+        0,
+        891,
+        2050
+      ]
+    },
+    "compact": {
+      "packets": [
+        "compact"
+      ],
+      "tasks": 12,
+      "passed": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "tests": 1524,
+      "per_task": {
+        "t01": 127,
+        "t02": 127,
+        "t03": 127,
+        "t04": 127,
+        "t05": 127,
+        "t06": 127,
+        "t07": 127,
+        "t08": 127,
+        "t09": 127,
+        "t10": 127,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 6,
+      "priced_usd": 0.077936,
+      "unpriced": 0,
+      "usage": [
+        4657,
+        0,
+        0,
+        224,
+        793
+      ]
+    },
+    "repeat_prefer_watch": {
+      "packets": [
+        "AB",
+        "CD",
+        "BA",
+        "DC"
+      ],
+      "tasks": 8,
+      "passed": [
+        "t01",
+        "t03",
+        "t04",
+        "t06",
+        "t07",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "tests": 1346,
+      "per_task": {
+        "t01": 127,
+        "t02": 95,
+        "t03": 127,
+        "t04": 127,
+        "t05": 85,
+        "t06": 127,
+        "t07": 127,
+        "t08": 79,
+        "t09": 71,
+        "t10": 127,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 2,
+      "priced_usd": 0.251832,
+      "unpriced": 0,
+      "usage": [
+        18384,
+        0,
+        0,
+        800,
+        1819
+      ]
+    },
+    "repeat_prefer_jobs": {
+      "packets": [
+        "AB",
+        "CD",
+        "BA",
+        "DC"
+      ],
+      "tasks": 7,
+      "passed": [
+        "t01",
+        "t03",
+        "t04",
+        "t06",
+        "t09",
+        "t11",
+        "t12"
+      ],
+      "tests": 1358,
+      "per_task": {
+        "t01": 127,
+        "t02": 111,
+        "t03": 127,
+        "t04": 127,
+        "t05": 81,
+        "t06": 127,
+        "t07": 95,
+        "t08": 103,
+        "t09": 127,
+        "t10": 79,
+        "t11": 127,
+        "t12": 127
+      },
+      "invalid": 0,
+      "passed_initially_separated": 1,
+      "priced_usd": 0.251832,
+      "unpriced": 0,
+      "usage": [
+        18384,
+        0,
+        0,
+        800,
+        1819
+      ]
+    }
+  },
+  "diagnostics": {
+    "t01": {
+      "initially_split": false,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": true,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": false
+    },
+    "t02": {
+      "initially_split": true,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t03": {
+      "initially_split": false,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t04": {
+      "initially_split": false,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": true,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": false
+    },
+    "t05": {
+      "initially_split": true,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t06": {
+      "initially_split": false,
+      "neither_one_sided_draft_suffices": false,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t07": {
+      "initially_split": true,
+      "neither_one_sided_draft_suffices": false,
+      "exact_drafts_three_way_works": true,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": false
+    },
+    "t08": {
+      "initially_split": true,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t09": {
+      "initially_split": true,
+      "neither_one_sided_draft_suffices": false,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t10": {
+      "initially_split": true,
+      "neither_one_sided_draft_suffices": false,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t11": {
+      "initially_split": false,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    },
+    "t12": {
+      "initially_split": false,
+      "neither_one_sided_draft_suffices": true,
+      "exact_drafts_three_way_works": false,
+      "correct_areas": true,
+      "correct_impacts": true,
+      "split_direct_disagrees": true
+    }
+  },
+  "workers": {
+    "AB": {
+      "status": "ok",
+      "usage": [
+        4622,
+        0,
+        0,
+        200,
+        444
+      ],
+      "prompt_tokens": 2931,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 15957,
+      "priced_usd": 0.062736,
+      "correct_for_own_snapshot": 12
+    },
+    "CD": {
+      "status": "ok",
+      "usage": [
+        4570,
+        0,
+        0,
+        200,
+        505
+      ],
+      "prompt_tokens": 2877,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 16726,
+      "priced_usd": 0.06476,
+      "correct_for_own_snapshot": 12
+    },
+    "BA": {
+      "status": "ok",
+      "usage": [
+        4624,
+        0,
+        0,
+        200,
+        576
+      ],
+      "prompt_tokens": 2931,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 22554,
+      "priced_usd": 0.068032,
+      "correct_for_own_snapshot": 12
+    },
+    "DC": {
+      "status": "ok",
+      "usage": [
+        4568,
+        0,
+        0,
+        200,
+        294
+      ],
+      "prompt_tokens": 2877,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 12622,
+      "priced_usd": 0.056304,
+      "correct_for_own_snapshot": 12
+    },
+    "DA": {
+      "status": "ok",
+      "usage": [
+        4600,
+        0,
+        0,
+        200,
+        343
+      ],
+      "prompt_tokens": 2907,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 14325,
+      "priced_usd": 0.05852,
+      "correct_for_own_snapshot": 12
+    },
+    "BC": {
+      "status": "ok",
+      "usage": [
+        4594,
+        0,
+        0,
+        200,
+        451
+      ],
+      "prompt_tokens": 2901,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 20555,
+      "priced_usd": 0.062792,
+      "correct_for_own_snapshot": 12
+    },
+    "compact": {
+      "status": "ok",
+      "usage": [
+        4657,
+        0,
+        0,
+        224,
+        793
+      ],
+      "prompt_tokens": 2968,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 23292,
+      "priced_usd": 0.077936,
+      "correct_for_own_snapshot": 12
+    },
+    "merge": {
+      "status": "ok",
+      "usage": [
+        1955,
+        0,
+        0,
+        91,
+        307
+      ],
+      "prompt_tokens": 260,
+      "steps": 1,
+      "reported_retries": 0,
+      "ms": 12309,
+      "priced_usd": 0.03156
+    }
+  }
+}

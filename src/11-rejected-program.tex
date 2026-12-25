@@ -1,0 +1,540 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\hypersetup{
+  hidelinks,
+  pdftitle={Can a Rejected Program Identify the Right Repair?},
+  pdfauthor={},
+  bookmarksnumbered=true
+}
+
+\title{Can a Rejected Program Identify the Right Repair?}
+\author{}
+\date{26 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A program that fails the examples can still answer the one question
+that separates two repairs. We use its outputs on new inputs as noisy
+labels for a separate list of locally generated edits. On 186 rejected
+answers covering 31 injected bugs, matching these labels selected 116
+correct repairs. Taking the first edit that passed the examples selected
+109. The difference came from gains on three bugs and losses on one.
+On APPS, GPT-4 itself produced the faulty code. Both rules recovered
+the same two of 42 cases with a list and a failed retry. Even after
+enumerating 222,448 edits, only 15 of 445 initial failures had an edit
+that passed the examples and withheld tests jointly. Even an oracle
+that knows every test outcome can save only 6.24\% of model calls per
+joint solve by replacing retries on nonempty lists.
+\end{abstract}
+
+\section{A program that gets the tie right}
+
+Given two lists of strings, return the list with fewer characters in
+total. On a tie, return the first. On this HumanEvalFix problem
+(\#74), an archived GPT-4.1 nano repair returned the \emph{longer}
+list and failed four of five examples \cite{pack,excision}. It got
+the tie right.
+
+Independently, changing one expression in the supplied buggy function
+produced three edits that passed all five examples. Table~\ref{tab:tie}
+shows the remaining ambiguity. Of 32 perturbations of the example
+inputs, only two separated the edits. In both, each list contained six
+characters. Running the rejected repair on those inputs gave the first
+list twice. The second and third edits matched both answers. Taking the
+earlier of the two gave a repair that passed all 980 additional audit
+inputs.
+
+\begin{table}[ht]
+\centering
+\caption{Which list is returned? $A$ and $B$ are the arguments, $a$ and
+$b$ their character counts. Each local edit returns $B$ when its stated
+condition holds and $A$ otherwise.}
+\label{tab:tie}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Program or requirement & $a<b$ & $a=b$ & $a>b$ \\
+\midrule
+Required behavior       & $A$ & $A$ & $B$ \\
+Rejected repair         & $B$ & $A$ & $A$ \\
+\midrule
+Edit 1: $a\ge b$        & $A$ & $B$ & $B$ \\
+Edit 2: $a>b$           & $A$ & $A$ & $B$ \\
+Edit 3: $\neg(a\le b)$  & $A$ & $A$ & $B$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Problem \#80 shows the danger. In every three consecutive characters,
+all three must be distinct. A rejected repair checked only whether all
+three were equal. It answered all four distinguishing probes incorrectly,
+displacing the correct first edit.
+
+\section{Using a failed answer as a source of labels}
+
+The examples have two roles. Their expected outputs eliminate edits.
+Their inputs suggest new questions on which the surviving edits might
+disagree. We can ask these questions of an already generated program
+without asking the model to generate anything else.
+
+\paragraph{Construct the list.}
+Given a compilable Python program that fails the visible checks, change
+one expression or statement at a time. The fixed search order favors
+operator, constant and paired function substitutions (such as
+\texttt{min} for \texttt{max}), then variable substitutions and
+expression simplifications, then edits such as statement removal and
+unit shifts. Reparse and retest the source of each passing edit, dropping
+duplicate spellings. The primary search stops at 192 attempted edits.
+A subsequent wide run removes that cap, retaining the same grammar,
+600-node syntax tree limit and execution limits. Neither search uses a
+reference solution, an archive verdict or a withheld test.
+
+\paragraph{Choose among survivors.}
+For a list $L=(p_1,\ldots,p_m)$ with $m>1$, try up to 32 new inputs
+by interleaving perturbations of the examples. These include reversing
+or shortening a sequence and changing a number. For standard input,
+change integer tokens. Keep the set $D$ of inputs on which at least two
+edits disagree. Write $v(p,x)$ for a return value's representation or
+the output tokens of $p$ on $x$, with a common symbol for execution
+failure. Given a rejected completion $q$, select
+\begin{equation}
+  \widehat{\imath}
+    = \min\arg\min_{1\le i\le m}
+      \sum_{x\in D}\mathbf{1}\{v(p_i,x)\ne v(q,x)\}.
+  \label{eq:select}
+\end{equation}
+Thus the \emph{vector} rule breaks ties in search order. With no
+separating input or no compilable answer it takes $p_1$, the
+\emph{first-passing} comparator. An empty list offers no replacement.
+The probes have no known labels and may fall outside the specification.
+
+For a \emph{single probe}, let $n_y(x)$ count edits giving answer $y$.
+Choose the first $x\in D$ minimizing $\sum_y n_y(x)^2$: this maximizes
+the number of separated pairs. Take the first edit matching $q$ on $x$,
+defaulting to $p_1$. We also score an oracle allowed to choose the best
+of these first representatives, and one allowed to choose any edit.
+The former measures the limit of this lookup rule. No short-answer
+model was queried.
+
+\paragraph{Prior work.}
+Learn2Fix solicits labels for perturbed inputs \cite{learn};
+AlphaCode groups generated programs by their behavior \cite{alpha}.
+Yang studies the use of distinguishing inputs to review a choice
+between patches \cite{yang}. Here a single rejected answer supplies
+the labels, while a different procedure supplies every candidate.
+The first-passing comparison measures the contribution of those labels
+after the local search has done its work.
+
+\section{Two paired replays}
+
+We use archived completions throughout. A \emph{start} specifies a first
+answer and a particular alternative to use if the first fails visibly.
+The ordinary retry policy keeps a visibly passing answer, even if it
+will fail the audit. A \emph{joint solve} passes the visible checks and
+all retained grading checks. We use ``correct'' in this finite sense.
+
+\paragraph{Injected bugs.}
+The Excision Score archive \cite{excision} supplies three repairs from
+each of five hosted models for each of 164 Python HumanEvalFix bugs
+\cite{pack}. We rotate each repair into first position, using the next
+cyclically for a retry.
+The buggy source is available before any call. We edit it only when
+it fails the example tests; these tests are additional information for
+the local procedure beyond the archived instruction and source. Six
+tasks lack examples. They receive no local edits and trigger a retry
+only on an invalid answer.
+
+The audit combines HumanEvalPack tests with HumanEval+ v0.1.10
+NoExtreme base and extra inputs \cite{plus}. Deduplicating argument
+representations within each task and removing exact example repeats
+leaves 123,432 inputs. The replay uses a separate canonical implementation,
+floating-point tolerances and a residual check for root finding.
+
+\paragraph{Natural failures.}
+We match saved \texttt{gpt-4-0314} programs \cite{self} to APPS
+\cite{apps}. Of 300 problems, 115 lack enough distinct short tests,
+five have a long test among the first three, two use a function interface
+and three are out of scope. Each of the 175 retained problems
+contributes five disjoint start--retry pairs, sampled without replacement
+from 50 completions with seed $20261225+\text{problem ID}$. The retry
+is another sample for the same problem. We expose the first three
+tests and retain 5,417 later inputs across tasks, deduplicated by
+whitespace tokens and restricted to 4,096 combined input and output
+characters per pair. Grading compares output tokens.
+
+Here the first call \emph{produces} the faulty program. The list comes
+from editing that program. Only a second, rejected answer can supply
+separate labels for it. Thus using the vector after a failed retry can
+recover a solution, but cannot save that retry. Skipping a call requires
+a decision based on the local list alone.
+
+\paragraph{Execution and missing outcomes.}
+The replay used a restricted Python 3.13 process per problem on macOS.
+Visible checks had 250\,ms for a model answer or source, 15\,ms for an
+edit; each probe had 15\,ms. APPS and Pack grading each allowed one
+second per suite. HumanEval+ allowed two, increased to eight on \#139
+because the reference exceeded two. Invalid answers, exceptions and
+grading timeouts count as failures. Every surviving edit has a recorded
+audit verdict. Edits rejected earlier and tests removed by the size or
+duplication filters receive no inferred grades.
+
+\section{How much does selection add?}
+
+Restrict attention first to compilable answers that failed the examples
+and had a nonempty list. On injected bugs these are the first answers;
+on APPS they are the retries. Table~\ref{tab:channel} holds the lists
+fixed. We compute the oracle column after recording all other choices.
+
+\begin{table}[ht]
+\centering
+\caption{Joint solves among rejected answers with a local alternative.
+The oracle counts lists containing at least one correct edit. Several
+answers can concern the same problem.}
+\label{tab:channel}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Search & Answers & Problems & First & One probe & Vector & Oracle \\
+\midrule
+Injected, capped & 186 & 31 & 109 & 113 & 116 & 150 \\
+APPS, capped     &  42 & 29 &   2 &   2 &   2 &   3 \\
+APPS, wide       &  53 & 33 &   2 &   2 &   2 &   5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of the 186 injected cases, 84 had only correct edits and 36 only
+incorrect ones. In another 30, correct and incorrect edits coexisted
+but no probe separated any edits. That leaves just 36 cases in which
+the vector could change correctness. It gained 16 solves on bugs
+\#46, \#74 and \#147 and lost nine, all on \#80.
+
+Across all starts, consider using a local edit after a visible failure
+instead of buying a retry. This policy stops after one call even if the
+list is empty. On GPT-4.1 nano the first edit already accounts for 26
+of the vector's 32 net gains over retry. On GPT-4o it accounts for
+55 of 56 (Table~\ref{tab:rescue}).
+
+\begin{table}[ht]
+\centering
+\caption{HumanEvalFix joint solves over 492 rotated starts per model.
+``Same'' counts bugs out of 164 with three identical outputs. First
+and vector use the capped search.}
+\label{tab:rescue}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Archived model & Same & One call & Retry & First & Vector \\
+\midrule
+Claude Sonnet 4  & 164 & 411 & 411 & 420 & 420 \\
+GPT-4.1 nano     & 117 & 298 & 305 & 331 & 337 \\
+GPT-4o          & 124 & 312 & 320 & 375 & 376 \\
+GPT-4o mini     & 113 & 254 & 270 & 324 & 324 \\
+Gemini 2.5 Flash & 164 &  75 &  75 & 225 & 225 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The rotations weight each bug equally; they are not independent
+experiments. Gemini has 402 incomplete answers. Restricting to its
+90 compilable starts reduces the apparent gain from 150 to six
+($81$ versus $75$). A malformed answer supplies no behavioral labels.
+
+\section{How often is a correct edit available?}
+
+The 875 APPS starts yielded 379 joint solves. Taking another sample on
+the 445 visible failures added 51 solves, for 430 in 1,320 calls. Using
+a saved feedback repair on 437 failures with an early archived error
+and the ordinary retry otherwise gave 413 solves. We required that the
+first archived error occur on an exposed test, but could not fully
+reconstruct the feedback.
+
+\begin{table}[ht]
+\centering
+\caption{Search on 445 APPS failures. The last four columns count joint
+solves on nonempty lists. The two oracles can choose the best answer
+to the fixed probe or any surviving edit.}
+\label{tab:coverage}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Search & Edits tried & Survivors & Lists & First & Best label & Best edit & Retry \\
+\midrule
+Cap 192 &  80,840 & 236 & 62 &  9 & 10 & 11 & 16 \\
+Wide    & 222,448 & 505 & 76 & 10 & 12 & 15 & 18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The cap truncated 374 searches. Removing it found four more lists
+with a correct edit (Table~\ref{tab:coverage}). Of the 76 wide lists,
+61 contained no correct edit, eight contained only correct edits and
+seven mixed the two. As with judges of model-generated programs
+\cite{judges}, choosing among survivors can matter only on mixed lists.
+
+The injected bugs offered a much easier search. On 144 visibly failing
+sources, 14,889 attempted edits produced 94 lists. The first survivor
+solved 67 bugs and perfect selection could solve 78. Removing the cap
+raised the search to 16,550 edits and 95 lists, still with just 78 bugs
+within reach.
+
+Of the 42 capped APPS lists in Table~\ref{tab:channel}, 39 were entirely
+wrong and two entirely correct. The sole mixed list, on problem 4350,
+had two integer edits. Only the second passed the seven withheld tests.
+One of 30 probes separated them; the vector rule kept the first.
+Even with 12 correct edits among 15 in the wide run, it chose the
+same wrong edit.
+
+\subsection{Which retries would an oracle buy?}
+
+Fix the starts, retries, grades and wide lists. Pay for all 875 first
+calls and keep the ordinary policy on empty lists. On a nonempty list
+allow a choice between the retry and any local edit. Of those 76
+starts, both routes could solve 10, only the list could solve five,
+only the retry could solve eight and neither could solve 53.
+
+Ordinary retry uses 1,320 calls for 430 joint solves. An oracle with
+hidden grades taking the best local edit on all 76 lists uses 1,244
+calls for $430+5-8=427$ solves. Only the eight retry-only wins can
+justify another call. Buying $r$ of them gives
+\begin{equation}
+ \frac{1244+r}{427+r}=1+\frac{817}{427+r},\qquad 0\le r\le8.
+\end{equation}
+This ratio falls strictly with $r$. Paying for all eight minimizes
+calls per solve, as a separate enumeration of attainable totals confirms.
+Waiving those eight calls while retaining their wins gives a looser
+bound. The respective reductions are
+\begin{equation}
+  1-\frac{1252/435}{1320/430}\simeq6.24\%,
+  \qquad
+  1-\frac{1244/435}{1320/430}\simeq6.84\%.
+  \label{eq:bound}
+\end{equation}
+Even at 435 solves, saving 20\% requires skipping
+$\lceil1320-0.8(1320/430)435\rceil=252$ calls. If the first calls
+are sunk, compare 377 or 369 retries for 56 extra solves with 445 for
+51. The reductions become 22.85\% and 24.48\%. These limits depend
+on the fixed edit generator and unchanged treatment of empty lists.
+
+\section{Skipping a call before seeing its answer}
+
+An early edit avoids generation on HumanEvalFix but only the retry on
+APPS. Take the first survivor on any nonempty list, only on a singleton,
+or only if all survivors agree on every probe (singletons qualify).
+These edit-first policies \cite{remask} fall back to ordinary retry
+when they abstain (Table~\ref{tab:gate}).
+
+\begin{table}[ht]
+\centering
+\caption{Joint solves / model calls, capped search. Claude's identical
+triplets count once per bug. False passes are APPS answers that pass
+the visible tests but fail the audit.}
+\label{tab:gate}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & Claude, 164 bugs & GPT-4, 875 starts & False passes \\
+\midrule
+One answer          & 137 / 164 & 379 / 875   & 51 \\
+Retry on failure    & 137 / 172 & 430 / 1,320 & 67 \\
+\midrule
+First survivor      & 124 / 74  & 423 / 1,258 & 116 \\
+Singleton only      & 135 / 134 & 428 / 1,301 & 81 \\
+Probe agreement     & 133 / 101 & 430 / 1,292 & 86 \\
+\midrule
+Vector after retry  & 140 / 172 & 432 / 1,320 & 107 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Agreement added five Claude solves and displaced nine. Eight of the
+67 agreeing lists on injected bugs actually mixed correct and incorrect
+edits.
+
+On APPS, agreement gained two solves and displaced two. Both
+losses were singletons (problems 811 and 937). The two gains came
+from problems 2093 and 4347, where \emph{every} survivor passed the
+audit. Wide agreement skipped 31 rather than 28 retries with the same
+net result. Taking the first survivor after the final failure matched
+the vector's recoveries on both suites.
+
+Relative to retry, agreement changed success by $-2.44$ percentage
+points on Claude (95\% interval $[-7.32,1.83]$) and $0.00$ on APPS
+($[-0.46,0.46]$). These descriptive intervals use 5,000 paired
+bootstrap draws of whole problems with all starts together. The
+unchanged APPS score hides a rise in false passes from 67 to 86.
+Late replacement turned 40 of 42 visible failures into plausible
+but still wrong answers \cite{qi}.
+
+\section{Time, cost and sensitivity}
+
+Capped search including probes took a median 9.35\,ms per triggered
+injected bug and 109.51\,ms per triggered APPS start. Searching the
+445 APPS failures took 88.0 summed seconds capped and 280.2 wide.
+These are replay measurements. Table~\ref{tab:price} models serial
+response times and prices; it reports no endpoint timings or invoices.
+
+\begin{table}[ht]
+\centering
+\caption{Modeled APPS cost and delay. The median and 95th percentile
+are per start. The last column divides total serial time by joint solves.}
+\label{tab:price}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy & USD/solve & Median (s) & 95th (s) & Seconds/solve \\
+\midrule
+One answer        & 0.0472 &  6.43 &  8.77 & 15.50 \\
+Retry             & 0.0642 & 10.43 & 16.88 & 20.71 \\
+Agreement, capped & 0.0629 &  8.52 & 17.21 & 20.50 \\
+Agreement, wide   & 0.0628 &  8.50 & 18.09 & 20.91 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We charge \$8/\$40 per million input/output tokens without caching:
+the task prompt plus 96 tokens per call and recorded or retokenized
+output plus 256 reasoning tokens. Each attempt starts in 0.65\,s,
+generates 70 tokens/s and needs 80\,ms of coordination. A 2\%
+independent failure rate
+incurs full charges until success. Local work at \$0.10/hour includes
+measured process overhead, verification, search and selection where
+used, plus coordination and a 250\,ms final check. We exclude offline
+grading and human review.
+
+With capped agreement the one-call share crossed half, from $430/875$
+to $458/875$. The median fell substantially, yet the 95th percentile
+rose and seconds per solve fell only 1\%. Cost per solve fell 2.02\%.
+Even waiving all costs on wide-list starts except the first model
+charge, while retaining all five additional solves, gives only 6.96\%
+in this scenario. A 4,096-token prefix at \$10 per million to write
+and \$0.40 to read reduces the capped saving to 0.93\%. With a warm
+prefix, \$0.10/\$0.50 input/output rates per million, \$0.01 reads,
+at most 32 generated tokens, no reasoning allowance and tenfold local
+work, agreement costs 12.1\% more. These comparisons hold outcomes fixed.
+
+On injected bugs the singleton rule saves 20.2\% against Claude retries
+but 16.3\% against one equally successful model call. The prespecified
+target was 20\% lower total cost per joint solve, at most two percentage
+points lost and no higher median delay on both suites. The observed
+policies do not meet it.
+
+\section{Limits of the evidence}
+
+The original APPS executor was unavailable. The restricted replay
+disagreed with 13 of 875 initial archive grades. Dropping pairs where
+either answer disagrees with its archive grade leaves 861 starts and
+gives 6.33\% and 6.94\% in~(\ref{eq:bound}). Separately dropping pairs
+where either program timed out in withheld grading leaves 833 starts
+and gives 6.46\% and 7.10\%. None of the 505 wide APPS survivors timed
+out in that grading.
+A longer visible deadline could change the lists: the wide APPS run
+recorded 7,545 timeouts during visible checks.
+
+On injected bugs, treating every withheld timeout as a possible success
+raises capped list coverage from 78 to 80 bugs. Pack-only grades agreed
+with 2,457 of 2,460 archive grades. The canonical solution itself failed
+the residual check on \#32; omitting it leaves the Claude solve counts
+unchanged.
+
+The benchmarks differ in source, call order, test coverage and execution
+conditions. Some APPS statements include examples. Withholding labels
+from selection cannot rule out training contamination or prior exposure.
+The saved outputs characterize particular model versions, not the
+distribution of independent retries at a current endpoint.
+
+The tie in Table~\ref{tab:tie} illustrates the narrow result: a rejected
+program can get exactly the disputed behavior right. But the two APPS
+recoveries required no such judgment. Before attributing a gain to
+behavioral labels, count how often a correct edit is available, how
+often a wrong one competes with it, and what the first passing edit
+already achieves.
+
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begingroup
+\small
+\begin{thebibliography}{11}
+\setlength{\itemsep}{3pt}
+\setlength{\parskip}{0pt}
+
+\bibitem{pack}
+N.~Muennighoff et al.
+\href{https://arxiv.org/abs/2308.07124}{OctoPack: Instruction tuning
+code large language models}. 2023.
+\href{https://huggingface.co/datasets/bigcode/humanevalpack/tree/9a41762f73a8cb23bb5811b73d5aab164efcf378/python}{HumanEvalPack, Python, revision \texttt{9a41762}}.
+
+\bibitem{excision}
+N.~Gruzinov, K.~Sycheva, E.~T. Barr and A.~Bezzubov.
+\href{https://arxiv.org/abs/2510.21537}{Excision Score: Evaluating
+edits with surgical precision}. 2025.
+\href{https://huggingface.co/datasets/WhyDoYouCare/HumanEvalFixPredictions/tree/7b3941e2196a1eaf97977e2584598db3d8f0ebb1}{HumanEvalFix predictions, revision \texttt{7b3941e}}.
+
+\bibitem{learn}
+M.~B\"ohme, C.~Geethal and V.-T. Pham.
+\href{https://arxiv.org/abs/1912.07758}{Human-in-the-loop automatic
+program repair}. \emph{ICST}, 2020.
+
+\bibitem{alpha}
+Y.~Li et al.
+\href{https://doi.org/10.1126/science.abq1158}{Competition-level code
+generation with AlphaCode}. \emph{Science} 378:1092--1097, 2022.
+
+\bibitem{yang}
+J.~Yang.
+\href{https://arxiv.org/abs/2612.09483}{Can coding agents verify their
+own diagnoses?} Preprint 2612.09483, 2026.
+
+\bibitem{plus}
+J.~Liu, C.~S. Xia, Y.~Wang and L.~Zhang.
+\href{https://arxiv.org/abs/2305.01210}{Is your code generated by
+ChatGPT really correct? Rigorous evaluation of large language models
+for code generation}. \emph{NeurIPS}, 2023.
+\href{https://github.com/evalplus/humanevalplus_release/releases/tag/v0.1.10}{HumanEval+ v0.1.10}.
+
+\bibitem{self}
+T.~X. Olausson, J.~P. Inala, C.~Wang, J.~Gao and A.~Solar-Lezama.
+\href{https://arxiv.org/abs/2306.09896}{Is self-repair a silver bullet
+for code generation?} \emph{ICLR}, 2024.
+\href{https://github.com/theoxo/self-repair/tree/fcda7a193a732d89fc1f610074c719682228fbc4/paper/data/apps}{APPS archive, revision \texttt{fcda7a1}}.
+
+\bibitem{apps}
+D.~Hendrycks et al.
+\href{https://arxiv.org/abs/2105.09938}{Measuring coding challenge
+competence with APPS}. \emph{NeurIPS}, 2021.
+\href{https://huggingface.co/datasets/codeparrot/apps/tree/0f10e424e13e1c2a69f851e153097b71b6734a1f/all/test}{Test split, revision \texttt{0f10e42}}.
+
+\bibitem{judges}
+T.~Alhajji and Y.~He.
+\href{https://arxiv.org/abs/2612.05399}{What do code judges add beyond
+public tests and generator priors?} Preprint 2612.05399, 2026.
+
+\bibitem{remask}
+T.~Oved and L.~Wolf.
+\href{https://arxiv.org/abs/2612.26721}{Remask to Repair: Efficient
+test-gated edit-first code repair for diffusion and autoregressive
+models}. Preprint 2612.26721, 2026.
+
+\bibitem{qi}
+Z.~Qi, F.~Long, S.~Achour and M.~Rinard.
+\href{https://doi.org/10.1145/2771783.2771791}{An analysis of patch
+plausibility and correctness for generate-and-validate patch generation
+systems}. \emph{ISSTA}, pp.~24--36, 2015.
+
+\end{thebibliography}
+\endgroup
+\end{document}

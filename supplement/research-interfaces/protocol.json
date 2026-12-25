@@ -1,0 +1,33 @@
+{
+  "fixture_sha256": "544f1c7bc45a3bbcd5827eaf1a2f61f1db3d37802dd82c1d57e30c10bde6205b",
+  "model": "openai/gpt-6.3-astra#max",
+  "original_script": "a146d5f5de4b3fc179bd0216d527d9cf6702e742259dc59f804c0a2d2a4fbee2",
+  "prompt_sha256": {
+    "AB": "51b9cc8a4527bcdf5233e91841051129751049d2f14146a3ae7fa5ac1d307173",
+    "BA": "5791cd75d951ee9b4856cfdbc3faf7417f48d0e8db126e818ed0f09e5e23adf0",
+    "CD": "de27ae891dcd7623121c42e356edc7f9b02504b5ca2db737c835e4168574e156",
+    "DA": "e185b939e8a71fc83b4f15d1b378fd2f8f4d3a8afb4462cfd20e330d7fc0b400",
+    "DC": "1c2bfa7848f870df9040363a26c51a2b005138c1e407d843084dfec5520e2ad5",
+    "compact": "8a87b27a8216d48fd12165c0c6906d48b1f3451c937dfe72019c71033ad93f0f"
+  },
+  "prompt_tokens": {
+    "AB": 2726,
+    "BA": 2722,
+    "CD": 2440,
+    "DA": 2439,
+    "DC": 2717,
+    "compact": 3211
+  },
+  "roles": {
+    "AB": "watch_default",
+    "BA": "watch_probe",
+    "CD": "jobs_default",
+    "DA": "jobs_facts",
+    "DC": "watch_facts",
+    "compact": "joint"
+  },
+  "rule": "Uniform independent draws from 7 option sets. No rejection. Exact all 127 nonempty subsets. Original three-way merge or modal lookup under the enumerated prior, lexical first on ties. Probe: read jobs from slots 1,3,5 and use probe draft as area flags, then OR. Direct masks: OR. Joint compact: use as stated. Invalid or missing outputs fail. One attempt each, no selection by tests. Same jobs_default used in first three policies.",
+  "seed": 6001777486684495281,
+  "source_sha256": "10cfc59a78f35a899179ebe03c92ccb218f78acef42067ddbaf8cfa95417bb23",
+  "trials": 24
+}

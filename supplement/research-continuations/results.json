@@ -1,0 +1,2644 @@
+{
+  "audit": {
+    "all": 6665,
+    "count_mismatch": 2,
+    "direct": {
+      "devstral": 25,
+      "gemma": 31,
+      "qwen": 39
+    },
+    "errors": 38,
+    "held": 22,
+    "label_discrepancies": 4,
+    "neither_alone": 2,
+    "new": 16,
+    "prepassed": 23,
+    "unresolved_edit": {
+      "repo_only": {
+        "change_pp": 13.462,
+        "left": 16,
+        "losses": 1,
+        "n": 52,
+        "repo_ci": [
+          0.0,
+          30.189
+        ],
+        "right": 9,
+        "task_ci": [
+          3.846,
+          25.0
+        ],
+        "tasks": 52,
+        "wins": 8
+      },
+      "structured_notes": {
+        "change_pp": 7.692,
+        "left": 16,
+        "losses": 1,
+        "n": 52,
+        "repo_ci": [
+          0.0,
+          15.518
+        ],
+        "right": 12,
+        "task_ci": [
+          0.0,
+          17.308
+        ],
+        "tasks": 52,
+        "wins": 5
+      },
+      "summary_notes": {
+        "change_pp": 7.692,
+        "left": 16,
+        "losses": 2,
+        "n": 52,
+        "repo_ci": [
+          -1.818,
+          19.643
+        ],
+        "right": 12,
+        "task_ci": [
+          -1.923,
+          19.231
+        ],
+        "tasks": 52,
+        "wins": 6
+      }
+    },
+    "usage": 6623
+  },
+  "direction": {
+    "all_three_unresolved": {
+      "cells": {
+        "devstral>devstral": {
+          "raw_trace": 7,
+          "repo_only": 7,
+          "structured_notes": 4,
+          "summary_notes": 6
+        },
+        "devstral>gemma": {
+          "raw_trace": 4,
+          "repo_only": 6,
+          "structured_notes": 7,
+          "summary_notes": 7
+        },
+        "devstral>qwen": {
+          "raw_trace": 17,
+          "repo_only": 17,
+          "structured_notes": 16,
+          "summary_notes": 18
+        },
+        "gemma>devstral": {
+          "raw_trace": 16,
+          "repo_only": 4,
+          "structured_notes": 12,
+          "summary_notes": 5
+        },
+        "gemma>gemma": {
+          "raw_trace": 9,
+          "repo_only": 9,
+          "structured_notes": 10,
+          "summary_notes": 11
+        },
+        "gemma>qwen": {
+          "raw_trace": 19,
+          "repo_only": 18,
+          "structured_notes": 19,
+          "summary_notes": 22
+        },
+        "qwen>devstral": {
+          "raw_trace": 19,
+          "repo_only": 7,
+          "structured_notes": 13,
+          "summary_notes": 9
+        },
+        "qwen>gemma": {
+          "raw_trace": 17,
+          "repo_only": 8,
+          "structured_notes": 14,
+          "summary_notes": 13
+        },
+        "qwen>qwen": {
+          "raw_trace": 23,
+          "repo_only": 17,
+          "structured_notes": 20,
+          "summary_notes": 23
+        }
+      },
+      "points": 76,
+      "repo_only": {
+        "direction_difference": {
+          "change_pp": 14.912,
+          "left": 33,
+          "losses": 16,
+          "n": 228,
+          "repo_ci": [
+            3.213,
+            29.744
+          ],
+          "right": -1,
+          "task_ci": [
+            5.554,
+            25.0
+          ],
+          "tasks": 44,
+          "wins": 43
+        },
+        "down": {
+          "change_pp": 14.474,
+          "left": 52,
+          "losses": 6,
+          "n": 228,
+          "repo_ci": [
+            3.968,
+            28.333
+          ],
+          "right": 19,
+          "task_ci": [
+            6.222,
+            23.377
+          ],
+          "tasks": 44,
+          "wins": 39
+        },
+        "same": {
+          "change_pp": 2.632,
+          "left": 39,
+          "losses": 10,
+          "n": 228,
+          "repo_ci": [
+            -2.165,
+            7.62
+          ],
+          "right": 33,
+          "task_ci": [
+            -1.826,
+            7.173
+          ],
+          "tasks": 44,
+          "wins": 16
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 4.386,
+          "left": 21,
+          "losses": 25,
+          "n": 228,
+          "repo_ci": [
+            -2.084,
+            11.539
+          ],
+          "right": 11,
+          "task_ci": [
+            -1.778,
+            10.97
+          ],
+          "tasks": 44,
+          "wins": 34
+        },
+        "up": {
+          "change_pp": -0.439,
+          "left": 40,
+          "losses": 18,
+          "n": 228,
+          "repo_ci": [
+            -6.667,
+            6.494
+          ],
+          "right": 41,
+          "task_ci": [
+            -6.306,
+            5.556
+          ],
+          "tasks": 44,
+          "wins": 17
+        }
+      },
+      "structured_notes": {
+        "direction_difference": {
+          "change_pp": 6.579,
+          "left": 13,
+          "losses": 14,
+          "n": 228,
+          "repo_ci": [
+            0.966,
+            13.964
+          ],
+          "right": -2,
+          "task_ci": [
+            0.417,
+            14.103
+          ],
+          "tasks": 44,
+          "wins": 27
+        },
+        "down": {
+          "change_pp": 5.702,
+          "left": 52,
+          "losses": 5,
+          "n": 228,
+          "repo_ci": [
+            1.562,
+            11.111
+          ],
+          "right": 39,
+          "task_ci": [
+            1.266,
+            11.115
+          ],
+          "tasks": 44,
+          "wins": 18
+        },
+        "same": {
+          "change_pp": 2.193,
+          "left": 39,
+          "losses": 9,
+          "n": 228,
+          "repo_ci": [
+            -0.595,
+            4.902
+          ],
+          "right": 34,
+          "task_ci": [
+            -1.282,
+            5.833
+          ],
+          "tasks": 44,
+          "wins": 14
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 2.193,
+          "left": 8,
+          "losses": 17,
+          "n": 228,
+          "repo_ci": [
+            -4.52,
+            8.547
+          ],
+          "right": 3,
+          "task_ci": [
+            -3.419,
+            8.0
+          ],
+          "tasks": 44,
+          "wins": 24
+        },
+        "up": {
+          "change_pp": -0.877,
+          "left": 40,
+          "losses": 14,
+          "n": 228,
+          "repo_ci": [
+            -5.264,
+            2.868
+          ],
+          "right": 42,
+          "task_ci": [
+            -5.195,
+            3.196
+          ],
+          "tasks": 44,
+          "wins": 12
+        }
+      },
+      "summary_notes": {
+        "direction_difference": {
+          "change_pp": 14.035,
+          "left": 25,
+          "losses": 10,
+          "n": 228,
+          "repo_ci": [
+            7.692,
+            22.973
+          ],
+          "right": -7,
+          "task_ci": [
+            6.573,
+            22.887
+          ],
+          "tasks": 44,
+          "wins": 39
+        },
+        "down": {
+          "change_pp": 10.965,
+          "left": 52,
+          "losses": 5,
+          "n": 228,
+          "repo_ci": [
+            4.981,
+            18.889
+          ],
+          "right": 27,
+          "task_ci": [
+            4.762,
+            17.95
+          ],
+          "tasks": 44,
+          "wins": 30
+        },
+        "same": {
+          "change_pp": -0.439,
+          "left": 39,
+          "losses": 10,
+          "n": 228,
+          "repo_ci": [
+            -3.948,
+            2.837
+          ],
+          "right": 40,
+          "task_ci": [
+            -3.653,
+            2.954
+          ],
+          "tasks": 44,
+          "wins": 9
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 4.386,
+          "left": 14,
+          "losses": 21,
+          "n": 228,
+          "repo_ci": [
+            -0.866,
+            9.877
+          ],
+          "right": 4,
+          "task_ci": [
+            -1.266,
+            10.36
+          ],
+          "tasks": 44,
+          "wins": 28
+        },
+        "up": {
+          "change_pp": -3.07,
+          "left": 40,
+          "losses": 16,
+          "n": 228,
+          "repo_ci": [
+            -6.763,
+            0.0
+          ],
+          "right": 47,
+          "task_ci": [
+            -7.895,
+            1.282
+          ],
+          "tasks": 44,
+          "wins": 9
+        }
+      }
+    },
+    "complete_validation_pairs": {
+      "change_pp": 14.358,
+      "left": 193,
+      "losses": 9,
+      "n": 397,
+      "repo_ci": [
+        5.59,
+        23.747
+      ],
+      "right": 136,
+      "task_ci": [
+        8.454,
+        20.545
+      ],
+      "tasks": 70,
+      "wins": 66
+    },
+    "matched": {
+      "cells": {
+        "devstral>devstral": {
+          "raw_trace": 43,
+          "repo_only": 41,
+          "structured_notes": 42,
+          "summary_notes": 44
+        },
+        "devstral>gemma": {
+          "raw_trace": 45,
+          "repo_only": 42,
+          "structured_notes": 45,
+          "summary_notes": 45
+        },
+        "devstral>qwen": {
+          "raw_trace": 62,
+          "repo_only": 60,
+          "structured_notes": 61,
+          "summary_notes": 63
+        },
+        "gemma>devstral": {
+          "raw_trace": 54,
+          "repo_only": 31,
+          "structured_notes": 47,
+          "summary_notes": 38
+        },
+        "gemma>gemma": {
+          "raw_trace": 58,
+          "repo_only": 56,
+          "structured_notes": 54,
+          "summary_notes": 57
+        },
+        "gemma>qwen": {
+          "raw_trace": 66,
+          "repo_only": 68,
+          "structured_notes": 67,
+          "summary_notes": 73
+        },
+        "qwen>devstral": {
+          "raw_trace": 71,
+          "repo_only": 49,
+          "structured_notes": 63,
+          "summary_notes": 61
+        },
+        "qwen>gemma": {
+          "raw_trace": 69,
+          "repo_only": 56,
+          "structured_notes": 66,
+          "summary_notes": 64
+        },
+        "qwen>qwen": {
+          "raw_trace": 71,
+          "repo_only": 66,
+          "structured_notes": 70,
+          "summary_notes": 71
+        }
+      },
+      "points": 133,
+      "repo_only": {
+        "direction_difference": {
+          "change_pp": 13.784,
+          "left": 58,
+          "losses": 27,
+          "n": 399,
+          "repo_ci": [
+            5.35,
+            23.077
+          ],
+          "right": 3,
+          "task_ci": [
+            6.667,
+            20.803
+          ],
+          "tasks": 70,
+          "wins": 74
+        },
+        "down": {
+          "change_pp": 14.536,
+          "left": 194,
+          "losses": 9,
+          "n": 399,
+          "repo_ci": [
+            5.63,
+            24.13
+          ],
+          "right": 136,
+          "task_ci": [
+            8.516,
+            20.896
+          ],
+          "tasks": 70,
+          "wins": 67
+        },
+        "same": {
+          "change_pp": 2.256,
+          "left": 172,
+          "losses": 20,
+          "n": 399,
+          "repo_ci": [
+            -0.454,
+            5.556
+          ],
+          "right": 163,
+          "task_ci": [
+            -1.034,
+            5.517
+          ],
+          "tasks": 70,
+          "wins": 29
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 3.759,
+          "left": 38,
+          "losses": 44,
+          "n": 399,
+          "repo_ci": [
+            -1.449,
+            8.796
+          ],
+          "right": 23,
+          "task_ci": [
+            -0.966,
+            8.718
+          ],
+          "tasks": 70,
+          "wins": 57
+        },
+        "up": {
+          "change_pp": 0.752,
+          "left": 173,
+          "losses": 25,
+          "n": 399,
+          "repo_ci": [
+            -3.937,
+            5.023
+          ],
+          "right": 170,
+          "task_ci": [
+            -3.509,
+            5.42
+          ],
+          "tasks": 70,
+          "wins": 28
+        }
+      },
+      "structured_notes": {
+        "direction_difference": {
+          "change_pp": 4.511,
+          "left": 18,
+          "losses": 26,
+          "n": 399,
+          "repo_ci": [
+            1.46,
+            8.414
+          ],
+          "right": 0,
+          "task_ci": [
+            -0.235,
+            9.564
+          ],
+          "tasks": 70,
+          "wins": 42
+        },
+        "down": {
+          "change_pp": 4.511,
+          "left": 194,
+          "losses": 12,
+          "n": 399,
+          "repo_ci": [
+            1.79,
+            7.407
+          ],
+          "right": 176,
+          "task_ci": [
+            1.199,
+            8.395
+          ],
+          "tasks": 70,
+          "wins": 30
+        },
+        "same": {
+          "change_pp": 1.504,
+          "left": 172,
+          "losses": 21,
+          "n": 399,
+          "repo_ci": [
+            -0.86,
+            4.233
+          ],
+          "right": 166,
+          "task_ci": [
+            -1.292,
+            4.393
+          ],
+          "tasks": 70,
+          "wins": 27
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 1.003,
+          "left": 11,
+          "losses": 30,
+          "n": 399,
+          "repo_ci": [
+            -2.83,
+            3.991
+          ],
+          "right": 7,
+          "task_ci": [
+            -2.646,
+            4.691
+          ],
+          "tasks": 70,
+          "wins": 38
+        },
+        "up": {
+          "change_pp": 0.0,
+          "left": 173,
+          "losses": 19,
+          "n": 399,
+          "repo_ci": [
+            -2.857,
+            2.957
+          ],
+          "right": 173,
+          "task_ci": [
+            -2.878,
+            2.963
+          ],
+          "tasks": 70,
+          "wins": 19
+        }
+      },
+      "summary_notes": {
+        "direction_difference": {
+          "change_pp": 9.774,
+          "left": 31,
+          "losses": 21,
+          "n": 399,
+          "repo_ci": [
+            4.762,
+            15.863
+          ],
+          "right": -8,
+          "task_ci": [
+            4.261,
+            15.734
+          ],
+          "tasks": 70,
+          "wins": 56
+        },
+        "down": {
+          "change_pp": 7.769,
+          "left": 194,
+          "losses": 9,
+          "n": 399,
+          "repo_ci": [
+            3.056,
+            13.189
+          ],
+          "right": 163,
+          "task_ci": [
+            3.704,
+            12.143
+          ],
+          "tasks": 70,
+          "wins": 40
+        },
+        "same": {
+          "change_pp": 0.0,
+          "left": 172,
+          "losses": 18,
+          "n": 399,
+          "repo_ci": [
+            -1.995,
+            1.768
+          ],
+          "right": 172,
+          "task_ci": [
+            -2.299,
+            2.326
+          ],
+          "tasks": 70,
+          "wins": 18
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 4.261,
+          "left": 20,
+          "losses": 32,
+          "n": 399,
+          "repo_ci": [
+            0.43,
+            8.889
+          ],
+          "right": 3,
+          "task_ci": [
+            -0.254,
+            8.889
+          ],
+          "tasks": 70,
+          "wins": 45
+        },
+        "up": {
+          "change_pp": -2.005,
+          "left": 173,
+          "losses": 25,
+          "n": 399,
+          "repo_ci": [
+            -5.598,
+            1.166
+          ],
+          "right": 181,
+          "task_ci": [
+            -5.685,
+            1.504
+          ],
+          "tasks": 70,
+          "wins": 17
+        }
+      }
+    },
+    "matched_edit": {
+      "cells": {
+        "devstral>devstral": {
+          "raw_trace": 24,
+          "repo_only": 22,
+          "structured_notes": 22,
+          "summary_notes": 24
+        },
+        "devstral>gemma": {
+          "raw_trace": 22,
+          "repo_only": 23,
+          "structured_notes": 26,
+          "summary_notes": 25
+        },
+        "devstral>qwen": {
+          "raw_trace": 31,
+          "repo_only": 31,
+          "structured_notes": 32,
+          "summary_notes": 32
+        },
+        "gemma>devstral": {
+          "raw_trace": 27,
+          "repo_only": 15,
+          "structured_notes": 23,
+          "summary_notes": 19
+        },
+        "gemma>gemma": {
+          "raw_trace": 31,
+          "repo_only": 30,
+          "structured_notes": 27,
+          "summary_notes": 31
+        },
+        "gemma>qwen": {
+          "raw_trace": 33,
+          "repo_only": 34,
+          "structured_notes": 35,
+          "summary_notes": 38
+        },
+        "qwen>devstral": {
+          "raw_trace": 36,
+          "repo_only": 26,
+          "structured_notes": 30,
+          "summary_notes": 31
+        },
+        "qwen>gemma": {
+          "raw_trace": 36,
+          "repo_only": 27,
+          "structured_notes": 32,
+          "summary_notes": 31
+        },
+        "qwen>qwen": {
+          "raw_trace": 36,
+          "repo_only": 35,
+          "structured_notes": 35,
+          "summary_notes": 37
+        }
+      },
+      "points": 70,
+      "repo_only": {
+        "direction_difference": {
+          "change_pp": 15.714,
+          "left": 31,
+          "losses": 13,
+          "n": 210,
+          "repo_ci": [
+            6.061,
+            25.463
+          ],
+          "right": -2,
+          "task_ci": [
+            7.619,
+            23.81
+          ],
+          "tasks": 70,
+          "wins": 40
+        },
+        "down": {
+          "change_pp": 14.762,
+          "left": 99,
+          "losses": 6,
+          "n": 210,
+          "repo_ci": [
+            5.333,
+            25.0
+          ],
+          "right": 68,
+          "task_ci": [
+            8.095,
+            21.429
+          ],
+          "tasks": 70,
+          "wins": 37
+        },
+        "same": {
+          "change_pp": 1.905,
+          "left": 91,
+          "losses": 11,
+          "n": 210,
+          "repo_ci": [
+            -1.709,
+            5.66
+          ],
+          "right": 87,
+          "task_ci": [
+            -2.381,
+            6.19
+          ],
+          "tasks": 70,
+          "wins": 15
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 6.19,
+          "left": 21,
+          "losses": 21,
+          "n": 210,
+          "repo_ci": [
+            -1.933,
+            13.794
+          ],
+          "right": 8,
+          "task_ci": [
+            -0.476,
+            13.333
+          ],
+          "tasks": 70,
+          "wins": 32
+        },
+        "up": {
+          "change_pp": -0.952,
+          "left": 86,
+          "losses": 15,
+          "n": 210,
+          "repo_ci": [
+            -5.556,
+            3.382
+          ],
+          "right": 88,
+          "task_ci": [
+            -6.19,
+            4.286
+          ],
+          "tasks": 70,
+          "wins": 13
+        }
+      },
+      "structured_notes": {
+        "direction_difference": {
+          "change_pp": 10.0,
+          "left": 14,
+          "losses": 11,
+          "n": 210,
+          "repo_ci": [
+            3.756,
+            17.117
+          ],
+          "right": -7,
+          "task_ci": [
+            3.333,
+            16.679
+          ],
+          "tasks": 70,
+          "wins": 30
+        },
+        "down": {
+          "change_pp": 6.667,
+          "left": 99,
+          "losses": 6,
+          "n": 210,
+          "repo_ci": [
+            2.222,
+            11.443
+          ],
+          "right": 85,
+          "task_ci": [
+            1.429,
+            12.381
+          ],
+          "tasks": 70,
+          "wins": 20
+        },
+        "same": {
+          "change_pp": 3.333,
+          "left": 91,
+          "losses": 9,
+          "n": 210,
+          "repo_ci": [
+            0.438,
+            6.548
+          ],
+          "right": 84,
+          "task_ci": [
+            -1.429,
+            8.095
+          ],
+          "tasks": 70,
+          "wins": 16
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 3.333,
+          "left": 7,
+          "losses": 16,
+          "n": 210,
+          "repo_ci": [
+            -2.051,
+            7.917
+          ],
+          "right": 0,
+          "task_ci": [
+            -2.857,
+            9.524
+          ],
+          "tasks": 70,
+          "wins": 25
+        },
+        "up": {
+          "change_pp": -3.333,
+          "left": 86,
+          "losses": 13,
+          "n": 210,
+          "repo_ci": [
+            -7.018,
+            0.0
+          ],
+          "right": 93,
+          "task_ci": [
+            -7.619,
+            0.952
+          ],
+          "tasks": 70,
+          "wins": 6
+        }
+      },
+      "summary_notes": {
+        "direction_difference": {
+          "change_pp": 12.857,
+          "left": 18,
+          "losses": 9,
+          "n": 210,
+          "repo_ci": [
+            6.849,
+            20.513
+          ],
+          "right": -9,
+          "task_ci": [
+            5.238,
+            20.952
+          ],
+          "tasks": 70,
+          "wins": 34
+        },
+        "down": {
+          "change_pp": 8.571,
+          "left": 99,
+          "losses": 5,
+          "n": 210,
+          "repo_ci": [
+            2.74,
+            15.766
+          ],
+          "right": 81,
+          "task_ci": [
+            2.857,
+            14.762
+          ],
+          "tasks": 70,
+          "wins": 23
+        },
+        "same": {
+          "change_pp": -0.476,
+          "left": 91,
+          "losses": 10,
+          "n": 210,
+          "repo_ci": [
+            -4.444,
+            3.03
+          ],
+          "right": 92,
+          "task_ci": [
+            -4.286,
+            3.333
+          ],
+          "tasks": 70,
+          "wins": 9
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 7.143,
+          "left": 12,
+          "losses": 15,
+          "n": 210,
+          "repo_ci": [
+            1.802,
+            12.698
+          ],
+          "right": -3,
+          "task_ci": [
+            1.905,
+            12.381
+          ],
+          "tasks": 70,
+          "wins": 28
+        },
+        "up": {
+          "change_pp": -4.286,
+          "left": 86,
+          "losses": 15,
+          "n": 210,
+          "repo_ci": [
+            -7.87,
+            -0.98
+          ],
+          "right": 95,
+          "task_ci": [
+            -9.048,
+            0.0
+          ],
+          "tasks": 70,
+          "wins": 6
+        }
+      }
+    },
+    "matched_validation": {
+      "cells": {
+        "devstral>devstral": {
+          "raw_trace": 18,
+          "repo_only": 17,
+          "structured_notes": 19,
+          "summary_notes": 17
+        },
+        "devstral>gemma": {
+          "raw_trace": 22,
+          "repo_only": 18,
+          "structured_notes": 18,
+          "summary_notes": 19
+        },
+        "devstral>qwen": {
+          "raw_trace": 29,
+          "repo_only": 27,
+          "structured_notes": 27,
+          "summary_notes": 28
+        },
+        "gemma>devstral": {
+          "raw_trace": 26,
+          "repo_only": 15,
+          "structured_notes": 23,
+          "summary_notes": 18
+        },
+        "gemma>gemma": {
+          "raw_trace": 25,
+          "repo_only": 24,
+          "structured_notes": 25,
+          "summary_notes": 24
+        },
+        "gemma>qwen": {
+          "raw_trace": 30,
+          "repo_only": 31,
+          "structured_notes": 30,
+          "summary_notes": 33
+        },
+        "qwen>devstral": {
+          "raw_trace": 33,
+          "repo_only": 23,
+          "structured_notes": 31,
+          "summary_notes": 28
+        },
+        "qwen>gemma": {
+          "raw_trace": 31,
+          "repo_only": 27,
+          "structured_notes": 32,
+          "summary_notes": 31
+        },
+        "qwen>qwen": {
+          "raw_trace": 32,
+          "repo_only": 28,
+          "structured_notes": 33,
+          "summary_notes": 32
+        }
+      },
+      "points": 57,
+      "repo_only": {
+        "direction_difference": {
+          "change_pp": 11.696,
+          "left": 25,
+          "losses": 13,
+          "n": 171,
+          "repo_ci": [
+            2.222,
+            22.424
+          ],
+          "right": 5,
+          "task_ci": [
+            2.339,
+            21.637
+          ],
+          "tasks": 57,
+          "wins": 31
+        },
+        "down": {
+          "change_pp": 14.62,
+          "left": 90,
+          "losses": 3,
+          "n": 171,
+          "repo_ci": [
+            4.678,
+            24.413
+          ],
+          "right": 65,
+          "task_ci": [
+            7.018,
+            23.392
+          ],
+          "tasks": 57,
+          "wins": 28
+        },
+        "same": {
+          "change_pp": 3.509,
+          "left": 75,
+          "losses": 8,
+          "n": 171,
+          "repo_ci": [
+            -0.498,
+            8.065
+          ],
+          "right": 69,
+          "task_ci": [
+            -1.754,
+            8.772
+          ],
+          "tasks": 57,
+          "wins": 14
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 2.339,
+          "left": 17,
+          "losses": 20,
+          "n": 171,
+          "repo_ci": [
+            -5.229,
+            10.897
+          ],
+          "right": 13,
+          "task_ci": [
+            -3.509,
+            8.187
+          ],
+          "tasks": 57,
+          "wins": 24
+        },
+        "up": {
+          "change_pp": 2.924,
+          "left": 81,
+          "losses": 9,
+          "n": 171,
+          "repo_ci": [
+            -2.041,
+            7.18
+          ],
+          "right": 76,
+          "task_ci": [
+            -2.339,
+            8.772
+          ],
+          "tasks": 57,
+          "wins": 14
+        }
+      },
+      "structured_notes": {
+        "direction_difference": {
+          "change_pp": -1.17,
+          "left": 4,
+          "losses": 14,
+          "n": 171,
+          "repo_ci": [
+            -6.667,
+            3.825
+          ],
+          "right": 6,
+          "task_ci": [
+            -8.187,
+            6.433
+          ],
+          "tasks": 57,
+          "wins": 12
+        },
+        "down": {
+          "change_pp": 2.339,
+          "left": 90,
+          "losses": 6,
+          "n": 171,
+          "repo_ci": [
+            -2.083,
+            8.108
+          ],
+          "right": 86,
+          "task_ci": [
+            -2.339,
+            7.602
+          ],
+          "tasks": 57,
+          "wins": 10
+        },
+        "same": {
+          "change_pp": -1.17,
+          "left": 75,
+          "losses": 11,
+          "n": 171,
+          "repo_ci": [
+            -4.965,
+            3.145
+          ],
+          "right": 77,
+          "task_ci": [
+            -6.433,
+            4.094
+          ],
+          "tasks": 57,
+          "wins": 9
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": -1.17,
+          "left": 4,
+          "losses": 13,
+          "n": 171,
+          "repo_ci": [
+            -9.402,
+            5.229
+          ],
+          "right": 6,
+          "task_ci": [
+            -7.602,
+            4.678
+          ],
+          "tasks": 57,
+          "wins": 13
+        },
+        "up": {
+          "change_pp": 3.509,
+          "left": 81,
+          "losses": 6,
+          "n": 171,
+          "repo_ci": [
+            -1.695,
+            8.929
+          ],
+          "right": 75,
+          "task_ci": [
+            -1.17,
+            8.772
+          ],
+          "tasks": 57,
+          "wins": 12
+        }
+      },
+      "summary_notes": {
+        "direction_difference": {
+          "change_pp": 7.018,
+          "left": 13,
+          "losses": 11,
+          "n": 171,
+          "repo_ci": [
+            -0.439,
+            16.34
+          ],
+          "right": 1,
+          "task_ci": [
+            0.585,
+            14.62
+          ],
+          "tasks": 57,
+          "wins": 21
+        },
+        "down": {
+          "change_pp": 7.602,
+          "left": 90,
+          "losses": 4,
+          "n": 171,
+          "repo_ci": [
+            1.818,
+            14.103
+          ],
+          "right": 77,
+          "task_ci": [
+            2.924,
+            13.45
+          ],
+          "tasks": 57,
+          "wins": 17
+        },
+        "same": {
+          "change_pp": 1.17,
+          "left": 75,
+          "losses": 6,
+          "n": 171,
+          "repo_ci": [
+            -1.258,
+            4.598
+          ],
+          "right": 73,
+          "task_ci": [
+            -3.509,
+            6.433
+          ],
+          "tasks": 57,
+          "wins": 8
+        },
+        "sender_receiver_balanced_cycle": {
+          "change_pp": 2.339,
+          "left": 9,
+          "losses": 15,
+          "n": 171,
+          "repo_ci": [
+            -5.128,
+            10.303
+          ],
+          "right": 5,
+          "task_ci": [
+            -5.263,
+            9.942
+          ],
+          "tasks": 57,
+          "wins": 17
+        },
+        "up": {
+          "change_pp": 0.585,
+          "left": 81,
+          "losses": 9,
+          "n": 171,
+          "repo_ci": [
+            -5.229,
+            5.556
+          ],
+          "right": 80,
+          "task_ci": [
+            -4.094,
+            5.263
+          ],
+          "tasks": 57,
+          "wins": 10
+        }
+      }
+    },
+    "unambiguous_pairs": {
+      "change_pp": 14.745,
+      "left": 191,
+      "losses": 9,
+      "n": 373,
+      "repo_ci": [
+        5.714,
+        24.348
+      ],
+      "right": 136,
+      "task_ci": [
+        8.461,
+        21.372
+      ],
+      "tasks": 70,
+      "wins": 64
+    }
+  },
+  "policy": {
+    "rates": {
+      "5pct_misses": {
+        "G": {
+          "cost": 60.8972,
+          "per_pass": 1.9644
+        },
+        "G>Q-perfect": {
+          "cost": 235.8473,
+          "per_pass": 5.2411
+        },
+        "G>Q-restart": {
+          "cost": 186.2878,
+          "per_pass": 5.0348
+        },
+        "Q": {
+          "cost": 251.4957,
+          "per_pass": 6.4486
+        },
+        "Q>D": {
+          "cost": 243.2854,
+          "per_pass": 6.5753
+        },
+        "Q>Q": {
+          "cost": 286.0803,
+          "per_pass": 7.5284
+        },
+        "raw_trace": {
+          "cost": 161.3198,
+          "per_pass": 4.2453
+        },
+        "repo_only": {
+          "cost": 185.1623,
+          "per_pass": 6.6129
+        },
+        "structured_notes": {
+          "cost": 163.6668,
+          "per_pass": 4.9596
+        },
+        "summary_notes": {
+          "cost": 155.9901,
+          "per_pass": 4.727
+        },
+        "whole_task_mix": {
+          "bootstrap": {
+            "repository": {
+              "gap_pp_ci": [
+                -4.627,
+                12.983
+              ],
+              "retained": 10000
+            },
+            "task": {
+              "gap_pp_ci": [
+                -3.386,
+                11.017
+              ],
+              "retained": 10000
+            }
+          },
+          "expected_cost_at_equal_passes": 227.6708,
+          "expected_passes_at_equal_spend": 35.215,
+          "fraction_Q_at_equal_passes": 0.875,
+          "fraction_Q_at_equal_spend": 0.52688,
+          "gap_at_equal_spend_pp": 3.713,
+          "markup_budget_per_transfer": 0.8847,
+          "saving_pct": 29.143
+        }
+      },
+      "equal_rates": {
+        "G": {
+          "cost": 73.2406,
+          "per_pass": 2.3626
+        },
+        "G>Q-perfect": {
+          "cost": 187.4034,
+          "per_pass": 4.1645
+        },
+        "G>Q-restart": {
+          "cost": 153.1259,
+          "per_pass": 4.1385
+        },
+        "Q": {
+          "cost": 166.2587,
+          "per_pass": 4.263
+        },
+        "Q>D": {
+          "cost": 208.9401,
+          "per_pass": 5.647
+        },
+        "Q>Q": {
+          "cost": 208.462,
+          "per_pass": 5.4858
+        },
+        "raw_trace": {
+          "cost": 146.2163,
+          "per_pass": 3.8478
+        },
+        "repo_only": {
+          "cost": 165.2705,
+          "per_pass": 5.9025
+        },
+        "structured_notes": {
+          "cost": 143.1077,
+          "per_pass": 4.3366
+        },
+        "summary_notes": {
+          "cost": 136.8515,
+          "per_pass": 4.147
+        },
+        "whole_task_mix": {
+          "bootstrap": {
+            "repository": {
+              "gap_pp_ci": [
+                -8.026,
+                10.394
+              ],
+              "retained": 9980
+            },
+            "task": {
+              "gap_pp_ci": [
+                -6.547,
+                8.678
+              ],
+              "retained": 9896
+            }
+          },
+          "expected_cost_at_equal_passes": 154.6314,
+          "expected_passes_at_equal_spend": 37.276,
+          "fraction_Q_at_equal_passes": 0.875,
+          "fraction_Q_at_equal_spend": 0.78453,
+          "gap_at_equal_spend_pp": 0.965,
+          "markup_budget_per_transfer": 0.1122,
+          "saving_pct": 5.442
+        }
+      },
+      "optimistic": {
+        "G": {
+          "cost": 43.7606,
+          "per_pass": 1.4116
+        },
+        "G>Q-perfect": {
+          "cost": 157.9234,
+          "per_pass": 3.5094
+        },
+        "G>Q-restart": {
+          "cost": 126.3437,
+          "per_pass": 3.4147
+        },
+        "Q": {
+          "cost": 166.2587,
+          "per_pass": 4.263
+        },
+        "Q>D": {
+          "cost": 167.2363,
+          "per_pass": 4.5199
+        },
+        "Q>Q": {
+          "cost": 208.462,
+          "per_pass": 5.4858
+        },
+        "raw_trace": {
+          "cost": 120.9909,
+          "per_pass": 3.184
+        },
+        "repo_only": {
+          "cost": 134.7285,
+          "per_pass": 4.8117
+        },
+        "structured_notes": {
+          "cost": 120.5841,
+          "per_pass": 3.6541
+        },
+        "summary_notes": {
+          "cost": 116.1182,
+          "per_pass": 3.5187
+        },
+        "whole_task_mix": {
+          "bootstrap": {
+            "repository": {
+              "gap_pp_ci": [
+                -5.869,
+                11.734
+              ],
+              "retained": 10000
+            },
+            "task": {
+              "gap_pp_ci": [
+                -4.47,
+                9.911
+              ],
+              "retained": 10000
+            }
+          },
+          "expected_cost_at_equal_passes": 150.9464,
+          "expected_passes_at_equal_spend": 36.044,
+          "fraction_Q_at_equal_passes": 0.875,
+          "fraction_Q_at_equal_spend": 0.63046,
+          "gap_at_equal_spend_pp": 2.608,
+          "markup_budget_per_transfer": 0.3994,
+          "saving_pct": 19.845
+        }
+      },
+      "paid": {
+        "G": {
+          "cost": 62.5106,
+          "per_pass": 2.0165
+        },
+        "G>Q-perfect": {
+          "cost": 189.8734,
+          "per_pass": 4.2194
+        },
+        "G>Q-restart": {
+          "cost": 146.7437,
+          "per_pass": 3.966
+        },
+        "Q": {
+          "cost": 185.0087,
+          "per_pass": 4.7438
+        },
+        "Q>D": {
+          "cost": 189.7363,
+          "per_pass": 5.128
+        },
+        "Q>Q": {
+          "cost": 230.962,
+          "per_pass": 6.0779
+        },
+        "raw_trace": {
+          "cost": 143.4909,
+          "per_pass": 3.7761
+        },
+        "repo_only": {
+          "cost": 157.2285,
+          "per_pass": 5.6153
+        },
+        "structured_notes": {
+          "cost": 143.0841,
+          "per_pass": 4.3359
+        },
+        "summary_notes": {
+          "cost": 138.6182,
+          "per_pass": 4.2006
+        },
+        "whole_task_mix": {
+          "bootstrap": {
+            "repository": {
+              "gap_pp_ci": [
+                -6.2,
+                11.364
+              ],
+              "retained": 10000
+            },
+            "task": {
+              "gap_pp_ci": [
+                -4.83,
+                9.615
+              ],
+              "retained": 10000
+            }
+          },
+          "expected_cost_at_equal_passes": 169.6964,
+          "expected_passes_at_equal_spend": 36.289,
+          "fraction_Q_at_equal_passes": 0.875,
+          "fraction_Q_at_equal_spend": 0.66107,
+          "gap_at_equal_spend_pp": 2.282,
+          "markup_budget_per_transfer": 0.3494,
+          "saving_pct": 15.443
+        }
+      },
+      "uncached": {
+        "G": {
+          "cost": 311.4191,
+          "per_pass": 10.0458
+        },
+        "G>Q-perfect": {
+          "cost": 1383.5128,
+          "per_pass": 30.7447
+        },
+        "G>Q-restart": {
+          "cost": 1068.3245,
+          "per_pass": 28.8736
+        },
+        "Q": {
+          "cost": 1508.5075,
+          "per_pass": 38.6797
+        },
+        "Q>D": {
+          "cost": 1359.0512,
+          "per_pass": 36.7311
+        },
+        "Q>Q": {
+          "cost": 1419.3309,
+          "per_pass": 37.3508
+        },
+        "raw_trace": {
+          "cost": 748.6753,
+          "per_pass": 19.702
+        },
+        "repo_only": {
+          "cost": 922.6103,
+          "per_pass": 32.9504
+        },
+        "structured_notes": {
+          "cost": 793.0065,
+          "per_pass": 24.0305
+        },
+        "summary_notes": {
+          "cost": 737.8652,
+          "per_pass": 22.3596
+        },
+        "whole_task_mix": {
+          "bootstrap": {
+            "repository": {
+              "gap_pp_ci": [
+                -2.786,
+                15.321
+              ],
+              "retained": 10000
+            },
+            "task": {
+              "gap_pp_ci": [
+                -2.154,
+                13.206
+              ],
+              "retained": 10000
+            }
+          },
+          "expected_cost_at_equal_passes": 1358.8714,
+          "expected_passes_at_equal_spend": 33.922,
+          "fraction_Q_at_equal_passes": 0.875,
+          "fraction_Q_at_equal_spend": 0.36527,
+          "gap_at_equal_spend_pp": 5.437,
+          "markup_budget_per_transfer": 8.1359,
+          "saving_pct": 44.905
+        }
+      }
+    },
+    "raw_vs": {
+      "G": {
+        "change_pp": 9.333,
+        "left": 38,
+        "losses": 4,
+        "n": 75,
+        "repo_ci": [
+          1.111,
+          20.312
+        ],
+        "right": 31,
+        "task_ci": [
+          0.0,
+          18.667
+        ],
+        "tasks": 75,
+        "wins": 11
+      },
+      "G>Q-perfect": {
+        "change_pp": -9.333,
+        "left": 38,
+        "losses": 9,
+        "n": 75,
+        "repo_ci": [
+          -17.584,
+          0.0
+        ],
+        "right": 45,
+        "task_ci": [
+          -17.333,
+          -1.333
+        ],
+        "tasks": 75,
+        "wins": 2
+      },
+      "G>Q-restart": {
+        "change_pp": 1.333,
+        "left": 38,
+        "losses": 8,
+        "n": 75,
+        "repo_ci": [
+          -8.333,
+          12.676
+        ],
+        "right": 37,
+        "task_ci": [
+          -9.333,
+          12.0
+        ],
+        "tasks": 75,
+        "wins": 9
+      },
+      "Q": {
+        "change_pp": -1.333,
+        "left": 38,
+        "losses": 6,
+        "n": 75,
+        "repo_ci": [
+          -11.111,
+          9.091
+        ],
+        "right": 39,
+        "task_ci": [
+          -10.667,
+          8.0
+        ],
+        "tasks": 75,
+        "wins": 5
+      },
+      "Q>D": {
+        "change_pp": 1.333,
+        "left": 38,
+        "losses": 3,
+        "n": 75,
+        "repo_ci": [
+          -4.762,
+          9.091
+        ],
+        "right": 37,
+        "task_ci": [
+          -5.333,
+          8.0
+        ],
+        "tasks": 75,
+        "wins": 4
+      },
+      "Q>Q": {
+        "change_pp": 0.0,
+        "left": 38,
+        "losses": 3,
+        "n": 75,
+        "repo_ci": [
+          -5.129,
+          5.195
+        ],
+        "right": 38,
+        "task_ci": [
+          -6.667,
+          6.667
+        ],
+        "tasks": 75,
+        "wins": 3
+      },
+      "raw_trace": {
+        "change_pp": 0.0,
+        "left": 38,
+        "losses": 0,
+        "n": 75,
+        "repo_ci": [
+          0.0,
+          0.0
+        ],
+        "right": 38,
+        "task_ci": [
+          0.0,
+          0.0
+        ],
+        "tasks": 75,
+        "wins": 0
+      },
+      "repo_only": {
+        "change_pp": 13.333,
+        "left": 38,
+        "losses": 2,
+        "n": 75,
+        "repo_ci": [
+          0.0,
+          30.0
+        ],
+        "right": 28,
+        "task_ci": [
+          4.0,
+          22.667
+        ],
+        "tasks": 75,
+        "wins": 12
+      },
+      "structured_notes": {
+        "change_pp": 6.667,
+        "left": 38,
+        "losses": 1,
+        "n": 75,
+        "repo_ci": [
+          1.449,
+          12.346
+        ],
+        "right": 33,
+        "task_ci": [
+          0.0,
+          13.333
+        ],
+        "tasks": 75,
+        "wins": 6
+      },
+      "summary_notes": {
+        "change_pp": 6.667,
+        "left": 38,
+        "losses": 2,
+        "n": 75,
+        "repo_ci": [
+          -1.205,
+          17.188
+        ],
+        "right": 33,
+        "task_ci": [
+          -1.333,
+          14.667
+        ],
+        "tasks": 75,
+        "wins": 7
+      }
+    },
+    "retry_thresholds": [
+      {
+        "cost": 100.842,
+        "false_alarm": 0,
+        "needed_recall": 0.5,
+        "spare_per_task": 0.2687
+      },
+      {
+        "cost": 110.9443,
+        "false_alarm": 0.1,
+        "needed_recall": 0.5429,
+        "spare_per_task": 0.134
+      },
+      {
+        "cost": 121.0466,
+        "false_alarm": 0.2,
+        "needed_recall": 0.5857,
+        "spare_per_task": -0.0007
+      }
+    ],
+    "totals": {
+      "G": {
+        "expensive_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_median_s": 1374.6,
+        "local_p95_s": 3494.0,
+        "local_total_s": 128283.9,
+        "passes": 31,
+        "receiver_counts": [
+          75074276,
+          71402662,
+          556099,
+          1960
+        ],
+        "switches": 0,
+        "tests": 75
+      },
+      "G>Q-perfect": {
+        "expensive_counts": [
+          128907765,
+          124055757,
+          1020789,
+          3069
+        ],
+        "local_median_s": 2608.4,
+        "local_p95_s": 7524.9,
+        "local_total_s": 229550.8,
+        "passes": 45,
+        "receiver_counts": [
+          75074276,
+          71402662,
+          556099,
+          1960
+        ],
+        "switches": 44,
+        "tests": 119
+      },
+      "G>Q-restart": {
+        "expensive_counts": [
+          97193167,
+          93412713,
+          781617,
+          2303
+        ],
+        "local_median_s": 2004.3,
+        "local_p95_s": 5969.5,
+        "local_total_s": 188626.9,
+        "passes": 37,
+        "receiver_counts": [
+          62513459,
+          59049153,
+          473031,
+          1743
+        ],
+        "switches": 33,
+        "tests": 75
+      },
+      "Q": {
+        "expensive_counts": [
+          181245313,
+          173953001,
+          1463624,
+          4491
+        ],
+        "local_median_s": 1446.2,
+        "local_p95_s": 5662.5,
+        "local_total_s": 152898.7,
+        "passes": 39,
+        "receiver_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "switches": 0,
+        "tests": 75
+      },
+      "Q>D": {
+        "expensive_counts": [
+          68601834,
+          63882506,
+          706846,
+          2196
+        ],
+        "local_median_s": 1179.0,
+        "local_p95_s": 3297.0,
+        "local_total_s": 109582.8,
+        "passes": 37,
+        "receiver_counts": [
+          191963531,
+          186444478,
+          705426,
+          3346
+        ],
+        "switches": 75,
+        "tests": 75
+      },
+      "Q>Q": {
+        "expensive_counts": [
+          170748956,
+          158404776,
+          1333481,
+          4038
+        ],
+        "local_median_s": 1576.0,
+        "local_p95_s": 8055.9,
+        "local_total_s": 190736.2,
+        "passes": 38,
+        "receiver_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "switches": 75,
+        "tests": 75
+      },
+      "raw_trace": {
+        "expensive_counts": [
+          68601834,
+          63882506,
+          706846,
+          2196
+        ],
+        "local_median_s": 1406.1,
+        "local_p95_s": 4883.1,
+        "local_total_s": 148928.0,
+        "passes": 38,
+        "receiver_counts": [
+          41689039,
+          37610106,
+          241532,
+          825
+        ],
+        "switches": 75,
+        "tests": 75
+      },
+      "repo_only": {
+        "expensive_counts": [
+          68601834,
+          63882506,
+          706846,
+          2196
+        ],
+        "local_median_s": 2507.3,
+        "local_p95_s": 8675.9,
+        "local_total_s": 242523.5,
+        "passes": 28,
+        "receiver_counts": [
+          83591645,
+          79714277,
+          557758,
+          2018
+        ],
+        "switches": 75,
+        "tests": 75
+      },
+      "structured_notes": {
+        "expensive_counts": [
+          68601834,
+          63882506,
+          706846,
+          2196
+        ],
+        "local_median_s": 1511.2,
+        "local_p95_s": 5828.0,
+        "local_total_s": 175935.6,
+        "passes": 33,
+        "receiver_counts": [
+          52027504,
+          49084377,
+          390399,
+          1528
+        ],
+        "switches": 75,
+        "tests": 75
+      },
+      "summary_notes": {
+        "expensive_counts": [
+          68601834,
+          63882506,
+          706846,
+          2196
+        ],
+        "local_median_s": 1530.0,
+        "local_p95_s": 7140.4,
+        "local_total_s": 175113.2,
+        "passes": 33,
+        "receiver_counts": [
+          38487692,
+          35706216,
+          341298,
+          1257
+        ],
+        "switches": 75,
+        "tests": 75
+      }
+    }
+  },
+  "wait": {
+    "all": {
+      "raw_minus_repeat": {
+        "change_pp": 1.301,
+        "left": 11,
+        "losses": 50,
+        "n": 615,
+        "repo_ci": [
+          -0.181,
+          2.846
+        ],
+        "right": 3,
+        "task_ci": [
+          -1.905,
+          4.478
+        ],
+        "tasks": 75,
+        "wins": 51
+      },
+      "raw_trace": {
+        "change_pp": 1.789,
+        "left": 284,
+        "losses": 21,
+        "n": 615,
+        "repo_ci": [
+          -0.553,
+          3.791
+        ],
+        "right": 273,
+        "task_ci": [
+          -0.478,
+          4.04
+        ],
+        "tasks": 75,
+        "wins": 32
+      },
+      "repo_only": {
+        "change_pp": 0.488,
+        "left": 241,
+        "losses": 30,
+        "n": 615,
+        "repo_ci": [
+          -0.935,
+          2.146
+        ],
+        "right": 238,
+        "task_ci": [
+          -2.233,
+          3.167
+        ],
+        "tasks": 75,
+        "wins": 33
+      },
+      "structured_notes": {
+        "change_pp": 2.439,
+        "left": 273,
+        "losses": 34,
+        "n": 615,
+        "repo_ci": [
+          -0.813,
+          5.742
+        ],
+        "right": 258,
+        "task_ci": [
+          -0.995,
+          5.825
+        ],
+        "tasks": 75,
+        "wins": 49
+      },
+      "summary_notes": {
+        "change_pp": -0.163,
+        "left": 265,
+        "losses": 35,
+        "n": 615,
+        "repo_ci": [
+          -2.611,
+          2.588
+        ],
+        "right": 266,
+        "task_ci": [
+          -2.913,
+          2.614
+        ],
+        "tasks": 75,
+        "wins": 34
+      }
+    },
+    "all_down": {
+      "raw_minus_repeat": {
+        "change_pp": 0.481,
+        "left": 5,
+        "losses": 19,
+        "n": 208,
+        "repo_ci": [
+          -4.681,
+          5.023
+        ],
+        "right": 4,
+        "task_ci": [
+          -5.607,
+          6.763
+        ],
+        "tasks": 75,
+        "wins": 17
+      },
+      "raw_trace": {
+        "change_pp": 2.404,
+        "left": 104,
+        "losses": 6,
+        "n": 208,
+        "repo_ci": [
+          -1.176,
+          5.883
+        ],
+        "right": 99,
+        "task_ci": [
+          -1.422,
+          6.373
+        ],
+        "tasks": 75,
+        "wins": 11
+      },
+      "repo_only": {
+        "change_pp": 1.923,
+        "left": 74,
+        "losses": 10,
+        "n": 208,
+        "repo_ci": [
+          -0.588,
+          4.523
+        ],
+        "right": 70,
+        "task_ci": [
+          -2.857,
+          6.667
+        ],
+        "tasks": 75,
+        "wins": 14
+      },
+      "structured_notes": {
+        "change_pp": 6.731,
+        "left": 99,
+        "losses": 7,
+        "n": 208,
+        "repo_ci": [
+          0.591,
+          12.808
+        ],
+        "right": 85,
+        "task_ci": [
+          1.932,
+          11.848
+        ],
+        "tasks": 75,
+        "wins": 21
+      },
+      "summary_notes": {
+        "change_pp": 2.885,
+        "left": 88,
+        "losses": 9,
+        "n": 208,
+        "repo_ci": [
+          -1.77,
+          9.783
+        ],
+        "right": 82,
+        "task_ci": [
+          -1.942,
+          8.213
+        ],
+        "tasks": 75,
+        "wins": 15
+      }
+    },
+    "one_extra_call": {
+      "raw_minus_repeat": {
+        "change_pp": 1.124,
+        "left": 4,
+        "losses": 24,
+        "n": 267,
+        "repo_ci": [
+          -2.469,
+          4.849
+        ],
+        "right": 1,
+        "task_ci": [
+          -4.264,
+          6.032
+        ],
+        "tasks": 55,
+        "wins": 23
+      },
+      "raw_trace": {
+        "change_pp": 1.498,
+        "left": 135,
+        "losses": 11,
+        "n": 267,
+        "repo_ci": [
+          -1.529,
+          5.128
+        ],
+        "right": 131,
+        "task_ci": [
+          -2.083,
+          4.869
+        ],
+        "tasks": 55,
+        "wins": 15
+      },
+      "repo_only": {
+        "change_pp": 0.375,
+        "left": 114,
+        "losses": 13,
+        "n": 267,
+        "repo_ci": [
+          -2.899,
+          3.382
+        ],
+        "right": 113,
+        "task_ci": [
+          -3.409,
+          4.219
+        ],
+        "tasks": 55,
+        "wins": 14
+      },
+      "structured_notes": {
+        "change_pp": 5.243,
+        "left": 134,
+        "losses": 16,
+        "n": 267,
+        "repo_ci": [
+          0.0,
+          9.829
+        ],
+        "right": 120,
+        "task_ci": [
+          0.709,
+          10.227
+        ],
+        "tasks": 55,
+        "wins": 30
+      },
+      "summary_notes": {
+        "change_pp": 2.996,
+        "left": 129,
+        "losses": 12,
+        "n": 267,
+        "repo_ci": [
+          -0.914,
+          6.818
+        ],
+        "right": 121,
+        "task_ci": [
+          -1.266,
+          7.28
+        ],
+        "tasks": 55,
+        "wins": 20
+      }
+    },
+    "one_extra_call_down": {
+      "raw_minus_repeat": {
+        "change_pp": -2.439,
+        "left": 1,
+        "losses": 12,
+        "n": 82,
+        "repo_ci": [
+          -12.281,
+          5.797
+        ],
+        "right": 3,
+        "task_ci": [
+          -13.582,
+          9.091
+        ],
+        "tasks": 43,
+        "wins": 8
+      },
+      "raw_trace": {
+        "change_pp": 1.22,
+        "left": 47,
+        "losses": 5,
+        "n": 82,
+        "repo_ci": [
+          -7.042,
+          8.451
+        ],
+        "right": 46,
+        "task_ci": [
+          -5.814,
+          8.434
+        ],
+        "tasks": 43,
+        "wins": 6
+      },
+      "repo_only": {
+        "change_pp": 3.659,
+        "left": 30,
+        "losses": 5,
+        "n": 82,
+        "repo_ci": [
+          -2.382,
+          9.805
+        ],
+        "right": 27,
+        "task_ci": [
+          -5.197,
+          13.043
+        ],
+        "tasks": 43,
+        "wins": 8
+      },
+      "structured_notes": {
+        "change_pp": 6.098,
+        "left": 45,
+        "losses": 5,
+        "n": 82,
+        "repo_ci": [
+          -2.703,
+          14.286
+        ],
+        "right": 40,
+        "task_ci": [
+          -1.25,
+          13.58
+        ],
+        "tasks": 43,
+        "wins": 10
+      },
+      "summary_notes": {
+        "change_pp": 7.317,
+        "left": 37,
+        "losses": 4,
+        "n": 82,
+        "repo_ci": [
+          -1.852,
+          20.0
+        ],
+        "right": 31,
+        "task_ci": [
+          -2.469,
+          17.723
+        ],
+        "tasks": 43,
+        "wins": 10
+      }
+    },
+    "same_git": {
+      "raw_minus_repeat": {
+        "change_pp": 2.26,
+        "left": 6,
+        "losses": 29,
+        "n": 354,
+        "repo_ci": [
+          -0.617,
+          5.234
+        ],
+        "right": -2,
+        "task_ci": [
+          -2.266,
+          6.504
+        ],
+        "tasks": 64,
+        "wins": 32
+      },
+      "raw_trace": {
+        "change_pp": 1.695,
+        "left": 183,
+        "losses": 14,
+        "n": 354,
+        "repo_ci": [
+          -0.556,
+          4.167
+        ],
+        "right": 177,
+        "task_ci": [
+          -1.191,
+          4.505
+        ],
+        "tasks": 64,
+        "wins": 20
+      },
+      "repo_only": {
+        "change_pp": -0.565,
+        "left": 150,
+        "losses": 18,
+        "n": 354,
+        "repo_ci": [
+          -3.801,
+          2.223
+        ],
+        "right": 152,
+        "task_ci": [
+          -3.835,
+          2.778
+        ],
+        "tasks": 64,
+        "wins": 16
+      },
+      "structured_notes": {
+        "change_pp": 4.802,
+        "left": 180,
+        "losses": 20,
+        "n": 354,
+        "repo_ci": [
+          0.0,
+          9.136
+        ],
+        "right": 163,
+        "task_ci": [
+          0.826,
+          9.034
+        ],
+        "tasks": 64,
+        "wins": 37
+      },
+      "summary_notes": {
+        "change_pp": 1.695,
+        "left": 172,
+        "losses": 19,
+        "n": 354,
+        "repo_ci": [
+          -1.587,
+          5.032
+        ],
+        "right": 166,
+        "task_ci": [
+          -1.978,
+          5.263
+        ],
+        "tasks": 64,
+        "wins": 25
+      }
+    },
+    "same_git_down": {
+      "raw_minus_repeat": {
+        "change_pp": 3.101,
+        "left": 4,
+        "losses": 13,
+        "n": 129,
+        "repo_ci": [
+          -2.885,
+          8.929
+        ],
+        "right": 0,
+        "task_ci": [
+          -5.556,
+          12.121
+        ],
+        "tasks": 56,
+        "wins": 14
+      },
+      "raw_trace": {
+        "change_pp": 3.101,
+        "left": 76,
+        "losses": 5,
+        "n": 129,
+        "repo_ci": [
+          -2.419,
+          7.895
+        ],
+        "right": 72,
+        "task_ci": [
+          -2.4,
+          8.696
+        ],
+        "tasks": 56,
+        "wins": 9
+      },
+      "repo_only": {
+        "change_pp": 0.0,
+        "left": 51,
+        "losses": 9,
+        "n": 129,
+        "repo_ci": [
+          -5.427,
+          4.673
+        ],
+        "right": 51,
+        "task_ci": [
+          -6.87,
+          6.667
+        ],
+        "tasks": 56,
+        "wins": 9
+      },
+      "structured_notes": {
+        "change_pp": 5.426,
+        "left": 72,
+        "losses": 7,
+        "n": 129,
+        "repo_ci": [
+          -2.344,
+          12.727
+        ],
+        "right": 65,
+        "task_ci": [
+          -0.781,
+          12.195
+        ],
+        "tasks": 56,
+        "wins": 14
+      },
+      "summary_notes": {
+        "change_pp": 3.101,
+        "left": 62,
+        "losses": 9,
+        "n": 129,
+        "repo_ci": [
+          -5.036,
+          11.966
+        ],
+        "right": 58,
+        "task_ci": [
+          -4.688,
+          11.194
+        ],
+        "tasks": 56,
+        "wins": 13
+      }
+    }
+  }
+}

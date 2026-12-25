@@ -3,7 +3,8 @@
 Run the examples below from `supplement/` with Python 3.11 or later.
 The first block works offline using the included measurements. The
 scripts update adjacent result files, so use a copy to preserve your
-starting point. No script sends requests to a model.
+starting point. None of the commands on this page sends model requests.
+The paper 09 pilot guides separately describe optional hosted runs.
 
 ```sh
 python3 -B canopy-next/measured.py
@@ -18,6 +19,8 @@ python3 -B coverage.py
 python3 -B witness/frontier.py
 python3 -B witness/score.py
 python3 -B answers-next/bill.py
+(cd research-mechanisms && python3 -B score.py)
+python3 -B research-lookahead/verify.py
 ```
 
 These are replays and accounting checks. A recorded outcome can be
@@ -87,11 +90,56 @@ The first uses developer-enriched candidate pools, the second supplied
 edit locations. The task sets overlap and use different editing interfaces.
 Neither estimates the accuracy of finding the locations in production.
 
+**08 · [A model handoff](../pdf/08-handoff.pdf).** The
+[handoff study](research-continuations/README.md) matches public
+checkpoints by issue and interruption stage. [Outcomes](research-continuations/results.json),
+[continuation costs](research-continuations/frontier.json) and
+[whole-task budgets](research-continuations/budgets.json) use the
+same recorded runs. A separate [cost sensitivity](research-continuations/increment.json)
+uses the private lengths from paper 03.
+
+**09 · [Joint context](../pdf/09-joint-context.pdf).** Compare
+[citation coverage and the date-library pilot](research-exposure/report.md)
+with the [12 CI configurations](research-exposure/holdout/report.md)
+and the [24-case follow-up](research-interfaces/README.md).
+The two CI experiments have separate frozen protocols
+([first](research-exposure/holdout/protocol.json),
+[follow-up](research-interfaces/protocol.json)). The
+[exhaustive audit](research-interfaces/audit.json) counts all 8,640
+configurations. Pilot results include scores and usage. The original
+hosted answers are excluded.
+
+**10 · [Repair controls](../pdf/10-repair-controls.pdf).**
+[Analysis and methods](research-repair/README.md) and
+[aggregates](research-repair/results.json) for the DeepSeek and Qwen
+replays and a separate Gemini ticket-deletion experiment. The single-file
+fallback uses native location records. The supplied-location graph
+comparison revisits paper 07 and uses a different editing interface.
+The budget experiment simulates stopping overlong answers.
+
+**11 · [A rejected program](../pdf/11-rejected-program.pdf).**
+[Pre-score design](research-mechanisms/protocol.md),
+[study notes](research-mechanisms/report.md) and
+[results](research-mechanisms/results.json) for HumanEvalFix and APPS.
+The offline scorer reads four numeric ledgers without executing benchmark
+programs. It verifies the best possible ratio when every chosen retry
+counts as a call. A fresh [benchmark replay](research-mechanisms/reproduce.md)
+executes downloaded programs in restricted macOS subprocesses and needs
+Python 3.13. It is separate from the offline scoring step.
+
+**12 · [Predicting tool results](../pdf/12-lookahead.pdf).**
+[Aggregate timings](research-lookahead/overlap.json) cover the same
+20,121 historical calls used in paper 03. [Verification](research-lookahead/verify.py)
+checks the arithmetic and exhaustively tests the bound on short synthetic
+chains. The [calculator](research-lookahead/README.md) accepts new durations.
+The private call records remain excluded.
+
 ## Optional reconstruction from upstream data
 
 The commands below need the network. Use a new directory outside the
-checkout for `DATA`. The public source archives and generated prompt
-packets stay there. The probe generator only assembles input material.
+checkout for `DATA`. The downloaded source archives and generated prompt
+packets stay there. The paper 06 probe generator only assembles input
+material.
 
 ```sh
 DATA="$(mktemp -d)"
@@ -104,18 +152,53 @@ uv run --no-project witness/narrow.py "$DATA/repos"
 uv run --no-project --with tiktoken==0.14.0 witness/probes.py "$DATA/repos" "$DATA/packets"
 python3 -B answers-next/paired.py
 uv run --no-project answers-next/evidence.py
+uv run --no-project --python 3.13 research-continuations/extract.py "$DATA/debt"
+uv run --no-project --python 3.13 research-continuations/analyse.py "$DATA/debt"
+uv run --no-project --python 3.13 research-continuations/frontier.py "$DATA/debt"
+uv run --no-project --python 3.13 research-continuations/budgets.py "$DATA/debt"
+uv run --no-project --python 3.13 research-exposure/study.py
+uv run --no-project --python 3.13 research-repair/replay.py > "$DATA/repair.json"
+cmp "$DATA/repair.json" research-repair/results.json
 ```
 
 Run the offline block again to refresh dependent tables. The scripts
 read public records and source text; they do not run downloaded model
 outputs. The ProgramBench reconstruction has a separate [input guide](relay/README.md).
 
+To reproduce the deterministic CI checks, use the same temporary
+directory. These commands run the integrity-checked npm package via
+Node.js. They require no model account.
+
+```sh
+mkdir "$DATA/ci"
+uv run --no-project --python 3.13 research-exposure/holdout/experiment.py prepare "$DATA/ci"
+uv run --no-project --python 3.13 research-exposure/holdout/ambiguity.py "$DATA/ci"
+uv run --no-project --python 3.13 research-interfaces/probes.py audit "$DATA/ci"
+```
+
+Only the hosted runs in the [date pilot](research-exposure/README.md),
+[CI pilot](research-exposure/holdout/report.md) and
+[follow-up](research-interfaces/README.md) require a configured OpenCode
+account. Their `live` and `resume` commands may incur charges.
+
 ## Provenance
 
 - [IronBee notice](canopy-next/NOTICE) · [Martian and Scaling Proactive Compute notices](transfer/NOTICE).
-  The latter also covers the SWE-QA-Pro location work in `witness/`.
+  The latter also covers the SWE-QA-Pro location work in `witness/` and
+  `research-exposure/`.
 - [ProgramBench analysis and attribution](relay/README.md) · [Beyond Localization notice](answers-next/NOTICE).
 - Paper 05 links to the original [SWDE split](https://huggingface.co/datasets/Vikrantkhedkar/swde-extraction),
   [ExtractBench](https://huggingface.co/datasets/llamaindex/ExtractBench-results)
   and [Pro](https://huggingface.co/datasets/llamaindex/ExtractBenchPro-results) results.
-  Original datasets and repositories retain their respective terms.
+- [Handoff Debt notices](https://huggingface.co/datasets/kc-academy/handoff-debt/blob/79244eedc9d58349da0fcf1a2e05916e0ac5af00/THIRD_PARTY_NOTICES.md),
+  [Beyond Localization](https://github.com/buaabarty/beyond-localization/tree/1d2eba147b25d167110114b775c2c85e04eebf43) and the
+  [program archives](research-mechanisms/reproduce.md) provide records
+  for papers 08, 10 and 11.
+- Paper 10 also aggregates issue-level outcomes from Joshua Heisler and
+  Andreas Fischer’s [replication package for *Self-retrieval on SWE-bench
+  Lite*](https://doi.org/10.5281/zenodo.23133980), v1.0.0,
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  The analysis pairs runs by issue and compares alternative rules for
+  selecting evidence. The original runs are excluded.
+
+Original datasets and repositories retain their respective terms.

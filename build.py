@@ -3,6 +3,7 @@
 # dependencies = ["pymupdf==1.26.5"]
 # ///
 """Build the LaTeX papers, bind the PDF collection, and pack the ZIP."""
+from hashlib import sha256
 import os
 from pathlib import Path
 import subprocess
@@ -17,15 +18,18 @@ SRC = ROOT / "src"
 OUT = ROOT / "pdf"
 ZIP_PATH = ROOT / "dist" / "boxing-day-2026.zip"
 EPOCH = "1798243200"
-EXPECTED = [f"{i:02d}" for i in range(1, 8)]
 
 
 def typeset(source):
     with tempfile.TemporaryDirectory(prefix="hosted-inference-") as tmp:
         outdir = Path(tmp)
         env = dict(os.environ, SOURCE_DATE_EPOCH=EPOCH, FORCE_SOURCE_DATE="1")
+        # By default pdfTeX includes the random output path in the trailer ID.
+        # Each manuscript is self-contained, so its digest is a stable seed.
+        seed = sha256(source.read_bytes()).hexdigest()
         command = [
             "latexmk", "-pdf", "-interaction=nonstopmode", "-halt-on-error",
+            rf"-usepretex=\pdftrailerid{{{seed}}}",
             "-file-line-error", f"-outdir={outdir}", source.name,
         ]
         try:
@@ -133,7 +137,7 @@ def bind(paths):
     book.set_toc(toc, collapse=1)
     book.set_metadata({
         "title": "Hosted Inference Notes · Boxing Day edition",
-        "subject": "Seven working papers on the economics of reasoning with code",
+        "subject": f"{len(paths)} working papers on the economics of reasoning with code",
         "creationDate": "D:20261226000000Z",
         "modDate": "D:20261226000000Z",
     })
@@ -144,12 +148,10 @@ def bind(paths):
     return destination, pages
 
 
-def pack(paths):
-    if len(paths) != 8:
-        raise SystemExit(f"expected eight PDFs for the ZIP, got {len(paths)}")
+def pack(paths, combined):
     ZIP_PATH.parent.mkdir(exist_ok=True)
     with ZipFile(ZIP_PATH, "w") as archive:
-        for path in paths:
+        for path in [*paths, combined]:
             info = ZipInfo(path.name, date_time=(2026, 12, 26, 0, 0, 0))
             info.external_attr = 0o100644 << 16
             archive.writestr(info, path.read_bytes(), compress_type=ZIP_DEFLATED)
@@ -165,8 +167,9 @@ def main(selection):
             raise SystemExit("Unknown paper number: " + ", ".join(unknown))
         wanted = set(selection)
         sources = [source for source in sources if source.name[:2] in wanted]
-    elif numbers != EXPECTED:
-        raise SystemExit("Expected sources 01-07; found: " + (", ".join(numbers) or "none"))
+    elif not numbers or numbers != [f"{i:02d}" for i in range(1, len(sources) + 1)]:
+        raise SystemExit("Expected consecutive sources starting at 01. Found "
+                         + (", ".join(numbers) or "none"))
     OUT.mkdir(exist_ok=True)
     paths = []
     for source in sources:
@@ -177,7 +180,7 @@ def main(selection):
         return
     combined, pages = bind(paths)
     print(f"pdf/{combined.name}  ({pages} pages)")
-    pack([*paths, combined])
+    pack(paths, combined)
     print("dist/boxing-day-2026.zip")
 
 

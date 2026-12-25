@@ -1,0 +1,23 @@
+{
+  "retrospective": true,
+  "combinations": 8640,
+  "draft_pairs": 848,
+  "unique_joint_answer_pairs": 592,
+  "ambiguous_tasks": 5,
+  "ambiguous_initially_split": 3,
+  "possible_answers_per_task": {
+    "t01": 1,
+    "t02": 2,
+    "t03": 2,
+    "t04": 1,
+    "t05": 1,
+    "t06": 2,
+    "t07": 1,
+    "t08": 2,
+    "t09": 1,
+    "t10": 2,
+    "t11": 1,
+    "t12": 1
+  },
+  "example_changed_path": "contracts/order.json"
+}

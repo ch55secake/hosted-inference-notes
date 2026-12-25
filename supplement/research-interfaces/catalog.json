@@ -1,0 +1,634 @@
+{
+  "versions": [
+    "4.68.9",
+    "4.69.0",
+    "4.69.1",
+    "4.69.2",
+    "4.69.3",
+    "4.70.0",
+    "4.70.1",
+    "4.70.2",
+    "4.71.0",
+    "4.71.1",
+    "5.0.0",
+    "5.0.1",
+    "5.0.2",
+    "5.0.3",
+    "5.0.4",
+    "5.1.0",
+    "5.2.0",
+    "5.2.1"
+  ],
+  "semver_calls_checked": 2184,
+  "catalogs": 262144,
+  "uniform_top": {
+    "0": {
+      "probe_max_indices": [],
+      "wrong_weight": 90,
+      "total_weight": 361,
+      "optimal_pct": 75.069252
+    },
+    "1": {
+      "probe_max_indices": [
+        9
+      ],
+      "wrong_weight": 45,
+      "total_weight": 361,
+      "optimal_pct": 87.534626
+    },
+    "2": {
+      "probe_max_indices": [
+        5,
+        12
+      ],
+      "wrong_weight": 30,
+      "total_weight": 361,
+      "optimal_pct": 91.689751
+    },
+    "3": {
+      "probe_max_indices": [
+        4,
+        9,
+        14
+      ],
+      "wrong_weight": 22,
+      "total_weight": 361,
+      "optimal_pct": 93.905817
+    },
+    "4": {
+      "probe_max_indices": [
+        3,
+        6,
+        9,
+        14
+      ],
+      "wrong_weight": 18,
+      "total_weight": 361,
+      "optimal_pct": 95.01385
+    },
+    "5": {
+      "probe_max_indices": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "wrong_weight": 14,
+      "total_weight": 361,
+      "optimal_pct": 96.121884
+    },
+    "6": {
+      "probe_max_indices": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 12,
+      "total_weight": 361,
+      "optimal_pct": 96.6759
+    },
+    "7": {
+      "probe_max_indices": [
+        1,
+        2,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 11,
+      "total_weight": 361,
+      "optimal_pct": 96.952909
+    },
+    "8": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 10,
+      "total_weight": 361,
+      "optimal_pct": 97.229917
+    },
+    "9": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 9,
+      "total_weight": 361,
+      "optimal_pct": 97.506925
+    },
+    "10": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 8,
+      "total_weight": 361,
+      "optimal_pct": 97.783934
+    },
+    "11": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 7,
+      "total_weight": 361,
+      "optimal_pct": 98.060942
+    },
+    "12": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        16
+      ],
+      "wrong_weight": 6,
+      "total_weight": 361,
+      "optimal_pct": 98.33795
+    },
+    "13": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        16
+      ],
+      "wrong_weight": 5,
+      "total_weight": 361,
+      "optimal_pct": 98.614958
+    },
+    "14": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16
+      ],
+      "wrong_weight": 4,
+      "total_weight": 361,
+      "optimal_pct": 98.891967
+    },
+    "15": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+      ],
+      "wrong_weight": 3,
+      "total_weight": 361,
+      "optimal_pct": 99.168975
+    },
+    "16": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "wrong_weight": 2,
+      "total_weight": 361,
+      "optimal_pct": 99.445983
+    },
+    "17": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "wrong_weight": 1,
+      "total_weight": 361,
+      "optimal_pct": 99.722992
+    },
+    "18": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 0,
+      "total_weight": 361,
+      "optimal_pct": 100.0
+    }
+  },
+  "uniform_subset": {
+    "0": {
+      "probe_max_indices": [],
+      "wrong_weight": 522753,
+      "total_weight": 4980736,
+      "optimal_pct": 89.504503
+    },
+    "1": {
+      "probe_max_indices": [
+        18
+      ],
+      "wrong_weight": 261121,
+      "total_weight": 4980736,
+      "optimal_pct": 94.757381
+    },
+    "2": {
+      "probe_max_indices": [
+        17,
+        18
+      ],
+      "wrong_weight": 130305,
+      "total_weight": 4980736,
+      "optimal_pct": 97.38382
+    },
+    "3": {
+      "probe_max_indices": [
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 65025,
+      "total_weight": 4980736,
+      "optimal_pct": 98.69447
+    },
+    "4": {
+      "probe_max_indices": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 32385,
+      "total_weight": 4980736,
+      "optimal_pct": 99.349795
+    },
+    "5": {
+      "probe_max_indices": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 16129,
+      "total_weight": 4980736,
+      "optimal_pct": 99.676172
+    },
+    "6": {
+      "probe_max_indices": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 8001,
+      "total_weight": 4980736,
+      "optimal_pct": 99.839361
+    },
+    "7": {
+      "probe_max_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 3969,
+      "total_weight": 4980736,
+      "optimal_pct": 99.920313
+    },
+    "8": {
+      "probe_max_indices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 1953,
+      "total_weight": 4980736,
+      "optimal_pct": 99.960789
+    },
+    "9": {
+      "probe_max_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 961,
+      "total_weight": 4980736,
+      "optimal_pct": 99.980706
+    },
+    "10": {
+      "probe_max_indices": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 465,
+      "total_weight": 4980736,
+      "optimal_pct": 99.990664
+    },
+    "11": {
+      "probe_max_indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 225,
+      "total_weight": 4980736,
+      "optimal_pct": 99.995483
+    },
+    "12": {
+      "probe_max_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 105,
+      "total_weight": 4980736,
+      "optimal_pct": 99.997892
+    },
+    "13": {
+      "probe_max_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 49,
+      "total_weight": 4980736,
+      "optimal_pct": 99.999016
+    },
+    "14": {
+      "probe_max_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 21,
+      "total_weight": 4980736,
+      "optimal_pct": 99.999578
+    },
+    "15": {
+      "probe_max_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 9,
+      "total_weight": 4980736,
+      "optimal_pct": 99.999819
+    },
+    "16": {
+      "probe_max_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 3,
+      "total_weight": 4980736,
+      "optimal_pct": 99.99994
+    },
+    "17": {
+      "probe_max_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 1,
+      "total_weight": 4980736,
+      "optimal_pct": 99.99998
+    },
+    "18": {
+      "probe_max_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "wrong_weight": 0,
+      "total_weight": 4980736,
+      "optimal_pct": 100.0
+    }
+  }
+}

@@ -1,18 +1,17 @@
 # Hosted Inference Notes
 
-**Boxing Day edition · 26 December 2026 · Seven working papers**
+**Boxing Day edition · 26 December 2026 · 12 working papers**
 
-[Read the complete edition (PDF)](pdf/hosted-inference-notes.pdf) · [Plain ZIP](https://github.com/ch55secake/hosted-inference-notes/releases/latest/download/boxing-day-2026.zip) · [Supplement](supplement/README.md) · [Sources](src/)
+[Read the collection (PDF)](pdf/hosted-inference-notes.pdf) · [Experiments and data](supplement/README.md) · [LaTeX sources](src/)
 
 When does the next request buy a better result? These studies follow the
 question from the first cache write to a patch that passes its tests.
 They use hosted language models, public experimental records and small
 controlled examples. Each paper includes its own methods and references.
 
-**For offline reading**, download the collected PDF or the plain ZIP
-(`boxing-day-2026.zip`, containing all eight PDFs at the top level) from
-Releases. The collection has clickable bookmarks and internal links; only
-external references need a connection.
+**For offline reading**, download the collected PDF above. Its bookmarks
+and internal links work offline. The [earlier ZIP](https://github.com/ch55secake/hosted-inference-notes/releases/download/latex-2026/boxing-day-2026.zip)
+contains papers 01–07. The build below creates the ZIP for this edition.
 
 ## Contents
 
@@ -25,31 +24,49 @@ external references need a connection.
 | [05 · The coverage ceiling](pdf/05-coverage-ceiling.pdf) | How can reproducing 31,692 records save less than ten cents? |
 | [06 · One missing import](pdf/06-missing-import.pdf) | When does repeating evidence help more than reading another file? |
 | [07 · The price of a passing patch](pdf/07-passing-patch.pdf) | If an editor can retry an empty patch, which prompt should go first? |
+| [08 · What survives a model handoff?](pdf/08-handoff.pdf) | Can a receiver use the history of an unsuccessful repair? |
+| [09 · When do two files need to share a context window?](pdf/09-joint-context.pdf) | Why can two correct drafts be impossible to combine? |
+| [10 · When the repair model never sees the edit](pdf/10-repair-controls.pdf) | Which failed repairs ever reached the model? |
+| [11 · Can a rejected program identify the right repair?](pdf/11-rejected-program.pdf) | Can a failed answer help select a passing edit and save a retry? |
+| [12 · How much time can perfect tool-result prediction save?](pdf/12-lookahead.pdf) | How much of the wait between calls can early generation hide? |
 
-**A short route through the experiments:** read 06 and 07. The first
-counts which source lines a reader can see, then checks twelve facts
-in four deliberately favourable cases. The second follows actual
-test outcomes. In one replay, both orders of a two-prompt policy
-deliver patches on exactly the same 386 tasks. One order solves 245,
-the other 262. The difference comes entirely from cases where the
-caller would never ask for a retry.
+## Three decisions for a coding agent
+
+- **What should separate readers return?** In [09](pdf/09-joint-context.pdf),
+  each reader answered its own question correctly, yet merging the two
+  drafts failed on 8 of 24 synthetic CI configurations. Changing one
+  default made the answers sufficient in all 24. A single request with
+  both files passed all 24 at lower estimated cost.
+- **When should the editor change views?** In [10](pdf/10-repair-controls.pdf),
+  the single-file path sometimes ranked a file first but proposed edits
+  only elsewhere. Switching to a multi-file view when the first file
+  lacked an edit recovered 26 DeepSeek and 30 Qwen resolutions across
+  413 issues in replay. None of those gains had a recorded single-file
+  repair prompt.
+- **Is it worth predicting tool results?** [12](pdf/12-lookahead.pdf)
+  derives a ceiling at any lookahead depth. On 20,121 recorded coding
+  calls, even perfect one-step prediction could save at most 8.62% of
+  summed serial time after excluding arbitrary idle waits. The
+  [offline calculator](supplement/research-lookahead/README.md) accepts
+  new timings without prompts or tool contents.
 
 ## Build
 
-Requires a TeX Live installation with `latexmk`, pdfLaTeX, `amsmath`,
-`booktabs`, TikZ/pgfplots and `hyperref`, plus [uv](https://docs.astral.sh/uv/).
-Run from the repository root:
+Run from the repository root with [uv](https://docs.astral.sh/uv/) and
+TeX Live. The build uses `latexmk`, pdfLaTeX, the AMS packages,
+`booktabs`, `hyperref`, TikZ/pgfplots, `microtype`, Latin Modern and
+CM-Super. The checked-in PDFs were built with TeX Live 2025.
 
 ```sh
 uv run --no-project build.py      # PDFs, combined PDF and dist/boxing-day-2026.zip
 uv run --no-project build.py 06   # just one standalone paper
 ```
 
-`build.py` declares its only Python dependency (PyMuPDF) inline with PEP 723;
-once cached, add `--offline` before the script name. It runs `latexmk -pdf` in
-`src/` with a temporary output directory and fixed timestamps, writes the seven
-standalone PDFs to `pdf/`, binds their pages into `pdf/hosted-inference-notes.pdf`
-with bookmarks and working internal and external links, and packs the eight PDFs
-into the ignored `dist/boxing-day-2026.zip`. Edit the numbered LaTeX manuscripts
-in `src/`. The [supplement](supplement/README.md) holds the separate experiments
-and their saved results.
+`build.py` pins PyMuPDF inline. Once cached, add `--offline` before the
+script name. Each numbered manuscript in `src/` is self-contained.
+A full build checks for consecutive numbering, sets fixed timestamps and
+derives each PDF identifier from its LaTeX source. It writes standalone
+papers to `pdf/`, binds them with bookmarks and links into
+`pdf/hosted-inference-notes.pdf` and packs all PDFs at the top level of
+the ignored `dist/boxing-day-2026.zip`. Passing one or more paper numbers
+rebuilds only those standalone PDFs. Building the papers never calls a model.
