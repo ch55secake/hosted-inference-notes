@@ -9,7 +9,7 @@ for the two retry policies. The tests exercise both rescued failures
 and good retries prevented by a bad local choice.
 
 ```sh
-python3 -B -m unittest test_policies test_edits.TestFormat
+python3 -B -m unittest test_policies test_edits.TestFormat test_controller test_burden
 python3 -B verify.py pilot
 ```
 
@@ -39,7 +39,7 @@ work="$(mktemp -d)"
 uv venv "$work/venv" --python 3.13.15
 py="$work/venv/bin/python"
 uv pip install --python "$py" --only-binary :all: -r ../research-address/mlx-requirements.txt
-"$py" -m unittest test_policies test_edits test_example
+"$py" -m unittest test_policies test_edits test_example test_controller test_burden
 "$py" ../research-address/fetch_model.py "$work/model"
 ```
 
@@ -147,6 +147,8 @@ do
     if [ "$part" != dev ]
     then
         "$py" ordering.py "$out.jsonl" > "$out-order.json"
+        "$py" burden.py "$out.jsonl" > "$out-burden.json"
+        "$py" test_controller.py "$out.jsonl"
     fi
     "$py" - "$part" "$out.jsonl" > "$out.json" <<'PY'
 from pathlib import Path

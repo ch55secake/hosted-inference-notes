@@ -7,6 +7,7 @@ from math import isclose
 from pathlib import Path
 
 import analysis
+import burden
 import ordering
 import recheck
 import robustness
@@ -119,6 +120,7 @@ def verify(name):
     close(robustness.rescore(data, audit), recorded(name + "-robust"))
     if name != "pilot":
         close(ordering.paired(data), recorded(name + "-order"))
+        close(burden.analyze(data), recorded(name + "-burden"))
     print(
         name,
         len(data),

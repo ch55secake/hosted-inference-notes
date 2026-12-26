@@ -27,7 +27,8 @@ and a separate transfer check on the 164 HumanEvalFix functions. The
 [enrollment record](supplement/research-splice/membership.json) fixes the
 samples and input digests before grading. The
 [independent counter](supplement/research-splice/verify.py) reproduces
-the pilot from the numeric records.
+the pilot from the numeric records. The [controller](supplement/research-splice/controller.md)
+uses only the visible checks to decide whether to retry.
 
 [Selecting a row on a real issue](supplement/research-handles/protocol.md).
 On 144 different repositories the next study asks which visible row
@@ -45,8 +46,9 @@ This requires a host that knows the exact view behind each selection.
 When a tool exposes first-token scores, we can rank multiple labels
 without asking the model to write a list. We will compare both approaches
 on 201 issues, including 57 additional repositories. A lexical shortlist
-reduces the median view from 373 nonblank rows to 54. Incorrect omissions
-count against the shorter view.
+reduces the median view from 373 nonblank rows to 54. The [zero-call search](supplement/research-ranking/coverage.json) hits
+70 issues with five guesses. The short view loses all visible targets
+on 57 issues, which count as misses.
 
 ## Contents
 

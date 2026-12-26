@@ -1,7 +1,7 @@
 # Five edit locations from one generated token
 
 [Protocol](protocol.md) · [Checksums](frozen.sha256) · [Prompt digests](preflight.json)
-· [Extra repositories](transfer.json) · [Decision checks](verify_ranks.py)
+· [Reproduction](reproduce.md) · [Extra repositories](transfer.json) · [Decision checks](verify_ranks.py)
 
 A tool can show a short label next to each possible edit location. At
 the first step the model scores every token in its vocabulary. If all
@@ -31,9 +31,14 @@ counts alone.
 | Full visible rows | 950,073 | 949,470 |
 | Lexical shortlist | 229,768 | 229,165 |
 
+A [lexical control](coverage.json) hits 70 of the 201 issues with five
+BM25 rows and no model calls. The 24 highest-ranked rows contain a
+target on 121 issues. Adding neighbors raises the ceiling to 144.
+The remaining 57 issues count as misses under either short-view policy.
+
 ## Offline checks
 
-Run `python3 -B test_views.py` here with Python 3.11 or newer. A separate
+Run `python3 -B test_views.py` and `python3 -B coverage.py | cmp - coverage.json` here with Python 3.11 or newer. A separate
 `test_stream.py` uses synthetic tensors and the local MLX dependencies.
 It exercises the two decoding paths without downloading a model.
 The [preflight file](preflight.json) lists per-request input counts and

@@ -16,7 +16,7 @@ other studies. The task packets and generated code stay outside the repository.
 The macOS worker is specific to these benchmark materials. It is unsuitable
 as a general service for executing untrusted code.
 
-[Reproduction and isolation](reproduce.md) · [Independent counter](verify.py)
+[Online controller](controller.md) · [Reproduction and isolation](reproduce.md) · [Independent counter](verify.py)
 · [Two toy repairs](test_example.py) · [Secondary checks](followup.md)
 
 To verify the pilot from this directory, run `python3 -B verify.py pilot`.
