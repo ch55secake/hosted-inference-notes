@@ -28,6 +28,14 @@ finds that removing only the spaces before line numbers saved 8,115,492
 tokens across 62,632 recorded file responses, under each of two tokenizers.
 All 62,632 original responses can be reconstructed exactly.
 
+The [first model check](supplement/research-address/README.md) found that
+Qwen2.5-Coder enclosed all 288 answers in Markdown, so every strict JSON
+score was zero. Allowing one fence, both addresses were correct in 0/96
+original views, 14/96 corrected views and 12/96 compact corrected views.
+Translating the original answers in the host got 16/96 without another
+request. A [second model](supplement/research-address/replication.md)
+will take the same test.
+
 [Where should the next repair attempt start?](supplement/research-splice/protocol.md)
 The follow-up compares bounded changes to a rejected program with a second
 model request. It includes 412 Python submissions on 154 RunBugRun problems
@@ -100,7 +108,6 @@ papers to `pdf/`, binds them with bookmarks and links into
 `pdf/hosted-inference-notes.pdf` and packs all PDFs at the top level of
 the ignored `dist/boxing-day-2026.zip`. Passing one or more paper numbers
 rebuilds only those standalone PDFs. Building the papers never calls a model.
-
 
 [The offline audit](verify_volume.py) compares each standalone page with
 its counterpart in the collection, including the rendered page, text,

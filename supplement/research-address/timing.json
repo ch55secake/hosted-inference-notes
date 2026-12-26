@@ -1,0 +1,68 @@
+{
+  "after-before": {
+    "faster": 49,
+    "slower": 47,
+    "duration_reduction_pct": 0.11730311854768471,
+    "interval95_pct": [
+      -0.4214100907008689,
+      0.6700372283274358
+    ],
+    "median_pair_reduction_ms": 2.4420000000000073,
+    "totals": {
+      "after": {
+        "ms": 488605.84,
+        "input": 580812,
+        "output": 1423
+      },
+      "before": {
+        "ms": 489179.663,
+        "input": 578906,
+        "output": 1411
+      }
+    }
+  },
+  "compact-before": {
+    "faster": 96,
+    "slower": 0,
+    "duration_reduction_pct": 14.711946027895273,
+    "interval95_pct": [
+      14.135714218518714,
+      15.262269345675538
+    ],
+    "median_pair_reduction_ms": 739.4295000000002,
+    "totals": {
+      "compact": {
+        "ms": 417211.815,
+        "input": 494542,
+        "output": 1429
+      },
+      "before": {
+        "ms": 489179.663,
+        "input": 578906,
+        "output": 1411
+      }
+    }
+  },
+  "compact-after": {
+    "faster": 96,
+    "slower": 0,
+    "duration_reduction_pct": 14.611782986466137,
+    "interval95_pct": [
+      14.075029408151273,
+      15.13514245412637
+    ],
+    "median_pair_reduction_ms": 732.3840000000005,
+    "totals": {
+      "compact": {
+        "ms": 417211.815,
+        "input": 494542,
+        "output": 1429
+      },
+      "after": {
+        "ms": 488605.84,
+        "input": 580812,
+        "output": 1423
+      }
+    }
+  }
+}
