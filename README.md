@@ -102,9 +102,17 @@ by path accounts for 86 of those 106 requests and all eight on Opus.
 The [service example](supplement/research-inline/README.md) preserves
 every agent action. Actual dispatch inside the original host is unknown.
 
-A [retry study](supplement/research-expansion/protocol.md) compares
-configurations on 75 public issues from the
-[24–26 December HalfToken release](https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251).
+[39 · When should a coding agent switch configurations on a retry?](preprints/39-switch-or-repeat.pdf)
+From [758 matched Claude Code sessions](supplement/research-expansion/README.md)
+in the [24–26 December HalfToken release](https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251),
+switching and repeating Sonnet 5.6 setups tied on the primary comparison.
+If a switch follows a failed check, starting with the leaner setup
+used 1,091 tool requests against 1,234 in reverse for 112 passes in
+150 comparisons. A stock-only policy came within 0.52 percentage points
+at the same average tool budget. On a separate one-attempt panel the lean
+setup used 388 requests versus 493 for stock at the same 54/75 passes.
+The panels share issues. The grade records cannot establish independent
+test execution.
 
 [40 · Can two reruns guide a coding agent configuration change?](preprints/40-two-reruns.pdf)
 A two-round pilot picked the concise setup on six of eight Django tasks.

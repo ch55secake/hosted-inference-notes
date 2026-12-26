@@ -26,6 +26,8 @@ offline archive and independent builds.
   a standalone offline cache meter and a controlled missing-record test.
 * [38 · Batch file reads](research-inline/README.md) compares single-path
   grouping, full files and batches of ranges.
+* [39 · Switch or repeat](research-expansion/README.md) gives the
+  matched retry comparison and the separate repository check.
 * [40 · Two reruns](research-early/README.md) enumerates decision changes
   using interchangeable baseline runs and reserved tests.
 

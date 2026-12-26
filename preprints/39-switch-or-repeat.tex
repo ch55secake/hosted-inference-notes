@@ -1,0 +1,687 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+ pdftitle={When Should a Coding Agent Switch Configurations on a Retry?},
+ pdfauthor={},
+ pdfsubject={Working paper 39},
+ pdfdisplaydoctitle=true,
+ bookmarksnumbered=true,
+ bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\belowcaptionskip}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{When Should a Coding Agent Switch\\Configurations on a Retry?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A repair agent fails an acceptance check. Should its next attempt
+use a different configuration? We study 758 recorded Claude Code
+sessions from HalfToken on 75 Django and SymPy issues. In the
+main Claude Sonnet 5.6 panel, stock and a leaner configuration gave
+different grades on nine issues, always in just one of two rounds.
+With the first configuration randomized equally, switching and
+repeating each passed 74.67\% of requests. If the host must switch
+after failure, starting lean used 11.6\% fewer tool requests than
+starting stock for the same 112 passes in 150 paired comparisons.
+At that lower tool budget, a randomized stock-only policy came
+within 0.52 percentage points of the switch policy. The paired
+resampling interval for the difference includes zero. The order
+advantage was smaller and uncertain on Claude Opus 5.6. These
+comparisons assume a reliable first check. Without one, lean Sonnet
+alone used 6.83 tool requests per success against 9.05 for stock,
+while passing five fewer of 150 recorded attempts.
+\end{abstract}
+
+\section{Three ways to spend a retry}
+
+Two repair configurations may produce different answers to the
+same issue. A host with a reliable check can exploit that difference
+by trying the second configuration only after the first fails.
+But another run of the first configuration might also succeed.
+Moreover, a policy that starts with the cheaper configuration
+can reduce the number of tool requests even when switching itself
+does little for the pass rate.
+
+We separate three questions. Does switching help when the host
+keeps the distribution of first attempts fixed? If it plans to
+switch, which configuration should it try first? At the resulting
+budget, how well could it do without switching at all? We measure
+the last alternative against a mixture that can choose to buy just
+one attempt or to repeat a setting after failure.
+
+\paragraph{Prior work.}
+Magnuson et al.~\cite{pdb} compare debugger and shell agents using
+cross-agent pass probabilities. Their experiments show how
+variation between runs can mimic specialization. Chen et
+al.~\cite{frugal} study cost-aware model cascades. An earlier
+paper in this series measures retry order across different
+models~\cite{order}. We hold the model fixed, test whether
+differences persist across rounds, and compare the work spent
+before stopping with what a host could buy at the same budget.
+
+\section{A matched archive of repair attempts}
+
+\paragraph{Source and screening.}
+HalfToken~\cite{data,design} released measurements of Claude Code
+2.1.358 sessions from 24--26 December 2026. Its repair experiments
+use the SWE-bench test split~\cite{swe} and a local grading harness.
+The underlying pull requests date from 2016 to 2020. The source
+retained 94 of 100 candidate issues after checking the reference
+fixes. We screened all 94 upstream pull request titles for scope
+before scoring. We omitted 19 sensitive or uncertain topics and
+retained 26 issues from Django and 49 from SymPy. The resulting
+set is narrow, and old public fixes may be familiar to the models.
+
+We fixed the inclusion list and analysis after inspecting the
+record structure and prior publications. We knew the author's
+claims about usage, the selection of a high-variability subset
+and a prior experiment pricing a cheaper first run followed by
+HalfToken using separate files~\cite{prior}. We made no new
+agent calls, ran no downloaded programs and used no transcripts.
+We analyze only counters and grades with a common source file,
+issue and model within each comparison.
+
+\paragraph{Two treatments.}
+We call the stock configuration $A$ and the HalfToken configuration
+\texttt{slimskills} $B$. The latter disables bundled skills, restricts
+several less common tools and selects the Concise output style.
+These changes form a bundle. We cannot attribute their joint
+effect to any one component. Both settings use the harness's high
+effort, disabled web tools and limit of 80 turns~\cite{runner,arms}.
+
+We checked each selected row against the original result files.
+The sole key from the final model usage record was
+\texttt{claude-sonnet-5-6} or \texttt{claude-opus-5-6}, as expected.
+These labels do not certify every serving decision. Of 759 eligible
+measurements, one stock Opus record lacked a partner. We omitted
+it from all comparisons. The remaining 758 have distinct vectors
+of measured values. There are no public session identifiers here
+that would establish independent execution.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Within-file comparisons. Each task and round contributes
+one measurement per setting. Tasks overlap across files.}
+\label{tab:panels}
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+File suffix & Model & Tasks & Rounds & Sessions & Role\\
+\midrule
+\texttt{streams} & Sonnet 5.6 & 75 & 2 & 300 & Main comparison\\
+\texttt{concise} & Sonnet 5.6 & 8 & 10 & 160 & Selected stress test\\
+\texttt{builder} & Sonnet 5.6 & 75 & 1 & 150 & Separate order check\\
+\texttt{opus} & Opus 5.6 & 74 & 1 & 148 & Order check, 68 strict\\
+\midrule
+Total &&&&758&\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:panels} uses the source naming convention
+\texttt{swe-}\emph{suffix}\texttt{.ndjson}. In \texttt{builder} we
+use only the two designated controls of a separate subagent
+experiment. The publisher reports stopping the additional arm
+early~\cite{design}. We impose no condition on completion of
+that arm. All 75 eligible issues have both controls. In
+\texttt{opus} we
+require matching task order and parallel folder labels for the
+main order comparison, then include all 74 pairs as a sensitivity.
+A single round cannot support a within-setting repeat. The source
+chose nine issues with varying results for ten further rounds.
+Eight are in scope. We use those rounds separately throughout.
+
+\paragraph{Grades and work.}
+The source checks each repair against tests withheld from the
+agent. It requires a nonempty overlap between tests that start
+passing with a reference fix and the benchmark's listed failures.
+Its grader looks for all newly passing and consistently passing
+tests in the parsed output~\cite{setup,runner}. This differs from
+checking the overall process exit code. The Django parser also
+counts skips and expected failures as passes.
+We use the published binary decision, with no claim of official
+leaderboard equivalence. The unit of work is an assistant
+\texttt{tool\_use} request counted by the runner. Adding these
+counts across tools captures requested actions even when a tool
+fails. It does not establish the number of model calls or completed
+commands. We also report CLI turns, a separate counter. All token totals agree with the sum of fresh
+input, cache reads, cache writes and output.
+
+\section{Holding the first attempt fixed}
+
+Assume the host can observe the same reliable grade immediately
+after each solve. It returns the first result on success. On
+failure it may buy one separate solve of the original issue with
+no access to the first patch, workspace or feedback. Every paid
+solve incurs its recorded work. We charge no extra verifier
+overhead. This is an assumption about what the host can check.
+The agent never observes the hidden tests.
+
+For a task with $m$ rounds, write $Y_{Xi}$ and $C_{Xi}$ for the
+grade and number of requests of setting $X$ in round $i$.
+For a first setting $X$ and a backup $Z$ the returned grade and
+paid requests are
+\begin{equation}
+ U_{XZ}(i,j)=Y_{Xi}+(1-Y_{Xi})Y_{Zj},\qquad
+ K_{XZ}(i,j)=C_{Xi}+(1-Y_{Xi})C_{Zj}.
+ \label{eq:pay}
+\end{equation}
+The repeated panels use all $m(m-1)$ distinct ordered round pairs
+per task. Each task gets equal weight. The single-round panels use
+the two observed settings on the same issue. In a balanced design
+$AB$ and $BA$ have the same average pass rate because
+$U_{AB}(i,j)=U_{BA}(j,i)$. Their tool counts can differ.
+
+\subsection{A test of persistence}
+
+Start with a fair coin between $A$ and $B$. On failure, either
+switch to the other setting or repeat the first. Both choices have the same
+first-run distribution and mean number of paid solves.
+Let $d_i=Y_{Ai}-Y_{Bi}$. Expanding (\ref{eq:pay}) gives
+\begin{align}
+ U_{AB}+U_{BA}-U_{AA}-U_{BB} &= d_i d_j, \label{eq:identity}\\
+ D &= \frac{\sum_{i\ne j}d_i d_j}{2m(m-1)}.
+ \label{eq:average}
+\end{align}
+All four terms in (\ref{eq:identity}) use the same $(i,j)$.
+The quantity $D$ is the task's change in pass probability from
+switching. If round outcomes were independent and identically
+distributed with pass probabilities $p_A,p_B$ for this task,
+$\mathbb E D=(p_A-p_B)^2/2$. The finite-sample identity holds
+even when schedules or caches couple the rounds.
+
+With two rounds, a unique winner in both rounds contributes
+$+1/2$ if it is the same setting and $-1/2$ if the winner
+reverses. A tie in either round contributes zero. In particular,
+a large observed difference on the first round alone cannot
+demonstrate an advantage from switching over a fair mix of repeats.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Sonnet main panel. Entries count issues by which setting
+alone passed each round. Ties include joint passes and joint
+failures. Only the four corner cells can contribute to $D$.}
+\label{tab:cells}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Round 2}&\\
+\cmidrule(lr){2-4}
+Round 1 & $A$ alone & Tie & $B$ alone & Total\\
+\midrule
+$A$ alone &0&6&0&6\\
+Tie &1&66&0&67\\
+$B$ alone &0&2&0&2\\
+\midrule
+Total &1&74&0&75\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary comparison is the mean of $D$ over the 75 Sonnet
+issues. All four corners in Table~\ref{tab:cells} are empty.
+Switching and repeating have the same expected success on
+\emph{each} issue under the stipulated draws. Both reach
+$112/150=74.67\%$ overall. The corresponding mean work is
+7.75 requests for switching versus 7.67 for repeating.
+
+\paragraph{Uncertainty.}
+Condition on which rounds have a unique winner and on the first
+round's winners. Under independent fair second-round orientations
+among double disagreements, the count of agreements has a binomial
+distribution with probability $1/2$. We required an upper-tail
+probability at most 0.05 and a strictly positive lower endpoint of
+a paired task bootstrap. No issue enters this sign test, so the
+specified tail probability is one. The bootstrap range and all
+leave-one-out estimates are zero. Neither result establishes
+equivalence. The panel contains no example of the variation that
+the test needs.
+
+We resample whole issues with replacement within each repository,
+keeping all observations of each sampled issue together. Intervals
+use ranks 250 and 9,750 among 10,000 draws. They describe sensitivity
+to the issue mix. Shared streams, time trends or changes across
+parallel folders can violate the independence and symmetry behind
+these summaries. All further contrasts are secondary or exploratory.
+
+\paragraph{Cases selected for variability.}
+The eight issues with ten rounds each present more opportunity
+for a persistent difference. Across $8\times 10\times 9$ ordered
+pairs, either switch order passed 376 times (52.22\%). Repeating
+$A$ or $B$ passed 392 and 366 times respectively. Switching lost
+0.42 percentage points relative to their mean, with a resampling
+interval of $[-1.11,0.28]$. Restricting first attempts to rounds
+1--5 and backups to rounds 6--10 gave 207 versus 208 successes in
+400 equally weighted choices, a difference of $-0.25$ points
+$[-1.75,1.25]$. The 720 pairs carry information from just eight
+issues.
+
+\section{Once committed to switching, which setting goes first?}
+
+Given a choice of two attempts, a host can save the cost of the second whenever the
+first succeeds. On the balanced pairs the difference in expected
+tool requests is
+\begin{equation}
+ \overline K_{BA}-\overline K_{AB}
+   = \overline{Y_{Ai}C_{Bj}-Y_{Bj}C_{Ai}} .
+ \label{eq:avoid}
+\end{equation}
+The bar averages over issues and round pairs, with the indices
+reversed for $BA$. This expression accounts for how much each
+success lets the host skip. Which setting succeeds more often
+is insufficient to choose the order.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Sonnet main panel, 150 paired opportunities per policy.
+Starts count paid sessions. Tool requests and CLI turns include
+work on failures. Ratios divide aggregate work by returned passes.}
+\label{tab:work}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ &&& \multicolumn{4}{c}{Tool requests}& CLI\\
+\cmidrule(lr){4-7}
+Policy & Passes & Starts & First & Retry & Total & Per pass & Turns\\
+\midrule
+$A$  &110&150&996&  0& 996& 9.05&1,074\\
+$B$  &105&150&717&  0& 717& 6.83&  837\\
+$AA$ &114&190&996&310&1,306&11.46&1,403\\
+$BB$ &110&195&717&279& 996& 9.05&1,134\\
+$AB$ &112&190&996&238&1,234&11.02&1,325\\
+$BA$ &112&195&717&374&1,091& 9.74&1,211\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:work} makes the accounting concrete. Starting lean
+buys 45 stock retries, compared with 40 lean retries in the other
+order. It avoids 622 tool requests on skipped backups, against
+479 when starting stock. The saving is 143 requests or 11.6\%
+relative to $AB$. The paired $BA-AB$ difference is $-0.95$
+requests per issue $[-1.44,-0.46]$ and $-1.28$ per success
+$[-1.90,-0.62]$. In an illustrative sensitivity calculation,
+a fixed extra cost per session of $143/5=28.6$ tool requests
+would erase the advantage, since $BA$ starts five extra sessions.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Other within-file order comparisons. The two orders
+return the same pass count in each row. The last column gives
+the paired difference in requests per pass and its resampling
+interval. The Opus rows overlap.}
+\label{tab:orders}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+& &\multicolumn{2}{c}{Requests}&\\
+\cmidrule(lr){3-4}
+Panel & Passes & $AB$ & $BA$ & $BA-AB$ per pass\\
+\midrule
+Sonnet, builder &54/75&615&570&$-0.83\;[-1.48,-0.16]$\\
+Opus, matched   &55/68&505&493&$-0.22\;[-1.15,\phantom{-}0.71]$\\
+Opus, all pairs &60/74&591&564&$-0.45\;[-1.48,\phantom{-}0.56]$\\
+Sonnet, selected &376/720&8,180&8,109&$-0.19\;[-1.57,\phantom{-}1.01]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The Sonnet \texttt{builder} file also favors starting lean
+(Table~\ref{tab:orders}). Yet both settings passed on exactly the
+same 54 issues there. A second attempt never gained a pass.
+On the matched Opus pairs the saving was 12 requests in total,
+small enough to change sign under issue resampling. A policy
+should first justify trying both settings.
+
+\subsection{Estimated charges}
+
+Only the first Sonnet round in \texttt{streams} used unsharded
+sessions throughout. We restrict pricing to those 75 same-round
+pairs. We add each paid session's reported \texttt{total\_cost\_usd}
+once, with zero extra recorded overhead. This is usage valued
+at list prices under the source's subscription, without a
+per-request price breakdown or a measured change in a bill.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Same-round Sonnet comparison for list charges.
+Each policy addresses 75 issues. The final columns are US dollars.}
+\label{tab:price}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Policy & Passes & Requests & Turns & Total & Per issue & Per pass\\
+\midrule
+$A$  &57&504&552&14.605&0.195&0.256\\
+$B$  &53&352&412& 8.858&0.118&0.167\\
+$AB$ &59&609&660&17.424&0.232&0.295\\
+$BA$ &59&533&615&14.583&0.194&0.247\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here $BA$ used 16.3\% less list value than $AB$
+(Table~\ref{tab:price}). The difference was $-3.79$ cents per
+issue $[-5.82,-1.74]$ and $-4.82$ cents per success
+$[-7.31,-2.23]$. The two orders also differ in cache reads,
+17.49 million versus 26.47 million tokens for $BA$ and $AB$.
+The replay retains the cache conditions of the original sessions.
+Actually skipping sessions could change later cache hits. The
+archive cannot price that change.
+
+\section{An alternative without switching}
+
+Suppose a host can afford the 1,091 tool requests spent by $BA$
+on the main panel. It could instead start stock on every issue
+and authorize a stock retry on some fraction of failures.
+To make this comparison exact, let $(c_k,u_k)$ denote mean
+requests and success for $k\in\{A,B,AA,BB\}$. For each switch
+policy with mean budget $b$ we calculate
+\begin{equation}
+ V(b)=\max_{w_k\geq 0}
+ \left\{\sum_k w_k u_k \;\middle|\;
+    \sum_k w_k=1,\quad\sum_k w_k c_k\leq b\right\}.
+ \label{eq:mix}
+\end{equation}
+The host draws a policy independently of issue identity. The
+budget holds in expectation, allowing a particular realization
+to exceed it. At most two policies need positive weight at a
+vertex, since there are at most two active aggregate constraints.
+We enumerate feasible single policies and mixtures of two policies
+at the cap. This is a retrospective comparison. It favors the
+control by allowing selection on the evaluation issues.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+ width=.93\linewidth,height=2.38in,axis lines=left,
+ xmin=4.3,xmax=9.25,ymin=68.8,ymax=77.4,
+ xlabel={Mean tool requests per issue},ylabel={Pass rate (\%)},
+ xtick={5,6,7,8,9},ytick={70,72,74,76},
+ tick label style={font=\small},label style={font=\small},
+ every axis plot/.append style={black},every axis/.append style={font=\small}
+]
+\addplot[thick,mark=*,mark size=2.1pt] coordinates {
+ (4.78,70) (6.64,73.3333333) (8.7066667,76)};
+\addplot[only marks,mark=square*,mark size=2.8pt] coordinates {
+ (7.2733333,74.6666667) (8.2266667,74.6666667)};
+\node[above left] at (axis cs:4.78,70) {$B$};
+\node[below right] at (axis cs:6.64,73.3333333) {$A,BB$};
+\node[above] at (axis cs:8.7066667,76) {$AA$};
+\node[above left] at (axis cs:7.2733333,74.6666667) {$BA$};
+\node[below right] at (axis cs:8.2266667,74.6666667) {$AB$};
+\end{axis}
+\end{tikzpicture}
+\caption{Sonnet main panel. The solid line gives the best
+mixture without switching between the observed costs. Squares
+show policies that switch on failure. Stock alone and repeated
+lean coincide in these two measures.}
+\label{fig:mix}
+\end{figure}
+
+Figure~\ref{fig:mix} shows why the choice of control matters.
+Always repeating stock after failure adds 310 requests and four
+passes to stock alone. Buying that retry with probability
+$(1{,}091-996)/310=0.306$ gives a 74.15\% expected pass rate at
+the $BA$ budget. The switch gains just 0.52 percentage points
+$[-2.19,0.76]$. At the larger $AB$ budget, the stock retry
+probability can rise to $238/310$, giving 75.38\% and a switch
+gap of $-0.71$ points $[-3.54,0]$. The fair switch mixture trails
+its own matched control by 0.10 points $[-2.72,0]$. We refit
+the control on every resample. On the eight selected tasks the
+$BA$ gap is $-0.24$ points $[-8.19,0.05]$.
+
+The small advantage for $BA$ also depends on requiring one policy
+for both repositories. Within Django or SymPy alone it trails
+the respective matched control by 1.92 and 1.16 points. The host
+can observe repository identity before spending anything. Even
+these simple alternatives merit consideration before attributing
+extra value to switching.
+
+\section{When the host has no reliable check}
+
+The preceding policies assume a test that adjudicates an attempt
+as reliably as the hidden grade. A host lacking that check can
+still choose a configuration before starting. We examine this
+decision separately. The raw single-setting totals are part of
+the planned comparisons. The following paired intervals and rules
+by repository are exploratory.
+
+\begin{table}[!ht]
+\centering\small
+\caption{One attempt, no verifier. Each recorded attempt per
+setting appears once. The final column gives the change in tool
+requests per pass and its paired resampling interval.}
+\label{tab:solo}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+&\multicolumn{2}{c}{Passes}&\multicolumn{2}{c}{Requests/pass}&\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Panel & $A$ & $B$ & $A$ & $B$ & $B-A$ per pass\\
+\midrule
+Sonnet, main     &110/150&105/150& 9.05& 6.83&$-2.23\;[-3.03,-1.50]$\\
+Sonnet, builder  &54/75&54/75&9.13&7.19&$-1.94\;[-3.11,-0.98]$\\
+Opus, matched    &54/68&53/68&7.61&7.42&$-0.20\;[-1.29,\phantom{-}0.94]$\\
+Opus, all pairs  &59/74&58/74&8.22&7.78&$-0.44\;[-1.65,\phantom{-}0.72]$\\
+Sonnet, selected &30/80&27/80&20.10&19.19&$-0.91\;[-11.28,\phantom{-}6.08]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For Sonnet in the main panel, $B$ reduced tool requests per
+pass by 24.6\% (Table~\ref{tab:solo}). It passed 105 attempts
+against 110 for $A$, a change of $-3.33$ points $[-7.33,0]$.
+Among the 150 paired grades, 103 passed together, 38 failed
+together, seven passed only with $A$ and two only with $B$.
+Users with a minimum pass requirement should weigh that difference
+alongside the work saved. On matched Opus the pass difference
+was $-1.47$ points $[-7.35,2.94]$.
+
+\paragraph{An audit of the identical grades.}
+In \texttt{builder} the two settings used 493 and 388 requests
+for the same 54 successes. $B$ used fewer requests on 47 issues,
+tied on 13 and used more on 15. Execution spanned six parallel
+folders per setting and repository. The files contain one binary
+decision per attempt. All 42 failures carry a positive count
+of missing tests. None of the 108 passes has a failure entry.
+For all 21 joint failures the missing count and first missing
+test agree across settings. Such agreement also occurs in
+35 of the 38 joint failures in the main file.
+
+The per-tool count vectors differ on 70 of 75 pairs. Output
+tokens, both cache counters and elapsed time each differ in all
+75. The published runner uses separate working directories by
+setting and invokes its grader on a fresh checkout for each
+solution~\cite{runner}. We found no step that transfers a grade
+between settings. These checks support distinct usage records.
+Without patches or full test results we cannot establish that
+every grade was independently generated. The exact grade match
+does not imply equal performance in a new run.
+
+\subsection{Does the repository predict a better setting?}
+
+In the main panel $B$ narrowly led $A$ in Django (45 versus 44
+passes out of 52) and trailed in SymPy (60 versus 66 out of 98).
+After seeing these results, we chose $B$ on Django and $A$ on
+SymPy. This uses just the project name at dispatch. It gives
+111 passes with 913 requests on the data that suggested it.
+Allowing one repeat after a Django failure adds seven starts,
+28 requests and one pass. The resulting 112 passes match $BA$
+at 941 rather than 1,091 requests. The change is $-1.34$ requests
+per pass $[-2.83,-0.18]$, with a pass difference of zero points
+$[-2,2]$. Both intervals hold the selected rule fixed and omit
+uncertainty about choosing it.
+
+We fixed the single-attempt rule before computing its transfer
+totals on the Sonnet \texttt{builder} file and the matched Opus file
+(Table~\ref{tab:transfer}). We already knew the aggregate grades
+and costs, including the exact agreement of grades in
+\texttt{builder}. These files reuse issues and supply no repeats
+for checking the Django retry variant.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Exploratory rule using $B$ on Django and $A$ on SymPy.
+Raw passes and tool requests are reported for the rule.
+Differences are the rule's requests per pass minus the indicated
+constant policy, with paired resampling intervals.}
+\label{tab:transfer}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+Panel & Passes & Requests & Versus $A$ & Versus $B$\\
+\midrule
+Main    &111/150&913&$-0.83\;[-1.17,-0.53]$&$1.40\;[\phantom{-}0.75,2.09]$\\
+Builder &54/75&470&$-0.43\;[-0.84,-0.06]$&$1.52\;[\phantom{-}0.64,2.55]$\\
+Opus    &53/68&415&$\phantom{-}0.22\;[-0.20,\phantom{-}0.72]$&$0.42\;[-0.60,1.46]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In both transfer files, using $B$ everywhere matched the rule's
+pass count and used fewer requests (388 on Sonnet, 393 on Opus).
+On Opus even $A$ used fewer requests and passed one more issue.
+The apparent win over stock in the main panel did not persist
+across these files.
+
+\section{Schedule, checks and limits}
+
+\paragraph{Pairing matters.}
+Choosing rounds 1 then 2 gives $57/75$ passes for $AB$ and
+$55/75$ for $BA$. Reversing the rounds reverses these counts.
+Both directions separately give zero for the primary contrast.
+Using the same round for both settings yields $112/150$ switch
+passes, and using all combinations gives $224/300$. On the eight
+selected issues these alternatives yield $41/80$ and $417/800$.
+A recorded attempt cannot serve as its own fresh repeat.
+
+\paragraph{Execution order.}
+The source's \texttt{order} indexes issues within a repository
+stream. The concurrent runner appends results on completion.
+In the main file $B$ appears first in all 75 first-round pairs,
+whereas $A$ appears first in 46 second-round pairs. These are
+completion patterns, with no basis for treating the treatments as
+randomly dispatched. Both settings have the same task index, but
+only 59 second-round pairs match on parallel folder labels,
+including 24 with neither folder specified. On these subsets
+$BA$ used 883 versus 967 requests and 295 versus 355 requests,
+respectively. In Django the $BA-AB$ difference was $-1.58$
+requests per issue $[-2.21,-0.96]$. In SymPy it was $-0.62$
+$[-1.29,0.07]$. The primary switching contrast remained zero
+in all four subsets. We draw no inference about latency from
+concurrent sessions.
+
+\paragraph{Reproducibility.}
+The supplement provides the analysis plan, eligible issue list,
+source revisions, scripts and aggregate results. A second
+implementation sums eligible backup work before applying the
+stopping rule. It checks the budget optimum independently via
+\[
+ V(b)=\min_{\lambda\geq 0}
+   \left\{\lambda b+\max_k(u_k-\lambda c_k)\right\}
+\]
+for feasible budgets, evaluating zero and the nonnegative
+intersections of the affine functions. This dual calculation
+and the direct mixtures agree, including in 170,000 resampled
+panels over 17 designs. We also test both on 32,805 small budget
+problems by exhaustive enumeration. The supplement reports token
+components, starts, tool requests, CLI turns and paired intervals
+separately. Aggregate arithmetic and synthetic tests can be
+checked offline. Reconstructing task resamples requires the
+pinned public counters.
+
+\section{Conclusion}
+
+Switching and repeating tied on every main-panel issue under
+a fair first choice. The data lack even one double disagreement
+to distinguish the two policies. Among policies that switch,
+starting lean saved work on Sonnet. A host with reliable checks
+should compare against stock with a randomized stock retry.
+This simple alternative reaches 74.15\% at the lean-first
+budget, 0.52 percentage points below the switch. If maximum
+observed pass rate takes precedence over work, repeating stock
+after every failure gives the highest main-panel rate, 76\%.
+
+Without a reliable check, a lean first attempt alone used the
+fewest requests per pass among the two constant settings, with
+five fewer Sonnet passes in the main panel. The repository rule
+that looked attractive there failed to improve on lean alone
+in the two transfer files. A live decision would need evidence
+on recent unfamiliar issues, randomized schedules, the host's
+actual acceptance check and the cost of running it.
+
+\begin{thebibliography}{10}
+\small\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}
+\bibitem{pdb}
+R.~Magnuson, E.~Kitanidis and A.~Lee.
+\href{https://arxiv.org/abs/2611.08666}{Pdb or Not to Be:
+Comparing Debugging Interfaces With Pass$_X$@$k$}.
+arXiv 2611.08666, 2026.
+
+\bibitem{frugal}
+L.~Chen, M.~Zaharia and J.~Zou.
+\href{https://arxiv.org/abs/2305.05176}{FrugalGPT: How to Use
+Large Language Models While Reducing Cost and Improving Performance}.
+arXiv 2305.05176, 2023.
+
+\bibitem{order}
+\emph{How Much Can Retry Order Save in Coding Agents?}
+Working paper 30, 2026.
+
+\bibitem{data}
+mertdurukan.
+\href{https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251}{HalfToken runs}.
+Hugging Face dataset, revision \texttt{bb24d882}, 2026.
+
+\bibitem{design}
+mertdurukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/docs/BENCHMARKS.md}{HalfToken benchmark design and measurements}.
+Project revision \texttt{9b9516f0}, 2026.
+
+\bibitem{swe}
+C.~E.~Jimenez et al.
+\href{https://arxiv.org/abs/2310.06770}{SWE-bench: Can Language
+Models Resolve Real-World GitHub Issues?} ICLR, 2024.
+
+\bibitem{prior}
+mertdurukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/swe/escalate.mjs}{HalfToken escalation analysis}.
+Revision \texttt{9b9516f0}, 2026.
+
+\bibitem{runner}
+mertdurukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/swe/stream.mjs}{HalfToken repair runner and usage counters}.
+Revision \texttt{9b9516f0}, 2026.
+
+\bibitem{arms}
+mertdurukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/arms.mjs}{HalfToken configurations}
+and \href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/halftoken.mjs}{command settings}.
+Revision \texttt{9b9516f0}, 2026.
+
+\bibitem{setup}
+mertdurukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/swe/setup.py}{HalfToken repair environment and tests}.
+Revision \texttt{9b9516f0}, 2026.
+
+\end{thebibliography}
+\end{document}
