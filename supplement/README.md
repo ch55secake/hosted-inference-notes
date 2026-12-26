@@ -21,6 +21,7 @@ python3 -B witness/score.py
 python3 -B answers-next/bill.py
 (cd research-mechanisms && python3 -B score.py)
 python3 -B research-lookahead/verify.py
+python3 -B research-rescue/verify.py
 ```
 
 These are replays and accounting checks. A recorded outcome can be
@@ -133,6 +134,15 @@ Python 3.13. It is separate from the offline scoring step.
 checks the arithmetic and exhaustively tests the bound on short synthetic
 chains. The [calculator](research-lookahead/README.md) accepts new durations.
 The private call records remain excluded.
+
+**13 · [Who should submit the patch?](../pdf/13-finalization.pdf).**
+[Finalization replay](research-rescue/README.md) measures a fixed action
+on historical single-prompt and three-prompt jobs. The
+[decision rule](research-rescue/guard.py) requires an authorized,
+unchanged artifact. The [offline checks](research-rescue/verify.py)
+recalculate the bounds and verify both analysis manifests.
+[Reconstruction](research-rescue/README.md) uses the public JetBrains
+SWE-TaskFlow archive. No archived command is executed.
 
 ## Optional reconstruction from upstream data
 

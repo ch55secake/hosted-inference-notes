@@ -1,0 +1,564 @@
+{
+  "b": {
+    "artifact": 1665,
+    "cache": 1294108492,
+    "calls": 45236,
+    "contract": 1668,
+    "cost": 671.1708266,
+    "count_mismatch": 0,
+    "empty_step": 292,
+    "failed": 10,
+    "format_errors": 203,
+    "input": 1394431245,
+    "missing_calls": 0,
+    "missing_cost": 0,
+    "missing_usage": 1,
+    "missing_verdict": 9,
+    "output": 17825928,
+    "passed": 915,
+    "price_mismatch": 1,
+    "prompts_1": 3,
+    "prompts_2": 6,
+    "prompts_3": 1668,
+    "reprice": 673.3783404,
+    "runs": 1677,
+    "submitted": 1666,
+    "third_calls": 11418,
+    "three_turns": 1668
+  },
+  "draws": 10000,
+  "partition": "held",
+  "policies": {
+    "preflight": {
+      "calls_cap": 43125,
+      "calls_pct": 4.666637192,
+      "calls_per_pass_pct": 1.767987647,
+      "counts": {
+        "acted": 1044,
+        "cache": 96225343,
+        "calls": 2111,
+        "cost": 28.4863318,
+        "declined": 115,
+        "format_errors": 13,
+        "gross_successes": 554,
+        "input": 99569757,
+        "last_text": 858,
+        "loss_declined": 0,
+        "loss_not_armed": 0,
+        "loss_read_only": 0,
+        "loss_unknown": 27,
+        "lost": 27,
+        "nonempty_messages": 1754,
+        "not_armed": 465,
+        "output": 226118,
+        "read_only": 1044,
+        "reprice": 28.6473126,
+        "skipped_git_checks": 371,
+        "some_text": 955,
+        "unchanged_passes": 554,
+        "unknown": 53
+      },
+      "incremental_budget": 8.777132064,
+      "input_pct": 7.140528252,
+      "issue_interval": {
+        "calls_pct": [
+          4.409411581,
+          4.930045772
+        ],
+        "calls_per_pass_pct": [
+          0.516781885,
+          2.865120817
+        ],
+        "loss_pp": [
+          1.013714967,
+          2.265951103
+        ],
+        "price_pct": [
+          3.967892571,
+          4.553339415
+        ],
+        "price_per_pass_pct": [
+          0.059219175,
+          2.472202135
+        ]
+      },
+      "leave_one_repo_out": {
+        "calls_pct": [
+          4.515326206,
+          4.807997849
+        ],
+        "calls_per_pass_pct": [
+          1.352849472,
+          2.137595141
+        ],
+        "loss_pp": [
+          1.305841924,
+          1.825557809
+        ],
+        "price_pct": [
+          4.144260275,
+          4.384632813
+        ],
+        "price_per_pass_pct": [
+          0.937088563,
+          1.788072393
+        ]
+      },
+      "loss_pp": 1.610017889,
+      "observed_price_pct": 4.244274434,
+      "output_pct": 1.26847814,
+      "passes_floor": 888,
+      "per_repo": [
+        {
+          "counts": [
+            5859,
+            83.9305346,
+            133,
+            333,
+            4.0420182,
+            8,
+            222
+          ],
+          "repo": "ansible__ansible"
+        },
+        {
+          "counts": [
+            3058,
+            43.6893584,
+            62,
+            136,
+            1.7809292,
+            2,
+            120
+          ],
+          "repo": "element-hq__element-web"
+        },
+        {
+          "counts": [
+            5426,
+            80.6333062,
+            77,
+            223,
+            3.0815566,
+            0,
+            198
+          ],
+          "repo": "flipt-io__flipt"
+        },
+        {
+          "counts": [
+            3867,
+            59.9071172,
+            74,
+            216,
+            3.2234684,
+            0,
+            138
+          ],
+          "repo": "future-architect__vuls"
+        },
+        {
+          "counts": [
+            4903,
+            73.9756164,
+            83,
+            224,
+            3.3396932,
+            2,
+            168
+          ],
+          "repo": "gravitational__teleport"
+        },
+        {
+          "counts": [
+            5906,
+            89.3862562,
+            136,
+            284,
+            3.8660494,
+            1,
+            222
+          ],
+          "repo": "internetarchive__openlibrary"
+        },
+        {
+          "counts": [
+            3438,
+            51.556881,
+            76,
+            149,
+            1.9956922,
+            4,
+            135
+          ],
+          "repo": "navidrome__navidrome"
+        },
+        {
+          "counts": [
+            2711,
+            44.8552438,
+            64,
+            108,
+            1.517923,
+            1,
+            99
+          ],
+          "repo": "nodebb__nodebb"
+        },
+        {
+          "counts": [
+            4325,
+            69.2149924,
+            77,
+            144,
+            2.1569682,
+            4,
+            147
+          ],
+          "repo": "protonmail__webclients"
+        },
+        {
+          "counts": [
+            4426,
+            56.0099794,
+            107,
+            228,
+            2.4707972,
+            2,
+            183
+          ],
+          "repo": "qutebrowser__qutebrowser"
+        },
+        {
+          "counts": [
+            1317,
+            20.2190548,
+            26,
+            66,
+            1.172217,
+            3,
+            45
+          ],
+          "repo": "tutao__tutanota"
+        }
+      ],
+      "price_pct": 4.254267012,
+      "price_per_pass_pct": 1.343079184,
+      "repo_interval": {
+        "calls_pct": [
+          4.21438209,
+          5.083524757
+        ],
+        "calls_per_pass_pct": [
+          0.118203074,
+          3.171915837
+        ],
+        "loss_pp": [
+          0.826958867,
+          2.530925926
+        ],
+        "price_pct": [
+          3.856579544,
+          4.639751634
+        ],
+        "price_per_pass_pct": [
+          -0.322726599,
+          2.806218941
+        ]
+      },
+      "repriced_cap": 644.7310278,
+      "runs": [
+        {
+          "calls_pct": 4.509635124,
+          "calls_per_pass_pct": 2.029365906,
+          "loss_pp": 1.431127013,
+          "price_pct": 4.481005898,
+          "price_per_pass_pct": 1.999993064
+        },
+        {
+          "calls_pct": 4.752175059,
+          "calls_per_pass_pct": 1.806366041,
+          "loss_pp": 1.610017889,
+          "price_pct": 4.256681836,
+          "price_per_pass_pct": 1.295548285
+        },
+        {
+          "calls_pct": 4.738354608,
+          "calls_per_pass_pct": 1.442103902,
+          "loss_pp": 1.788908766,
+          "price_pct": 3.997835247,
+          "price_per_pass_pct": 0.675961034
+        }
+      ]
+    },
+    "preview": {
+      "calls_cap": 44372,
+      "calls_pct": 1.909983199,
+      "calls_per_pass_pct": 0.82611561,
+      "counts": {
+        "acted": 856,
+        "cache": 37625596,
+        "calls": 864,
+        "cost": 11.3038326,
+        "declined": 2,
+        "format_errors": 8,
+        "full_display": 842,
+        "full_raw": 856,
+        "gross_successes": 490,
+        "immediate": 856,
+        "input": 39150051,
+        "last_text": 696,
+        "loss_declined": 0,
+        "loss_immediate": 0,
+        "loss_not_armed": 0,
+        "loss_same_uncertain": 0,
+        "loss_unknown": 10,
+        "lost": 10,
+        "nonempty_messages": 696,
+        "not_armed": 795,
+        "output": 68809,
+        "reprice": 11.3997372,
+        "same_uncertain": 1,
+        "skipped_git_checks": 0,
+        "some_text": 696,
+        "unchanged_passes": 490,
+        "unknown": 23
+      },
+      "incremental_budget": 4.040411075,
+      "input_pct": 2.807599954,
+      "issue_interval": {
+        "calls_pct": [
+          1.775769361,
+          2.047768904
+        ],
+        "calls_per_pass_pct": [
+          -0.003176936,
+          1.511472481
+        ],
+        "loss_pp": [
+          0.238521169,
+          1.013714967
+        ],
+        "price_pct": [
+          1.539595694,
+          1.854727884
+        ],
+        "price_per_pass_pct": [
+          -0.229454736,
+          1.30501387
+        ]
+      },
+      "leave_one_repo_out": {
+        "calls_pct": [
+          1.859838275,
+          1.994573587
+        ],
+        "calls_per_pass_pct": [
+          0.630011687,
+          1.36713503
+        ],
+        "loss_pp": [
+          0.274914089,
+          0.676132522
+        ],
+        "price_pct": [
+          1.652118505,
+          1.767378646
+        ],
+        "price_per_pass_pct": [
+          0.433674708,
+          1.168517067
+        ]
+      },
+      "loss_pp": 0.596302922,
+      "observed_price_pct": 1.684196057,
+      "output_pct": 0.386005149,
+      "passes_floor": 905,
+      "per_repo": [
+        {
+          "counts": [
+            5859,
+            83.9305346,
+            133,
+            127,
+            1.5320924,
+            6,
+            222
+          ],
+          "repo": "ansible__ansible"
+        },
+        {
+          "counts": [
+            3058,
+            43.6893584,
+            62,
+            54,
+            0.6208342,
+            1,
+            120
+          ],
+          "repo": "element-hq__element-web"
+        },
+        {
+          "counts": [
+            5426,
+            80.6333062,
+            77,
+            93,
+            1.2199408,
+            0,
+            198
+          ],
+          "repo": "flipt-io__flipt"
+        },
+        {
+          "counts": [
+            3867,
+            59.9071172,
+            74,
+            88,
+            1.2644656,
+            0,
+            138
+          ],
+          "repo": "future-architect__vuls"
+        },
+        {
+          "counts": [
+            4903,
+            73.9756164,
+            83,
+            94,
+            1.268586,
+            0,
+            168
+          ],
+          "repo": "gravitational__teleport"
+        },
+        {
+          "counts": [
+            5906,
+            89.3862562,
+            136,
+            120,
+            1.6973066,
+            1,
+            222
+          ],
+          "repo": "internetarchive__openlibrary"
+        },
+        {
+          "counts": [
+            3438,
+            51.556881,
+            76,
+            60,
+            0.757389,
+            0,
+            135
+          ],
+          "repo": "navidrome__navidrome"
+        },
+        {
+          "counts": [
+            2711,
+            44.8552438,
+            64,
+            45,
+            0.6103728,
+            1,
+            99
+          ],
+          "repo": "nodebb__nodebb"
+        },
+        {
+          "counts": [
+            4325,
+            69.2149924,
+            77,
+            48,
+            0.7218832,
+            0,
+            147
+          ],
+          "repo": "protonmail__webclients"
+        },
+        {
+          "counts": [
+            4426,
+            56.0099794,
+            107,
+            105,
+            1.114805,
+            0,
+            183
+          ],
+          "repo": "qutebrowser__qutebrowser"
+        },
+        {
+          "counts": [
+            1317,
+            20.2190548,
+            26,
+            30,
+            0.5920616,
+            1,
+            45
+          ],
+          "repo": "tutao__tutanota"
+        }
+      ],
+      "price_pct": 1.692917119,
+      "price_per_pass_pct": 0.60665101,
+      "repo_interval": {
+        "calls_pct": [
+          1.680909873,
+          2.099289006
+        ],
+        "calls_per_pass_pct": [
+          -0.310115185,
+          1.690568402
+        ],
+        "loss_pp": [
+          0.117577895,
+          1.277372263
+        ],
+        "price_pct": [
+          1.485372999,
+          1.894197433
+        ],
+        "price_per_pass_pct": [
+          -0.554137632,
+          1.473115976
+        ]
+      },
+      "repriced_cap": 661.9786032,
+      "runs": [
+        {
+          "calls_pct": 1.734984438,
+          "calls_per_pass_pct": 0.475176546,
+          "loss_pp": 0.715563506,
+          "price_pct": 1.602747283,
+          "price_per_pass_pct": 0.341244043
+        },
+        {
+          "calls_pct": 1.977326654,
+          "calls_per_pass_pct": 0.652695933,
+          "loss_pp": 0.715563506,
+          "price_pct": 1.755920683,
+          "price_per_pass_pct": 0.428297989
+        },
+        {
+          "calls_pct": 2.018311836,
+          "calls_per_pass_pct": 1.358502488,
+          "loss_pp": 0.357781753,
+          "price_pct": 1.72324554,
+          "price_per_pass_pct": 1.061449214
+        }
+      ]
+    }
+  },
+  "repositories": 11,
+  "seed": 26122503,
+  "tasks": 559
+}

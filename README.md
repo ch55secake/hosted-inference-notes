@@ -1,6 +1,6 @@
 # Hosted Inference Notes
 
-**Boxing Day edition · 26 December 2026 · 12 working papers**
+**Boxing Day edition · 26 December 2026 · 13 working papers**
 
 [Read the collection (PDF)](pdf/hosted-inference-notes.pdf) · [Experiments and data](supplement/README.md) · [LaTeX sources](src/)
 
@@ -51,9 +51,16 @@ samples and input digests before grading.
 | [10 · When the repair model never sees the edit](pdf/10-repair-controls.pdf) | Which failed repairs ever reached the model? |
 | [11 · Can a rejected program identify the right repair?](pdf/11-rejected-program.pdf) | Can a failed answer help select a passing edit and save a retry? |
 | [12 · How much time can perfect tool-result prediction save?](pdf/12-lookahead.pdf) | How much of the wait between calls can early generation hide? |
+| [13 · Who should submit the patch?](pdf/13-finalization.pdf) | Can the harness issue a fixed final command after inspecting the patch? |
 
-## Three decisions for a coding agent
+## Decisions for a coding agent
 
+- **When can a harness finish the job?** In [13](pdf/13-finalization.pdf),
+  matching a complete preview to the final artifact could eliminate at
+  least 808 of 21,140 calls under a patch-only contract. The conservative
+  replay reduces calls per pass by 3.50% for single-prompt Terra runs.
+  The estimate falls to 0.83% on the three-prompt protocol, with an
+  interval that includes zero.
 - **What should separate readers return?** In [09](pdf/09-joint-context.pdf),
   each reader answered its own question correctly, yet merging the two
   drafts failed on 8 of 24 synthetic CI configurations. Changing one
@@ -82,6 +89,7 @@ CM-Super. The checked-in PDFs were built with TeX Live 2025.
 ```sh
 uv run --no-project build.py      # PDFs, combined PDF and dist/boxing-day-2026.zip
 uv run --no-project build.py 06   # just one standalone paper
+uv run --no-project verify_volume.py  # audit the complete collection
 ```
 
 `build.py` pins PyMuPDF inline. Once cached, add `--offline` before the
@@ -92,3 +100,9 @@ papers to `pdf/`, binds them with bookmarks and links into
 `pdf/hosted-inference-notes.pdf` and packs all PDFs at the top level of
 the ignored `dist/boxing-day-2026.zip`. Passing one or more paper numbers
 rebuilds only those standalone PDFs. Building the papers never calls a model.
+
+
+[The offline audit](verify_volume.py) compares each standalone page with
+its counterpart in the collection, including the rendered page, text,
+bookmarks and link destinations. It also checks font embedding, README
+links to the papers and the contents of the local ZIP when present.
