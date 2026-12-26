@@ -39,6 +39,12 @@ pairings. Two Astra tries were faster and passed more often than either
 mixed Astra and Sonnet order. The [offline audit](supplement/research-frontier/README.md)
 computes these bounds on a team's own trial records.
 
+[31 · Terminal waiting](supplement/research-poll/protocol.md)
+will measure how often a silent running command leads immediately to
+a poll that collects the exit. A [separate retry study](supplement/research-judge/protocol.md)
+will test whether shell failures near the end of a run tell us when a
+fresh attempt is worth the time.
+
 [32 · Can specification length guide reasoning effort?](preprints/32-reasoning-effort.pdf)
 On 110 held-out TestSuiteBench applications, selecting low or medium
 effort by specification length saved 7.9% against constant medium for
