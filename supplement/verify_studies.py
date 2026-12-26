@@ -142,6 +142,18 @@ def twenty_three():
     run("reread", "-m", "unittest", "discover")
 
 
+def twenty_five():
+    fingerprints("duplex", "fixed.sha256")
+    fingerprints("duplex", "paged.sha256")
+    fingerprints("duplex", "middle.sha256")
+    run("duplex", "-m", "unittest", "test_duplex")
+    run("duplex", "middle.py", expected="middle.json")
+    run("duplex-transfer", "-m", "unittest", "discover")
+    run("duplex-transfer", "reproduce.py")
+    for split in ("dev", "test"):
+        run("duplex", "score.py", split, expected=f"{split}.json")
+
+
 STUDIES = {
     "01-12": earlier,
     "13": thirteen,
@@ -150,6 +162,7 @@ STUDIES = {
     "16": sixteen,
     "22": twenty_two,
     "23": twenty_three,
+    "25": twenty_five,
 }
 
 

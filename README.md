@@ -100,16 +100,16 @@ partial prefixes reversed the ranking. The [two-harness transfer](supplement/res
 confirmed the value of matching both boundaries. The extra gain from
 a revised fallback was inconclusive.
 
-[Can both sides of an agent connection share compression history?](supplement/research-duplex/protocol.md)
+[25 · Can request and reply share a compressor?](preprints/25-shared-compression.pdf)
 Across 299,479 turns, folding consecutive labels and sharing one
 Zstandard level 3 history reduced total bytes 2.13% against two
 ordinary level 9 streams. Folding alone at level 9 cut 5.08%, with
 a reduction in all 4,701 episodes. The restored bytes are identical.
 [The observations](supplement/research-duplex/test.json) measure traffic
 under simulated transport, with unchanged model tokens. A
-[follow-up](supplement/research-duplex/middle.md) checks the intermediate
-compression setting. A [separate study](supplement/research-duplex-transfer/protocol.md)
-tests compression between an agent and a sandbox.
+[second replay](supplement/research-duplex/README.md) reproduced all
+six repeated comparisons. On [145,788 remote tool calls](supplement/research-duplex-transfer/README.md),
+sharing history at level 3 saved 6.61% and 6.01% in the two harnesses.
 
 [Can exact edit history fit in fewer tokens?](supplement/research-spans/protocol.md)
 In 582 development edits a reference to an immutable source snapshot
