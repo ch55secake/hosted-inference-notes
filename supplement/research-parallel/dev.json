@@ -1,0 +1,680 @@
+{
+  "draws": 10000,
+  "models": {
+    "claude-opus-5-6": {
+      "counts": {
+        "consistent": 43,
+        "invalid": 0,
+        "missing": 0,
+        "other": 10,
+        "other_with_target": 2,
+        "scheduled": 55
+      },
+      "strict": {
+        "added_command_bytes": 35075,
+        "coverage": {
+          "direct_per_100_shell": {
+            "interval95": [
+              6.381465298242048,
+              14.922048997772828
+            ],
+            "undefined_draws": 0,
+            "value": 9.158723580605056
+          },
+          "direct_per_100_tools": {
+            "interval95": [
+              6.180454765360426,
+              13.301282051282051
+            ],
+            "undefined_draws": 0,
+            "value": 8.680282796543597
+          },
+          "extended_per_100_tools": {
+            "interval95": [
+              15.061475409836065,
+              22.86860581745236
+            ],
+            "undefined_draws": 0,
+            "value": 17.65514532600157
+          },
+          "extra_per_100_tools": {
+            "interval95": [
+              6.180454765360426,
+              13.301282051282051
+            ],
+            "undefined_draws": 0,
+            "value": 8.680282796543597
+          },
+          "percent_trials_direct": {
+            "interval95": [
+              83.6734693877551,
+              97.61904761904762
+            ],
+            "undefined_draws": 0,
+            "value": 90.69767441860465
+          },
+          "small_per_100_tools": {
+            "interval95": [
+              5.874778689843875,
+              12.164142647777235
+            ],
+            "undefined_draws": 0,
+            "value": 8.071484681853889
+          },
+          "unflagged_per_100_tools": {
+            "interval95": [
+              6.11751580513202,
+              13.114754098360656
+            ],
+            "undefined_draws": 0,
+            "value": 8.503534956794972
+          }
+        },
+        "max_task_share_of_direct": 28.506787330316744,
+        "mean_direct_per_trial": 10.279069767441861,
+        "median_task_direct_rate": 10.144927536231885,
+        "task_count_with_tools": 9,
+        "tasks_with_direct": 9,
+        "tasks_with_extended": 9,
+        "totals": {
+          "agreement": 0,
+          "agreement_different": 0,
+          "agreement_no_reply": 0,
+          "agreement_unverifiable": 0,
+          "agreement_visible_different": 0,
+          "append": 7,
+          "body_bytes": 1219229,
+          "body_hits": 0,
+          "cd_and": 313,
+          "cd_sequence": 144,
+          "changed_bytes": 1651660,
+          "command_hits": 0,
+          "continued": 442,
+          "direct": 442,
+          "direct_trials": 39,
+          "earlier_step": 1,
+          "earlier_step_different": 1,
+          "earlier_step_no_reply": 0,
+          "earlier_step_unverifiable": 0,
+          "earlier_step_visible_different": 1,
+          "earlier_trial": 2,
+          "earlier_trial_different": 2,
+          "earlier_trial_no_reply": 0,
+          "earlier_trial_unverifiable": 0,
+          "earlier_trial_visible_different": 2,
+          "extended": 899,
+          "extended_trials": 41,
+          "extra": 442,
+          "flagged_error": 9,
+          "input_bytes": 1616585,
+          "missing_result": 0,
+          "read_calls": 174,
+          "shell": 4826,
+          "small": 411,
+          "text_results": 30,
+          "tools": 5092,
+          "trials": 43,
+          "unflagged": 433
+        }
+      },
+      "with_target_steps": {
+        "added_command_bytes": 36825,
+        "coverage": {
+          "direct_per_100_shell": {
+            "interval95": [
+              8.58806404657933,
+              15.112016293279023
+            ],
+            "undefined_draws": 0,
+            "value": 10.371243370654096
+          },
+          "direct_per_100_tools": {
+            "interval95": [
+              8.244778307072188,
+              13.536848596978107
+            ],
+            "undefined_draws": 0,
+            "value": 9.794101279910963
+          },
+          "extended_per_100_tools": {
+            "interval95": [
+              15.248551387618177,
+              22.792607802874745
+            ],
+            "undefined_draws": 0,
+            "value": 18.271192728621777
+          },
+          "extra_per_100_tools": {
+            "interval95": [
+              8.244778307072188,
+              13.536848596978107
+            ],
+            "undefined_draws": 0,
+            "value": 9.794101279910963
+          },
+          "percent_trials_direct": {
+            "interval95": [
+              84.44444444444444,
+              97.77777777777777
+            ],
+            "undefined_draws": 0,
+            "value": 91.11111111111111
+          },
+          "small_per_100_tools": {
+            "interval95": [
+              7.94608896973706,
+              12.22707423580786
+            ],
+            "undefined_draws": 0,
+            "value": 9.163420515674272
+          },
+          "unflagged_per_100_tools": {
+            "interval95": [
+              8.060925600468659,
+              13.337356668678334
+            ],
+            "undefined_draws": 0,
+            "value": 9.571508069003896
+          }
+        },
+        "max_task_share_of_direct": 29.924242424242426,
+        "mean_direct_per_trial": 11.733333333333333,
+        "median_task_direct_rate": 11.270125223613595,
+        "task_count_with_tools": 9,
+        "tasks_with_direct": 9,
+        "tasks_with_extended": 9,
+        "totals": {
+          "agreement": 0,
+          "agreement_different": 0,
+          "agreement_no_reply": 0,
+          "agreement_unverifiable": 0,
+          "agreement_visible_different": 0,
+          "append": 19,
+          "body_bytes": 1402837,
+          "body_hits": 0,
+          "cd_and": 313,
+          "cd_sequence": 144,
+          "changed_bytes": 1866145,
+          "command_hits": 0,
+          "continued": 528,
+          "direct": 528,
+          "direct_trials": 41,
+          "earlier_step": 1,
+          "earlier_step_different": 1,
+          "earlier_step_no_reply": 0,
+          "earlier_step_unverifiable": 0,
+          "earlier_step_visible_different": 1,
+          "earlier_trial": 2,
+          "earlier_trial_different": 2,
+          "earlier_trial_no_reply": 0,
+          "earlier_trial_unverifiable": 0,
+          "earlier_trial_visible_different": 2,
+          "extended": 985,
+          "extended_trials": 43,
+          "extra": 528,
+          "flagged_error": 12,
+          "input_bytes": 1829320,
+          "missing_result": 0,
+          "read_calls": 174,
+          "shell": 5091,
+          "small": 494,
+          "text_results": 30,
+          "tools": 5391,
+          "trials": 45,
+          "unflagged": 516
+        }
+      }
+    },
+    "claude-sonnet-5-6": {
+      "counts": {
+        "consistent": 55,
+        "invalid": 0,
+        "missing": 0,
+        "other": 0,
+        "other_with_target": 0,
+        "scheduled": 55
+      },
+      "strict": {
+        "added_command_bytes": 29700,
+        "coverage": {
+          "direct_per_100_shell": {
+            "interval95": [
+              7.322845607684811,
+              22.968036529680365
+            ],
+            "undefined_draws": 0,
+            "value": 13.209826822392268
+          },
+          "direct_per_100_tools": {
+            "interval95": [
+              5.957538994800693,
+              19.410692588092346
+            ],
+            "undefined_draws": 0,
+            "value": 11.075468512578086
+          },
+          "extended_per_100_tools": {
+            "interval95": [
+              12.218268090154211,
+              25.169514510442095
+            ],
+            "undefined_draws": 0,
+            "value": 17.136586189431032
+          },
+          "extra_per_100_tools": {
+            "interval95": [
+              5.957538994800693,
+              19.410692588092346
+            ],
+            "undefined_draws": 0,
+            "value": 11.075468512578086
+          },
+          "percent_trials_direct": {
+            "interval95": [
+              50.90909090909091,
+              83.63636363636364
+            ],
+            "undefined_draws": 0,
+            "value": 69.0909090909091
+          },
+          "small_per_100_tools": {
+            "interval95": [
+              5.957538994800693,
+              19.410692588092346
+            ],
+            "undefined_draws": 0,
+            "value": 11.075468512578086
+          },
+          "unflagged_per_100_tools": {
+            "interval95": [
+              5.7923497267759565,
+              18.976354384914696
+            ],
+            "undefined_draws": 0,
+            "value": 10.805335134222522
+          }
+        },
+        "max_task_share_of_direct": 26.524390243902438,
+        "mean_direct_per_trial": 11.927272727272728,
+        "median_task_direct_rate": 6.775067750677507,
+        "task_count_with_tools": 11,
+        "tasks_with_direct": 11,
+        "tasks_with_extended": 11,
+        "totals": {
+          "agreement": 71,
+          "agreement_different": 1,
+          "agreement_no_reply": 0,
+          "agreement_unverifiable": 0,
+          "agreement_visible_different": 1,
+          "append": 25,
+          "body_bytes": 947816,
+          "body_hits": 0,
+          "cd_and": 359,
+          "cd_sequence": 0,
+          "changed_bytes": 1130058,
+          "command_hits": 0,
+          "continued": 656,
+          "direct": 656,
+          "direct_trials": 38,
+          "earlier_step": 37,
+          "earlier_step_different": 23,
+          "earlier_step_no_reply": 0,
+          "earlier_step_unverifiable": 6,
+          "earlier_step_visible_different": 23,
+          "earlier_trial": 149,
+          "earlier_trial_different": 29,
+          "earlier_trial_no_reply": 0,
+          "earlier_trial_unverifiable": 1,
+          "earlier_trial_visible_different": 29,
+          "extended": 1015,
+          "extended_trials": 51,
+          "extra": 656,
+          "flagged_error": 16,
+          "input_bytes": 1100358,
+          "missing_result": 0,
+          "read_calls": 500,
+          "shell": 4966,
+          "small": 656,
+          "text_results": 369,
+          "tools": 5923,
+          "trials": 55,
+          "unflagged": 640
+        }
+      },
+      "with_target_steps": {
+        "added_command_bytes": 29700,
+        "coverage": {
+          "direct_per_100_shell": {
+            "interval95": [
+              7.322845607684811,
+              22.968036529680365
+            ],
+            "undefined_draws": 0,
+            "value": 13.209826822392268
+          },
+          "direct_per_100_tools": {
+            "interval95": [
+              5.957538994800693,
+              19.410692588092346
+            ],
+            "undefined_draws": 0,
+            "value": 11.075468512578086
+          },
+          "extended_per_100_tools": {
+            "interval95": [
+              12.218268090154211,
+              25.169514510442095
+            ],
+            "undefined_draws": 0,
+            "value": 17.136586189431032
+          },
+          "extra_per_100_tools": {
+            "interval95": [
+              5.957538994800693,
+              19.410692588092346
+            ],
+            "undefined_draws": 0,
+            "value": 11.075468512578086
+          },
+          "percent_trials_direct": {
+            "interval95": [
+              50.90909090909091,
+              83.63636363636364
+            ],
+            "undefined_draws": 0,
+            "value": 69.0909090909091
+          },
+          "small_per_100_tools": {
+            "interval95": [
+              5.957538994800693,
+              19.410692588092346
+            ],
+            "undefined_draws": 0,
+            "value": 11.075468512578086
+          },
+          "unflagged_per_100_tools": {
+            "interval95": [
+              5.7923497267759565,
+              18.976354384914696
+            ],
+            "undefined_draws": 0,
+            "value": 10.805335134222522
+          }
+        },
+        "max_task_share_of_direct": 26.524390243902438,
+        "mean_direct_per_trial": 11.927272727272728,
+        "median_task_direct_rate": 6.775067750677507,
+        "task_count_with_tools": 11,
+        "tasks_with_direct": 11,
+        "tasks_with_extended": 11,
+        "totals": {
+          "agreement": 71,
+          "agreement_different": 1,
+          "agreement_no_reply": 0,
+          "agreement_unverifiable": 0,
+          "agreement_visible_different": 1,
+          "append": 25,
+          "body_bytes": 947816,
+          "body_hits": 0,
+          "cd_and": 359,
+          "cd_sequence": 0,
+          "changed_bytes": 1130058,
+          "command_hits": 0,
+          "continued": 656,
+          "direct": 656,
+          "direct_trials": 38,
+          "earlier_step": 37,
+          "earlier_step_different": 23,
+          "earlier_step_no_reply": 0,
+          "earlier_step_unverifiable": 6,
+          "earlier_step_visible_different": 23,
+          "earlier_trial": 149,
+          "earlier_trial_different": 29,
+          "earlier_trial_no_reply": 0,
+          "earlier_trial_unverifiable": 1,
+          "earlier_trial_visible_different": 29,
+          "extended": 1015,
+          "extended_trials": 51,
+          "extra": 656,
+          "flagged_error": 16,
+          "input_bytes": 1100358,
+          "missing_result": 0,
+          "read_calls": 500,
+          "shell": 4966,
+          "small": 656,
+          "text_results": 369,
+          "tools": 5923,
+          "trials": 55,
+          "unflagged": 640
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "counts": {
+        "consistent": 55,
+        "invalid": 0,
+        "missing": 0,
+        "other": 0,
+        "other_with_target": 0,
+        "scheduled": 55
+      },
+      "strict": {
+        "added_command_bytes": 0,
+        "coverage": {
+          "direct_per_100_shell": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "direct_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "extended_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "extra_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "percent_trials_direct": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "small_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "unflagged_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          }
+        },
+        "max_task_share_of_direct": null,
+        "mean_direct_per_trial": 0.0,
+        "median_task_direct_rate": 0.0,
+        "task_count_with_tools": 11,
+        "tasks_with_direct": 0,
+        "tasks_with_extended": 0,
+        "totals": {
+          "agreement": 0,
+          "agreement_different": 0,
+          "agreement_no_reply": 0,
+          "agreement_unverifiable": 0,
+          "agreement_visible_different": 0,
+          "append": 0,
+          "body_bytes": 0,
+          "body_hits": 0,
+          "cd_and": 0,
+          "cd_sequence": 0,
+          "changed_bytes": 0,
+          "command_hits": 0,
+          "continued": 0,
+          "direct": 0,
+          "direct_trials": 0,
+          "earlier_step": 0,
+          "earlier_step_different": 0,
+          "earlier_step_no_reply": 0,
+          "earlier_step_unverifiable": 0,
+          "earlier_step_visible_different": 0,
+          "earlier_trial": 0,
+          "earlier_trial_different": 0,
+          "earlier_trial_no_reply": 0,
+          "earlier_trial_unverifiable": 0,
+          "earlier_trial_visible_different": 0,
+          "extended": 0,
+          "extended_trials": 0,
+          "extra": 0,
+          "flagged_error": 0,
+          "input_bytes": 0,
+          "missing_result": 0,
+          "read_calls": 0,
+          "shell": 2447,
+          "small": 0,
+          "text_results": 0,
+          "tools": 3955,
+          "trials": 55,
+          "unflagged": 0
+        }
+      },
+      "with_target_steps": {
+        "added_command_bytes": 0,
+        "coverage": {
+          "direct_per_100_shell": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "direct_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "extended_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "extra_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "percent_trials_direct": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "small_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          },
+          "unflagged_per_100_tools": {
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "undefined_draws": 0,
+            "value": 0.0
+          }
+        },
+        "max_task_share_of_direct": null,
+        "mean_direct_per_trial": 0.0,
+        "median_task_direct_rate": 0.0,
+        "task_count_with_tools": 11,
+        "tasks_with_direct": 0,
+        "tasks_with_extended": 0,
+        "totals": {
+          "agreement": 0,
+          "agreement_different": 0,
+          "agreement_no_reply": 0,
+          "agreement_unverifiable": 0,
+          "agreement_visible_different": 0,
+          "append": 0,
+          "body_bytes": 0,
+          "body_hits": 0,
+          "cd_and": 0,
+          "cd_sequence": 0,
+          "changed_bytes": 0,
+          "command_hits": 0,
+          "continued": 0,
+          "direct": 0,
+          "direct_trials": 0,
+          "earlier_step": 0,
+          "earlier_step_different": 0,
+          "earlier_step_no_reply": 0,
+          "earlier_step_unverifiable": 0,
+          "earlier_step_visible_different": 0,
+          "earlier_trial": 0,
+          "earlier_trial_different": 0,
+          "earlier_trial_no_reply": 0,
+          "earlier_trial_unverifiable": 0,
+          "earlier_trial_visible_different": 0,
+          "extended": 0,
+          "extended_trials": 0,
+          "extra": 0,
+          "flagged_error": 0,
+          "input_bytes": 0,
+          "missing_result": 0,
+          "read_calls": 0,
+          "shell": 2447,
+          "small": 0,
+          "text_results": 0,
+          "tools": 3955,
+          "trials": 55,
+          "unflagged": 0
+        }
+      }
+    }
+  },
+  "seed": 261239,
+  "split": "dev",
+  "tasks": 11
+}
