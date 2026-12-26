@@ -119,6 +119,12 @@ used 17.74% fewer Qwen tokens than native events. Across all requests
 the simulated cost fell only 0.064% if the conversion happened
 immediately. Waiting a turn raised cost by 0.027%.
 
+[Can fresh examples prevent a bad local repair?](supplement/research-review/protocol.md)
+The next study sets aside up to 256 unused problems. It compares
+repeating the four known examples with asking for one, four or eight
+new checks before keeping a local proposal. The final audit uses a
+separate pool.
+
 ## Contents
 
 | PDF | Question |
