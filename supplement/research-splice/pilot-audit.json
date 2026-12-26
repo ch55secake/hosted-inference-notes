@@ -1,0 +1,21 @@
+{
+  "changed": [
+    [
+      1117596,
+      "a571c16946650e6a2a869fe10a17feec96de24c40a19656fdd8e4e6f324a5319",
+      "changed"
+    ]
+  ],
+  "totals": {
+    "blind_timeout": 1,
+    "changed": 1,
+    "distinct_per_start": 180,
+    "green_original": 61,
+    "green_recheck": 61,
+    "initial_disagreement": 0,
+    "joint_original": 46,
+    "joint_recheck": 47,
+    "recheck_timeout": 1,
+    "starts": 48
+  }
+}
