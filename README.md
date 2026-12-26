@@ -25,7 +25,9 @@ The follow-up compares bounded changes to a rejected program with a second
 model request. It includes 412 Python submissions on 154 RunBugRun problems
 and a separate transfer check on the 164 HumanEvalFix functions. The
 [enrollment record](supplement/research-splice/membership.json) fixes the
-samples and input digests before grading.
+samples and input digests before grading. The
+[independent counter](supplement/research-splice/verify.py) reproduces
+the pilot from the numeric records.
 
 [Selecting a row on a real issue](supplement/research-handles/protocol.md).
 On 144 different repositories the next study asks which visible row
@@ -38,6 +40,13 @@ In an [archive replay](supplement/research-handles/archive/README.md)
 a rule that charges for a short explanation saved 10.89% of Qwen view
 tokens and 0.21% on o200k_base against compact absolute line numbers.
 This requires a host that knows the exact view behind each selection.
+
+[Five edit locations from one token](supplement/research-ranking/README.md).
+When a tool exposes first-token scores, we can rank multiple labels
+without asking the model to write a list. We will compare both approaches
+on 201 issues, including 57 additional repositories. A lexical shortlist
+reduces the median view from 373 nonblank rows to 54. Incorrect omissions
+count against the shorter view.
 
 ## Contents
 
