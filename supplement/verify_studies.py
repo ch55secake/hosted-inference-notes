@@ -1,4 +1,4 @@
-"""One offline entry point for the recorded experiments in papers 01 through 16.
+"""Offline checks of recorded experiments for the collection and its supplements.
 
 Python 3.11+ standard library only. No model calls or task program execution.
 Run this file from the supplement. Supply one or more two-digit numbers
@@ -129,12 +129,18 @@ def sixteen():
         run("handles", "recover.py", size, expected=f"fallback-{size}.json")
 
 
+def twenty_three():
+    fingerprints("reread", "protocol.sha256")
+    run("reread", "-m", "unittest", "discover")
+
+
 STUDIES = {
     "01-12": earlier,
     "13": thirteen,
     "14": fourteen,
     "15": fifteen,
     "16": sixteen,
+    "23": twenty_three,
 }
 
 

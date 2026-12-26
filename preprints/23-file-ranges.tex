@@ -1,0 +1,498 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={When Can a Coding Agent Reuse a File View?},
+  pdfauthor={},
+  pdfsubject={Working paper 23},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{When Can a Coding Agent Reuse a File View?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A coding agent asks for lines it has already seen. Can the editor
+return the same bytes without loading the file again? We study 45,593
+finite range requests in 4,701 OpenHands trajectories. A cache that
+clears a path only on editor writes to it gives 34 wrong answers in
+8,037 attempts. The archive lacks file versions. We optimize over
+all partitions into file generations compatible with the displayed
+rows under a serialized model of changes. A validated cache could
+answer 423 to 7,412 requests. It gains 416 to 6,844 over caching
+identical arguments. Only 8 to 309 additional reads require combining
+several views after allowing extraction from a single view. With arbitrary background
+writes the lower bound falls to zero. These are potential savings in
+host content reads. The model receives the full original responses.
+\end{abstract}
+
+\section{A smaller request for the same file}
+
+An editor has shown lines 40--99 and 100--135. The agent asks for
+85--115. Neither earlier request has the same arguments. Together
+the two responses contain every requested row. If the agent asks
+for 85--95 instead, the first response alone suffices. How often is
+combining views worth the effort beyond finding a single containing
+view?
+
+There is a missing premise. A test run between the two reads might
+rewrite the file. Even perfect agreement of a few overlapping lines
+would leave other lines in doubt. In a live system a trusted version
+check can settle the matter. An archived conversation usually records
+the request and the answer, with no version attached. We ask how far
+the two observations constrain the answer to the engineering question.
+
+\paragraph{Prior work.}
+Semantic caching uses descriptions of previous results to answer new
+queries~\cite{dar}. HTTP allows combining ranges of a representation
+with a common strong validator~\cite{http}. In coding agents, an
+analysis script for Claude Code logs already distinguishes repeated
+output from contained line ranges~\cite{logs}. The \texttt{sqz}
+tool can replace a previously seen range with a reference~\cite{sqz}.
+Pan and Wang study how to trace the actual source of work shared
+among tool requests~\cite{pan}. We keep the full response and ask
+how many host reads could be avoided under different possible
+histories of the same files. Each comparison uses one common history.
+
+\section{What the editor can reuse}
+
+\subsection{An ordinary text view}
+
+Consider an authorized read of a regular text file. Line numbers are
+one-based and inclusive. A finite request is a pair of integers
+$1\leq a\leq b$. An omitted range requests the whole file. An end
+of $-1$ requests the remainder through the last line. We count
+only finite requests as possible savings. All three kinds of view
+can supply evidence.
+
+We use the numbered format of the archived OpenHands
+editor~\cite{editor}. A complete view must have the exact header with
+the requested path, consecutive decimal labels padded to at least six
+columns, one separating tab per label and a line feed after each
+displayed row. Extra tabs in the payload are preserved. A complete
+finite response must contain exactly $b-a+1$ rows. We reject clipping
+markers, bodies exceeding 16,000 characters before numbering, unsupported
+line separators and other formats. We exclude empty files as sources.
+
+The whole-file renderer splits on line feeds. A final line feed therefore
+produces an additional numbered empty field. Remove exactly that field
+and retain the final-newline flag. In a ranged response retain every
+numbered row, including a blank last row. For instance a file containing
+one word followed by two line feeds supplies two real lines. A request
+for line three cannot be satisfied by the empty field printed at the
+end of its whole view. We assume ordinary files whose decoded rows
+are stable under these rendering conventions.
+
+\subsection{Four ways to answer a request}
+
+Start with no history. Within a file generation retain every eligible
+observation, including those served from the cache. All four policies
+therefore see the same response intervals. They differ only in when
+the editor can omit a content load.
+\begin{description}
+\item[Literal] Reuse an earlier finite request with the same endpoints.
+\item[Whole] Also allow extraction from a complete whole-file response.
+\item[Single] Allow extraction from any one earlier containing interval.
+\item[Union] Require each requested line to appear in at least one earlier
+interval. Different lines may come from different intervals.
+\end{description}
+A hit returns the ordinary path header and all requested numbered
+lines, subject to the original display limit. We form the candidate
+from earlier rows and the new request alone, then compare the entire
+UTF-8 encoding with the recorded tool response. A miss follows the
+usual read path. This design leaves both the model inputs and the
+number of logical tool invocations intact.
+
+A working host would check current authorization, file identity,
+generation, access scope and rendering policy before delivery. The
+check and the read it represents must refer to one consistent snapshot.
+A path can be rebound, and an edit through an alias can affect the
+same object. Even a modification timestamp can miss updates between
+clock ticks, a distinction made explicitly in NFSv4.1~\cite{nfs}.
+The host must also preserve ordinary error, audit and permission
+handling. If it lacks these guarantees, it should fetch the requested
+content normally.
+
+\section{Bounds from missing versions}
+
+\subsection{Which changes are possible?}
+
+Group views by issue and literal path. Clear the path on any editor
+operation other than a view on it, including failed writes. Also clear
+it on an unsupported view of that path. These conservative resets
+divide its observations into independent segments. They discard
+potentially useful information. Each segment starts with an empty
+cache even if the file happened to stay unchanged.
+
+Inside a segment allow a new generation between successive observations
+if at least one non-view tool action intervenes. This includes shell
+commands, edits of other paths that might be aliases, and even
+bookkeeping tools. An unmatched action or a later user intervention
+also allows a change. We call such a boundary a \emph{gap}. Allow
+each path to change independently at each gap. A cut at a gap starts
+a new generation, even if the visible rows agree. Several actions in
+one gap can induce only one such cut for this path.
+
+We assume no change within an uninterrupted run of views. A background
+writer would violate this assumption. Our controls also consider the
+case in which every pair of observations can be separated. We infer
+no constraints from command spellings, other paths or rejected displays.
+These choices define a model of retained observations. They do not
+recover the full set of states reachable by executing the recorded
+commands.
+
+\paragraph{Compatibility.}
+Two observations in one generation must agree on every common line.
+A whole or through-end view fixes the last line. Any other observed
+endpoint must fit, and two fixed last lines must agree. Two whole
+views must agree on the terminal line feed. Pairwise compatibility
+suffices in this model. Merge the observed rows, choose the fixed
+length if supplied and otherwise the largest observed endpoint,
+and fill any unseen positions with blank lines. Use the observed
+terminal flag if supplied and a final line feed otherwise. This
+constructs a witness file for the retained line constraints.
+
+\subsection{A common partition for both policies}
+
+Index the $m$ observations of a segment by $1,\ldots,m$. For
+observation $j$ let $f_j$ be one plus the latest incompatible
+earlier index, using zero for the missing index. A block $[s,t]$
+can be a generation precisely when its boundaries are permitted
+and $f_j\leq s$ for every $j$ in the block. An incompatible pair
+would violate this inequality at its later member. Conversely the
+inequalities rule out every such pair.
+
+Write $I_j$ for the observed interval. For a finite request set
+\[
+ u_j=\min_{n\in I_j}\max(\{i<j:n\in I_i\}\cup\{0\}).
+\]
+The inner maximum is the latest earlier observation of line $n$.
+Union can answer the request in a compatible block starting at $s$
+exactly when $s\leq u_j$. For Single use the latest earlier interval
+containing $I_j$. For Literal use the latest identical finite request.
+For Whole take the later of the Literal index and the latest complete
+whole view. As above a missing index is zero. All thresholds for a
+nonfinite demand are zero.
+
+The threshold calculation has a useful verification property.
+If any compatible block claims a hit, the most recent earlier
+observation of \emph{every} requested row lies inside that block.
+Thus every such block predicts the same bytes. We can check all
+potential hits by comparing one candidate per covered request,
+before we know which partition will optimize the total. Compatibility
+uses the recorded answer only to constrain histories in the offline
+analysis. A live cache would have to establish freshness separately.
+
+Let $w(s,t)$ be the sum of hits in a block, or the sum of differences
+of two hit indicators on that \emph{same} block. The largest feasible
+total solves the standard additive partition recurrence~\cite{partition}
+\[
+ D(0)=0,\qquad
+ D(t)=\max_{s:\,[s,t]\ \text{admissible}}
+            \{D(s-1)+w(s,t)\}.
+\]
+Use only reachable predecessors. Replacing maximum with minimum gives
+the other endpoint. Every path of blocks specifies a compatible history
+by the witness construction. Every history supplies such a path.
+Summing the separate optima over independent segments therefore gives
+sharp endpoints for each objective in the model. The optimizing history
+can differ across objectives. Given thresholds and compatibility,
+incrementally extending the blocks takes quadratic time per segment.
+
+\paragraph{Why subtraction fails.}
+Suppose a file is read in the order
+$[1,2]$, a possible change, $[1,1]$, $[2,2]$, $[1,2]$.
+All returned rows agree. Without a cut, Single and Union each save
+three reads. With a cut, only Union can serve the final request and
+neither smaller request hits. Subtracting the two maximum counts gives
+zero. The largest paired gain is one. Cutting at every gap minimizes
+each policy's absolute hit count, yet can increase their difference.
+
+\section{Evaluation on recorded tool calls}
+
+\subsection{Population and decision}
+
+The Nebius SWE-rebench archive contains 67,074 trajectories produced by
+Qwen3-Coder-480B-A35B-Instruct with OpenHands 0.54.0~\cite{archive}.
+As in paper~14, take one trajectory per repository and issue by the
+smallest SHA-256 of its identifier. The first hexadecimal digit of
+the digest of the lowercase repository name assigns digits 0--2 to
+development and all others to evaluation. We obtain 1,605 development
+issues in 350 repositories and 4,701 evaluation issues in 1,473
+repositories. Selection ignores resolution. Earlier studies used these
+histories for other endpoints. We recorded this analysis plan before
+scoring cache coverage on the evaluation repositories.
+
+Require one structured editor call followed immediately by the
+matching tool name and identifier. A view has a command, a string
+path and optionally a range. The evaluation set has 299,479 assistant
+turns, 294,762 tool observations and 77,329 paired views. Among
+45,593 finite requests, 2,261 return errors, four contain clipping
+markers and five fail other format checks. All remain in the
+denominator. The 43,323 accepted finite views, 16,618 whole views and
+1,090 through-end views give 61,031 observations in 35,763 segments.
+No archived command or source file was executed.
+
+The primary endpoint is the minimum paired gain of Union over Literal
+per finite request. The plan requires compatible observations, exact
+reconstruction and a lower repository percentile above 0.5\%. A
+secondary question asks whether the upper percentile for the maximum
+gain over Single stays below 1\%. These are engineering thresholds.
+For each endpoint we resample whole repositories with replacement
+10,000 times with seed 261223, pooling counts within each draw.
+Percentiles describe variation among repositories. The span of
+compatible histories is a separate source of uncertainty.
+
+\subsection{How much a containing view buys}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Host reads saved out of 45,593 finite requests, with
+2.5th and 97.5th repository percentiles in brackets. Paired gains
+use common histories.}
+\label{tab:main}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+&\multicolumn{2}{c}{Minimum}&\multicolumn{2}{c}{Maximum}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Policy & Count & Percent [interval] & Count & Percent [interval]\\
+\midrule
+Literal & 7 & 0.015 [0.005, 0.028] & 578 & 1.268 [1.157, 1.384]\\
+Whole & 192 & 0.421 [0.343, 0.507] & 3,611 & 7.920 [7.263, 8.658]\\
+Single & 415 & 0.910 [0.811, 1.018] & 7,108 & 15.590 [15.033, 16.179]\\
+Union & 423 & 0.928 [0.827, 1.037] & 7,412 & 16.257 [15.715, 16.820]\\
+\midrule
+Union $-$ Literal & 416 & 0.912 [0.812, 1.022] & 6,844 & 15.011 [14.500, 15.550]\\
+Union $-$ Whole & 219 & 0.480 [0.413, 0.550] & 3,963 & 8.692 [8.300, 9.076]\\
+Union $-$ Single & 8 & 0.018 [0.007, 0.031] & 309 & 0.678 [0.583, 0.771]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On development, Union saves 164 to 2,616 of 16,515 finite reads.
+The evaluation results appear in Table~\ref{tab:main}. Both planned
+thresholds hold. Clearing on every possible change gives 423 exact
+answers, of which 415 can come from one earlier view. Only seven
+repeat a finite request still in the cache. The lower endpoint reaches 355
+issues and 257 repositories. At the upper endpoint Union can
+reach 3,282 issues and 1,138 repositories.
+
+Every potential hit includes a nonblank row. Counting only requests for
+multiple lines gives 418 to 7,390 Union hits. The full responses that
+can be served from earlier views contain 369,756 to 7,056,698 bytes of
+the 68,791,959 bytes returned on finite requests. The model still sees
+these bytes. Across all tool observations the hit counts correspond
+to 0.144--2.515\%.
+
+\paragraph{A single source versus a single stored view.}
+We added two exploratory checks after seeing the results.
+Single may search all earlier intervals. Retaining only the latest
+view per path, replacing it even on a hit, saves 307 to 3,819 reads.
+On common histories, Single gains 108 to 3,289 over this smaller cache
+and 408 to 6,541 over Literal. With every gap cleared, the 415 Single
+hits include 108 that the latest view misses.
+
+\paragraph{Which fraction of hits requires several views?}
+Let $U$ and $S$ be the Union and Single totals. To bound $(U-S)/U$,
+take a proposed fraction $p/q$ and maximize or minimize $q(U-S)-pU$
+per segment. Update the fraction from the selected totals until
+the objective is zero~\cite{ratio}. Since every history has $U>0$,
+no competing history then improves the fraction. The endpoints are
+$8/7{,}015$ and $285/755$. Combining views can account for
+0.114--37.748\% of hits while covering under 1\% of finite requests.
+
+\subsection{The cost of assuming stability}
+
+A cache without version checks predicts from the latest observed row
+at each position before consulting the current response.
+Never clearing the cache gives 4,821
+wrong answers in 14,160 attempts. Clearing on every same-path editor
+write attempt reduces this to 34 in 8,037 across 19 issues and 18
+repositories. In two of the 34 cases the editor actually returned an
+error. Clearing on unsupported views as well still leaves 31 wrong
+answers in 7,444 attempts. Of the 7,413 matching predictions,
+at most 7,412 are possible in one compatible history.
+
+One segment explains the difference. A whole view shows 136 lines.
+The next three views ask for lines 10--20, 10--25 and 10--20.
+Each disagrees with the immediately preceding view on shared rows.
+The final request, for lines 30--50, matches the initial view byte
+for byte on those rows. That first view is the only source of these
+lines. Every compatible history has already invalidated it.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Minimum Union hits for each budget beyond the 43 required cuts.
+One change separates consecutive views of one path.}
+\label{tab:gaps}
+\begin{tabular}{r@{\hspace{1.6em}}lr}
+\toprule
+Extra changes & Remaining opportunities & Minimum hits\\
+\midrule
+0     & \rule{148.24pt}{4pt} & 7,412\\
+149   & \rule{136.00pt}{4pt} & 6,800\\
+748   & \rule{108.80pt}{4pt} & 5,440\\
+1,496 & \rule{83.48pt}{4pt}  & 4,174\\
+1,964 & \rule{74.12pt}{4pt}  & 3,706\\
+3,742 & \rule{38.56pt}{4pt}  & 1,928\\
+5,247 & \rule{8.46pt}{4pt}   & 423\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Sensitivity to hidden changes.}
+Of 15,011 possible gaps, at least 43 cuts are jointly necessary in
+35 segments. No two incompatible observations fall in the same
+uninterrupted run. At the minimum cut count, both endpoints for
+Union are 7,412.
+
+To vary the count we retain the smallest and largest
+totals for each exact number of cuts in the recurrence, then distribute
+a global budget across segments. With 1,963 extra cuts the smallest
+total is 3,707. One more can halve maximum coverage
+(Table~\ref{tab:gaps}). One shell action could affect several paths.
+These counts do not estimate the number of commands that wrote files.
+If changes are possible even between successive views, cutting before
+every observation gives zero hits.
+
+\section{Checks and implications for a host}
+
+\paragraph{Independent reconstruction.}
+One parser reconstructed labels from row positions. A second copied
+earlier numbered byte strings directly. Both agreed on every retained
+interval, incompatibility threshold and eligible prediction.
+A separate scorer enumerated 180,317 partitions across evaluation
+segments, including 180,218 compatible ones. Its sets of observed
+row numbers reproduced all hit and paired gain bounds. Minimizing
+cuts per target loss independently reproduced the sensitivity curve.
+
+\paragraph{A versioned store.}
+We also exercised an in-memory host that checks access on every request.
+The store owns the object identities and generations. It serializes
+access and provides an identity and version before loading content.
+For each of 45 three-line texts, take two arbitrary views from ten
+choices followed by one of six finite requests. The texts vary blank
+rows, tabs, non-ASCII characters and terminal line feeds. The resulting
+27,000 sequences contain 81,000 requests per policy. Literal, Whole,
+Single and Union avoid respectively 6,750, 12,960, 28,485 and 29,655
+backend reads. Every returned byte agrees with the uncached renderer.
+
+For every ordered pair of these texts we then test replacement at the
+same generation number, writes through an alias, changes of principal
+and display policy, revoked and restored access, and invalid bounds.
+Each policy handles another 24,300 requests, including 2,025 denials.
+All results agree and no denied read loads content. These are controlled
+checks of an implementation with trusted metadata. A concurrent editor
+would also need to prevent a write or a permission change from slipping
+between validation and use. The synthetic store has no such races.
+
+\paragraph{What to measure before adoption.}
+For an illustrative calculation let a displaced content load cost $R$
+and let the added work per finite request cost $C$, including validation
+and cache maintenance. With $H$ hits, net savings require
+$C/R < H/45{,}593$ at uniform costs. The conservative endpoint permits
+only 0.928\% of a load per request. Reading the file to compute its
+version would consume that saving. An existing immutable snapshot
+or a store that supplies versions as part of access control is a
+more promising setting.
+
+This archive covers one editor format and one agent population.
+It contains no measurement of time saved, physical disk accesses,
+provider charges or changes in issue resolution.
+Logging a trusted version alongside each view would identify the
+actual coverage under the tested policies. Where those versions
+already exist, the measurements favor testing extraction from a
+single earlier view first.
+
+\paragraph{Reproduction.}
+The \texttt{research-reread} supplement contains the protocol, two
+parsers, numerical ledgers, dynamic program, independent enumeration
+and synthetic store. The ledgers omit paths and source text. The
+offline tests verify counts and compatibility. Checking the original
+response bytes requires the public archive.
+
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem{dar}
+S.~Dar, M.~J.~Franklin, B.~T.~J\'onsson, D.~Srivastava and M.~Tan.
+\href{https://www.vldb.org/conf/1996/P330.PDF}
+{Semantic data caching and replacement}. VLDB, 1996.
+
+\bibitem{http}
+R.~Fielding, M.~Nottingham and J.~Reschke, editors.
+\href{https://www.rfc-editor.org/rfc/rfc9111.html\#section-3.4}
+{HTTP caching, section 3.4, Combining partial content}. RFC~9111, 2022.
+
+\bibitem{logs}
+harrison001.
+\href{https://gist.github.com/harrison001/76250b61ad665bf9a377e7096dffdbe0}
+{Count repeated tool output in Claude Code logs}. Public analysis script.
+
+\bibitem{sqz}
+\texttt{sqz} contributors.
+\href{https://github.com/ojuschugh1/sqz/blob/main/docs/stop-rereading-files.md}
+{How to stop AI coding agents from re-reading the same files}.
+Project documentation.
+
+\bibitem{pan}
+J.~Pan and W.~Wang.
+\href{https://arxiv.org/abs/2612.04590}
+{Which read supplied that reply? Auditing shared and cached MCP work}.
+2026.
+
+\bibitem{editor}
+OpenHands contributors.
+\href{https://github.com/OpenHands/OpenHands/blob/4aae68ae53477d05010a509f1f1e3f02e61b1831/pyproject.toml}
+{OpenHands 0.54.0 dependency specification} and
+\href{https://pypi.org/project/openhands-aci/0.3.1/}
+{OpenHands ACI 0.3.1}, editor package, 2025.
+
+\bibitem{nfs}
+D.~Noveck, editor, and C.~Lever.
+\href{https://www.rfc-editor.org/rfc/rfc8881.html\#section-10.3.1}
+{NFS version 4 minor version 1 protocol, section 10.3.1}.
+RFC~8881, 2020.
+
+\bibitem{partition}
+B.~Jackson et al.
+\href{https://arxiv.org/abs/math/0309285}
+{An algorithm for optimal partitioning of data on an interval}.
+2003.
+
+\bibitem{archive}
+M.~Trofimova et al.
+\href{https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories}
+{OpenHands trajectories with Qwen3-Coder-480B-A35B-Instruct}.
+Nebius, 2025. Dataset revision \texttt{35455389ab51}.
+
+\bibitem{ratio}
+W.~Dinkelbach.
+\href{https://doi.org/10.1287/mnsc.13.7.492}
+{On nonlinear fractional programming}. Management Science
+13(7), 492--498, 1967.
+
+\end{thebibliography}
+\end{document}

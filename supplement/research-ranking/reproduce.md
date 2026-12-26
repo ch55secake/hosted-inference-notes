@@ -93,7 +93,7 @@ a specific model, verify the files at the intended model path with
 For the published run we observed the launch command during
 generation, checked every file under its model path and recorded a
 digest of the complete rows written up to that point. The
-[manifest](runs.json) links that partial journal to the final journal
+`runs.json` manifest links that partial journal to the final journal
 and its 804-request published ledger. The model association is an
 experiment record. The public checks verify the snapshot manifest,
 generator and ledger digests. They cannot infer which model produced

@@ -1,0 +1,350 @@
+{
+  "change_budget": {
+    "curve_sha256": "0eb84bac9015469c964806660b51b538ca73484a1a5a2e2377b5d0ce41f1f307",
+    "extra_cuts_min_hits": [
+      [
+        0,
+        2616
+      ],
+      [
+        55,
+        2397
+      ],
+      [
+        278,
+        1882
+      ],
+      [
+        557,
+        1444
+      ],
+      [
+        1394,
+        607
+      ],
+      [
+        1837,
+        164
+      ],
+      [
+        2789,
+        164
+      ],
+      [
+        4183,
+        164
+      ],
+      [
+        5578,
+        164
+      ]
+    ],
+    "extra_to_half_maximum": 693,
+    "extra_to_minimum": 1837,
+    "min_hits_at_half_and_previous": [
+      1308,
+      1309
+    ],
+    "minimum_cuts": 15,
+    "minimum_cuts_hits": [
+      2616,
+      2616
+    ],
+    "possible_cuts": 5593
+  },
+  "conclusions": {
+    "compatible": true,
+    "maximum_over_single_below_one_percent": true,
+    "minimum_over_literal_exceeds_half_percent": true,
+    "minimum_with_unrestricted_background_writes": 0
+  },
+  "counts": {
+    "abstained": 0,
+    "bounded_sources": 15674,
+    "contradictions": 0,
+    "end_sources": 355,
+    "finite": 16515,
+    "finite_bytes": 24397926,
+    "finite_clips": 0,
+    "finite_errors": 841,
+    "finite_issues": 1587,
+    "flush_literal_bytes": 1480,
+    "flush_literal_hits": 2,
+    "flush_literal_issues": 2,
+    "flush_literal_multi": 2,
+    "flush_literal_nonblank": 2,
+    "flush_literal_repos": 2,
+    "flush_over_literal_bytes": 122783,
+    "flush_over_literal_hits": 162,
+    "flush_over_literal_issues": 127,
+    "flush_over_literal_multi": 161,
+    "flush_over_literal_nonblank": 162,
+    "flush_over_literal_repos": 70,
+    "flush_over_single_bytes": 3262,
+    "flush_over_single_hits": 4,
+    "flush_over_single_issues": 4,
+    "flush_over_single_multi": 4,
+    "flush_over_single_nonblank": 4,
+    "flush_over_single_repos": 4,
+    "flush_over_whole_bytes": 64273,
+    "flush_over_whole_hits": 90,
+    "flush_over_whole_issues": 83,
+    "flush_over_whole_multi": 90,
+    "flush_over_whole_nonblank": 90,
+    "flush_over_whole_repos": 46,
+    "flush_single_bytes": 121001,
+    "flush_single_hits": 160,
+    "flush_single_issues": 126,
+    "flush_single_multi": 159,
+    "flush_single_nonblank": 160,
+    "flush_single_repos": 71,
+    "flush_union_bytes": 124263,
+    "flush_union_hits": 164,
+    "flush_union_issues": 128,
+    "flush_union_multi": 163,
+    "flush_union_nonblank": 164,
+    "flush_union_repos": 71,
+    "flush_whole_bytes": 59990,
+    "flush_whole_hits": 74,
+    "flush_whole_issues": 46,
+    "flush_whole_multi": 73,
+    "flush_whole_nonblank": 74,
+    "flush_whole_repos": 38,
+    "forced_segments": 13,
+    "gaps": 5593,
+    "invalid_covered": 0,
+    "issues": 1605,
+    "later_users": 8,
+    "length_conflicts": 3,
+    "local_covered": 2623,
+    "local_matches": 2617,
+    "local_wrong": 6,
+    "max_gaps": 15,
+    "max_literal_bytes": 200760,
+    "max_literal_hits": 216,
+    "max_literal_issues": 190,
+    "max_literal_multi": 216,
+    "max_literal_nonblank": 216,
+    "max_literal_repos": 86,
+    "max_over_literal_bytes": 2185219,
+    "max_over_literal_hits": 2403,
+    "max_over_literal_issues": 1118,
+    "max_over_literal_multi": 2396,
+    "max_over_literal_nonblank": 2403,
+    "max_over_literal_repos": 288,
+    "max_over_single_bytes": 168453,
+    "max_over_single_hits": 104,
+    "max_over_single_issues": 92,
+    "max_over_single_multi": 104,
+    "max_over_single_nonblank": 104,
+    "max_over_single_repos": 43,
+    "max_over_whole_bytes": 1366910,
+    "max_over_whole_hits": 1526,
+    "max_over_whole_issues": 803,
+    "max_over_whole_multi": 1522,
+    "max_over_whole_nonblank": 1526,
+    "max_over_whole_repos": 206,
+    "max_single_bytes": 2217785,
+    "max_single_hits": 2515,
+    "max_single_issues": 1124,
+    "max_single_multi": 2508,
+    "max_single_nonblank": 2515,
+    "max_single_repos": 294,
+    "max_union_bytes": 2383193,
+    "max_union_hits": 2616,
+    "max_union_issues": 1144,
+    "max_union_multi": 2609,
+    "max_union_nonblank": 2616,
+    "max_union_repos": 296,
+    "max_whole_bytes": 1049992,
+    "max_whole_hits": 1141,
+    "max_whole_issues": 619,
+    "max_whole_multi": 1137,
+    "max_whole_nonblank": 1141,
+    "max_whole_repos": 215,
+    "min_literal_bytes": 1480,
+    "min_literal_hits": 2,
+    "min_literal_issues": 2,
+    "min_literal_multi": 2,
+    "min_literal_nonblank": 2,
+    "min_literal_repos": 2,
+    "min_over_literal_bytes": 122783,
+    "min_over_literal_hits": 162,
+    "min_over_literal_issues": 127,
+    "min_over_literal_multi": 161,
+    "min_over_literal_nonblank": 162,
+    "min_over_literal_repos": 70,
+    "min_over_single_bytes": 2430,
+    "min_over_single_hits": 3,
+    "min_over_single_issues": 3,
+    "min_over_single_multi": 3,
+    "min_over_single_nonblank": 3,
+    "min_over_single_repos": 3,
+    "min_over_whole_bytes": 64273,
+    "min_over_whole_hits": 90,
+    "min_over_whole_issues": 83,
+    "min_over_whole_multi": 90,
+    "min_over_whole_nonblank": 90,
+    "min_over_whole_repos": 46,
+    "min_single_bytes": 121001,
+    "min_single_hits": 160,
+    "min_single_issues": 126,
+    "min_single_multi": 159,
+    "min_single_nonblank": 160,
+    "min_single_repos": 71,
+    "min_union_bytes": 124263,
+    "min_union_hits": 164,
+    "min_union_issues": 128,
+    "min_union_multi": 163,
+    "min_union_nonblank": 164,
+    "min_union_repos": 71,
+    "min_whole_bytes": 59990,
+    "min_whole_hits": 74,
+    "min_whole_issues": 46,
+    "min_whole_multi": 73,
+    "min_whole_nonblank": 74,
+    "min_whole_repos": 38,
+    "never_candidates": 4815,
+    "never_wrong": 1521,
+    "never_wrong_issues": 836,
+    "nonviews": 78482,
+    "observations": 21327,
+    "own_candidates": 2812,
+    "own_resets": 17196,
+    "own_wrong": 6,
+    "own_wrong_issues": 6,
+    "own_wrong_repos": 5,
+    "repos": 350,
+    "row_conflicts": 17,
+    "segments": 12189,
+    "strict_candidates": 164,
+    "strict_wrong": 0,
+    "terminal_conflicts": 0,
+    "tools": 105620,
+    "turns": 107232,
+    "unpaired_calls": 1604,
+    "unpaired_tools": 0,
+    "unsupported": 5811,
+    "views": 27138,
+    "whole_sources": 5298
+  },
+  "ledger_sha256": "664ff52b86f3cee5ecb0e8acf3ea501909efa4c061c12ea9da6e2bab936f35f9",
+  "resampling": {
+    "flush_literal_hits_per_finite": [
+      0.0,
+      0.000353184978853428
+    ],
+    "flush_over_literal_hits_per_finite": [
+      0.0075902609815538735,
+      0.013244522852670361
+    ],
+    "flush_over_single_hits_per_finite": [
+      4.588521229238687e-05,
+      0.0005643420520984559
+    ],
+    "flush_over_whole_hits_per_finite": [
+      0.004475114000684415,
+      0.0065172986287355475
+    ],
+    "flush_single_hits_per_finite": [
+      0.007488682409811928,
+      0.013124212348953543
+    ],
+    "flush_union_hits_per_finite": [
+      0.007661587821703438,
+      0.01346365893913678
+    ],
+    "flush_whole_hits_per_finite": [
+      0.0024304640753568005,
+      0.007730266372224533
+    ],
+    "max_literal_hits_per_finite": [
+      0.011536027028712733,
+      0.015304844775999624
+    ],
+    "max_over_literal_hits_per_finite": [
+      0.13145700209422234,
+      0.16399082900082546
+    ],
+    "max_over_literal_issues_per_issues": [
+      0.6664167205631453,
+      0.7210366754598397
+    ],
+    "max_over_single_hits_per_finite": [
+      0.004537710964608612,
+      0.007617656292363726
+    ],
+    "max_over_single_issues_per_issues": [
+      0.037212591128389316,
+      0.07415400983499996
+    ],
+    "max_over_whole_hits_per_finite": [
+      0.0836840647903181,
+      0.09818977549208158
+    ],
+    "max_single_hits_per_finite": [
+      0.136836589293989,
+      0.17214281436353057
+    ],
+    "max_union_bytes_per_finite_bytes": [
+      0.08749142048197171,
+      0.11140225946974987
+    ],
+    "max_union_hits_per_finite": [
+      0.14350849501358037,
+      0.17763470787754668
+    ],
+    "max_union_issues_per_issues": [
+      0.6836864101999962,
+      0.736842825060463
+    ],
+    "max_whole_hits_per_finite": [
+      0.05022912685944419,
+      0.09318655661192456
+    ],
+    "min_literal_hits_per_finite": [
+      0.0,
+      0.000353184978853428
+    ],
+    "min_over_literal_hits_per_finite": [
+      0.0075902609815538735,
+      0.013244522852670361
+    ],
+    "min_over_literal_issues_per_issues": [
+      0.06621283960733958,
+      0.09442756879879462
+    ],
+    "min_over_single_hits_per_finite": [
+      0.0,
+      0.0004744591416372725
+    ],
+    "min_over_single_issues_per_issues": [
+      0.0,
+      0.004562147951871477
+    ],
+    "min_over_whole_hits_per_finite": [
+      0.004475114000684415,
+      0.0065172986287355475
+    ],
+    "min_single_hits_per_finite": [
+      0.007488682409811928,
+      0.013124212348953543
+    ],
+    "min_union_bytes_per_finite_bytes": [
+      0.0037221298366763803,
+      0.007224554366087959
+    ],
+    "min_union_hits_per_finite": [
+      0.007661587821703438,
+      0.01346365893913678
+    ],
+    "min_union_issues_per_issues": [
+      0.06684620144745133,
+      0.09515488556874858
+    ],
+    "min_whole_hits_per_finite": [
+      0.0024304640753568005,
+      0.007730266372224533
+    ]
+  }
+}

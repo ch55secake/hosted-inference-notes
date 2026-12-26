@@ -78,10 +78,13 @@ the front can displace a successful answer. A [checked replay](supplement/resear
 bounds what can change when some retry outcomes are missing. No extra
 inference is needed.
 
-[Can a host reuse earlier file ranges?](supplement/research-reread/protocol.md)
-On development, reusing lines after other tools ran produced six stale
-answers among 2,812 predictions. We will bound how many exact reads
-a version-aware cache could avoid on the fixed evaluation traces.
+[23 · When can a coding agent reuse a file view?](preprints/23-file-ranges.pdf)
+A same-path write check returned 34 wrong answers on 8,037 reuse
+attempts. With validated file versions, the [range study](supplement/research-reread/README.md)
+bounds avoided host reads at 423–7,412 of 45,593 under its serialized
+change model. Combining several views adds only 8–309 reads beyond
+a single containing view. Untracked background writes erase the lower
+bound. The model still sees the full answer.
 
 [Can several passing edits justify skipping a request?](supplement/research-guard/protocol.md)
 On [development data](supplement/research-guard/development.json), allowing
