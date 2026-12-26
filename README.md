@@ -39,11 +39,12 @@ pairings. Two Astra tries were faster and passed more often than either
 mixed Astra and Sonnet order. The [offline audit](supplement/research-frontier/README.md)
 computes these bounds on a team's own trial records.
 
-[31 · Terminal waiting](supplement/research-poll/protocol.md)
-will measure how often a silent running command leads immediately to
-a poll that collects the exit. A [separate retry study](supplement/research-judge/protocol.md)
-will test whether shell failures near the end of a run tell us when a
-fresh attempt is worth the time.
+[31 · Does a running command need another model call?](preprints/31-waiting.pdf)
+In 2,061 of 9,612 Astra turns, all visible actions were empty-input
+polls. Only 73 matched a narrow rule for collecting a process exit
+after a silent launch. An [optional wait extension](supplement/research-poll/README.md)
+cut host responses from 144 to 96 on controlled schedules. It saved
+none on nine ordinary verification commands.
 
 [32 · Can specification length guide reasoning effort?](preprints/32-reasoning-effort.pdf)
 On 110 held-out TestSuiteBench applications, selecting low or medium
@@ -61,6 +62,10 @@ commands in consistently labelled 5.6 sessions. The
 found small local savings under explicit shell assumptions. Reusing
 a file view across attempts could return stale text even after two
 earlier attempts agreed.
+
+Three follow-ups examine [shell failures as a retry signal](supplement/research-judge/protocol.md),
+[Claude's explicit waits](supplement/research-sleep/protocol.md) and
+[recovering Claude cost estimates](supplement/research-usage/protocol.md).
 
 ## Earlier studies and paused experiments
 

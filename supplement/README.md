@@ -6,6 +6,8 @@
   Terminal-Bench submissions to 765 matching trials. The
   [30 · Two-attempt comparison and offline CSV audit](research-frontier/README.md) and
   [external check](research-transfer/protocol.md) use distinct tasks.
+* [31 · Waiting](research-poll/README.md) includes an optional host
+  extension, its measured response counts and the zero-gain control.
 * [32 · Reasoning effort](research-claude-sources/README.md) checks the
   cost comparison, usage accounting and project splits.
 * [33 · Literal file writes](research-parallel/README.md) verifies the
