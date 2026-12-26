@@ -1,6 +1,7 @@
 # Five edit locations from one generated token
 
 [Protocol](protocol.md) · [Checksums](frozen.sha256) · [Prompt digests](preflight.json)
+· [Hardware and time allocation](resources.md)
 · [Reproduction](reproduce.md) · [Extra repositories](transfer.json) · [Decision checks](verify_ranks.py)
 
 A tool can show a short label next to each possible edit location. At

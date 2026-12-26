@@ -57,19 +57,36 @@ timed eligibility screen, omit `--rebuild` and supply another empty
 directory. Machine-dependent timeouts can produce different membership.
 The published experiment always uses the same 384 problems.
 
-Run the 7B controller first. It searches at the time of the decision.
-The 4B controller uses its stored local results. Within each model,
-complete all first decisions, then the budget pass, then the displaced
-first calls. Use `--resume` only with an intact journal in the same
-directory and unchanged inputs. After a crash a request still in flight
-may have to be issued again. A complete recorded answer is reused.
+The [implementation amendment](../research-colab/phases.md) separates
+the local search, generation and visible checking into stages. We used
+the same Apple silicon machine throughout. The [driver](../research-colab/local-phases.sh)
+shows a fresh run with those adapters. It computes all 384 decisions
+before requesting any model replies, first for the 7B reader and then,
+with the same routing, for the 4B reader. It checks the whole model
+snapshot and issues two toy warm-ups per launch. The file names containing
+`remote` refer to the inference process, which ran locally.
+
+Start from the disposable copy, with absolute paths for `py` and `work`.
+Move aside the copy's pre-inference record to allow a new one.
 
 ```sh
-"$py" online.py "$d" 7 "$work/model"
-"$py" online.py "$d" 4 "$work/model2"
-"$py" commitments.py "$d" "$d/release"
-shasum -a 256 "$d"/release/*
+(
+    cd ../research-colab
+    mv routing.json "$work/original-routing.json"
+    sh local-phases.sh "$py" "$work"
+)
 ```
+
+In the measured run we preserved the routing file before continuing to
+inference. There was one interruption in the 7B first stage, during
+the fifteenth request. We used `generate_phase.py --resume` with
+the same arguments and the first 14 complete records. A resumed generator
+checks the existing prompt and response digests before making new calls.
+An unfinished request has no saved response. It must be started anew.
+We exclude the interrupted work from the measured durations. The
+original per-task [controller](online.py) remains available for use
+without grouping. Since timeouts can alter the choice, follow the staged
+procedure to reconstruct this experiment.
 
 Preserve a copy of the commitment and the two public decision ledgers
 before grading. In the disposable supplement, put the three new files
@@ -79,6 +96,7 @@ observations in that disposable tree only.
 
 ```sh
 cp "$d/release/choices.json" "$d"/release/decisions-*.jsonl .
+"$py" ../research-colab/precommit.py
 "$py" audit.py "$d" "$work/study.db" "$d/grades.jsonl"
 cp "$d/grades.jsonl" .
 for size in 7 4

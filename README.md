@@ -23,8 +23,8 @@ without asking the model to write a list. We will compare both approaches
 on 201 issues, including 57 additional repositories. A lexical shortlist
 reduces the median view from 373 nonblank rows to 54. The [zero-call search](supplement/research-ranking/coverage.json) hits
 70 issues with five guesses. The short view loses all visible targets
-on 57 issues, which count as misses. We will run the paired comparison
-on a [separate CUDA runtime](supplement/research-colab/README.md).
+on 57 issues, which count as misses. A [separate CUDA pilot](supplement/research-colab/README.md)
+timed eight requests. We will use a fresh local run for the comparison.
 
 [Can a repair agent skip the first request?](supplement/research-gate/protocol.md)
 The [new sample](supplement/research-gate/membership.json) contains 384
@@ -32,8 +32,8 @@ previously unused problems and 34,993 reserved input/output checks.
 A [live controller](supplement/research-gate/router.py) can take one
 locally confirmed proposal before asking the model. Subsequent requests
 recover the answers it skipped and measure the cost of spending the same
-call budget on retries. The [two-machine implementation](supplement/research-colab/phases.md)
-recorded [all local choices](supplement/research-colab/routing.json)
+call budget on retries. The [staged implementation](supplement/research-colab/phases.md)
+runs locally. It recorded [all choices](supplement/research-colab/routing.json)
 before sending any of the selected prompts. Fifty tasks have one locally
 confirmed answer, leaving 334 first requests. Reserved outcomes are unknown.
 

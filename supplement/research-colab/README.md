@@ -1,16 +1,31 @@
 # Running the model on a separate GPU
 
-The decision to move inference to a Google Colab runtime followed
-paper 16 and the development checks for papers 19 and 20. The
-[ranking study protocol](../research-ranking/protocol.md), the
-[time comparison](../research-draft/live.md) and the
+## Which runs used this setup?
+
+We tried a Tesla T4 after paper 16 and the development checks for
+papers 19 and 20. The [ranking protocol](../research-ranking/protocol.md),
+[time comparison](../research-draft/live.md) and
 [feedback study](../research-retry/live.md) were already fixed.
-No evaluation reply on those new calls was available at the time.
-The host and the GPU machine have different roles. The CUDA timings
-belong to the GPU runtime on which each complete comparison ran.
-They cannot be pooled with earlier Apple silicon times. Model weights,
-tokenizers and exact input messages stay pinned. Differences in kernels
-can change greedy decisions.
+For a speed check we measured eight 7B requests covering the first two
+issues in the ranking schedule. These took **132.585 seconds** in total.
+See the [device record](pilot-device.json), [timings](pilot-times.json)
+and [check against the fixed prompt schedule](check_pilot.py). Run
+`python3 -B check_pilot.py` here to reproduce the total. No CUDA
+predictions were scored. We stopped the pilot because of the time
+required to run the whole comparison. The two issues remain in the
+planned cohort and start again from fresh contexts on Apple silicon.
+
+All primary comparisons use the same local hardware within each study.
+We exclude all pilot requests from their estimates. Differences in
+kernels can affect both greedy replies and timing. The instructions
+below preserve the separate CUDA setup for reproduction of the pilot.
+
+The [staged routing design](phases.md) for paper 18 works with both
+roles on the same machine. We used its host and inference processes
+locally. This preserved the [384 decisions](routing.json) recorded before
+any model reply. The [reconstruction steps](../research-gate/reproduce.md)
+give the exact sequence. The procedures for papers 19 and 20 remain
+the ones in their respective local protocols.
 
 ## Selecting a location
 
