@@ -1,0 +1,63 @@
+{
+  "4": {
+    "always": {
+      "different": 1,
+      "n": 152,
+      "passed": 140,
+      "recheck_passed": 141,
+      "recheck_timeout": 1,
+      "timed_out": 2
+    },
+    "budget": {
+      "different": 1,
+      "n": 177,
+      "passed": 156,
+      "recheck_passed": 157,
+      "recheck_timeout": 1,
+      "timed_out": 3
+    },
+    "first": {
+      "different": 1,
+      "n": 175,
+      "passed": 154,
+      "recheck_passed": 155,
+      "recheck_timeout": 1,
+      "timed_out": 3
+    }
+  },
+  "7": {
+    "always": {
+      "different": 4,
+      "n": 166,
+      "passed": 152,
+      "recheck_passed": 156,
+      "recheck_timeout": 4,
+      "timed_out": 8
+    },
+    "budget": {
+      "different": 4,
+      "n": 195,
+      "passed": 172,
+      "recheck_passed": 176,
+      "recheck_timeout": 3,
+      "timed_out": 8
+    },
+    "first": {
+      "different": 4,
+      "n": 192,
+      "passed": 169,
+      "recheck_passed": 173,
+      "recheck_timeout": 3,
+      "timed_out": 8
+    }
+  },
+  "distinct": {
+    "different": 5,
+    "n": 863,
+    "passed": 341,
+    "recheck_passed": 346,
+    "recheck_timeout": 16,
+    "timed_out": 22
+  },
+  "reference_timeouts": 22
+}

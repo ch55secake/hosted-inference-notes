@@ -1,0 +1,536 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Can a Repair Agent Skip the First Request?},
+  pdfauthor={},
+  pdfsubject={Working paper 18},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Can a Repair Agent Skip the First Request?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Can a coding agent avoid asking for an initial rewrite? We test a
+bounded search over single changes to faulty Python programs. The
+agent skips a request when exactly one spelling passes four examples,
+no trial times out and a fresh interpreter confirms it. On 384 previously
+unused RunBugRun problems, it asks Qwen2.5-Coder-7B for 334 rewrites.
+We separately obtain the 50 answers the agent never requested.
+Always asking solves 152 tasks. The agent solves 169, reducing requests
+per solve by 21.77\% (paired 95\% interval 15.41--28.06\%). With
+Qwen3-4B the corresponding reduction is 20.93\%. Spending the saved
+requests on feedback adds three solves on the first model and two
+on the second. On both models the initial rule also accepts nine more
+programs that fail reserved tests. The result supports using local
+edits to generate proposals when tests and subsequent review are
+available. It gives no guarantee for automatic acceptance.
+\end{abstract}
+
+\section{Before the first request}
+
+Suppose an agent has a broken program, four examples and permission
+to ask for one rewrite. A local search finds a single changed program
+that passes the examples. The tempting calculation is to charge zero
+requests and count one success. The missing comparison is the answer
+the model would have given. If the local program fails a reserved test
+and the model would have passed, the agent traded a correct answer for
+a cheaper mistake.
+
+We make that comparison in two stages. First, an agent runs through a
+queue of problems and decides when to ask. It has no access to the
+unrequested answers. Once that pass is closed it can spend its unused
+requests on failed tasks. Finally, in a separate evaluation phase we
+ask the questions omitted in the first pass. This produces a paired
+comparison with a model called once per problem. Neither controller
+sees these last answers. All three phases make real local model calls.
+
+\paragraph{Prior work.}
+A cascade allocates queries between methods of different cost
+\cite{frugal}. In program repair a model can direct the use of tools
+\cite{agent}, or program analysis can refine patches supplied by a
+model~\cite{giant}. Oved and Wolf study a test-gated edit before a
+rewrite and derive an exact decomposition over the edits that pass
+\cite{rtr}. The placement of feedback and the cost of another attempt
+also matter~\cite{repair}. Passing a small test suite can leave
+substantial errors~\cite{overfit}.
+
+This paper tests a specific ordering in which a deterministic local
+search can entirely displace the initial language model request.
+The arithmetic of relative efficiency follows paper~15. Our new
+measurements concern a live queue, a refusal to rely on an interrupted
+search, a separately measured model answer for every omitted question,
+and the use of a fixed request budget across problems.
+
+\paragraph{Why investigate this rule?}
+In paper~15, searching the original source after a failed rewrite
+often improved a feedback loop. Trying that search before either call
+saved more requests, at a risk. On 164 injected bugs even a requirement
+of one passing spelling displaced five correct answers and gained three.
+On 412 natural submissions that order gained 24 and lost one. We
+therefore use new problems from the natural corpus, without claiming
+that they resolve the transfer problem on injected bugs. We also use a
+stronger cost comparator. The reference asks once for a full rewrite and
+never pays for a retry.
+
+\section{A live routing rule}
+
+\subsection{What the agent is allowed to see}
+
+The input consists of the problem statement, one faulty Python
+submission and four executable input/output examples. The local search
+uses the original source and those examples. The model, if called,
+receives the same examples and code with the statement and a request
+for a complete correction. Neither route sees a successful submission,
+a reserved grade or a reserved test supplied as such. Public statements
+may themselves contain examples. The agent never sends an accepted
+program to a user or repository. Every acceptance is a proposed repair.
+
+For each task, take the following actions in order.
+\begin{enumerate}
+\item Run a bounded search over one change to the supplied program.
+Record the first passing spelling, the number of distinct passing
+spellings, and whether any local trial timed out.
+\item If exactly one survives and the search had no timeout or other
+interruption, check that program in a fresh interpreter. Require the
+same text up to trailing whitespace, with all four examples still
+passing. On success keep this answer and issue no request.
+\item In every other case, request one complete rewrite. Check the
+answer against the examples. Keep a visible pass and mark a failure
+as unresolved. Close the first pass before any additional requests.
+\end{enumerate}
+
+The confirmation tests the portability of the proposed text through
+the same parsing interface used for model replies. It supplies no
+new input/output evidence. Uniqueness is restricted to spellings
+observed within the enumeration budget. Distinct spellings can
+implement the same function, and a unique survivor can return the wrong
+answer on the next input.
+
+\subsection{The bounded search}
+
+We use the fixed Python syntax-tree grammar from papers 11 and 15.
+On a compilable tree with at most 600 nodes, try at most 192 changes
+to one slot. Options include nearby literals, alternative binary
+operators and comparisons, variable substitutions, expression
+simplification, offsets by one and removal of a statement's effect.
+The enumerator keeps its fixed priority order. It checks a successful
+tree a second time after conversion back to Python source. Only the
+distinct portable texts that pass both checks count. It continues
+after finding a passing program, so that a second survivor can force
+a model request.
+
+An ordinary check of a model answer or a confirmation allows 250
+milliseconds for the examples. Each trial inside the search has a
+25 millisecond budget. The search stops at three such timeouts, and
+even one causes this policy to abstain. A separate one-second outer
+timer bounds a search subprocess. On expiry all of its intermediate
+results are discarded. We include the elapsed time for starting and
+stopping the worker. The recorded trial count is a lower bound because
+a killed worker cannot return a counter. It counts checks of tree
+variants and portable spellings. An initial check of the unchanged
+program also consumes worker time.
+
+\subsection{Spending the unused requests}
+
+Let $N$ denote the number of problems and $K$ the number of local
+confirmations that prevented a request. At the end of the first pass,
+select the first $R$ visibly failed model attempts in enrollment order,
+where $R$ is the smaller of $K$ and the number of such failures.
+Give each one feedback and ask for one more full rewrite. The model
+receives the original request and reply together with a compile or
+runtime diagnostic, or the first failed example with a bounded output
+excerpt. No retry can displace an accepted answer. The budget policy
+uses $N-K+R\leq N$ requests. It can still generate more tokens than
+the reference because the retry includes the first exchange.
+
+For evaluation, collect the omitted $K$ model responses after the
+budget phase closes. On the $N-K$ other problems the unconditional
+model reference uses the same first response the controller received.
+Thus the reference involves no imputation of model behavior. It is
+reconstructed from responses collected at different times. The
+experiment makes $N+R$ measured requests per model, plus warm-ups.
+
+\section{What follows from the counts}
+
+Write $S>0$ for baseline solves. Within the $K$ displaced questions
+let $G$ count problems solved only locally and $L$ those solved only
+by the model. If the first pass has positive solve count, its relative
+reduction in calls per solve is
+\[
+  1-\frac{(N-K)S}{N(S+G-L)}
+  =\frac{KS+N(G-L)}{N(S+G-L)}.
+\]
+On undisplaced questions the two systems use the same proposal.
+Hence the net change in solves is $G-L$, and exactly $K$ calls
+disappear. Substitution gives the identity. It can show an efficiency
+gain even if $G<L$. We therefore report both the ratio and the
+direction of the solve change.
+
+For the budget pass, let $B$ be the number of additional solves from
+the $R$ retries. Its corresponding reduction is
+\[
+   1-\frac{(N-K+R)S}{N(S+G-L+B)}.
+\]
+The fixed-count comparison $R=K$ improves exactly when $G+B>L$.
+This comparison puts no value on the difference between an unresolved
+task and a wrong answer accepted as correct. We report both. If
+reviewing a false acceptance costs $w$ equivalent requests, substitute
+$C+wF$ for $C$ on each side of the cost comparison, where $F$ counts
+false acceptances. The accompanying analysis gives the linear inequality
+in $w$ for each pair of policies.
+
+\section{Experimental design}
+
+\subsection{Enrollment}
+
+We use RunBugRun v2, which supplies pairs of programming contest
+submissions and executable tests~\cite{rbr}. The official training
+partition contains 163,163 active Python records on 1,640 problems.
+The word \emph{training} designates that partition. We did no fitting
+on these problems. Training exposure of the pretrained models is unknown.
+
+We screen in the digest order from paper~15. Require an eligible task
+statement with a single answer suited to whitespace-separated comparison,
+and at least twelve usable distinct input sequences. A retained pair
+has at most 2,048 input and output characters combined. The four visible
+examples have at most 320 each. We prefer up to two examples from the
+problem publishers and fill the remainder in digest order. Repeated
+input token sequences contribute at most once. Conflicting expected
+answers exclude the problem.
+
+For each problem consider up to the first 48 submissions in digest
+order, looking for a distinct program of 2--50 lines and at most
+1,500 characters that runs on every visible example and is wrong on
+at least one. The statement and source pass the published scope
+filters. We retain at most one program per problem. The first 816
+problems yield 480 such submissions. Among the rest, 134 lack
+sufficient tests, 125 lack an eligible faulty submission, 64 fall
+outside scope and 13 have unsuitable statements.
+
+Keep the first 384 eligible tasks after excluding overlap with the
+earlier pilot and main study, and within the new cohort, by problem ID,
+record ID, stripped program text and normalized task statement.
+This excludes all 48 pilot problems. The selected programs have
+a median of 15 lines. The 34,993 reserved comparisons range from
+8 to 154 per problem, with median 98. Rebuilding the visible and
+reserved files separately from the selected IDs reproduced both
+byte sequences before generation.
+
+\subsection{Generation and evaluation}
+
+The primary model is Qwen2.5-Coder-7B-Instruct. We repeat with
+Qwen3-4B-Instruct-2507, using the same recorded local search and
+confirmation decisions. Both use pinned four-bit MLX
+weights~\cite{mlx}, greedy decoding, a 512-token cap per answer, and
+a fresh conversation for each first attempt. Each run starts with
+two synthetic warm-ups. We use an Apple M5 Pro with 24 GB of unified
+memory, MLX 0.33.0 and MLX LM 0.32.2. There is no paid inference.
+The second model tests the value of displacing different model
+answers on identical tasks. It supplies no new independent problems.
+
+Before generation we amended the implementation to separate the
+search, request and checking steps. We ran both processes on the
+same machine. All 384 local decisions were fixed in enrollment order
+before the first model response. No decision depends on an earlier
+task's reply. Grouping the searches could affect timeout behavior.
+We launched the model anew for each phase, recording every complete
+reply before visible checking. One launch was interrupted during the
+fifteenth first request on the 7B model. We checked and retained the
+14 completed replies, then resumed at request 15. We exclude unfinished
+work and warm-ups from the measured times and give no uninterrupted
+wall time for this phase. We recorded a digest of each closed phase.
+
+The selected texts, visible decisions and requests for both models
+are committed by digest before the reserved audit. Python 3.13
+subprocesses on macOS restrict imports, builtins, arithmetic, input
+and output, with a deny-by-default operating system sandbox. This is
+a benchmark evaluator. Some ordinary Python programs can fail in it.
+Each distinct proposal per task receives one audit with a one-second
+budget for all the reserved examples. A separate audit doubles the
+budget without revisiting the visible decision. We also evaluate the
+supplied fixes as a calibration.
+
+A solve requires the visible pass and every reserved comparison. An
+accepted program that fails any reserved test is a false acceptance.
+We include all failures, length stops and timeouts. The primary
+comparison is the first pass against the unconditional model on the
+7B run. We require a positive lower endpoint for the relative reduction
+in calls per solve and no decline in observed solves. The second
+condition is a sample criterion. It cannot establish population
+noninferiority.
+
+We resample the 384 problems with replacement 10,000 times, using the
+same draws across policies. We give central 95\% percentile intervals
+and report undefined ratios. The budget pass resamples the realized
+assignment of retries. A resampled batch can contain a different number
+of retries and saved calls. The interval therefore describes the
+realized decisions, without rerunning the allocation policy on each
+draw. For each policy we separately sum generated tokens, prompt
+tokens, and prompt plus four times generated tokens. These are charges
+for full fresh prompts at illustrative weights.
+
+\section{Results}
+
+\subsection{First requests and final outcomes}
+
+Of 384 searches, 252 returned no passing text, 61 returned one and
+71 returned several. Five of the zeroes came from workers that hit
+the outer timeout. The counters that reached the parent recorded
+56,327 candidate trials, 57,029 visible executions and 200 inner
+timeouts. Of the 61 searches with one result, 50 cleared the timeout
+veto. All 50 confirmations passed. This removed 13.02\% of first
+requests (95\% interval 9.64--16.41\%).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Outcomes on all 384 problems. Always asks once on every
+problem. First uses local search before generation. Budget also
+reuses the 50 requests on failures. Wrong counts proposals that
+passed the examples and failed the audit. The last column is the
+relative reduction in calls per solve from Always, in percent.}
+\label{tab:gate}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & Policy & Calls & Solved & Wrong & Calls/solve & Saving (95\%)\\
+\midrule
+7B & Always & 384 & 152 & 14 & 2.526 & ---\\
+& First & 334 & 169 & 23 & 1.976 & 21.77 [15.41, 28.06]\\
+& Budget & 384 & 172 & 23 & 2.233 & 11.63 [4.00, 19.12]\\
+\midrule
+4B & Always & 384 & 140 & 12 & 2.743 & ---\\
+& First & 334 & 154 & 21 & 2.169 & 20.93 [14.11, 27.81]\\
+& Budget & 384 & 156 & 21 & 2.462 & 10.26 [1.97, 18.47]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+First meets the primary criterion (Table~\ref{tab:gate}). The 7B
+solve rate increases by 4.43 percentage points [2.08, 6.77].
+On 4B the increase is 3.65 points [1.30, 6.25]. The false-acceptance
+rate per enrolled problem increases by 2.34 points on each model,
+with intervals [1.04, 3.91] and [0.78, 4.17], respectively.
+No resampled ratio was undefined.
+
+\begin{table}[htbp]
+\centering\small
+\caption{All 50 skipped tasks, by local outcome and the outcome of
+the omitted model request. A rejection fails the visible checks.
+An audit failure passes those checks.}
+\label{tab:skipped}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{Model outcome}\\
+\cmidrule(l){3-5}
+Model & Local outcome & Solved & Audit failure & Rejection\\
+\midrule
+7B & Solved        & 21 & 0 & 19\\
+   & Audit failure & 2  & 1 & 7\\
+\midrule
+4B & Solved        & 21 & 1 & 18\\
+   & Audit failure & 5  & 0 & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The paired outcomes explain why the two metrics move together.
+Local edits solve 40 of the 50 tasks. On 7B they add 19 solves on
+rejected model answers and sacrifice two correct answers. In seven
+cases they replace a visible failure with an incorrect proposal.
+On 4B they add 19 solves and sacrifice five. One gain replaces an
+incorrect proposal. The net increase of nine wrong answers therefore
+hides a different pattern of individual losses (Table~\ref{tab:skipped}).
+
+\subsection{What does a saved request buy?}
+
+Both models exhaust the 50-request retry budget. On 7B, three
+new answers pass all tests and 47 fail the examples. On 4B the
+counts are two and 48. No retry adds a false acceptance. Charging
+all first, retry and comparison calls in the experiment gives 434
+completed requests per model. Two 7B and 152 4B generations reach
+the limit. The latter include 114 initial calls, 27 retries and
+11 comparison calls. These results depend on the cap.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Measured work summed over 384 tasks. Tokens count full inputs
+and generated outputs. Generation, other work and serial total are
+in seconds. Other work includes search, confirmation, checking and
+feedback construction when applicable.}
+\label{tab:time}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & Policy & Input & Output & Generation & Other & Total\\
+\midrule
+7B & Always & 244,280 & 52,742 & 1,138.1 & 16.3 & 1,154.3\\
+   & First  & 217,379 & 47,892 & 1,024.1 & 66.1 & 1,090.2\\
+   & Budget & 264,376 & 56,620 & 1,219.0 & 70.6 & 1,289.5\\
+\midrule
+4B & Always & 244,280 & 109,743 & 1,382.6 & 17.0 & 1,399.7\\
+   & First  & 217,379 & 99,050  & 1,253.4 & 66.9 & 1,320.3\\
+   & Budget & 275,433 & 117,928 & 1,510.5 & 71.8 & 1,582.3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The local work costs 51.75 seconds over the full sample, including
+49.85 seconds of search. Avoiding 50 first calls removes 115.87
+seconds of 7B generation and visible checking. The remainder saves
+5.56\% [2.52, 8.82] of the reconstructed serial total, or 15.06\%
+[8.58, 21.48] per solve. On 4B the respective savings are 5.67\%
+[2.64, 8.97] and 14.25\% [6.98, 21.53]. Prompt plus four times
+generated tokens falls by 19.21\% [13.03, 25.43] per solve on 7B
+and 18.36\% [11.37, 25.43] on 4B. Other relative input and output
+prices give a total saving for First whenever at least one price
+is positive, since both counts fall (Table~\ref{tab:time}).
+
+Reusing the requests changes this picture. Budget exceeds the
+unconditional serial total by 11.71\% on 7B and 13.05\% on 4B.
+Its serial saving per solve is 1.28\% [$-7.68$, 9.88] on 7B and
+$-1.46$\% [$-11.34$, 8.19] on 4B. Both intervals include zero.
+The extra solves are useful under a fixed number of requests,
+but that constraint alone says little about elapsed time.
+
+\subsection{The price of a wrong answer}
+
+For 7B, First has lower penalized cost per solve exactly when
+\[
+  \frac{334+23w}{169}<\frac{384+14w}{152}
+  \quad\Longleftrightarrow\quad 14{,}128>1{,}130w .
+\]
+The crossover is 12.50 equivalent requests per false acceptance.
+On 4B the corresponding inequality is $12{,}376>1{,}092w$, giving
+11.33. For Budget the crossovers fall to 7.06 and 5.75. These are
+breakpoints for the observed counts. A setting in which a wrong
+answer is unacceptable should enforce a separate review requirement.
+Charging an expected penalty does not enforce one.
+
+\subsection{Audit sensitivity}
+
+Across both models there are 863 distinct task and program pairs
+with an auditable spelling, including visible failures. Doubling the
+audit time reduces timeouts from 22 to 16. Five pass indicators
+change, all from fail to pass. The longer audit gives 156, 173 and
+176 solves on 7B in table order, and 141, 155 and 157 on 4B.
+Thus both net solve gains and both net increases in false acceptances
+survive this change of evaluator.
+
+The supplied corrections pass both stages on 349 of 384 problems.
+There are 22 reserved timeouts among the supplied programs. Restricting
+to the 349 joint passes gives 152, 169 and 172 solves on 7B and
+136, 151 and 153 on 4B. First still raises false acceptances from
+six to 15 on 7B and eight to 16 on 4B. This restriction uses information
+unavailable at routing time and serves only as a diagnostic.
+
+\section{Scope and reproducibility}
+
+The sample deliberately favors small Python programs with many tests
+and a reproducible visible failure. It says little about work that
+starts with a prose request, a failing integration test or an
+unfamiliar repository. Every observed solve is relative to a finite
+suite and a restricted executor. Rechecking a proposal on the same
+four inputs protects against some execution and conversion errors.
+It leaves the specific risk of selecting a program that merely fits
+those inputs. The two models share problems, benchmark, decoder
+software and local proposals.
+
+Timing sums omit warm-ups, model loading and research-only grading.
+The displaced calls were collected last. Thermal state, different
+batching or reuse of an earlier conversation could move their relative
+cost. The request count itself follows from the recorded routing
+decisions. An alternative execution of the search can cross a timeout
+and change those decisions. The paper does not predict a hosted bill.
+
+The supplement contains the enrollment identifiers, a dated study
+plan and implementation amendment, the pre-generation route table,
+the two phase ledgers and the digest commitments made before grading.
+It also includes grades by program digest, a separate recount of the
+paired changes, and a timeout counter. These files permit independent
+checks of the arithmetic without loading a model. Reproducing a grade
+requires the benchmark and program. A reference correction failing the
+evaluator is one reason to keep this distinction explicit.
+
+\section{Conclusion}
+
+On these 384 problems the agent skipped 50 initial requests and
+solved 17 more problems with the 7B model and 14 more with the 4B
+model. Asking every omitted question separately exposed exactly
+which correct answers were lost. The most useful next check is on
+the proposed local edit itself. Ten of the 50 confirmed edits still
+failed the audit. A controller that can save a model request also
+needs a way to challenge a passing example before acting on it.
+
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem{frugal}
+L.~Chen, M.~Zaharia and J.~Zou.
+\href{https://arxiv.org/abs/2305.05176}{FrugalGPT.
+How to use large language models while reducing cost and improving
+performance}. 2023.
+
+\bibitem{agent}
+I.~Bouzenia, P.~Devanbu and M.~Pradel.
+\href{https://arxiv.org/abs/2403.17134}{RepairAgent.
+An autonomous, LLM-based agent for program repair}. ICSE, 2025.
+
+\bibitem{giant}
+F.~Li, J.~Jiang, J.~Sun and H.~Zhang.
+\href{https://doi.org/10.1145/3715004}{Hybrid automated program repair
+by combining large language models and program analysis}.
+ACM Transactions on Software Engineering and Methodology 34(7), 2025.
+
+\bibitem{rtr}
+T.~Oved and L.~Wolf.
+\href{https://arxiv.org/abs/2612.26721}{Remask to Repair.
+Efficient test-gated edit-first code repair for diffusion and
+autoregressive models}. 2026.
+
+\bibitem{repair}
+T.~X.~Olausson, J.~P.~Inala, C.~Wang, J.~Gao and A.~Solar-Lezama.
+\href{https://arxiv.org/abs/2306.09896}{Is self-repair a silver bullet
+for code generation?} ICLR, 2024.
+
+\bibitem{overfit}
+E.~K.~Smith, E.~Barr, C.~Le~Goues and Y.~Brun.
+\href{https://doi.org/10.1145/2786805.2786825}{Is the cure worse than
+the disease? Overfitting in automated program repair}. ESEC/FSE, 2015.
+
+\bibitem{rbr}
+J.~A.~Prenner and R.~Robbes.
+\href{https://arxiv.org/abs/2304.01102}{RunBugRun.
+An executable dataset for automated program repair}. 2023.
+\href{https://github.com/giganticode/run_bug_run/releases/tag/v2}{Version 2}
+and \href{https://github.com/giganticode/run_bug_run}{database schema}.
+
+\bibitem{mlx}
+Qwen and MLX Community. Pinned four-bit MLX conversions of
+\href{https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/tree/019cc73c45c770444708a6dd8690c66243cc5c80}
+{Qwen2.5-Coder-7B-Instruct} and
+\href{https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit/tree/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b}
+{Qwen3-4B-Instruct-2507}.
+
+\end{thebibliography}
+\end{document}

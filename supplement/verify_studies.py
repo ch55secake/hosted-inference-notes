@@ -129,6 +129,18 @@ def sixteen():
         run("handles", "recover.py", size, expected=f"fallback-{size}.json")
 
 
+def eighteen():
+    fingerprints("colab", "phases.sha256")
+    run("colab", "-m", "unittest", "test_route_phase", "test_phases")
+    run("colab", "precommit.py")
+    fingerprints("gate", "frozen.sha256")
+    run("gate", "recount.py", expected="recount.json")
+    run("gate", "checks.py", expected="checks.json")
+    run("gate", "-m", "unittest", "test_router", "test_online", "test_flow")
+    for size in ("7", "4"):
+        run("gate", "estimate.py", size, expected=f"results-{size}.json")
+
+
 def twenty_two():
     fingerprints("inverse", "protocol.sha256")
     fingerprints("inverse", "transfer.sha256")
@@ -160,6 +172,7 @@ STUDIES = {
     "14": fourteen,
     "15": fifteen,
     "16": sixteen,
+    "18": eighteen,
     "22": twenty_two,
     "23": twenty_three,
     "25": twenty_five,

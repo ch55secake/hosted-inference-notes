@@ -31,17 +31,15 @@ reduces the median view from 373 nonblank rows to 54. The [zero-call search](sup
 on 57 issues, which count as misses. A [separate CUDA pilot](supplement/research-colab/README.md)
 timed eight requests. We will use a fresh local run for the comparison.
 
-[Can a repair agent skip the first request?](supplement/research-gate/protocol.md)
-The [new sample](supplement/research-gate/membership.json) contains 384
-previously unused problems and 34,993 reserved input/output checks.
-A [live controller](supplement/research-gate/router.py) can take one
-locally confirmed proposal before asking the model. Subsequent requests
-recover the answers it skipped and measure the cost of spending the same
-call budget on retries. The [staged implementation](supplement/research-colab/phases.md)
-runs locally. It recorded [all choices](supplement/research-colab/routing.json)
-before sending any of the selected prompts. Fifty tasks have one locally
-confirmed answer, leaving 334 first requests. [All 868 responses](supplement/research-gate/choices.json)
-across both models are committed by digest before reserved grading.
+[18 · Can a repair agent skip the first request?](preprints/18-first-request.pdf)
+On 384 new Python problems the controller [chose its 334 first
+requests](supplement/research-colab/routing.json) before inference.
+The [paired audit](supplement/research-gate/README.md) measured each
+omitted reply separately. Solves rose from 152 to 169 on the 7B
+model and 140 to 154 on 4B. Calls per solve fell 21.77% and 20.93%.
+Each reader also accepted nine more proposals that failed reserved
+tests. Reusing the 50 requests for feedback added just three and
+two solves respectively, at higher serial cost.
 
 [Can a new filename predict a whole tool call?](supplement/research-draft/archive.md)
 On 4,701 held-out trajectories a fixed draft matched the entire next
