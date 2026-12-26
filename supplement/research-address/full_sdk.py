@@ -15,6 +15,7 @@ from pathlib import Path
 
 from codec import compact, expand
 from render import VERSION, table
+from translate_view import bind
 
 LEDGER = "4be93e28dcc2fdd9b7d0b898700e0818b1d7170628e7ffa22b00b7e9cab6fff4"
 STUDY = Path(__file__).resolve().parent.parent / "research-toolrounds"
@@ -23,7 +24,8 @@ from lineview import show
 
 
 def audit(mode, sdk, data):
-    assert mode in VERSION
+    version = "before" if mode == "translate" else mode
+    assert version in VERSION
     os.environ["OPENHANDS_SUPPRESS_BANNER"] = "1"
     sys.path[:0] = [
         str(sdk.resolve() / package) for package in ("openhands-tools", "openhands-sdk")
@@ -34,7 +36,7 @@ def audit(mode, sdk, data):
     )
 
     assert Path(editor.__file__).resolve().is_relative_to(sdk.resolve())
-    assert sha256(Path(editor.__file__).read_bytes()).hexdigest() == VERSION[mode]
+    assert sha256(Path(editor.__file__).read_bytes()).hexdigest() == VERSION[version]
     assert len(note) == 250 and "\n" not in note
     records = (data / "matches-all.jsonl").read_bytes()
     assert sha256(records).hexdigest() == LEDGER
@@ -65,7 +67,7 @@ def audit(mode, sdk, data):
             stats["over_50000"] += len(response) > 50000
             hashes.update(sha256(response.encode()).digest())
             cut = s[:7875] + note + s[-7875:]
-            if mode == "before":
+            if version == "before":
                 assert body == "".join(
                     f"{n:6}\t{v}\n" for n, v in enumerate(table(cut), 1)
                 )
@@ -83,6 +85,16 @@ def audit(mode, sdk, data):
             file.write_text(s, encoding="utf-8")
             actual = ed(command="view", path=str(file))
             assert not actual.is_error and actual.text.partition("\n")[2] == body
+            if mode == "translate":
+                binding = {"path": str(file), "revision": expected[key], "request": key}
+                mapped = bind(actual.text, snippet=s, **binding)
+                assert mapped.join is not None
+                try:
+                    mapped.resolve(mapped.join, **binding)
+                except ValueError:
+                    stats["joins_rejected"] += 1
+                else:
+                    raise AssertionError("A clipped row cannot have an address")
             seam = 1 + s[:7875].count("\n")
             last = 1 + s[:-7875].count("\n")
             assert last >= seam
@@ -94,6 +106,9 @@ def audit(mode, sdk, data):
                 true = j if j < seam else last + j - seam
                 assert source[true - 1] == text
                 n = int(label)
+                if mode == "translate":
+                    n = mapped.resolve(n, **binding)
+                    assert n == true
                 stats["complete"] += 1
                 stats["correct"] += n == true
                 if true > last and last > seam and text.strip():

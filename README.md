@@ -75,7 +75,10 @@ on 57 issues, which count as misses.
   counting omitted line breaks raised correctly placed insertions from
   96 to 192 out of 192 on a balanced set of head and tail probes. The
   [OpenHands patch](supplement/research-address/openhands-line-addresses.patch)
-  fixes the address. The [adapter](supplement/research-address/codec.md)
+  fixes the address. With a selection bound to one immutable view, the
+  [host translator](supplement/research-address/translation.md) also
+  placed all 1,347 deliberately displaced probes using an unchanged
+  editor. The [adapter](supplement/research-address/codec.md)
   removes padding while preserving every code character. Across 62,632
   historical views, unpadding saved 8,115,492 tokens on each of two
   tokenizers. [Regenerating the original views](supplement/research-toolrounds/README.md)

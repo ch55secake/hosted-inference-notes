@@ -32,6 +32,15 @@ desired boundary for the 1,347 deliberately displaced tail targets.
 These overlap the 96-file sample. The largest response with its original
 header was 23,499 characters, below the second serialization limit.
 
+A second implementation is available when the host can guarantee that
+the reply selects one row of a specific view. [Host translation](translation.md)
+keeps the output of the original editor. The [additional SDK check](sdk-translated.json)
+verified that the original display digests were unchanged, every one of
+583,449 complete rows resolved correctly and every join was rejected.
+All 1,347 directed insertion probes landed correctly in the unmodified
+editor with the translated arguments. This check reuses the same files.
+Run `python3 -B test_translate.py` for the contract and aggregate tests.
+
 ## Qwen2.5-Coder model check
 
 The [288 replies](live.jsonl) all wrapped the entire JSON pair in a

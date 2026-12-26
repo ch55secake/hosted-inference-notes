@@ -5,6 +5,9 @@ The first block works offline using the included measurements. The
 scripts update adjacent result files, so use a copy to preserve your
 starting point. None of the commands on this page sends model requests.
 The paper 09 pilot guides separately describe optional hosted runs.
+The original block through paper 12 reproduced byte for byte on Python
+3.15.3. On Python 3.13.15 the last decimal places of some means in
+`transfer/breadth.json` differed by less than 0.00000000000006.
 
 ```sh
 python3 -B canopy-next/measured.py
@@ -24,6 +27,7 @@ python3 -B research-lookahead/verify.py
 python3 -B research-rescue/verify.py
 (cd research-toolrounds && python3 -B test_lineview.py && python3 -B audit.py)
 (cd research-address && python3 -B test_codec.py && python3 -B score.py --sdk-only)
+(cd research-address && python3 -B test_translate.py)
 (cd research-address && python3 -B score.py | cmp - results.json)
 (cd research-address && python3 -B tolerant.py | cmp - sensitivity.json)
 (cd research-address && python3 -B timing.py live.jsonl | cmp - timing.json)
