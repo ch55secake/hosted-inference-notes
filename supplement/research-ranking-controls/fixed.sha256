@@ -1,0 +1,9 @@
+9b10b808d3a23b2407808d0d0cff97b08df0a3b86974a4dbe612a3f7dd435ee3  protocol.md
+89f6d214eed8313a27a72c0486f44e8e47add6bb53606cddee54a146b121d428  rank.py
+160c084964d7bf0904176233e937a1d30e1d509834033064ee801131eb33ef28  predictions.jsonl
+cce35381c9b882f42eecffff1077577143addf21d98bbe7f476f982589e5dcbb  ../research-ranking/views.py
+c8c5fbd08e30210ae861cc5ca3cc551db4aeda38cc457db42a3c504721efd670  ../research-ranking/protocol.md
+c1c5dbdec9c0b4e4d99a7b033b49e0b7ffb71ab6d2b69724534838858ef59a56  ../research-handles/baselines.py
+e2fc736f5c2aa1f6a940fd42433cbf938343da805061547e40aed498730ebcde  ../research-handles/handles.py
+89af82cc991f4991afa511b598f9fe71d86cedaaa5155a862552fc8f2d8b8d8d  ../research-handles/labels.txt
+4a55dffc56664d7836cbfd6433313a3e27c12ceef1393cc85158761eb5cf993f  ../research-toolrounds/lineview.py
