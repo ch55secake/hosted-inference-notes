@@ -49,7 +49,10 @@ a reply is predictable. We are [testing verification speed](supplement/research-
 using two local models. In a [24-case pilot](supplement/research-draft/live.md),
 the two readers preferred different JSON formats. A confidence check
 prevented one change to the 4B reader’s reply. The [format and threshold](supplement/research-draft/live.sha256)
-are fixed for the 192-case study. Predictions authorize no action.
+are fixed for the 192-case study. A [timing sensitivity analysis](supplement/research-sensitivity/README.md)
+will check how much verification depends on the acceptance rate, method
+order and prefill time in both live decoding studies. Predictions
+authorize no action.
 
 [When a repair model repeats a failed program](supplement/research-retry/engineering.md).
 Of 180 feedback retries in paper 15, the model repeated the entire
