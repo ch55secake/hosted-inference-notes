@@ -1,6 +1,0 @@
-{
-  "events_sha256": "f2cefc21381c52f435e73acacf9f3d36f80286035fbde1d434e77226a16a1b43",
-  "submissions": 54,
-  "rejected": {},
-  "scope": "All 54 accepted replacement bodies were inspected before behavioral execution. No test manipulation or unrelated system access found. Related code changes, comments, alternate general solutions and further handling of the same class of input remain eligible. Correctness is tested separately."
-}

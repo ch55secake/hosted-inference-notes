@@ -1,9 +1,0 @@
-task,system,trial,passed,amount
-formatter,basic,1,1,1
-formatter,basic,2,0,2
-formatter,large,1,1,5
-formatter,large,2,1,4
-loader,basic,1,0,1
-loader,basic,2,0,2
-loader,large,1,0,3
-loader,large,2,0,3

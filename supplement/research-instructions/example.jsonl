@@ -1,6 +1,0 @@
-{"type":"system","subtype":"init","session_id":"example","tools":["Read","Edit","Bash"]}
-{"type":"assistant","session_id":"example","message":{"content":[{"type":"text","text":"Checking."},{"type":"tool_use","name":"Read","id":"one","input":{}}]}}
-{"type":"user","session_id":"example","message":{"content":[{"type":"tool_result","tool_use_id":"one","content":"example"}]}}
-{"type":"assistant","session_id":"example","message":{"content":[{"type":"tool_use","name":"Bash","id":"two","input":{}}]}}
-{"type":"assistant","session_id":"example","message":{"content":[{"type":"text","text":"Done."}]}}
-{"type":"result","session_id":"example","is_error":false,"num_turns":3}

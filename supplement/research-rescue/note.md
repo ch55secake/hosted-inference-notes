@@ -1,1 +1,0 @@
-25 December 2026 23:36 UTC. While checking the upstream article and dataset card, the search tool displayed two rows from the Hugging Face viewer. One is development rank 93. Rank 378, the second row, will be set aside (primary held-out N = 559). Preserve the original hash-split score on all 560 as sensitivity. No other held-out trajectory or individual reward was seen.
