@@ -50,7 +50,7 @@ def suggest(addr, first, matches, best):
 
 def extend(folder, size):
     tasks = rows(folder / "tasks.jsonl")
-    meta = rows(HERE / "positions.json")
+    meta = json.loads((HERE / "positions.json").read_text())
     local = {}
     for t, m in zip(tasks, meta, strict=True):
         assert t["key"] == m["key"]
