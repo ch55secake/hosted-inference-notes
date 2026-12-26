@@ -131,6 +131,15 @@ when a different proposal helps.
   [offline calculator](supplement/research-lookahead/README.md) accepts
   new timings without prompts or tool contents.
 
+## Verify the measurements
+
+Run `python3 -B supplement/verify_studies.py` from this directory to
+[check the completed studies offline](supplement/README.md). The checks
+use Python 3.11 or later and a temporary folder. They never issue a
+model request or execute a recorded task program. For papers where
+only aggregates survive, the verifier checks selected arithmetic and
+cross-table totals. Full reconstruction has separate requirements.
+
 ## Build
 
 Run from the repository root with [uv](https://docs.astral.sh/uv/) and

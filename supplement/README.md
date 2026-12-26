@@ -1,7 +1,29 @@
 # Experimental supplement
 
-Run the examples below from `supplement/` with Python 3.11 or later.
-The first block works offline using the included measurements. The
+## One offline command
+
+Run from `supplement/` with Python 3.11 or later and assertions enabled.
+
+```sh
+python3 -B verify_studies.py
+```
+
+The [verifier](verify_studies.py) runs [the first twelve studies](earlier-verification.md)
+in a temporary folder and checks subsequent completed studies from their
+recorded observations. Supply `01-12` or one or more later paper numbers
+to narrow the checks. Source measurements and submitted candidates stay
+unchanged. Optional SDK or accelerator tests can be skipped when a
+dependency is unavailable. The core checks use the standard library.
+
+Counts, ordered decisions and spellings must match exactly. For regenerated
+floating-point estimates, the numerical comparison uses an absolute
+tolerance of `1e-9` or a relative tolerance of `1e-11`. A digest confirms
+file identity, while an interpretation of the evidence still depends on
+the experiment that produced it.
+
+## Individual commands
+
+The following block works offline using the included measurements. The
 scripts update adjacent result files, so use a copy to preserve your
 starting point. None of the commands on this page sends model requests.
 The paper 09 pilot guides separately describe optional hosted runs.
