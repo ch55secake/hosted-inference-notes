@@ -101,11 +101,14 @@ confirmed the value of matching both boundaries. The extra gain from
 a revised fallback was inconclusive.
 
 [Can both sides of an agent connection share compression history?](supplement/research-duplex/protocol.md)
-On 1,605 development sessions, one shared Zstandard history cut
-traffic 4.57% against two streams at level 3. Two streams at level 5
-sent slightly fewer bytes at lower processing cost. We are checking
-whether folding repeated line labels first can beat that control.
-A [separate study](supplement/research-duplex-transfer/protocol.md)
+Across 299,479 turns, folding consecutive labels and sharing one
+Zstandard level 3 history reduced total bytes 2.13% against two
+ordinary level 9 streams. Folding alone at level 9 cut 5.08%, with
+a reduction in all 4,701 episodes. The restored bytes are identical.
+[The observations](supplement/research-duplex/test.json) measure traffic
+under simulated transport, with unchanged model tokens. A
+[follow-up](supplement/research-duplex/middle.md) checks the intermediate
+compression setting. A [separate study](supplement/research-duplex-transfer/protocol.md)
 tests compression between an agent and a sandbox.
 
 [Can exact edit history fit in fewer tokens?](supplement/research-spans/protocol.md)
