@@ -96,6 +96,10 @@ across 75 public issues. The other measures how much [repeating the
 baseline](supplement/research-early/protocol.md) can change a deployment
 decision.
 
+A [live repair protocol](supplement/research-slices/protocol.md) tests
+whether attaching selected source lines to a failing check can save a
+lookup on 18 reconstructed Python bugs.
+
 ## Earlier studies and paused experiments
 
 The notes below document the preceding research round. Plans recorded
