@@ -68,6 +68,11 @@ the front can displace a successful answer. A [checked replay](supplement/resear
 bounds what can change when some retry outcomes are missing. No extra
 inference is needed.
 
+[Can a host reuse earlier file ranges?](supplement/research-reread/protocol.md)
+On development, reusing lines after other tools ran produced six stale
+answers among 2,812 predictions. We will bound how many exact reads
+a version-aware cache could avoid on the fixed evaluation traces.
+
 ## Contents
 
 | PDF | Question |
