@@ -1,0 +1,754 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={When Several Local Repairs Pass the Examples},
+  pdfauthor={},
+  pdfsubject={Working paper 24},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\belowcaptionskip}{4pt}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{When Several Local Repairs Pass the Examples}
+\author{}
+\date{26 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A repair agent can try local edits before asking a model for a
+rewrite. We test whether it can skip a request when several edits
+pass four examples. Our rule confirms the first of two passing edits.
+With larger sets it first requires that dropping any one example
+preserve both the count and the first edit. After development on
+412 submissions we fixed the rule and replayed it on 384 other
+RunBugRun problems. Against a controller requiring a unique edit,
+requests fell from 334 to 312. On Qwen2.5-Coder-7B, solves rose from
+169 to 175. Calls per solve fell 9.79\% (paired 95\% interval
+5.23--14.81\%). False acceptances rose from 23 to 31. Nine of the
+22 additional local answers failed reserved tests, including six of
+the twelve pairs. A behavioral control using unlabelled inputs made
+three errors in 18 additional skips. On a second model the proposed
+rule also gained six solves but added nine false acceptances.
+The savings in model calls came with a measurable cost in incorrect
+answers.
+\end{abstract}
+
+\section{The cost of an ambiguous repair}
+
+Suppose three edits of a faulty program pass the four examples in its
+prompt. They might be different ways to express the same fix. They
+might also encode three different mistakes that the examples fail to
+expose. A repair agent with one model request left has two immediate
+options. It can keep a local edit or ask for a complete rewrite. To
+value the first option we need the answer that the request would have
+produced on that same problem.
+
+Paper~18, \emph{Can a Repair Agent Skip the First Request?}, collected
+both sides of this comparison when a bounded search found one passing
+edit. Its controller always asked for a rewrite when
+several passed. We use those actual replies to test a more permissive
+rule. We keep the original search order and investigate \emph{whether}
+to accept the first edit. We never rank the passing edits using the
+model or the reserved tests. Every displaced request therefore has a measured
+answer in this replay.
+
+\paragraph{Relation to prior work.}
+Cascades allocate requests among alternatives of different costs
+\cite{frugal}. Oved and Wolf study a repair cascade that tries model
+edits before rewriting and compare them on the displaced
+cases~\cite{rtr}. Smith et al.\ show why repair needs tests independent
+of those guiding the search~\cite{smith}. Martinez et al.\ use new tests
+to group patches by behavior for human review~\cite{cluster}.
+Here we ask what we can learn about the choice to call from the
+\emph{rejected} edits. We can change which examples are required,
+observe which competitors return, and keep the example labels fixed.
+
+\section{A rule for skipping the next request}
+
+\subsection{The local search}
+
+The agent has an erroneous Python program, a task description and
+four displayed input/output pairs. A local worker sees the program
+and the four pairs. It tries a fixed sequence of at most 192 changes
+to a single syntax-tree slot on programs with at most 600 tree nodes.
+The grammar includes operator and literal substitutions, exchanges
+of variables, offsets by one, removal of an expression operand and
+disabling a statement. A successful tree must also pass after conversion
+to text and reparsing. Count distinct passing Python texts, which we
+call \emph{spellings}. The first passing spelling in grammar order is
+the only possible local answer.
+
+Each trial has 25 milliseconds for the displayed suite. The search
+stops at three such timeouts. A separate one-second deadline covers
+the whole worker. A \emph{clean} search returned normally, without
+an abort or any reported local timeout. The controller asks for a
+rewrite if the original search is unclean or no spelling passes.
+Otherwise let $n$ denote its survivor count and $a$ its first spelling.
+
+\paragraph{Unique.}
+The reference controller skips a request only at $n=1$. In a new
+interpreter it sends $a$ through the parser used for a model reply.
+The parser must return the same text up to trailing whitespace, and
+all four displayed checks must pass again within 250 milliseconds.
+A failed confirmation always leads to a request.
+
+\paragraph{Guard.}
+Retain the unique branch and add two ways to reach confirmation.
+For $n=2$ confirm $a$ directly. For $n>2$ repeat the original search
+four times in fresh workers, each time leaving out one displayed pair.
+Require every search to be clean, to return $n$ spellings and to give
+the same SHA-256 digest for the first one. If all four agree, confirm
+the original $a$ on the full suite. Otherwise ask for a rewrite. The
+worker suppresses search if the unchanged source already passes its
+input suite. That outcome counts as zero survivors and breaks agreement.
+
+\subsection{What does deletion measure?}
+
+Assume a fixed ordered list of distinct candidate spellings. For each
+candidate $q$ let $F(q)$ be the set of displayed pairs it fails.
+Assume a deterministic verdict per spelling and pair, with no timeouts,
+and that the same list is available in every run in which the original
+still fails. Let $b$ denote the faulty original.
+
+\paragraph{Claim.}
+For a nonempty full-suite survivor set, agreement under all single
+deletions is equivalent to
+\[
+ |F(b)|\geq 2
+ \quad\text{and}\quad
+ |F(q)|\geq 2\quad\text{for each rejected spelling }q.
+\]
+
+\paragraph{Proof.}
+If $b$ fails just one pair, deleting that pair suppresses the search.
+Otherwise search still runs after every deletion. Removing pair $j$
+preserves all full-suite survivors. The new survivors are precisely
+those $q$ with $F(q)=\{j\}$. Thus the count stays constant under all
+deletions exactly when every rejected spelling fails at least twice.
+With unchanged membership and fixed order, the first spelling is also
+unchanged. \hfill$\square$
+
+The condition resembles requiring multiple detections of a fault in
+circuit testing~\cite{detect}. In our setting it measures how
+redundantly the examples exclude alternatives. It gives no bound on
+the behavior of an accepted spelling at an unseen input.
+
+\begin{table}[ht]
+\centering
+\caption{A constructed example with target $|x|$. The four positive
+inputs appear in the prompt. The last column is for explanation only.}
+\label{tab:toy}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Expression & $1$ & $2$ & $3$ & $4$ & $-1$ \\
+\midrule
+Original $x-1$ & 0 & 1 & 2 & 3 & $-2$\\
+First $x$ & 1 & 2 & 3 & 4 & $-1$\\
+Second $\max(x,0)$ & 1 & 2 & 3 & 4 & 0\\
+Third $|x|$ & 1 & 2 & 3 & 4 & 1\\
+Fourth $x+\mathbf{1}\{x=4\}$ & 1 & 2 & 3 & 5 & $-1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:toy} deleting the fourth example lets one competitor
+return while leaving the first spelling unchanged. If the grammar
+lacked the fourth edit the list would be stable, yet its first answer
+would be wrong at $-1$. The pair exception also has no correctness
+guarantee. It is an empirical rule chosen during development.
+
+In practice a timeout, mutable state, or two tree variants that
+produce the same spelling can violate the assumptions. In particular,
+an earlier occurrence of an already admitted spelling can change the
+observed order. We therefore check the digest as well as the count.
+The worker reports timeouts of local trials but has no separate field
+for a timeout in its preliminary check of the unchanged source.
+Even agreement on both summaries cannot establish equality of arbitrary
+lists in a nondeterministic search.
+
+\section{Development and comparison design}
+
+\subsection{Choosing the rule}
+
+We explored the one-second search records of paper~15 on 412 submissions
+across 154 problems. On 68 clean ambiguous searches spanning 44
+problems, the first spelling passed the
+reserved audit in 45. Selecting only the 14 pairs gave 14 successes.
+Requiring agreement under deletion at all multiplicities above one
+gave 17 successes in 17 attempts. Four cases belonged to both sets.
+Their union therefore selected 27 submissions on 21 distinct problems. All 27 first spellings
+passed the audit, including nine missed by the model. These data
+guided the choice of rule. They use the original search grades
+without another confirmation and contribute no validation observations.
+
+\paragraph{Controls.}
+Only a confirmed proposal may skip a request in the evaluation cohort.
+\emph{Always} asks once per problem with no local search.
+All remaining controls keep the unique branch.
+\emph{Two} additionally admits pairs. \emph{Stable} applies the four
+deletion checks to every ambiguity, including pairs. \emph{All}
+admits every clean ambiguity. Two controls keep the pair exception
+and run four clean searches on larger sets. \emph{Nonempty} requires a
+survivor in every run. \emph{First} also requires the original first
+digest, allowing the count to change.
+
+\emph{Probe} repeats the search with the behavioral worker of paper~11.
+It checks up to 32 unlabelled perturbations of integer tokens from the
+displayed inputs. For example, changing a token by one may distinguish
+two visible survivors without providing a target answer. Require
+at least one probe, one class of observed behavior, no reported
+timeout and the same number of survivors as the main search.
+This worker uses 15 millisecond trials and a one-second outer limit.
+Counts can agree even if the lists differ. Inputs can be invalid
+and two exceptions can look alike. On development this rule selected
+25 ambiguous cases, of which 23 passed the reserved audit.
+
+\subsection{Enrollment, commitment and evaluation}
+
+We retain all 384 problems from paper~18. Their faulty submissions
+come from the training partition of RunBugRun v2~\cite{rbr}, one
+per problem. A fixed digest order and scope filters select Python
+programs of 2--50 lines and at most 1,500 characters. Each runs on
+four displayed pairs and gives a wrong answer on at least one.
+We prefer up to two short examples from the problem publisher.
+Input token sequences are deduplicated and conflicting expected outputs
+exclude a problem. The remaining 34,993 reserved inputs range from
+8 to 154 per problem. The enrollment excludes overlap with paper~15's
+pilot and main tasks by problem, submission identifier, stripped
+source or normalized statement. The partition name does not establish
+what the language models saw during training.
+
+We fixed the protocol, selection code and development counts in a
+dated repository record before examining the individual choices or
+grades in this cohort. We knew that Unique skipped 50 requests.
+Paper~18's inference was in progress when we specified the study.
+We waited for its two ungraded decision ledgers to close, then
+used the pre-inference search journal and visible tasks to measure
+the additional checks. We committed a text-free ledger of all
+policies before reserved scoring. This is a prospective analysis
+of a shared cohort, without independent registration. Paper~18 and
+this study share cases, searches and responses.
+
+On tasks where Unique requested a rewrite we use the corresponding
+first response. On its 50 skips the Always comparison uses responses
+collected separately after the original pass. Every model comparison
+therefore uses measured responses. We use no feedback retry and make
+no new model calls. Each recorded request supplies the statement,
+source and examples and asks for a complete corrected Python program.
+The primary model is Qwen2.5-Coder-7B-Instruct. We repeat with
+Qwen3-4B-Instruct-2507 on the same tasks and local decisions. Both
+use four-bit MLX weights~\cite{models}, greedy generation and a
+512-token limit. The second model changes the displaced answers,
+without increasing the number of independent problems.
+
+We run the additional checks serially in the same restricted macOS
+Python 3.13 subprocesses as the original study. They restrict imports,
+arithmetic and input/output, and apply an operating system sandbox.
+A \emph{solve} requires a visible pass and agreement on every reserved
+input under whitespace-token comparison. A visible pass that fails
+the audit is a \emph{false acceptance}. A visible failure remains
+\emph{unresolved}. We reuse each existing grade for an identical
+problem and spelling digest. We evaluate new proposals with the
+same one-second limit for the entire reserved suite, then repeat
+at two seconds while holding visible decisions fixed.
+
+\subsection{Quantities fixed in advance}
+
+Suppose Unique used $C$ calls and solved $S$ problems. Let $K$ be
+the number of additional skips, $G$ the number solved only by the
+new local answers and $L$ the number solved only by the displaced
+model replies. All other decisions are shared. The primary relative
+saving in calls per solve for Guard versus Unique is
+\[
+  1-\frac{(C-K)S}{C(S+G-L)}
+  =\frac{KS+C(G-L)}{C(S+G-L)} .
+\]
+This can be positive even when extra errors displace correct answers.
+We require a positive lower interval endpoint on the 7B model and
+no decline in observed solves for a favorable primary comparison.
+We also predicted at least one new acceptance beyond pairs and a
+lower observed error fraction among additional acceptances than All.
+
+For each paired contrast we resample whole problems with replacement
+10,000 times using common draws, seed 261224. We use ordered values
+250 and 9,750 for marginal 95\% intervals. We also invert binomial
+tails~\cite{exact} for errors and losses conditional on an added
+acceptance. In particular, zero errors in $k>0$ independent comparable
+cases still permits a one-sided 95\% upper bound of
+$1-0.05^{1/k}$. These intervals rely on exchangeability of the
+sampled problems. They cannot account for changes of task distribution.
+We do not adjust for multiple comparisons. All
+comparisons beyond the primary one are secondary.
+
+\paragraph{Resource accounting.}
+We charge every request, length stop, model check and local worker
+that a policy would reach, including failed confirmations. Generation
+time, reply checking and local work sum to a reconstructed serial
+charge. The charge includes worker startup and excludes model loading,
+warm-ups, incomplete generation work, journaling and reserved grading.
+Paper~18's original first generation pass for the 7B model resumed
+after an interruption during the fifteenth request. Only completed
+responses contribute to the reconstruction. Weighted tokens count
+one unit per input token and four per generated token under an
+illustrative price ratio. Neither measure describes an invoice.
+
+\section{Do ambiguous cases justify another skip?}
+
+Of 384 starts, 87 initial searches reported a timeout or abort and
+186 clean searches returned no survivor. The remaining 111 yielded
+50 singletons and 61 ambiguities. Every first spelling in this group
+passed full confirmation. Among the ambiguities the median count was
+six and the maximum was 43. Guard selected all 12 pairs and 10 of
+49 larger sets. It therefore used 312 requests, 22 fewer than Unique
+and 72 fewer than Always (Table~\ref{tab:policies}).
+
+\begin{table}[htbp]
+\centering
+\caption{Outcomes on 384 problems. Added counts local acceptances
+beyond Unique. Wrong counts errors among those additions. For each
+model $S$ and $F$ give total solves and false acceptances. $G$ and $L$
+are solves gained and lost relative to Unique.}
+\label{tab:policies}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{4}{c}{7B} & \multicolumn{4}{c}{4B}\\
+\cmidrule(lr){5-8}\cmidrule(lr){9-12}
+Policy & Calls & Added & Wrong & $S$ & $F$ & $G$ & $L$ & $S$ & $F$ & $G$ & $L$\\
+\midrule
+% BEGIN policies
+Always & 384 & -- & -- & 152 & 14 & -- & -- & 140 & 12 & -- & -- \\
+Unique & 334 & -- & -- & 169 & 23 & -- & -- & 154 & 21 & -- & -- \\
+\midrule
+Two & 322 & 12 & 6 & 172 & 28 & 5 & 2 & 156 & 27 & 4 & 2 \\
+Stable & 321 & 13 & 5 & 173 & 28 & 4 & 0 & 158 & 26 & 4 & 0 \\
+Guard & 312 & 22 & 9 & 175 & 31 & 8 & 2 & 160 & 30 & 8 & 2 \\
+\midrule
+Probe & 316 & 18 & 3 & 178 & 25 & 10 & 1 & 163 & 24 & 10 & 1 \\
+Nonempty & 300 & 34 & 16 & 177 & 38 & 13 & 5 & 161 & 37 & 13 & 6 \\
+First & 304 & 30 & 14 & 177 & 36 & 11 & 3 & 161 & 35 & 11 & 4 \\
+All & 273 & 61 & 30 & 176 & 51 & 17 & 10 & 159 & 51 & 18 & 13 \\
+% END policies
+\bottomrule
+\end{tabular*}
+\end{table}
+
+On the 7B model the 22 replacements gained eight solves and lost
+two. Five problems were solved either way. On the other seven the
+rewrite failed visibly and the local edit failed only on reserved
+inputs. One of the eight gains corrected a false acceptance, giving
+a net increase of eight false acceptances. The 4B comparison also
+gained eight and lost two, but all eight gains replaced unresolved
+answers. It therefore added nine false acceptances.
+
+Calls per solve fell from 1.976 to 1.783 on the 7B model, a relative
+saving of 9.79\% (Table~\ref{tab:paired}). The primary comparison met
+both prespecified conditions. The raw reduction in requests was
+6.59\%. The interval for the solve change reaches zero and the
+interval for the increase in false acceptances excludes zero.
+The second model gives a 10.09\% reduction in calls per solve.
+No bootstrap ratio was undefined.
+
+The original ledgers already contained one of the 61 newly confirmed
+problem and digest pairs. We scored the other 60. No local result
+changed under the longer audit. Four 7B answers and one 4B answer
+on problems with no local survivor changed from timeout to solve
+across all policies. With the two-second audit Unique and Guard
+solved 173 and 179 on 7B, and 155 and 161 on 4B. The gain of six
+therefore survived this check.
+
+\begin{table}[htbp]
+\centering
+\caption{Paired estimates and marginal 95\% intervals. Rows per
+solve give relative savings in percent. Solves and false acceptances
+give changes in percentage points over all 384 starts. Positive values
+in the false acceptance rows mean more incorrect answers passed.}
+\label{tab:paired}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Measure & 7B & 4B\\
+\midrule
+% BEGIN intervals
+\multicolumn{3}{l}{\emph{Guard versus Unique}} \\
+Calls per solve & $9.79\;[5.23,14.81]$ & $10.09\;[5.29,15.42]$ \\
+Solves & $1.56\;[0.00,3.12]$ & $1.56\;[0.00,3.12]$ \\
+False acceptances & $2.08\;[0.52,3.91]$ & $2.34\;[1.04,3.91]$ \\
+Weighted tokens per solve & $8.38\;[4.07,13.20]$ & $10.05\;[4.88,15.61]$ \\
+Serial time per solve & $5.77\;[1.53,10.54]$ & $8.56\;[3.22,14.27]$ \\
+\midrule
+\multicolumn{3}{l}{\emph{Guard versus Two}} \\
+Calls per solve & $4.77\;[1.83,8.27]$ & $5.53\;[2.14,9.52]$ \\
+Solves & $0.78\;[0.00,1.82]$ & $1.04\;[0.26,2.08]$ \\
+False acceptances & $0.78\;[0.00,1.82]$ & $0.78\;[0.00,1.82]$ \\
+\midrule
+\multicolumn{3}{l}{\emph{Guard versus Always}} \\
+Calls per solve & $29.43\;[22.75,36.35]$ & $28.91\;[21.56,36.12]$ \\
+Solves & $5.99\;[3.39,8.85]$ & $5.21\;[2.34,8.07]$ \\
+False acceptances & $4.43\;[2.34,6.77]$ & $4.69\;[2.60,7.03]$ \\
+% END intervals
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{What the additional checks exclude}
+
+Across all 244 reduced searches, 32 returned no survivors and
+recorded no attempted edit. Another 50 returned more survivors than
+the full search. The remaining 162 preserved both count and first
+digest. No positive list shrank, and a fixed positive count never
+coincided with a change of first spelling. These observations are
+consistent with the assumptions of the claim in Section~2.2.
+They cannot verify the entire list.
+
+Among the 49 larger sets, 27 had an empty result on at least one
+deletion. Four more changed first spelling. Another eight kept the
+first spelling while changing the count. Only the final ten passed
+every deletion. Three of the twelve pairs passed the same requirement.
+Of the eight cases rejected solely because the count changed,
+five first spellings failed their reserved tests. Thus requiring the
+count as well as the first digest removed five wrong answers at the
+expense of three correct ones. All three would have gained solves on
+each model. The count restriction also avoided displacing one correct
+7B response and two correct 4B responses. It trades away some solves
+for fewer false acceptances.
+
+\paragraph{A comparison at fixed coverage.}
+Petke et al.\ advocate a random reference when assessing the value
+of selecting patches for review~\cite{petke}. In an exploratory check
+we consider choosing at random which \emph{problems} would use a local answer.
+Of $M$ confirmed ambiguities with $B$ errors, taking $K$ uniformly
+without replacement gives $KB/M$ expected errors. We compute the exact
+hypergeometric distribution conditional on this pool. Repeating
+the calculation within larger sets holds the pair exception fixed.
+
+A random 22 of the 61 ambiguities would average 10.82 errors,
+with central 95\% range 7--14. Guard made nine. Taking ten of the
+49 larger sets gives 4.90 expected errors, with range 2--8. The
+observed three again fall inside the range. The predicted ordering
+of error fractions holds, with 40.9\% for Guard and 49.2\% for All.
+These counts provide limited evidence of separation at fixed coverage.
+
+\subsection{How much error can the sample exclude?}
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional risk in percent with exact two-sided 95\% intervals.
+Each denominator counts additional local acceptances. A loss means
+that the model would have solved the problem and the local edit failed.
+The two model comparisons share the same local errors.}
+\label{tab:errors}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Group & $k$ & Wrong & Loss on 7B & Loss on 4B\\
+\midrule
+% BEGIN errors
+Pairs & 12 & $50.0\;[21.1,78.9]$ & $16.7\;[2.1,48.4]$ & $16.7\;[2.1,48.4]$ \\
+Larger stable sets & 10 & $30.0\;[6.7,65.2]$ & $0.0\;[0.0,30.8]$ & $0.0\;[0.0,30.8]$ \\
+Combined & 22 & $40.9\;[20.7,63.6]$ & $9.1\;[1.1,29.2]$ & $9.1\;[1.1,29.2]$ \\
+All ambiguities & 61 & $49.2\;[36.1,62.3]$ & $16.4\;[8.2,28.1]$ & $21.3\;[11.9,33.7]$ \\
+% END errors
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The pair shortcut failed to transfer. All 14 pairs in development
+passed the audit, but six of twelve new pairs failed.
+Both lost solves on each model came from this branch.
+Among the ten larger stable sets three were wrong, and none of those
+three displaced a correct answer. Even zero losses in ten leaves a
+one-sided 95\% upper limit of 25.9\% under the binomial assumption.
+The conditional risks in Table~\ref{tab:errors} are too imprecise to
+justify automatic delivery.
+
+\subsection{A stronger result from the behavioral control}
+
+Probe could generate no perturbations for eight of the 61 ambiguous
+problems. It used four more calls than Guard and solved three more problems
+on each model. It yielded six fewer false acceptances per model.
+Relative to Unique its savings in calls per solve were 10.17\%
+(95\% interval 5.35--15.58\%) and 10.61\% (5.48--16.22\%),
+respectively. Among the 18 additional acceptances only three failed,
+but the exact 95\% interval for the error fraction is 3.6--41.4\%.
+One error displaced a correct answer on each model.
+
+We examined this control more closely after seeing the results.
+Two of the eleven cases selected by both policies failed. Of those
+selected by Guard alone, seven of eleven failed. Of those selected
+by Probe alone, one of seven failed. Drawing 18 uniformly from all
+61 would give 8.85 errors on average, with central range 5--12.
+Even among the 53 cases with at least one probe, a random 18 would
+average 8.15 errors, with the same range.
+
+Probe was specified before evaluation. The direct comparison with Guard
+is exploratory. Its paired interval for the difference in solve rates
+is $[-0.52,2.08]$ percentage points on each model. The intervals for
+relative savings in calls per solve are $[-4.30,5.20]\%$ on 7B and
+$[-4.50,5.60]\%$ on 4B. The observed advantage motivates a new
+comparison on other problems. It does not establish a reliable winner.
+
+\section{The work behind a saved call}
+
+All local policies inherit 384 source searches with 56,327 recorded
+trials and 57,029 checks of tree variants and portable texts. We count
+200 inner timeouts and five outer expiries. Trial counts omit work
+lost at interruption, while elapsed time includes it. Guard adds
+196 reduced searches with 27,723 trials and 29,769 checks. Neither
+the reduced searches nor the behavioral control reported a timeout.
+The latter made 13,694 observations on 1,566 probe inputs.
+
+Collecting every additional control required 244 deletion workers,
+61 behavioral workers and 61 new confirmations, or 38.47 seconds in
+total. A policy pays only for the workers it reaches.
+Table~\ref{tab:local} charges all four deletions on every eligible
+case. Under the separately specified Prefix calculation the first
+failed deletion ends the check immediately. This preserves the decisions
+on the recorded trials and cuts deletion work from 196 to 112 workers.
+It assumes unchanged timings and outcomes for the retained prefix.
+
+\begin{table}[htbp]
+\centering
+\caption{Additional workers and local time in seconds. All rows pay
+for the same 384 initial source searches, included in Total. Del.\ counts
+single-deletion workers, Probe counts independent behavioral searches,
+and Conf.\ counts full confirmations. Prefix prices early stopping for Guard.}
+\label{tab:local}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Workers} & \multicolumn{4}{c}{Seconds}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-8}
+Policy & Del. & Probe & Conf. & Del. & Probe & Conf. & Total\\
+\midrule
+% BEGIN local
+Unique & 0 & 0 & 50 & 0.00 & 0.00 & 1.90 & 51.74 \\
+Two & 0 & 0 & 62 & 0.00 & 0.00 & 2.65 & 52.50 \\
+Guard & 196 & 0 & 72 & 21.91 & 0.00 & 3.25 & 75.01 \\
+Prefix & 112 & 0 & 72 & 10.91 & 0.00 & 3.25 & 64.01 \\
+Stable & 244 & 0 & 63 & 27.79 & 0.00 & 2.69 & 80.33 \\
+Probe & 0 & 61 & 68 & 0.00 & 6.98 & 2.96 & 59.79 \\
+Nonempty & 196 & 0 & 84 & 21.91 & 0.00 & 3.99 & 75.74 \\
+First & 196 & 0 & 80 & 21.91 & 0.00 & 3.72 & 75.48 \\
+All & 0 & 0 & 111 & 0.00 & 0.00 & 5.59 & 55.44 \\
+% END local
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The 12 extra acceptances from pairs cost 0.75 seconds in total,
+about 63 milliseconds each. The ten additional skips beyond Two cost
+22.51 seconds, or 2.25 seconds per request avoided. The corresponding
+threshold under Prefix is 1.15 seconds. For lower total serial time,
+the average generation and reply check on those ten problems must
+exceed the applicable threshold.
+The measured averages were 1.48 seconds on 7B and 3.73 on 4B.
+Compared with Two, Guard therefore took 7.72 seconds more on 7B
+and 14.77 seconds less on 4B. The Prefix calculation puts Guard at
+1,052.73 and 1,243.23 seconds. These reconstructed totals depend
+on the recorded worker timings.
+
+Against Unique, Guard saved 2.43\% and 5.00\% of the serial totals
+(Table~\ref{tab:costs}). Its reductions per solve were 5.77\% and
+8.56\%. The two models incurred very different generation costs.
+One of 334 first responses hit the output limit on 7B, compared
+with 114 on 4B. Guard retained one and 104 length stops respectively.
+The 4B comparison therefore changes both the answer distribution and
+the amount of generation displaced.
+
+\begin{table}[htbp]
+\centering
+\caption{Model and local charges for selected policies. Input and output
+count tokens. Gen.\ is generation time, Check is model reply checking
+and Local includes all local searches and confirmations. Times are
+seconds summed before rounding.}
+\label{tab:costs}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Model & Policy & Input & Output & Gen. & Check & Local & Serial\\
+\midrule
+% BEGIN costs
+7B & Always & 244,280 & 52,742 & 1138.1 & 16.3 & 0.0 & 1154.3 \\
+7B & Unique & 217,379 & 47,892 & 1024.1 & 14.3 & 51.7 & 1090.2 \\
+7B & Two & 210,061 & 46,237 & 989.6 & 13.9 & 52.5 & 1056.0 \\
+7B & Guard & 205,480 & 45,624 & 975.2 & 13.5 & 75.0 & 1063.7 \\
+7B & Probe & 206,501 & 45,657 & 976.8 & 13.7 & 59.8 & 1050.2 \\
+7B & All & 182,483 & 40,818 & 873.5 & 12.0 & 55.4 & 941.0 \\
+\midrule
+4B & Always & 244,280 & 109,743 & 1382.6 & 17.0 & 0.0 & 1399.7 \\
+4B & Unique & 217,379 & 99,050 & 1253.4 & 15.2 & 51.7 & 1320.3 \\
+4B & Two & 210,061 & 95,020 & 1201.8 & 14.7 & 52.5 & 1269.0 \\
+4B & Guard & 205,480 & 91,985 & 1164.9 & 14.3 & 75.0 & 1254.2 \\
+4B & Probe & 206,501 & 93,993 & 1188.8 & 14.4 & 59.8 & 1263.0 \\
+4B & All & 182,483 & 81,720 & 1034.9 & 12.7 & 55.4 & 1103.1 \\
+% END costs
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Interpretation and limits}
+
+The conclusion changes with the cost assigned to wrong answers.
+For an exploratory sensitivity analysis, let a false acceptance cost
+$w$ model requests in additional review. Compare $(C+wF)/S$ for
+each policy, where $F$ counts false acceptances. On 7B, Guard improves
+on Unique exactly when
+\[
+ (312+31w)\,169 < (334+23w)\,175,
+ \qquad\text{or}\qquad w<4.71\ \text{approximately}.
+\]
+The corresponding threshold is 4.28 on 4B. We can repeat the
+arithmetic for all nine policies (Figure~\ref{fig:price}).
+With no charge for errors, All has the smallest observed ratio.
+As the assumed penalty rises, the minimum moves to Probe and then
+to Always. Probe has fewer observed requests and fewer false
+acceptances \emph{per solve} than Guard on each model, even though
+it makes four more requests in total.
+
+\begin{figure}[ht]
+\centering
+\small
+\setlength{\unitlength}{1pt}
+\begin{picture}(400,100)
+\put(24,75){\makebox(0,0)[r]{7B}}
+\put(32,67){\framebox(26.27,16){All}}
+\put(58.27,67){\framebox(245.60,16){Probe}}
+\put(303.87,67){\framebox(78.13,16){Always}}
+\put(58.27,91){\makebox(0,0){1.50}}
+\put(303.87,91){\makebox(0,0){15.54}}
+\put(24,43){\makebox(0,0)[r]{4B}}
+\put(32,35){\framebox(22.36,16){All}}
+\put(54.36,35){\framebox(206.39,16){Probe}}
+\put(260.75,35){\framebox(121.25,16){Always}}
+\put(54.36,59){\makebox(0,0){1.28}}
+\put(260.75,59){\makebox(0,0){13.07}}
+\put(32,30){\line(1,0){350}}
+\multiput(32,27)(87.5,0){5}{\line(0,1){3}}
+\put(32,20){\makebox(0,0){0}}
+\put(119.5,20){\makebox(0,0){5}}
+\put(207,20){\makebox(0,0){10}}
+\put(294.5,20){\makebox(0,0){15}}
+\put(382,20){\makebox(0,0){20}}
+\put(207,5){\makebox(0,0){Assumed requests per false acceptance, $w$}}
+\end{picture}
+\caption{Smallest observed $(C+wF)/S$ for each hypothetical penalty.
+The marked breakpoints are rounded. This retrospective comparison
+uses the same outcomes to evaluate and select policies.}
+\label{fig:price}
+\end{figure}
+
+We measured no review times. The illustration ignores local time,
+review of correct answers and the cost of unresolved tasks.
+It estimates neither deployment savings nor which policy would
+minimize cost on new tasks.
+
+\paragraph{Scope.} The deletion test asks how strongly the displayed cases rule out
+nearby edits. A probe asks whether the surviving edits still agree
+when the input changes. The two questions select different problems.
+Here the behavioral test deserves further investigation, particularly
+where incorrect answers are more costly than unresolved tasks.
+In a review queue we would keep the distinction between a proposed
+edit and a verified change explicit.
+
+These are short, runnable contest submissions with visible failures.
+An agent editing a repository may face missing tests, slow builds and
+coupled changes across files. Its local search and the value of another
+request can be entirely different. We condition on the recorded order,
+finite grammar, runtime and greedy generations. Another execution can
+change a timeout, a proposal or a grade. A restricted interpreter can
+reject otherwise valid Python. Reserved tests measure agreement on
+the available inputs and can miss bugs. Neither agreement under deletion
+nor a successful audit certifies a patch for unattended delivery.
+
+\paragraph{Reproduction.}
+The supplement in \texttt{research-guard/} contains the protocol,
+development recount, route and grade ledgers, an offline estimator
+and an independent counter. The files \texttt{frozen.sha256},
+\texttt{seal.sha256} and \texttt{audit.sha256} bind the specification,
+decisions and results respectively. The README gives verification
+commands. No submitted program or model reply is needed for the
+arithmetic checks.
+\clearpage
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{frugal}
+L.~Chen, M.~Zaharia and J.~Zou.
+\href{https://arxiv.org/abs/2305.05176}{FrugalGPT. How to use large
+language models while reducing cost and improving performance}. 2023.
+
+\bibitem{rtr}
+T.~Oved and L.~Wolf.
+\href{https://arxiv.org/abs/2612.26721}{Remask to Repair. Efficient
+test-gated edit-first code repair for diffusion and autoregressive
+models}. 2026.
+
+\bibitem{smith}
+E.~K.~Smith, E.~T.~Barr, C.~Le Goues and Y.~Brun.
+\href{https://www.cs.cmu.edu/~clegoues/docs/smith15fse.pdf}{Is the
+cure worse than the disease? Overfitting in automated program repair}.
+ESEC/FSE, 2015.
+
+\bibitem{cluster}
+M.~Martinez, M.~Kechagia, A.~Perera, J.~Petke, F.~Sarro and A.~Aleti.
+\href{https://doi.org/10.1007/s10664-024-10503-2}{Test-based patch
+clustering for automatically-generated patches assessment}.
+Empirical Software Engineering 29, article 116, 2024.
+
+\bibitem{detect}
+I.~Pomeranz and S.~M.~Reddy.
+\href{https://arxiv.org/abs/0710.4735}{Worst-case and average-case
+analysis of $n$-detection test sets}. 2007.
+
+\bibitem{rbr}
+J.~A.~Prenner and R.~Robbes.
+\href{https://arxiv.org/abs/2304.01102}{RunBugRun. An executable
+dataset for automated program repair}. 2023.
+\href{https://github.com/giganticode/run_bug_run/releases/tag/v2}{Version 2}.
+
+\bibitem{models}
+Qwen and MLX Community. Four-bit MLX conversions of
+\href{https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit}
+{Qwen2.5-Coder-7B-Instruct} and
+\href{https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit/tree/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b}
+{Qwen3-4B-Instruct-2507}. Revisions
+\texttt{019cc73c45c7} and \texttt{50d427756c6b}.
+
+\bibitem{exact}
+C.~J.~Clopper and E.~S.~Pearson.
+\href{https://doi.org/10.1093/biomet/26.4.404}{The use of confidence
+or fiducial limits illustrated in the case of the binomial}.
+Biometrika 26(4), 404--413, 1934.
+
+\bibitem{petke}
+J.~Petke, M.~Martinez, M.~Kechagia, A.~Aleti and F.~Sarro.
+\href{https://doi.org/10.1145/3663529.3663776}{The patch overfitting
+problem in automated program repair. Practical magnitude and a baseline
+for realistic benchmarking}. FSE Companion, 2024.
+
+\end{thebibliography}
+\end{document}

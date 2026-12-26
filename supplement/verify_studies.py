@@ -53,7 +53,10 @@ def run(where, *args, expected=None):
         raise SystemExit(
             f"{where} {' '.join(args)} failed\n{proc.stdout}\n{proc.stderr}"
         )
-    if expected:
+    if expected and expected.endswith(".jsonl"):
+        if (root / expected).read_text() != proc.stdout:
+            raise ValueError(f"Ledger mismatch in {expected}")
+    elif expected:
         compare(
             json.loads((root / expected).read_text()), json.loads(proc.stdout), expected
         )
@@ -154,6 +157,19 @@ def twenty_three():
     run("reread", "-m", "unittest", "discover")
 
 
+def twenty_four():
+    fingerprints("guard", "frozen.sha256")
+    fingerprints("guard", "implementation.sha256")
+    fingerprints("guard", "seal.sha256")
+    fingerprints("guard", "audit.sha256")
+    run("guard", "-m", "unittest", "discover")
+    run("guard", "explore.py", expected="exploratory.json")
+    run("guard", "develop.py", expected="development.json")
+    run("guard", "estimate.py", expected="results.json")
+    run("guard", "estimate.py", "--switches", expected="switches.jsonl")
+    run("guard", "recount.py")
+
+
 def twenty_five():
     fingerprints("duplex", "fixed.sha256")
     fingerprints("duplex", "paged.sha256")
@@ -166,6 +182,12 @@ def twenty_five():
         run("duplex", "score.py", split, expected=f"{split}.json")
 
 
+def twenty_six():
+    fingerprints("spans", "release.sha256")
+    run("spans", "-m", "unittest", "test_features", "test_compact")
+    run("spans", "verify.py")
+
+
 STUDIES = {
     "01-12": earlier,
     "13": thirteen,
@@ -175,7 +197,9 @@ STUDIES = {
     "18": eighteen,
     "22": twenty_two,
     "23": twenty_three,
+    "24": twenty_four,
     "25": twenty_five,
+    "26": twenty_six,
 }
 
 

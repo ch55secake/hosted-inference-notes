@@ -85,13 +85,13 @@ change model. Combining several views adds only 8–309 reads beyond
 a single containing view. Untracked background writes erase the lower
 bound. The model still sees the full answer.
 
-[Can several passing edits justify skipping a request?](supplement/research-guard/protocol.md)
-On [development data](supplement/research-guard/development.json), allowing
-two passing spellings or requiring agreement after removing each visible
-example selected 27 additional edits. All 27 passed their reserved checks.
-[Selections on 384 new problems](supplement/research-guard/choices.json)
-add 22 proposals, twelve from pairs and ten from larger sets. The
-preceding rule and these alternatives were fixed before grading.
+[24 · When several local repairs pass the examples](preprints/24-stable-edits.pdf)
+On the same 384 problems, [allowing some ambiguous edits](supplement/research-guard/README.md)
+reduced requests from 334 to 312 and added six solves on each reader
+in replay. Nine of 22 additional proposals failed the audit. A different
+control required the candidate programs to agree on perturbed inputs.
+It made 18 additional skips, three of them wrong. The direct difference
+in solve rates between these two rules is inconclusive.
 
 [22 · Can the replacement predict the rest of an edit?](preprints/22-edit-suffix.pdf)
 Earlier file views let a decoder predict 5,273 complete suffixes in
@@ -112,11 +112,12 @@ under simulated transport, with unchanged model tokens. A
 six repeated comparisons. On [145,788 remote tool calls](supplement/research-duplex-transfer/README.md),
 sharing history at level 3 saved 6.61% and 6.01% in the two harnesses.
 
-[Can exact edit history fit in fewer tokens?](supplement/research-spans/protocol.md)
-In 582 development edits a reference to an immutable source snapshot
-reduced the total size of the complete retained events from 519,735
-to 436,924 tokens. A snapshot-free control used 472,414. The planned
-test on 1,541 edits also measures the cost of breaking prefix reuse.
+[26 · How much does it cost to remember an edit?](preprints/26-edit-spans.pdf)
+A [compact reference to an immutable source file](supplement/research-spans/README.md)
+restored 1,541 edits byte for byte. The event records with replies
+used 17.74% fewer Qwen tokens than native events. Across all requests
+the simulated cost fell only 0.064% if the conversion happened
+immediately. Waiting a turn raised cost by 0.027%.
 
 ## Contents
 

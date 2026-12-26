@@ -1,0 +1,95 @@
+{
+  "percent": {
+    "aligned_vs_native_o": [
+      16.752389190101475,
+      15.7573216317708,
+      17.786329091420868
+    ],
+    "aligned_vs_native_q": [
+      16.251944224815887,
+      15.284529812695896,
+      17.25437993985256
+    ],
+    "dense_range_vs_dense_free_o": [
+      11.171434589844926,
+      10.36247671926064,
+      11.943641346190084
+    ],
+    "dense_range_vs_dense_free_q": [
+      9.937482645087073,
+      9.152067841514171,
+      10.69514320082438
+    ],
+    "fixed_range_vs_fixed_inline_o": [
+      11.425461280140428,
+      10.566101518422464,
+      12.245518420791246
+    ],
+    "fixed_range_vs_fixed_inline_q": [
+      10.183889966674789,
+      9.337860364576988,
+      11.000148353900325
+    ],
+    "range_vs_aligned_o": [
+      3.8396494020135057,
+      3.142363110467979,
+      4.5111435761994665
+    ],
+    "range_vs_aligned_q": [
+      1.775766385747561,
+      1.0481509274881753,
+      2.49163848578966
+    ],
+    "range_vs_dense_free_o": [
+      4.846162590861369,
+      4.10993678825936,
+      5.577072663352872
+    ],
+    "range_vs_dense_free_q": [
+      4.416041889801262,
+      3.695206591360282,
+      5.130319899684498
+    ]
+  },
+  "totals": {
+    "affected": 780,
+    "aligned_after": 1538,
+    "aligned_o": 1183806,
+    "aligned_q": 1226569,
+    "calls": 49368,
+    "dense_free_choice_lines": 50,
+    "dense_free_choice_literal": 28,
+    "dense_free_choice_primary": 12,
+    "dense_free_choice_splice": 1219,
+    "dense_free_choice_words": 232,
+    "dense_free_o": 1196328,
+    "dense_free_q": 1260450,
+    "dense_range_choice_lines": 56,
+    "dense_range_choice_literal": 24,
+    "dense_range_choice_splice": 1221,
+    "dense_range_choice_words": 240,
+    "dense_range_o": 1062681,
+    "dense_range_q": 1135193,
+    "events": 1541,
+    "fixed_inline_o": 1199759,
+    "fixed_inline_q": 1263908,
+    "fixed_range_o": 1062681,
+    "fixed_range_q": 1135193,
+    "free_o": 1263238,
+    "free_q": 1319103,
+    "generated10": 2845562,
+    "late10": -3947911,
+    "line_edits": 1418,
+    "line_mismatch": 0,
+    "native_o": 1422030,
+    "native_q": 1464594,
+    "original_aligned": 1537,
+    "range_o": 1138352,
+    "range_q": 1204788,
+    "shortest_aligned": 25,
+    "traffic": 7147778,
+    "trimmed": 527959,
+    "unsupported": 0,
+    "warm10": 9486032
+  }
+}

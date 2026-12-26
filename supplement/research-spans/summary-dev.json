@@ -1,0 +1,973 @@
+{
+  "choices": {
+    "added": {
+      "deflate": 1,
+      "literal": 6,
+      "native": 15,
+      "runs": 6,
+      "span": 8,
+      "span_splice": 423,
+      "splice": 123
+    },
+    "bare": {
+      "bare": 582
+    },
+    "bare_splice": {
+      "bare_splice": 582
+    },
+    "blob": {
+      "blob": 582
+    },
+    "blob_splice": {
+      "blob_splice": 582
+    },
+    "deflate": {
+      "deflate": 582
+    },
+    "free": {
+      "deflate": 5,
+      "literal": 9,
+      "native": 30,
+      "runs": 72,
+      "splice": 466
+    },
+    "guard": {
+      "native": 47,
+      "span": 8,
+      "span_splice": 527
+    },
+    "literal": {
+      "literal": 582
+    },
+    "menu": {
+      "deflate": 1,
+      "literal": 6,
+      "native": 13,
+      "quote": 208,
+      "runs": 1,
+      "span": 6,
+      "span_runs": 79,
+      "span_splice": 157,
+      "splice": 111
+    },
+    "native": {
+      "native": 582
+    },
+    "payload": {
+      "blob": 15,
+      "blob_splice": 567
+    },
+    "quote": {
+      "quote": 582
+    },
+    "range": {
+      "span": 15,
+      "span_splice": 567
+    },
+    "rich": {
+      "quote": 288,
+      "span": 8,
+      "span_runs": 80,
+      "span_splice": 206
+    },
+    "runs": {
+      "runs": 582
+    },
+    "safe_short": {
+      "native": 2,
+      "shortened": 580
+    },
+    "shortened": {
+      "shortened": 582
+    },
+    "span": {
+      "span": 582
+    },
+    "span_runs": {
+      "span_runs": 582
+    },
+    "span_splice": {
+      "span_splice": 582
+    },
+    "splice": {
+      "splice": 582
+    },
+    "unbound": {
+      "bare": 15,
+      "bare_splice": 567
+    }
+  },
+  "lengths": {
+    "added": {
+      "assistant_o": 174340,
+      "assistant_q": 174165,
+      "bytes": 664800,
+      "cheaper": 567,
+      "costlier": 0,
+      "event_o": 411662,
+      "event_q": 433352,
+      "generated10": 1005281,
+      "late10": -1366697,
+      "late_lost": 502239,
+      "lost": 248310,
+      "planned_late10": -2143910,
+      "tie": 15,
+      "traffic": 2462624,
+      "warm10": 3240071
+    },
+    "bare": {
+      "assistant_o": 208239,
+      "assistant_q": 207220,
+      "bytes": 845082,
+      "cheaper": 558,
+      "costlier": 24,
+      "event_o": 445561,
+      "event_q": 466407,
+      "generated10": -293516,
+      "late10": -2698076,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -3177830,
+      "tie": 0,
+      "traffic": 1550512,
+      "warm10": 2030464
+    },
+    "bare_splice": {
+      "assistant_o": 159227,
+      "assistant_q": 159871,
+      "bytes": 629691,
+      "cheaper": 573,
+      "costlier": 9,
+      "event_o": 396549,
+      "event_q": 419058,
+      "generated10": 1458155,
+      "late10": -993745,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -1899649,
+      "tie": 0,
+      "traffic": 2876042,
+      "warm10": 3782135
+    },
+    "blob": {
+      "assistant_o": 221907,
+      "assistant_q": 218712,
+      "bytes": 862503,
+      "cheaper": 530,
+      "costlier": 50,
+      "event_o": 459229,
+      "event_q": 477899,
+      "generated10": -725040,
+      "late10": -3117919,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -3494434,
+      "tie": 2,
+      "traffic": 1222416,
+      "warm10": 1598940
+    },
+    "blob_splice": {
+      "assistant_o": 172895,
+      "assistant_q": 171363,
+      "bytes": 647112,
+      "cheaper": 555,
+      "costlier": 22,
+      "event_o": 410217,
+      "event_q": 430550,
+      "generated10": 1026631,
+      "late10": -1413588,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2216253,
+      "tie": 5,
+      "traffic": 2547946,
+      "warm10": 3350611
+    },
+    "deflate": {
+      "assistant_o": 327302,
+      "assistant_q": 349765,
+      "bytes": 492954,
+      "cheaper": 31,
+      "costlier": 549,
+      "event_o": 564624,
+      "event_q": 608952,
+      "generated10": -5546292,
+      "late10": -7807434,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -7005156,
+      "tie": 2,
+      "traffic": -2419359,
+      "warm10": -3222312
+    },
+    "free": {
+      "assistant_o": 216449,
+      "assistant_q": 213227,
+      "bytes": 881236,
+      "cheaper": 552,
+      "costlier": 0,
+      "event_o": 453771,
+      "event_q": 472414,
+      "generated10": -304044,
+      "late10": -2529158,
+      "late_lost": 476754,
+      "lost": 234803,
+      "planned_late10": -2954813,
+      "tie": 30,
+      "traffic": 1383294,
+      "warm10": 1809183
+    },
+    "guard": {
+      "assistant_o": 175590,
+      "assistant_q": 175957,
+      "bytes": 663265,
+      "cheaper": 535,
+      "costlier": 0,
+      "event_o": 412912,
+      "event_q": 435144,
+      "generated10": 1017583,
+      "late10": -1248176,
+      "late_lost": 481074,
+      "lost": 238722,
+      "planned_late10": -2009495,
+      "tie": 47,
+      "traffic": 2404762,
+      "warm10": 3166081
+    },
+    "literal": {
+      "assistant_o": 274541,
+      "assistant_q": 269925,
+      "bytes": 1134915,
+      "cheaper": 259,
+      "costlier": 313,
+      "event_o": 511863,
+      "event_q": 529112,
+      "generated10": -2647228,
+      "late10": -4989119,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -4904492,
+      "tie": 10,
+      "traffic": -238855,
+      "warm10": -323248
+    },
+    "menu": {
+      "assistant_o": 167481,
+      "assistant_q": 167005,
+      "bytes": 630694,
+      "cheaper": 569,
+      "costlier": 0,
+      "event_o": 404803,
+      "event_q": 426192,
+      "generated10": 1281431,
+      "late10": -1105627,
+      "late_lost": 504595,
+      "lost": 249786,
+      "planned_late10": -1947280,
+      "tie": 13,
+      "traffic": 2687618,
+      "warm10": 3529505
+    },
+    "native": {
+      "assistant_o": 269009,
+      "assistant_q": 260548,
+      "bytes": 1182972,
+      "cheaper": 0,
+      "costlier": 0,
+      "event_o": 506331,
+      "event_q": 519735,
+      "generated10": 0,
+      "late10": 0,
+      "late_lost": 0,
+      "lost": 0,
+      "planned_late10": 0,
+      "tie": 582,
+      "traffic": 0,
+      "warm10": 0
+    },
+    "payload": {
+      "assistant_o": 172871,
+      "assistant_q": 171334,
+      "bytes": 647301,
+      "cheaper": 557,
+      "costlier": 22,
+      "event_o": 410193,
+      "event_q": 430521,
+      "generated10": 1027913,
+      "late10": -1412344,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2215261,
+      "tie": 3,
+      "traffic": 2548967,
+      "warm10": 3351893
+    },
+    "quote": {
+      "assistant_o": 195824,
+      "assistant_q": 194507,
+      "bytes": 741534,
+      "cheaper": 492,
+      "costlier": 88,
+      "event_o": 433146,
+      "event_q": 453694,
+      "generated10": 135692,
+      "late10": -2281338,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2875752,
+      "tie": 2,
+      "traffic": 1865303,
+      "warm10": 2459672
+    },
+    "range": {
+      "assistant_o": 175745,
+      "assistant_q": 177737,
+      "bytes": 653742,
+      "cheaper": 535,
+      "costlier": 45,
+      "event_o": 413067,
+      "event_q": 436924,
+      "generated10": 786929,
+      "late10": -1646844,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2392215,
+      "tie": 2,
+      "traffic": 2365610,
+      "warm10": 3110909
+    },
+    "rich": {
+      "assistant_o": 169013,
+      "assistant_q": 170125,
+      "bytes": 622572,
+      "cheaper": 543,
+      "costlier": 37,
+      "event_o": 406335,
+      "event_q": 429312,
+      "generated10": 1093118,
+      "late10": -1348294,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2162146,
+      "tie": 2,
+      "traffic": 2603291,
+      "warm10": 3417098
+    },
+    "runs": {
+      "assistant_o": 224274,
+      "assistant_q": 223272,
+      "bytes": 907416,
+      "cheaper": 531,
+      "costlier": 48,
+      "event_o": 461596,
+      "event_q": 482459,
+      "generated10": -897908,
+      "late10": -3286425,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -3621702,
+      "tie": 3,
+      "traffic": 1090588,
+      "warm10": 1426072
+    },
+    "safe_short": {
+      "assistant_o": 181435,
+      "assistant_q": 173439,
+      "bytes": 774344,
+      "cheaper": 579,
+      "costlier": 0,
+      "event_o": 418757,
+      "event_q": 432626,
+      "generated10": 1667373,
+      "late10": -759682,
+      "late_lost": 433364,
+      "lost": 173376,
+      "planned_late10": -1543609,
+      "tie": 3,
+      "traffic": 2443776,
+      "warm10": 3227757
+    },
+    "shortened": {
+      "assistant_o": 181055,
+      "assistant_q": 173067,
+      "bytes": 772208,
+      "cheaper": 581,
+      "costlier": 0,
+      "event_o": 418377,
+      "event_q": 432254,
+      "generated10": 1679232,
+      "late10": -757969,
+      "late_lost": 435261,
+      "lost": 174187,
+      "planned_late10": -1545244,
+      "tie": 1,
+      "traffic": 2459586,
+      "warm10": 3246915
+    },
+    "span": {
+      "assistant_o": 224781,
+      "assistant_q": 225115,
+      "bytes": 868944,
+      "cheaper": 494,
+      "costlier": 83,
+      "event_o": 462103,
+      "event_q": 484302,
+      "generated10": -966024,
+      "late10": -3352419,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -3671388,
+      "tie": 5,
+      "traffic": 1039059,
+      "warm10": 1357956
+    },
+    "span_runs": {
+      "assistant_o": 174514,
+      "assistant_q": 178462,
+      "bytes": 641445,
+      "cheaper": 509,
+      "costlier": 68,
+      "event_o": 411836,
+      "event_q": 437649,
+      "generated10": 783296,
+      "late10": -1649725,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2388598,
+      "tie": 5,
+      "traffic": 2368502,
+      "warm10": 3107276
+    },
+    "span_splice": {
+      "assistant_o": 175769,
+      "assistant_q": 177766,
+      "bytes": 653553,
+      "cheaper": 535,
+      "costlier": 46,
+      "event_o": 413091,
+      "event_q": 436953,
+      "generated10": 785647,
+      "late10": -1648088,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -2393207,
+      "tie": 1,
+      "traffic": 2364589,
+      "warm10": 3109627
+    },
+    "splice": {
+      "assistant_o": 225529,
+      "assistant_q": 222576,
+      "bytes": 919524,
+      "cheaper": 531,
+      "costlier": 47,
+      "event_o": 462851,
+      "event_q": 481763,
+      "generated10": -895557,
+      "late10": -3284788,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -3626311,
+      "tie": 4,
+      "traffic": 1086675,
+      "warm10": 1428423
+    },
+    "unbound": {
+      "assistant_o": 159203,
+      "assistant_q": 159842,
+      "bytes": 629880,
+      "cheaper": 573,
+      "costlier": 9,
+      "event_o": 396525,
+      "event_q": 419029,
+      "generated10": 1459437,
+      "late10": -992501,
+      "late_lost": 519446,
+      "lost": 258220,
+      "planned_late10": -1898657,
+      "tie": 0,
+      "traffic": 2877063,
+      "warm10": 3783417
+    }
+  },
+  "min_median_max_saved_q": {
+    "added": [
+      0,
+      98.0,
+      1111
+    ],
+    "free": [
+      0,
+      61.0,
+      998
+    ],
+    "guard": [
+      0,
+      98.0,
+      1111
+    ],
+    "menu": [
+      0,
+      103.5,
+      1121
+    ],
+    "native": [
+      0,
+      0.0,
+      0
+    ],
+    "payload": [
+      -1014,
+      108.0,
+      1119
+    ],
+    "quote": [
+      -1026,
+      67.5,
+      1121
+    ],
+    "range": [
+      -1028,
+      98.0,
+      1111
+    ],
+    "range_vs_free": [
+      -1028,
+      35.0,
+      691
+    ],
+    "shortened": [
+      0,
+      102.0,
+      1138
+    ]
+  },
+  "percent": {
+    "added_vs_free_assistant_o": [
+      19.45446733410642,
+      17.69598776004202,
+      21.11296284426212
+    ],
+    "added_vs_free_assistant_q": [
+      18.31944359766821,
+      16.6230361929594,
+      19.92715378500593
+    ],
+    "added_vs_free_event_o": [
+      9.279790907748621,
+      8.470457506115634,
+      10.042361223413975
+    ],
+    "added_vs_free_event_q": [
+      8.268594918863538,
+      7.517850255897099,
+      8.985947844885827
+    ],
+    "free_generated10": [
+      -0.005998073789042198,
+      -0.009831978346614787,
+      -0.0027536472848629133
+    ],
+    "free_late10": [
+      -0.04810381000147681,
+      -0.06304297197797601,
+      -0.037326387161085585
+    ],
+    "free_planned_late10": [
+      -0.05619963764299964,
+      -0.07352027798392899,
+      -0.04364662015808437
+    ],
+    "free_traffic": [
+      0.038425971254428745,
+      0.029068497749877614,
+      0.05189112841641502
+    ],
+    "free_vs_native_assistant_o": [
+      19.53837975681111,
+      17.95264101388252,
+      21.069353160605985
+    ],
+    "free_vs_native_assistant_q": [
+      18.16210448746488,
+      16.5575964899234,
+      19.687181983098093
+    ],
+    "free_vs_native_event_o": [
+      10.380561332409037,
+      9.61378356909352,
+      11.107573838969731
+    ],
+    "free_vs_native_event_q": [
+      9.10483227029159,
+      8.37100661828709,
+      9.807529716019296
+    ],
+    "free_warm10": [
+      0.0344101061657286,
+      0.026382976315588426,
+      0.04584989314507141
+    ],
+    "guard_vs_native_assistant_o": [
+      34.72709091517384,
+      32.25110359369548,
+      36.99414499741691
+    ],
+    "guard_vs_native_assistant_q": [
+      32.46657045918602,
+      30.028427509849884,
+      34.73336427324361
+    ],
+    "guard_vs_native_event_o": [
+      18.450183773065444,
+      17.19305416858543,
+      19.586088790432672
+    ],
+    "guard_vs_native_event_q": [
+      16.27579439522064,
+      15.09887096625781,
+      17.368659420289855
+    ],
+    "menu_generated10": [
+      0.025279622993928948,
+      0.018100656152429215,
+      0.03541556432453105
+    ],
+    "menu_late10": [
+      -0.021028686677741288,
+      -0.029646671264156686,
+      -0.014827144399939297
+    ],
+    "menu_planned_late10": [
+      -0.037036668780549,
+      -0.049702406767779136,
+      -0.027866138867264717
+    ],
+    "menu_traffic": [
+      0.0746582664356856,
+      0.0563119288998816,
+      0.10048812751684567
+    ],
+    "menu_vs_free_assistant_o": [
+      22.623343143188464,
+      20.79800121138704,
+      24.532908175975287
+    ],
+    "menu_vs_free_assistant_q": [
+      21.67736731276996,
+      19.873109006079456,
+      23.577903001536836
+    ],
+    "menu_vs_free_event_o": [
+      10.791346295818816,
+      9.96156915661116,
+      11.656366250832447
+    ],
+    "menu_vs_free_event_q": [
+      9.78421469304466,
+      8.995708660257481,
+      10.60664967529195
+    ],
+    "menu_vs_native_assistant_o": [
+      37.741488202996926,
+      35.323573459653105,
+      40.10767311011649
+    ],
+    "menu_vs_native_assistant_q": [
+      35.902405698758,
+      33.44530301538865,
+      38.292608849002626
+    ],
+    "menu_vs_native_event_o": [
+      20.05170530739773,
+      18.82857428614292,
+      21.23351240927528
+    ],
+    "menu_vs_native_event_q": [
+      17.99821062656931,
+      16.82891686259143,
+      19.13773560984656
+    ],
+    "menu_warm10": [
+      0.06713010334635575,
+      0.05141803982060556,
+      0.08916257125573378
+    ],
+    "payload_generated10": [
+      0.020278308477443177,
+      0.013984021617021183,
+      0.0284435535161154
+    ],
+    "payload_late10": [
+      -0.026862350012425384,
+      -0.03833280033312213,
+      -0.018688211536616137
+    ],
+    "payload_planned_late10": [
+      -0.042133585267382076,
+      -0.05730480071435228,
+      -0.031122661211317917
+    ],
+    "payload_traffic": [
+      0.07080673571235578,
+      0.0541837851082333,
+      0.0946686370640162
+    ],
+    "payload_vs_range_assistant_o": [
+      1.6353239067967795,
+      1.4497460914320692,
+      1.8491332188036858
+    ],
+    "payload_vs_range_assistant_q": [
+      3.6025138266089782,
+      3.274551043520466,
+      3.990099835924247
+    ],
+    "payload_vs_range_event_o": [
+      0.695770903993783,
+      0.630071346314215,
+      0.7687556050820779
+    ],
+    "payload_vs_range_event_q": [
+      1.4654722560445295,
+      1.367330521695388,
+      1.5790706970461343
+    ],
+    "payload_warm10": [
+      0.06375197754243907,
+      0.049268417819209646,
+      0.08414154150901114
+    ],
+    "range_cheaper": [
+      74.05498281786942,
+      69.3950177935943,
+      78.62595419847328
+    ],
+    "range_generated10": [
+      0.015524260333166213,
+      0.009768063763759731,
+      0.02255822966668232
+    ],
+    "range_instruction": [
+      -0.2370566479415191,
+      -0.25194060183625255,
+      -0.2171496991074503
+    ],
+    "range_late10": [
+      -0.03132246814080895,
+      -0.04396030224056712,
+      -0.02222825595026824
+    ],
+    "range_planned_late10": [
+      -0.04549919611296836,
+      -0.061673700033808475,
+      -0.03378801920467484
+    ],
+    "range_traffic": [
+      0.06571333487977912,
+      0.050229905049701,
+      0.08790234032203971
+    ],
+    "range_vs_free_assistant_o": [
+      18.805353686087717,
+      16.959615395466678,
+      20.53898420382367
+    ],
+    "range_vs_free_assistant_q": [
+      16.644233610190078,
+      14.397457951070336,
+      18.596612512962324
+    ],
+    "range_vs_free_event_o": [
+      8.970163364340163,
+      8.11780222608248,
+      9.776095360824742
+    ],
+    "range_vs_free_event_q": [
+      7.512478461688265,
+      6.499535919463037,
+      8.377736717957367
+    ],
+    "range_vs_free_extends": [
+      6.79453209683247,
+      5.548481880509304,
+      7.984112831320418
+    ],
+    "range_vs_free_old_128_511": [
+      3.3117023059792627,
+      1.7816702132991884,
+      4.368998483827493
+    ],
+    "range_vs_free_old_ge_512": [
+      13.531980776631256,
+      12.207691252457817,
+      14.68437613804222
+    ],
+    "range_vs_free_old_lt_128": [
+      -4.151404151404152,
+      -4.9010841622890355,
+      -3.5361300241598945
+    ],
+    "range_vs_free_visible": [
+      7.901643197085725,
+      6.546053220235859,
+      9.093298982623097
+    ],
+    "range_vs_native_assistant_o": [
+      34.66947202509953,
+      32.179733760208975,
+      36.95133822612576
+    ],
+    "range_vs_native_assistant_q": [
+      31.783394998234492,
+      29.036558062805632,
+      34.24901977868781
+    ],
+    "range_vs_native_event_o": [
+      18.419571387096582,
+      17.16371136166358,
+      19.558230958230958
+    ],
+    "range_vs_native_event_q": [
+      15.933312168701358,
+      14.60438309378113,
+      17.11079943899018
+    ],
+    "range_vs_shortened_assistant_o": [
+      2.9328104719560355,
+      0.5436840178000658,
+      5.4997108653124505
+    ],
+    "range_vs_shortened_assistant_q": [
+      -2.698376929166161,
+      -5.670138530817091,
+      0.24723532731048686
+    ],
+    "range_vs_shortened_event_o": [
+      1.2691902279523013,
+      0.23339172220980195,
+      2.4053382991930476
+    ],
+    "range_vs_shortened_event_q": [
+      -1.0803832931563386,
+      -2.2458681217123795,
+      0.0995698582125219
+    ],
+    "range_warm10": [
+      0.059168535721328686,
+      0.04566430872131003,
+      0.07810021234685123
+    ],
+    "shortened_generated10": [
+      0.033127302117196555,
+      0.025635119467569217,
+      0.04306548501062306
+    ],
+    "shortened_late10": [
+      -0.0144163380710139,
+      -0.02388180031086416,
+      -0.007389986328684811
+    ],
+    "shortened_planned_late10": [
+      -0.029390067280067923,
+      -0.04173923657442288,
+      -0.020264168818251004
+    ],
+    "shortened_traffic": [
+      0.06832385663047436,
+      0.05332846256070508,
+      0.08975545253256349
+    ],
+    "shortened_warm10": [
+      0.061755328157017106,
+      0.04857078164031805,
+      0.08007766054378368
+    ]
+  },
+  "population": {
+    "accepted": 836,
+    "blob_bytes": 279561,
+    "cacheable": 20964549,
+    "cached": 3513173027,
+    "calls": 107232,
+    "contractions": 581,
+    "cr": 2,
+    "distinct_old": 559,
+    "edited_issues": 284,
+    "event_repos": 118,
+    "events": 582,
+    "extends_prefix": 208,
+    "file_bytes": 8337410,
+    "fresh": 86720365,
+    "generated10": 5069027336,
+    "instruction10": 15574656,
+    "issues": 1605,
+    "later": 16635,
+    "matched": 514,
+    "matched_repos": 160,
+    "mismatch": 2,
+    "negative_repos": 16,
+    "new_bytes": 475263,
+    "new_chars": 475261,
+    "no_consumer": 0,
+    "old_bytes": 288519,
+    "old_chars": 288519,
+    "one_consumer": 1,
+    "output": 21933290,
+    "positive_repos": 102,
+    "receipt_o": 237322,
+    "receipt_q": 259187,
+    "repositories": 350,
+    "requested": 898,
+    "traffic": 3599893392,
+    "trimmed_chars": 205382,
+    "warm10": 5257708277
+  },
+  "range_vs_free_events": {
+    "cheaper": 431,
+    "costlier": 147,
+    "tie": 4
+  },
+  "segments": {
+    "extends": {
+      "free": 166060,
+      "n": 208,
+      "native": 183216,
+      "payload": 152365,
+      "range": 154777,
+      "shortened": 153482
+    },
+    "old_128_511": {
+      "free": 208805,
+      "n": 321,
+      "native": 225714,
+      "payload": 198391,
+      "range": 201890,
+      "shortened": 194874
+    },
+    "old_ge_512": {
+      "free": 223478,
+      "n": 189,
+      "native": 252126,
+      "payload": 191111,
+      "range": 193237,
+      "shortened": 197619
+    },
+    "old_lt_128": {
+      "free": 40131,
+      "n": 72,
+      "native": 41895,
+      "payload": 41019,
+      "range": 41797,
+      "shortened": 39761
+    },
+    "visible": {
+      "free": 306354,
+      "n": 374,
+      "native": 336519,
+      "payload": 278156,
+      "range": 282147,
+      "shortened": 278772
+    }
+  }
+}

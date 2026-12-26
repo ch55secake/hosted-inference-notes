@@ -1,0 +1,493 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={How Much Does It Cost to Remember an Edit?},
+  pdfauthor={},
+  pdfsubject={Working paper 26},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{How Much Does It Cost\\to Remember an Edit?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A coding agent often quotes the same source lines twice in one edit.
+After the editor replies, a host can record the search text as a
+range in an immutable file and the replacement as a change to it.
+We recover the exact arguments of all 1,541 eligible edits in a replay
+of OpenHands trajectories. Including unchanged tool replies, this
+representation takes 17.74\% fewer Qwen tokens than the original history
+and 8.67\% fewer than the shortest of five self-contained representations
+per edit (95\% repository interval 7.95--9.37\%). Keeping just the search
+text outside the prompt costs even fewer tokens. Across all
+299,479 requests, immediate conversion saves 0.064\% in a specified
+prefix-cache model. Waiting one request raises cost by 0.027\%.
+Exact recovery by the host leaves the model's ability to use the
+shorter history unresolved.
+\end{abstract}
+
+\section{One changed digit}
+
+An agent editing \texttt{cap.py} replaces the last two lines of this
+file. It changes 100 to 120 and leaves everything else alone.
+\begin{verbatim}
+def cap(n):
+    limit = 100
+    return min(n, limit)
+\end{verbatim}
+The editor takes the old and new text as two literal arguments,
+\texttt{old\_str} and \texttt{new\_str}.
+Excluding the final line feed, each argument is 40 bytes. The old
+text occupies bytes $[12,52)$ of the file. Given a reference $H$ to
+those immutable file contents and the path, a host can retain the pair
+\[
+  \texttt{[}H\texttt{,12,52]}\qquad
+  \texttt{[13,26,"2"]}.
+\]
+To recover the replacement, take the first 13 bytes of the old text,
+write the digit 2, then copy its last 26 bytes. The full reference
+has a cost. With the path, command, old and new text in that order
+and no prose, the wrapped assistant message takes 85 Qwen tokens
+originally, 71 by reference, and only 50 if the old text is kept
+inline with the same splice. For long quotations that ranking can change.
+
+A shorter instruction also exists. Replacing \texttt{00} by \texttt{20}
+produces the desired file here. It loses the fact that the agent
+supplied two complete lines. We measure both kinds of economy, keeping
+exact reconstruction of the recorded call as the main requirement.
+
+\section{What the host must retain}
+
+The host receives the actual call and its result before changing how
+the assistant turn will appear in later requests. It retains all prose,
+the path, the command and the order of the arguments. The new record is
+history data. It never requests another edit. All variants keep the
+original receipt. They save no output tokens on the completed turn.
+
+\paragraph{Binding a range.}
+Let $B$ be the immutable raw file bytes, $P$ the UTF-8 path as supplied
+and $N$ the operation that decodes UTF-8 and maps CRLF and CR to LF.
+For a nonempty search string $x$ occurring exactly once in $N(B)$,
+map the character boundaries of its occurrence back to a half-open
+raw byte range $[a,b)$. This includes both bytes of each selected CRLF.
+The reference is the full SHA-256 digest of the concatenation
+\[
+ \texttt{edit1},\quad \text{one zero byte},\quad
+ \operatorname{BE}_{64}(|P|),\quad P,\quad B ,
+\]
+encoded in 43 unpadded URL-safe Base64 characters. The length field
+is an unsigned big-endian byte count. The decoder checks the exact
+path and digest, recovers $x=N(B[a:b])$, and verifies that its unique
+match maps back to exactly $[a,b)$. A missing base, a partial character,
+a split CRLF or a changed file fails the check. A matching reference
+identifies the base. It does not authenticate the event.
+
+\paragraph{Encoding the replacement.}
+Let $u$ be the longest common prefix of $x$ and the replacement $y$ in
+Unicode code points. After removing $u$ from each, let $v$ be the
+longest common suffix of what remains. Then $y=umv$. Encode $y$
+literally or as the UTF-8 byte lengths of $u$ and $v$ followed by the
+literal middle $m$. These lengths index the recovered $x$, whose line
+endings may differ from the raw file. Disjoint copies and valid byte
+boundaries suffice to recover $y$, even for a deletion with empty $y$.
+
+\paragraph{Counting the record.}
+The assistant header is followed by \texttt{edit1}, a space and a compact
+JSON pair of prose and ordered arguments. The marker specifies the
+editor. The range and splice are arrays in place of the two strings.
+We use ASCII escapes and escape opening angle brackets to keep the
+payload independent of Unicode composition and template control tokens.
+We count the stop marker and final line feed. The unchanged host
+envelope, including call IDs, is outside the original prompt rendering
+and remains outside every alternative. The native control uses the
+original tool markup. We tokenize the entire assistant message and
+also its concatenation with the entire wrapped tool response.
+
+\section{Reconstructing a fixed population}
+
+The public SWE-rebench archive contains 67,074 trajectories from
+OpenHands 0.54.0 with Qwen3-Coder-480B-A35B-Instruct~\cite{data}.
+We use the issue sample and source matches from working paper~14,
+\emph{Can a Coding Agent Trust a Line Number?} For each issue keep
+the trajectory with the smallest SHA-256 digest of its identifier.
+The first hexadecimal digit of the digest of the lowercased repository
+name assigns 0, 1 and 2 to development and the rest to evaluation.
+The former contains 1,605 issues from 350 repositories. The latter
+contains 4,701 issues from 1,473 other repositories.
+
+For 1,351 evaluation issues a public base-revision file reproduces
+a clipped editor display, including the numbered 16,000-character
+prefix and truncation notice. After that view we find 2,335
+same-path \texttt{str\_replace} calls with a single editor invocation
+and an adjacent receipt bearing the matching call ID. Of these,
+2,207 have nonempty search text and the path-specific success message.
+Exactly 1,541 have a unique occurrence on the base, allowing overlapping
+matches in the uniqueness test. They come from 780 issues and 424
+repositories. We apply each edit independently to that issue's base.
+In 514 cases the match extends beyond the verified prefix. Intervening
+writes and unobserved text preclude inferring the complete historical
+file state from this check.
+
+\paragraph{Comparison fixed on development.}
+Choose the shorter wrapped Qwen assistant record at receipt time,
+with the first listed option breaking ties. The \emph{range} policy
+chooses the bound range with literal replacement or with the splice.
+The \emph{self-contained} policy chooses among native, literal JSON,
+literal old text plus splice, literal old text plus multiple copied
+runs, and compressed literal JSON. The runs copy matching lines in
+order using Python's \texttt{SequenceMatcher} with the popularity
+heuristic disabled. The compressed variant uses zlib level nine,
+a separate marker and unpadded URL-safe Base64. Each policy sees only
+the current event and its permitted data. The main effect is
+\[
+  1-\frac{\sum_i T_i(\text{range})}
+          {\sum_i T_i(\text{self-contained})},
+\]
+where $T_i$ counts a complete retained event including the receipt.
+The 582 development events used 436,924 versus 472,414 tokens, a
+7.51\% reduction. We fixed this comparison in a dated internal
+protocol before measuring it on the evaluation split. Earlier studies
+already established the population counts. There was no external
+registration.
+
+The static Qwen rendering uses the pinned vocabulary and chat
+format~\cite{qwen}. The archive supplies structured messages. Original
+wire bytes and sampled token IDs are unavailable. We also count the
+same strings with \texttt{o200k\_base} as ordinary text~\cite{o200k},
+keeping the Qwen choices. We draw 10,000 paired repository bootstrap
+samples of size 1,473 with replacement and recompute pooled ratios.
+Intervals use the 2.5th and 97.5th percentiles. They describe variation
+among these repositories. All additional comparisons are descriptive.
+
+\section{How much the range saves}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Tokens for 1,541 evaluation edits. The assistant columns
+include prose and role wrappers. The event columns add the entire
+editor response. Each minimum uses Qwen assistant length per edit.
+Only the last row changes the original arguments.}
+\label{tab:results}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Qwen} & \multicolumn{2}{c}{o200k} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Representation & Assistant & Event & Assistant & Event\\
+\midrule
+Native & 743,994 & 1,464,594 & 763,794 & 1,422,030\\
+Literal JSON & 773,889 & 1,494,489 & 785,300 & 1,443,536\\
+Inline old text, splice & 632,519 & 1,353,119 & 640,481 & 1,298,717\\
+Inline old text, runs & 623,796 & 1,344,396 & 626,547 & 1,284,783\\
+Compressed JSON & 959,015 & 1,679,615 & 897,350 & 1,555,586\\
+Self-contained minimum & 598,503 & 1,319,103 & 605,002 & 1,263,238\\
+\midrule
+Range, literal replacement & 625,649 & 1,346,249 & 625,027 & 1,283,263\\
+Range, splice & 484,279 & 1,204,879 & 480,208 & 1,138,444\\
+Range minimum & 484,188 & 1,204,788 & 480,116 & 1,138,352\\
+Range, runs & 475,556 & 1,196,156 & 466,274 & 1,124,510\\
+Bound short quotation & 543,275 & 1,263,875 & 547,058 & 1,205,294\\
+Minimum over rows above & 449,260 & 1,169,860 & 448,310 & 1,106,546\\
+\midrule
+Old text stored separately & 467,606 & 1,188,206 & 472,769 & 1,131,005\\
+Shortened native edit & 485,227 & 1,205,827 & 504,832 & 1,163,068\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The range policy saves 114,315 tokens against the self-contained
+minimum (Table~\ref{tab:results}). This is 19.10\% of the competing
+assistant history and 8.67\% of complete events (95\% interval
+7.95--9.37\%). On o200k the event reduction is 9.89\%
+(9.17--10.59\%). Against native Qwen history the assistant reduction
+is 34.92\%. Receipts account for 720,600 tokens, or 49.2\% of native
+events. Including them brings the reduction to 17.74\% (16.61--18.84\%).
+
+A file reference alone with literal replacement costs more than the
+self-contained minimum. The splice wins the range comparison on
+1,503 of 1,541 events. Even when the original text is present inline,
+a splice is selected 1,170 times. Compressing the literal JSON and
+encoding it in Base64 illustrates the difference between storage and
+token cost. This cuts the native assistant history from 3,274,383 to 1,350,501
+UTF-8 bytes but adds 215,021 Qwen tokens.
+
+The range policy saves tokens on the complete events in 382 of the
+424 repositories with qualifying edits. Its advantage is similar
+on either side of the original clipping boundary. Relative to the
+self-contained minimum it saves 8.69\% for 1,027 matches wholly
+inside the verified prefix and 8.62\% for the 514 that extend beyond it.
+
+\paragraph{When the reference is too expensive.}
+Against the self-contained policy, ranges win 1,189 times, tie 20
+times and lose 332 times. The median saving is 44 tokens. The largest
+loss is 305. Replacing the full digest by a null field would save
+another 47,221 tokens, or 30.6 per edit, while removing the check
+against a stale base. In an exploratory split by search length, range
+costs 4.78\% more on the 206 searches shorter than 128 UTF-8 bytes.
+It saves 4.23\% on the 759 searches of 128--511 bytes and 13.95\%
+on the 576 longer searches. A host can simply measure the candidates.
+Adding the two range options to the self-contained set lowers
+1,319,103 event tokens to 1,197,531 without any individual increase.
+
+\paragraph{What to keep outside the prompt.}
+A host starting without a snapshot could store the old string alone
+and use its own path-bound digest in place of the file reference and
+offsets. Choosing the same two replacement forms then saves 1.38\%
+over the range policy (1.31--1.44\%). Counting one file per affected
+issue requires 23,487,196 raw bytes. Storing the 1,486 distinct search
+strings within issues requires 815,785 bytes before any index. These
+are alternative costs. A host that already retains versioned files
+may pay almost no additional storage for a range.
+
+\section{How short can a literal edit be?}
+
+Suppose that both strings share a prefix of $l$ characters and a
+suffix of $r$ characters. Delete these ends in both arguments, with
+$l+r\leq\min(|x|-1,|y|)$. Require the residual search text to occur
+exactly once in the normalized base. That occurrence must lie inside
+the original one. Replacing the residual text leaves the omitted
+characters untouched and hence produces the same normalized result.
+
+Maximize $l+r$, preferring larger $l$ on ties. For a fixed total we
+test all feasible splits until one works. If a split works, restoring
+one omitted character to either available side also works. A second
+occurrence of the longer text would imply a second occurrence of
+the shorter text. This downward closure permits binary search over
+totals. The optimum minimizes both residual character counts within
+this family. Token counts need not be monotone in character counts.
+
+The shortest literal version removes 577,394 of 845,104 search
+characters and changes 1,534 calls. Its complete events cost just
+1,039 more Qwen tokens than the range policy, a difference of 0.09\%
+(interval $-0.62$ to $0.77$\%). To preserve exact arguments one can
+instead bind the base, retain the residual search and replacement,
+and record both omitted lengths. The unique residual search locates
+the missing characters for both arguments. This \emph{bound short
+quotation} costs 1,263,875 tokens by itself. It wins on 453 edits in
+the larger menu of Table~\ref{tab:results}.
+
+\paragraph{Two meanings of the same result.}
+For each reversible packet we decode both tokenizations, restore
+the prose and ordered argument JSON including its whitespace, and
+compare the reconstructed structured call with the original. We
+also compare two independently defined application results, each
+against the original arguments under the same rule. One replaces
+the unique match in $N(B)$ and writes UTF-8. The other inserts the
+UTF-8 replacement between untouched raw byte flanks $B[0:a]$ and
+$B[b:|B|]$. All ten self-contained or bound packet variants passed
+every check on all 1,541 evaluation edits and 582 development edits.
+
+Shortened literals gave identical normalized results throughout.
+They also agreed under raw splicing on the evaluation split, which
+had no carriage returns inside the original matches. Two development
+edits contained CRLF within the match. Shortening left original CRLF
+bytes in place where the full replacement would have written LF.
+Keeping the original calls for those two cases avoids the discrepancy.
+
+For example, take the raw bytes \texttt{abc\textbackslash r\textbackslash nZ}.
+Replacing the entire normalized text with
+\texttt{abc\textbackslash nQ} writes one LF. Replacing just
+\texttt{Z} by \texttt{Q} preserves the preceding CRLF when the
+editor writes only the changed range. Both outputs look identical
+after newline normalization.
+
+\paragraph{Two exploratory checks.}
+Only 25 shortened searches still span whole lines, compared with
+1,537 original searches. Requiring the residual search to begin at
+a line start and end before or after a line feed or at end of file,
+with original fallback, changes 1,418 edits. It uses 1,226,569 Qwen
+event tokens. This check concerns line boundaries alone. It does
+not establish acceptance by the historical editor.
+
+The second check replaces JSON field names and escapes with a fixed
+grammar carrying byte lengths and an argument-order code. It allows
+literal replacement, a splice, or multiple copies matched by lines
+or by words, whitespace and punctuation. Adding those four options
+only to the self-contained policy lowers its cost to 1,260,450.
+The original range advantage then falls to 4.42\% (3.70--5.13\%).
+Adding the same grammar to the range policy lowers its cost to
+1,135,193, a 9.94\% advantage (9.15--10.70\%). These comparisons
+show the sensitivity to the competing format.
+
+\newpage
+\section{When a shorter history costs more}
+
+Let $D$ be the signed token reduction on a message used in $r$ later
+requests. Hold future calls and replies fixed and reuse the previous
+prompt's exact prefix without eviction. Charge one unit for fresh
+input, $0.1$ for reused input and four for output. At these illustrative
+weights, conversion before the next prompt saves, for $r\geq 1$,
+\[
+   S_0=D+0.1(r-1)D .
+\]
+If the server can also reuse the previous generation through its stop
+token, changing the message forfeits that reuse beyond the common
+prefix. Let $L$ be the number of unmatched generated tokens. The
+saving becomes $S_g=S_0-0.9L$.
+
+Now return to input-only reuse and keep the original history for
+one further request. The next change invalidates $h$ tokens of the
+prior prompt, comprising $L$, one inserted line feed, the intervening
+tool response and the following assistant header. A shorter prompt
+requires $h-D$ extra fresh tokens on that request. Hence for $r\geq 2$
+the saving is
+\[
+    S_1=D-0.9h+0.1(r-2)D .
+\]
+It is zero for fewer requests. In particular a delayed conversion
+with $D>0$ only pays when $(r+8)D>9h$.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Range policy versus native history over all 4,701 evaluation
+issues. Positive numbers are savings. Weighted rows include unchanged
+output and use their corresponding baseline. Intervals resample
+repositories.}
+\label{tab:cache}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Accounting & Saved units & Saved (\%) & 95\% interval (\%)\\
+\midrule
+Input traffic, tokens & 7,147,778 & 0.0718 & $[0.0613,0.0835]$\\
+Immediate, prompt reuse & 948,603.2 & 0.0641 & $[0.0550,0.0742]$\\
+Immediate, generation reuse & 284,556.2 & 0.0200 & $[0.0146,0.0258]$\\
+One request late & $-394{,}791.1$ & $-0.0267$ & $[-0.0313,-0.0224]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The prompt-only baseline has 251,093,995 fresh, 9,700,618,562 reused
+and 64,442,459 output tokens. Generation reuse moves 61,580,502
+nonfinal output tokens from fresh to reused on their first appearance
+as input. The edited messages appear 43,262 times in later requests
+across the 299,479 calls (Table~\ref{tab:cache}).
+
+A 128-token explanation added to the opening instructions on every
+issue, fresh once and reused thereafter, costs 4,374,886.4 units.
+This would turn even the immediate input-only saving into a 0.232\%
+increase. The break-even allowance under that schedule is only
+27.8 tokens per issue for such a universal instruction.
+
+\paragraph{Correction and verification.}
+The dated plan initially charged the full $h$ as fresh input and
+credited only $0.1D$ on the first delayed rewrite. Synthetic prompt
+comparisons exposed the missing $0.9D$ term while evaluation was
+running, before we inspected test results. That formula would report
+a loss of 628,564.3 units. The supplement preserves both calculations.
+We rebuilt the actual token prefixes of all 49,368 requests in the
+780 affected issues and compared consecutive prefixes under each
+schedule. The resulting charges match the corrected formulas exactly.
+The primary event comparison uses no cache arithmetic.
+
+\section{Interpretation}
+
+Copying byte ranges and inserting literals are established operations
+in VCDIFF and Git pack files~\cite{vcdiff,git}. Lossless Context
+Management retains pointers to originals behind summaries~\cite{lcm}.
+Observation masking and summarization change which tool outputs
+reach the agent~\cite{mask}. Our narrower question is how much
+information can be recovered from the edit's own two arguments and
+one immutable object while retaining the entire response.
+
+TurnCost compares cache-aware costs across agent loops~\cite{turn}.
+Chen and Shi distinguish schema, history and file-read
+compression~\cite{gateway}. Yang et al.\ show that removing older
+observations can raise cost with cheap cache reads and that agents
+can change their subsequent behavior~\cite{price}. Here even fixed
+future behavior admits a sign reversal when the rewrite comes late.
+
+For an audit log the host can recover the original call before showing
+it to a reader. Expanding it before inference would also restore
+the original prompt cost. Leaving a shorter record in the prompt
+means the model sees a reference where it once saw code. Retrieving
+that code may require another request. We measure neither model
+comprehension nor retrieval cost, latency, cache eviction or task
+success. A behavioral comparison should preserve the same receipts,
+charge for any later retrieval and record the actual reusable prefix
+on every request.
+
+\paragraph{Reproduction.}
+The supplement provides the dated plan and amendment, synthetic tests,
+numeric ledgers, decoder, resampling code and independent byte-offset
+and prefix checks. It records no source text or messages in the
+ledgers. The analysis never executes an archived command or an edit.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\setlength{\itemsep}{2pt}
+\bibitem{data}
+M.~Trofimova et al.
+\href{https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories}
+{OpenHands trajectories with Qwen3-Coder-480B-A35B-Instruct}.
+Nebius, 2025.
+
+\bibitem{qwen}
+Qwen.
+\href{https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/tree/9d90cf8fca1bf7b7acca42d3fc9ae694a2194069}
+{Qwen3-Coder-480B-A35B-Instruct tokenizer and chat template}.
+
+\bibitem{o200k}
+OpenAI.
+\href{https://github.com/openai/tiktoken/blob/main/tiktoken_ext/openai_public.py}
+{Public encodings for tiktoken}. The supplement pins the o200k vocabulary.
+
+\bibitem{vcdiff}
+D.~Korn, J.~MacDonald, J.~Mogul and K.~Vo.
+\href{https://www.rfc-editor.org/rfc/rfc3284.html}
+{The VCDIFF generic differencing and compression data format}.
+RFC 3284, 2002.
+
+\bibitem{git}
+Git project.
+\href{https://git-scm.com/docs/pack-format}
+{Git pack format}. Delta references and copy instructions.
+
+\bibitem{lcm}
+C.~Ehrlich and T.~Blackman.
+\href{https://arxiv.org/abs/2605.04050}{LCM. Lossless context
+management}. 2026.
+
+\bibitem{mask}
+T.~Lindenbauer, I.~Slinko, L.~Felder, E.~Bogomolov and Y.~Zharov.
+\href{https://arxiv.org/abs/2508.21433}{The complexity trap.
+Simple observation masking is as efficient as LLM summarization
+for agent context management}. 2025.
+
+\bibitem{turn}
+P.~Kumar and R.~K.~Pandey.
+\href{https://arxiv.org/abs/2610.15093}{TurnCost. Turns, not observations.
+Cache-aware loop engineering for coding agents}. 2026.
+
+\bibitem{gateway}
+L.~Chen and J.~Shi.
+\href{https://arxiv.org/abs/2609.22114}{An empirical cost attribution
+of context-compression gateways in multi-turn coding agents}. 2026.
+
+\bibitem{price}
+Z.~Yang et al.
+\href{https://arxiv.org/abs/2611.22238}{Context has a price.
+Adding and removing context for LLM coding agents under prefix
+caching}. 2026.
+\end{thebibliography}
+\end{document}
