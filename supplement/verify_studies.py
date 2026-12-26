@@ -89,6 +89,8 @@ def fourteen():
     run("toolrounds", "audit.py")
     run("address", "test_codec.py")
     run("address", "test_translate.py")
+    run("address", "test_neighbors.py")
+    run("address", "neighbors.py", expected="neighbors.json")
     run("address", "score.py", "--sdk-only")
     for suffix in ("", "2"):
         log = "live" + suffix + ".jsonl"

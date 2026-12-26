@@ -185,7 +185,8 @@ renderers, token costs and retries using the Nebius SWE-rebench archive.
 [The SDK and reader study](research-address/README.md) includes a
 [patch](research-address/openhands-line-addresses.patch), a reversible
 [display adapter](research-address/codec.md), insertion probes on public
-files and replies from two local models. The [replication](research-address/replication.md)
+files and replies from two local models. [A second read](research-address/neighbors.md)
+can agree across twelve lines at the wrong position. The [replication](research-address/replication.md)
 uses the same files and questions. Each guide gives pinned inputs and
 explains the scope of the measurements.
 

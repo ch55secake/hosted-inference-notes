@@ -37,7 +37,8 @@ An editor can show the right code beside the wrong line number.
 Applying the OpenHands 1.73.1 middle cut to 1,351 public file views
 assigns the wrong address to 287,486 of 583,449 complete rows.
 Reading back the printed number returns identical text in 10,212
-of those cases. Counting the omitted line breaks corrects every
+of those cases. In one file even twelve consecutive lines agree
+at the wrong location. Counting omitted line breaks corrects every
 complete row. In the actual editor, using the printed numbers for one
 insertion on each side of a cut in 96 files placed 96 of 192 markers
 correctly before the change and all 192 afterwards.
@@ -322,6 +323,60 @@ of legacy display digests remained identical. The host resolved all
 directed insertions correctly with the unmodified editor. It cannot
 tell whether an in-range integer was actually inferred from another
 source. The caller must enforce the selection contract.
+
+\subsection{Would reading more lines catch the mistake?}
+
+A natural safeguard is to compare a few lines around the intended
+edit with a fresh read. In an exploratory follow-up we compare
+the actual source at the two addresses in each of the 1,351 files.
+The center is a complete displaced row. For radius $r$, require
+$r$ complete visible neighbors on either side in the same tail.
+Compare each line literally, including indentation, after newline
+normalization. Table~\ref{tab:neighbor} counts matches that would
+let a misplaced edit through. The windows overlap. They are
+possible checks, without any assumption about how often an agent
+performs them.
+
+\begin{table}[ht]
+\centering
+\caption{Identical text at two different addresses. Columns for
+nonblank rows restrict only the center of the window. The last
+column counts views with at least one matching window of any kind.}
+\label{tab:neighbor}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{All centers}&\multicolumn{2}{c}{Nonblank centers}&\\
+Lines & Eligible & Equal & Eligible & Equal & Views\\
+\midrule
+ 1 & 287,486 & 10,212 & 238,448 & 938 & 1,258\\
+ 3 & 284,792 & 167 & 236,031 & 124 & 76\\
+ 5 & 282,098 & 32 & 233,848 & 27 & 14\\
+11 & 274,021 & 2 & 227,146 & 2 & 1\\
+21 & 260,562 & 0 & 215,969 & 0 & 0\\
+41 & 233,687 & 0 & 193,635 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Blank lines account for 9,274 of the 10,212 one-line coincidences.
+The longest run spans twelve lines, nine nonblank. In a module
+from \texttt{conductr-cli}~\cite{run}, the displayed labels
+252--263 refer to lines 546--557. With the actual SDK on a
+temporary copy we requested 252--263. All twelve lines matched.
+The insert command succeeded after line 257, 294 lines before
+the intended boundary at 551. Both the corrected display and the
+host translation placed the marker after 551. We chose this case
+after examining the matches.
+
+No 21-line window matched in this sample. There is no universal
+threshold. Place two identical passages in the source, one in
+the omitted middle and one in the visible tail. Arrange for the
+cut to remove exactly the number of line breaks separating the
+two starts. Every line of the second passage then points to its
+twin. This construction works for an arbitrary passage that fits
+in the tail with room for the first separating break. The supplement
+tests passages up to 100 lines. Content agreement alone cannot
+establish a position.
 
 \subsection{Can the model locate the statement?}
 
@@ -647,6 +702,13 @@ Chaos Toolkit contributors.
 \href{https://github.com/chaostoolkit-incubator/chaostoolkit-aws/blob/f84c1a20cf5cbe0c13bbe266771c6fd8cfeca309/tests/asg/test_asg_actions.py\#L882-L883}
 {\texttt{test\_asg\_actions.py}, lines 882--883}. Revision
 \texttt{f84c1a20cf5c}.
+
+\bibitem{run}
+ConductR CLI contributors.
+\href{https://github.com/typesafehub/conductr-cli/blob/2df68846f22c4ab568e7430d19920617e52d0d62/conductr_cli/sandbox_features.py\#L252-L263}
+{\texttt{sandbox\_features.py}, lines 252--263}
+and \href{https://github.com/typesafehub/conductr-cli/blob/2df68846f22c4ab568e7430d19920617e52d0d62/conductr_cli/sandbox_features.py\#L546-L557}
+{lines 546--557}. Revision \texttt{2df68846f22c}.
 
 \bibitem{agent}
 J.~Yang, C.~E.~Jimenez, A.~Wettig, K.~Lieret, S.~Yao,

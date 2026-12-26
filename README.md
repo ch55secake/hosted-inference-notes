@@ -111,7 +111,9 @@ inference is needed.
   counting omitted line breaks raised correctly placed insertions from
   96 to 192 out of 192 on a balanced set of head and tail probes. The
   [OpenHands patch](supplement/research-address/openhands-line-addresses.patch)
-  fixes the address. With a selection bound to one immutable view, the
+  fixes the address. In a [separate probe](supplement/research-address/neighbors.md),
+  all twelve lines matched on reread and an insertion still landed 294
+  lines early. With a selection bound to one immutable view, the
   [host translator](supplement/research-address/translation.md) also
   placed all 1,347 deliberately displaced probes using an unchanged
   editor. The [adapter](supplement/research-address/codec.md)

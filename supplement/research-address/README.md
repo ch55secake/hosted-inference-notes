@@ -8,6 +8,14 @@ or review it against your checkout first. The upstream [MIT license](OpenHands-L
 applies to the OpenHands code. This is a research patch. Nothing here publishes
 a change to the upstream project.
 
+**A reread can agree at the wrong address.** In the [follow-up](neighbors.md),
+the SDK showed lines 546–557 as 252–263. All twelve lines matched on
+a fresh read. The original editor inserted after line 257. Both fixes
+inserted after 551. This was a deliberately selected case on an unchanged
+file. The [full counts](neighbors.json) distinguish duplicate code
+from blank centers. The host can also [translate a selected label](translation.md)
+when the exact view and revision are known.
+
 [Selection](select_files.py) · [Files and targets](files.json) · [Actual
 editor replay](render.py) · [Original results](before.json) · [Patched
 results](after.json) · [Fixed model protocol](protocol.md) · [Checksums](frozen.sha256)
