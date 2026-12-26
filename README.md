@@ -64,7 +64,9 @@ The live comparison will check token equality and time on fresh problems.
 [Where should local search go in a two-request repair loop?](supplement/research-order/protocol.md)
 This planned analysis uses the same first answers and feedback replies
 as the two repair experiments above. It asks when moving a search to
-the front can displace a successful answer. No extra inference is needed.
+the front can displace a successful answer. A [checked replay](supplement/research-order/implementation.md)
+bounds what can change when some retry outcomes are missing. No extra
+inference is needed.
 
 ## Contents
 
