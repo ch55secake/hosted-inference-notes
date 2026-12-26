@@ -46,11 +46,12 @@ recover the answers it skipped and measure the cost of spending the same
 call budget on retries.
 
 [Can a new filename predict a whole tool call?](supplement/research-draft/archive.md)
-On 1,605 development trajectories a fixed draft matched the entire next
-assistant reply in 7,682 of 8,363 eligible cases, including its stop
-token. Those replies covered just 1.52% of all generated tokens. We are
-checking whether this transfers and whether local verification is faster.
-Archive contents serve only as data. Predictions authorize no action.
+On 4,701 held-out trajectories a fixed draft matched the entire next
+assistant reply in [23,607 of 25,144 eligible cases](supplement/research-draft/archive-test.json),
+including its stop token. That covers 7.88% of model turns and 1.59% of
+generated tokens. An [independent count](supplement/research-draft/independent.py)
+confirmed every match. We are [testing verification speed](supplement/research-draft/design.md)
+using two local models. Predictions authorize no action.
 
 ## Contents
 

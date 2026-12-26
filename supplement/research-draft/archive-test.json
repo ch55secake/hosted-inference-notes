@@ -1,0 +1,97 @@
+{
+  "full_break_even_steps": 40.77537384664333,
+  "marginal": {
+    "greedy_beyond_syntax_pp": {
+      "ci95": [
+        0.9266858162628829,
+        0.969462108194265
+      ],
+      "undefined": 0,
+      "value": 0.9482847325860113
+    },
+    "greedy_reduction_pct": {
+      "ci95": [
+        1.580956034981089,
+        1.6470459967241358
+      ],
+      "undefined": 0,
+      "value": 1.6140724859676754
+    },
+    "hit_per_trigger_pct": {
+      "ci95": [
+        92.49937075257992,
+        94.95484385767655
+      ],
+      "undefined": 0,
+      "value": 93.88720967228763
+    },
+    "hit_per_turn_pct": {
+      "ci95": [
+        7.67875415924046,
+        8.082588770243063
+      ],
+      "undefined": 0,
+      "value": 7.882689604279432
+    },
+    "matched_token_pct": {
+      "ci95": [
+        1.5494674360750593,
+        1.6295583963287803
+      ],
+      "undefined": 0,
+      "value": 1.5909634981495662
+    },
+    "syntax_reduction_pct": {
+      "ci95": [
+        0.6529510239337383,
+        0.6787089503656226
+      ],
+      "undefined": 0,
+      "value": 0.6657877533816641
+    }
+  },
+  "prices": {
+    "1": {
+      "full_saved_pct": 1.551945744342251,
+      "prefix_saved_pct": 1.6140724859676754,
+      "syntax_saved_pct": 0.6657877533816641
+    },
+    "16": {
+      "full_saved_pct": 0.966679437232524,
+      "prefix_saved_pct": 1.0288061788579483,
+      "syntax_saved_pct": 0.08052144627193696
+    },
+    "4": {
+      "full_saved_pct": 1.4348924829203058,
+      "prefix_saved_pct": 1.49701922454573,
+      "syntax_saved_pct": 0.5487344919597187
+    },
+    "8": {
+      "full_saved_pct": 1.2788214676910452,
+      "prefix_saved_pct": 1.3409482093164695,
+      "syntax_saved_pct": 0.3926634767304581
+    }
+  },
+  "repos": 1473,
+  "repos_with_match": 1445,
+  "repos_with_trigger": 1466,
+  "totals": {
+    "calls": 299479,
+    "candidates": 1092454,
+    "common_tokens": 1063755,
+    "eligible_issues": 4654,
+    "issues": 4701,
+    "issues_with_match": 4540,
+    "matched_tokens": 1025256,
+    "matches": 23607,
+    "miss_prose": 171,
+    "misses": 1537,
+    "partial_steps": 1040148,
+    "positive_prefix": 24973,
+    "syntax_steps": 429050,
+    "syntax_tokens": 429050,
+    "target_tokens": 1151307,
+    "tokens": 64442459,
+    "triggers": 25144
+  }
+}
