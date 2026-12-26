@@ -136,6 +136,10 @@ whether sending names and line locations alone can reduce both the number
 of interactions and the bytes returned. The primary panel covers sixteen
 additional issues.
 
+A [Claude Code component study](supplement/research-components/protocol.md)
+will compare individual settings in 649 Sonnet 5.6 sessions. These include
+339 records beyond the previous studies.
+
 ## Earlier studies and paused experiments
 
 The notes below document the preceding research round. Plans recorded
