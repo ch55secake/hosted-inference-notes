@@ -151,6 +151,7 @@ CM-Super. The checked-in PDFs were built with TeX Live 2025.
 uv run --no-project build.py      # PDFs, combined PDF and dist/boxing-day-2026.zip
 uv run --no-project build.py 06   # just one standalone paper
 uv run --no-project verify_volume.py  # audit the complete collection
+python3 -B package_sources.py --verify-pdfs  # rebuild one manuscript at a time
 ```
 
 `build.py` pins PyMuPDF inline. Once cached, add `--offline` before the
@@ -161,6 +162,15 @@ papers to `pdf/`, binds them with bookmarks and links into
 `pdf/hosted-inference-notes.pdf` and packs all PDFs at the top level of
 the ignored `dist/boxing-day-2026.zip`. Passing one or more paper numbers
 rebuilds only those standalone PDFs. Building the papers never calls a model.
+
+[The source packager](package_sources.py) writes a separate `.tar.gz`
+for every manuscript under `dist/manuscripts/`, plus `SHA256SUMS` and
+a ZIP of the packages at `dist/manuscripts.zip`. Each compressed tar
+contains only its standalone LaTeX file and inline bibliography, following
+[arXiv's TeX guidance](https://info.arxiv.org/help/submit_tex.html).
+With `--verify-pdfs` each paper compiles in an empty folder and its PDF
+must match the checked-in bytes. Omit the flag to package on another
+toolchain. This step does not upload or submit anything.
 
 [The offline audit](verify_volume.py) compares each standalone page with
 its counterpart in the collection, including the rendered page, text,
