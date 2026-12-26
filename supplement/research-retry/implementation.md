@@ -100,4 +100,7 @@ position, ties, rollback and launch interruption. [Ledger tests](test_decisions.
 exercise unchanged text with changed tokens, successful and overfitted
 edits, a missing grade and a charged miss. The optional
 [worker test](test_workers.py) uses a small author-written addition
-example. It requires the same macOS isolation as the live evaluator.
+example. A [full journal test](test_pipeline.py) carries the same toy
+task through selection, release and both audit budgets and then changes
+a launch marker to test rejection. Both checks require the same macOS
+isolation as the live evaluator.
