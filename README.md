@@ -52,7 +52,10 @@ Of 180 feedback retries in paper 15, the model repeated the entire
 failed answer on 137. Those copies used [78.82% of retry generation
 time](supplement/research-retry/prior.json). The [next comparison](supplement/research-retry/design.md)
 checks whole answers in a single pass. It also tests whether a second
-choice at a token can repair an otherwise repeated failure.
+choice at a token can repair an otherwise repeated failure. On 201
+[engineering checks](supplement/research-retry/live.md), the chosen
+margin accepted 123 proposals, all matching historical reply text.
+The live comparison will check token equality and time on fresh problems.
 
 [Where should local search go in a two-request repair loop?](supplement/research-order/protocol.md)
 This planned analysis uses the same first answers and feedback replies
