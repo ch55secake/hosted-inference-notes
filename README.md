@@ -125,6 +125,12 @@ repeating the four known examples with asking for one, four or eight
 new checks before keeping a local proposal. The final audit uses a
 separate pool.
 
+[Were bad row numbers actually used?](supplement/research-lineage/protocol.md)
+The archive study separates the particular two-sided truncation in
+paper 14 from older displays that kept only the prefix or added a
+blank line. It looks for a subsequent operation on the same path.
+An address match alone cannot establish what influenced the agent.
+
 ## Contents
 
 | PDF | Question |
