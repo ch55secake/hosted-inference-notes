@@ -134,6 +134,11 @@ paper 14 from older displays that kept only the prefix or added a
 blank line. It looks for a subsequent operation on the same path.
 An address match alone cannot establish what influenced the agent.
 
+[Can a test runner explain a failure without repeating it?](supplement/research-verdict/protocol.md)
+The runner currently checks an answer and launches a second worker
+after failure to prepare feedback. A three-way comparison measures
+the savings from sharing the worker or remembering its first failure.
+
 ## Contents
 
 | PDF | Question |

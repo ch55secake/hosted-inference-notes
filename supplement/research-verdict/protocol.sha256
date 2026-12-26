@@ -1,0 +1,8 @@
+5aee9bd8f8761d564a83526f116c4d9353db6c9f2b46aacdc6650ea9854a915b  protocol.md
+cbc86e34d831ee26f70dbcd72f73b283d37654694dcf7ee70734b273b7d94e08  ../research-splice/edits.py
+bf7125d26779cc663d2217c1e984f9ccbc0ee5f9ed0326e157d79325c8a9b6a0  ../research-splice/judge.py
+857fb2790fe0d76377e40d77d7c2c802671d2c6c81222fe083f8caedcbd2769f  ../research-mechanisms/worker.py
+cb34144862553beaf098e3a806c25c4688a088da8278baf49cd5240ddcfe74d6  ../research-gate/choices.json
+e334d435666dc95e9ab68631b864752a82fd599ffcafd1963564c52fc5104a84  ../research-gate/membership.json
+e24c042f231b4a28e2a21b9aefab22608ff9fedaaf21a1afb4ef3edbac51e3f5  ../research-gate/decisions-7.jsonl
+969f04f44300ba693730666eae30b5959472024514b822ef4c1b917454711fbf  ../research-gate/decisions-4.jsonl
