@@ -76,8 +76,15 @@ the timing assumptions. Even [granting every detected wait](supplement/research-
 to Sonnet and choosing the most favorable trial pairing leaves a
 558-second gap. The logs cannot identify which waits were safe to skip.
 
-A [separate accounting study](supplement/research-usage/protocol.md)
-tests whether client logs can recover hidden Claude price fields.
+[36 · Recovering Claude Code cost estimates](preprints/36-cache-accounting.pdf)
+With complete request records and session counters, separating one-hour
+writes from five-minute writes reproduced all 108 eligible Opus 5.5
+client estimates. Charging all writes at the short rate missed $91.85
+of $1,810.62. A stronger local-result method missed just $0.021.
+The [offline meter](supplement/research-usage/README.md) checks agreement
+by default. It accepted 106 intact logs, all exact, and refused all
+108 targeted deletions. The reference is a client estimate. We have
+no invoices.
 
 ## Earlier studies and paused experiments
 

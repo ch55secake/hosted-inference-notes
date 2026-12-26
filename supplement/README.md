@@ -13,11 +13,12 @@
 * [33 · Literal file writes](research-parallel/README.md) verifies the
   shell transformation on synthetic inputs, the archived counts and
   the risk of reusing old views.
-
 * [34 · Retry signals](research-judge/README.md) checks whether late
   shell statuses contain useful evidence for spending on another try.
 * [35 · Explicit waits](research-sleep/README.md) separates the timer
   contribution to the timing gap and checks the most favorable pairing.
+* [36 · Claude Code cost estimates](research-usage/README.md) includes
+  a standalone offline cache meter and a controlled missing-record test.
 
 ## Earlier studies
 
