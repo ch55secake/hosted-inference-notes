@@ -86,6 +86,10 @@ by default. It accepted 106 intact logs, all exact, and refused all
 108 targeted deletions. The reference is a client estimate. We have
 no invoices.
 
+A [file service experiment](supplement/research-inline/protocol.md)
+will compare methods for grouping reads from one Claude step. It counts
+backend work separately from calls made by the agent.
+
 ## Earlier studies and paused experiments
 
 The notes below document the preceding research round. Plans recorded
