@@ -16,6 +16,7 @@ from online import encode, file_digest, rows, run
 
 CHANGE = " Your corrected program must differ from the previous code."
 SEED = "repeat-feedback-261220/"
+TRANSFER = 24  # See ../research-draft/resources.md.
 SIZES = ("7", "4")
 ARMS = {"7": ("ordinary", "verify", "change"), "4": ("ordinary", "verify")}
 
@@ -49,7 +50,7 @@ def cases(entries, size):
             )
     assert len({r.key for r in offered}) == len(offered)
     offered.sort(key=lambda r: digest(SEED + "order/" + size + "/" + str(r.key)))
-    return offered if size == "7" else offered[:96]
+    return offered if size == "7" else offered[:TRANSFER]
 
 
 def order(key, size):

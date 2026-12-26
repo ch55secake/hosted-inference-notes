@@ -41,7 +41,9 @@ without replacement.
 
 ## Generate and score
 
-Run one model at a time. All operations after downloading the weights
+We ran the 7B primary only under the [time allocation](../research-draft/resources.md).
+For an optional extension repeat the loop on the 4B checkpoint.
+All operations after downloading the weights
 are local. Each log contains 804 requests after two toy warm-ups.
 Pass `--resume` to the generator only with the same task packets,
 model and log. A fresh run can produce differences in time and output.
@@ -50,7 +52,7 @@ the unlabeled prompt against the preflight records for every request.
 
 ```sh
 export HF_HUB_OFFLINE=1
-for size in 7 4
+for size in 7
 do
     model="$model7"
     if [ "$size" = 4 ]; then model="$model4"; fi
@@ -79,3 +81,25 @@ records must lead to identical decisions. Without the original local
 logs, an excluded text string cannot be re-parsed independently.
 The host must route each decision back to the same immutable source
 view before any practical use. Scores never determine authorization.
+
+## Checking model identity
+
+Both tokenizers give identical input fingerprints on these tasks. An
+unchanged prompt digest therefore cannot detect a change of weights
+during a restart. Keep separate journals. Before running or resuming
+a specific model, verify the files at the intended model path with
+`"$py" ../research-address/checkpoint.py "$model" "$size"`.
+
+For the published run we observed the launch command during
+generation, checked every file under its model path and recorded a
+digest of the complete rows written up to that point. The
+[manifest](runs.json) links that partial journal to the final journal
+and its 804-request published ledger. The model association is an
+experiment record. The public checks verify the snapshot manifest,
+generator and ledger digests. They cannot infer which model produced
+the text. An independent check of the partial journal also needs the
+private raw log.
+
+```sh
+python3 -B ../run_identity.py ranking
+```

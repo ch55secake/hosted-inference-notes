@@ -17,6 +17,11 @@ creates a PDF-only ZIP.
 
 ## In progress
 
+The [device time allocation](supplement/research-draft/resources.md)
+keeps the full primary samples. The ranking study uses one model,
+the feedback transfer uses 24 starts, and the next-action transfer
+uses the time remaining after the 192 primary contexts.
+
 [Five edit locations from one token](supplement/research-ranking/README.md).
 When a tool exposes first-token scores, we can rank multiple labels
 without asking the model to write a list. We will compare both approaches
@@ -63,6 +68,8 @@ choice at a token can repair an otherwise repeated failure. On 201
 [engineering checks](supplement/research-retry/live.md), the chosen
 margin accepted 123 proposals, all matching historical reply text.
 The live comparison will check token equality and time on fresh problems.
+There are 218 failed first replies among the 384 new 7B answers.
+All 218 enter the paired comparison.
 
 [Where should local search go in a two-request repair loop?](supplement/research-order/protocol.md)
 This planned analysis uses the same first answers and feedback replies

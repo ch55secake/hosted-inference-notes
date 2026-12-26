@@ -132,3 +132,51 @@ all proposed tokens or rewinds and decodes again. The guard checks
 the smallest top-two logit gap across every draft position. It is an
 empirical precaution. Equality against actual greedy generation must
 be checked on every paired record.
+
+## From pilot to test
+
+The [development result and implementation choice](live.md) explain
+the one-logit guard and the difference between the two serializers.
+The development run uses [benchmark.py](benchmark.py) with the original
+wrapped draft. Use [live.py](live.py) for evaluation. It looks up the
+[fixed format for each model](final/forms.json). The script below keeps
+new logs and scores outside the supplement. Keep the published
+development decisions in place. Using new ones to select the serializer
+would define a new experiment. [forms.py](forms.py) regenerates the
+fingerprints from both local tokenizers when its destination is empty.
+
+```sh
+set -e
+shasum -a 256 -c live.sha256
+python3 -B -m unittest test_forms test_allocation
+for split in dev test
+do
+    driver=benchmark.py
+    if [ "$split" = test ]; then driver=live.py; fi
+    for size in 7 4
+    do
+        if [ "$split" = test ] && [ "$size" = 4 ] && [ "$(python3 -B allocation.py)" = 0 ]
+        then
+            continue
+        fi
+        model="$work/model"
+        if [ "$size" = 4 ]; then model="$work/model2"; fi
+        log="$work/raw-$split-$size.jsonl"
+        "$py" "$driver" "$model" "$size" "$split" "$work/packets" "$log" --margin 1
+        "$py" - "$split" "$size" "$log" > "$work/score-$split-$size.json" <<'PY'
+import json, sys
+from timing import prepare, score
+split, size, path = sys.argv[1:]
+pairs, _ = prepare(path, size, split, 1.0, release=True)
+print(json.dumps(score(pairs, 1.0), indent=2, sort_keys=True))
+PY
+    done
+done
+```
+
+Timing depends on hardware, competing work and the choice of kernels.
+Development used both models. The [time allocation](resources.md) reserves
+the full evaluation set for the primary model and sets the second
+model’s count from the end of the first run. Reuse the saved receipt
+for new runs. For each reader, the prompt order is fixed by the case
+keys. A new call need not return identical tokens on another machine.

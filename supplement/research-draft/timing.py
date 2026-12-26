@@ -86,6 +86,11 @@ def prepare(source, size, split, margin, release=False):
     for field in ("content", "key", "repo"):
         ids = [v[field] for part in inventory.values() for v in part["items"]]
         assert len(ids) == len(set(ids)) == 216
+    if split == "test" and size == "4":
+        from allocation import prefix, read
+
+        packets = prefix(packets, read())
+        assert packets, "No 4B transfer allocated"
     raw = list(map(json.loads, Path(source).read_text().splitlines()))
     public_rows = []
     result = {m["key"]: {} for m in packets}

@@ -97,7 +97,11 @@ def get(paper, size, split="test"):
     assert size in ("7", "4")
     if paper == 19:
         rows = read(DRAFT / f"actions-{split}-{size}.jsonl")
-        assert len(rows) == 4 * {"dev": 24, "test": 192}[split]
+        n = {"dev": 24, "test": 192}[split]
+        if size == "4" and split == "test":
+            n = json.loads((DRAFT / "allocation.json").read_text())["transfer"]
+            assert n in (16, 32, 64, 128, 192)
+        assert len(rows) == 4 * n
         assert len({r["key"] for r in rows}) == len(rows) // 4
         return [one(19, rows[i : i + 4]) for i in range(0, len(rows), 4)]
     assert paper == 20 and split == "test"
@@ -195,6 +199,15 @@ def report(paper, size, split="test"):
     return out
 
 
+def models(study):
+    if study == 19:
+        n = json.loads((DRAFT / "allocation.json").read_text())["transfer"]
+        assert n in (0, 16, 32, 64, 128, 192)
+        if not n:
+            return ("7",)
+    return ("7", "4")
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("study", type=int, choices=[19, 20])
@@ -203,6 +216,6 @@ if __name__ == "__main__":
         cli.error("Enable assertions")
     print(
         json.dumps(
-            {s: report(args.study, s) for s in ("7", "4")}, indent=2, sort_keys=True
+            {s: report(args.study, s) for s in models(args.study)}, indent=2, sort_keys=True
         )
     )

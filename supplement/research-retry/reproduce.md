@@ -6,6 +6,8 @@ The [historical study](engineering.md) uses existing answer digests and
 times. The [paired trials](design.md) use fresh model responses on
 different problems. The [implementation](implementation.md) specifies
 the distinction between verification alone and generating local edits.
+The [device time allocation](../research-draft/resources.md) caps the
+second model at 24 starts, preserving the original digest order.
 
 Check the published numbers here, with assertions enabled, using
 Python 3.11 or later. The verifier does not regenerate model responses,

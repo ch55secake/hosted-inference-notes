@@ -37,6 +37,10 @@ BM25 rows and no model calls. The 24 highest-ranked rows contain a
 target on 121 issues. Adding neighbors raises the ceiling to 144.
 The remaining 57 issues count as misses under either short-view policy.
 
+Under the [time allocation](../research-draft/resources.md) only
+the primary model runs on these 201 issues. We retain the preflight
+for both tokenizers.
+
 ## Offline checks
 
 Run `python3 -B test_views.py` and `python3 -B coverage.py | cmp - coverage.json` here with Python 3.11 or newer. A separate

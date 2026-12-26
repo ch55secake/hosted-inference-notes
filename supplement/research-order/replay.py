@@ -20,7 +20,7 @@ sys.path.insert(0, str(RETRY))
 
 import summarize
 from audit_retry import decisions
-from cohort import GATE
+from cohort import GATE, TRANSFER
 from estimate import validate
 from online import rows
 
@@ -514,7 +514,7 @@ def read_sample(size):
             mismatch.append(r["id"])
     failed = {r["id"] for r in initial if not (r["model"] or r["shadow"])["green"]}
     assert set(lookup) <= failed
-    assert len(lookup) == (len(failed) if size == "7" else min(96, len(failed)))
+    assert len(lookup) == (len(failed) if size == "7" else min(TRANSFER, len(failed)))
     assert len(initial) == len(grades) == N
 
     def build(stage):

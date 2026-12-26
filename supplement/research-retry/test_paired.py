@@ -38,7 +38,9 @@ class Decisions(unittest.TestCase):
             for i in range(120)
         ]
         data[8].update(model=None, shadow={"green": False})
-        self.assertEqual(len(cases(data, "4")), 96)
+        self.assertEqual(len(cases(data, "4")), 24)
+        self.assertEqual(cases(data, "4"), cases(list(reversed(data)), "4"))
+        self.assertEqual(len(cases(data[:10], "4")), 7)
         a = cases(data, "7")
         self.assertEqual(len(a), 117)
         self.assertEqual(sum(c.shadow for c in a), 1)

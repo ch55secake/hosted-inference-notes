@@ -27,7 +27,16 @@ def main():
     verify("pilot.sha256")
     verify("live.sha256")
     form = check()[args.size]["selected"]
-    # Configure only the two dependencies that changed since development.
+    # Apply the separate time allocation only to the 4B transfer.
+    if args.size == "4":
+        from allocation import prefix, read
+        from dialog import tasks
+
+        n = read()
+        if not n:
+            p.error("Transfer not allocated")
+        benchmark.tasks = lambda folder, split: prefix(tasks(folder, split), n)
+    # Apply the serializer and prompt fingerprints chosen on development.
     # benchmark.run reads its fingerprint file under benchmark.HERE.
     # It still loads the checkpoints from the shared research-address package.
     benchmark.candidate = partial(render, form=form)
