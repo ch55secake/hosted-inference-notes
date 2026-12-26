@@ -1,13 +1,13 @@
 # Hosted Inference Notes
 
-**Boxing Day edition · 26 December 2026 · 13 working papers**
+**Boxing Day edition · 26 December 2026 · 14 working papers**
 
 [Read the collection (PDF)](pdf/hosted-inference-notes.pdf) · [Experiments and data](supplement/README.md) · [LaTeX sources](src/)
 
 When does the next request buy a better result? These studies follow the
 question from the first cache write to a patch that passes its tests.
-They use hosted language models, public experimental records and small
-controlled examples. Each paper includes its own methods and references.
+They use hosted and local language models, public experimental records
+and controlled examples. Each paper includes its own methods and references.
 
 **For offline reading**, download the collected PDF above. Its bookmarks
 and internal links work offline. The [earlier ZIP](https://github.com/ch55secake/hosted-inference-notes/releases/download/latex-2026/boxing-day-2026.zip)
@@ -15,26 +15,10 @@ contains papers 01–07. The build below creates the ZIP for this edition.
 
 ## In progress
 
-[Line numbers in clipped files](supplement/research-address/README.md).
-On temporary copies of 96 public Python files, a correction to the OpenHands
-file editor placed all 192 insertion markers at the intended address. The
-original placed 96 correctly. Each file supplied one probe on either side
-of a middle cut. The [follow-up protocol](supplement/research-address/protocol.md)
-tests how often a coding model selects the correct lines from those views.
-The [SDK patch](supplement/research-address/openhands-line-addresses.patch)
-and [compact display adapter](supplement/research-address/codec.md) are
-available for local evaluation. The [archive replay](supplement/research-toolrounds/README.md)
-finds that removing only the spaces before line numbers saved 8,115,492
-tokens across 62,632 recorded file responses, under each of two tokenizers.
-All 62,632 original responses can be reconstructed exactly.
-
-The [first model check](supplement/research-address/README.md) found that
-Qwen2.5-Coder enclosed all 288 answers in Markdown, so every strict JSON
-score was zero. Allowing one fence, both addresses were correct in 0/96
-original views, 14/96 corrected views and 12/96 compact corrected views.
-Translating the original answers in the host got 16/96 without another
-request. A [second model](supplement/research-address/replication.md)
-will take the same test.
+A [second reader](supplement/research-address/replication.md) will take
+the [paper 14](pdf/14-addresses.pdf) debugger exercise on the same files.
+The first reader wrapped all 288 replies in Markdown. We are keeping both
+the strict and the fence-tolerant scores.
 
 [Where should the next repair attempt start?](supplement/research-splice/protocol.md)
 The follow-up compares bounded changes to a rejected program with a second
@@ -50,6 +34,10 @@ The [four displays](supplement/research-handles/README.md) have identical
 source content. Changing the label alphabet reduces the two local
 models’ input totals from 771,386 to 654,511 tokens each. The experiment
 checks how much of this survives when we charge per correct selection.
+In an [archive replay](supplement/research-handles/archive/README.md)
+a rule that charges for a short explanation saved 10.89% of Qwen view
+tokens and 0.21% on o200k_base against compact absolute line numbers.
+This requires a host that knows the exact view behind each selection.
 
 ## Contents
 
@@ -68,9 +56,19 @@ checks how much of this survives when we charge per correct selection.
 | [11 · Can a rejected program identify the right repair?](pdf/11-rejected-program.pdf) | Can a failed answer help select a passing edit and save a retry? |
 | [12 · How much time can perfect tool-result prediction save?](pdf/12-lookahead.pdf) | How much of the wait between calls can early generation hide? |
 | [13 · Who should submit the patch?](pdf/13-finalization.pdf) | Can the harness issue a fixed final command after inspecting the patch? |
+| [14 · Can a coding agent trust a line number?](pdf/14-addresses.pdf) | What must a tool preserve when it cuts out the middle of a file? |
 
 ## Decisions for a coding agent
 
+- **Can the next tool use this address?** In [14](pdf/14-addresses.pdf),
+  counting omitted line breaks raised correctly placed insertions from
+  96 to 192 out of 192 on a balanced set of head and tail probes. The
+  [OpenHands patch](supplement/research-address/openhands-line-addresses.patch)
+  fixes the address. The [adapter](supplement/research-address/codec.md)
+  removes padding while preserving every code character. Across 62,632
+  historical views, unpadding saved 8,115,492 tokens on each of two
+  tokenizers. [Regenerating the original views](supplement/research-toolrounds/README.md)
+  recovered every byte.
 - **When can a harness finish the job?** In [13](pdf/13-finalization.pdf),
   matching a complete preview to the final artifact could eliminate at
   least 808 of 21,140 calls under a patch-only contract. The conservative

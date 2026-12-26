@@ -1,0 +1,670 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Can a Coding Agent Trust a Line Number?},
+  pdfauthor={},
+  pdfsubject={Working paper 14},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Can a Coding Agent Trust a Line Number?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An editor can show the right code beside the wrong line number.
+Applying the OpenHands 1.73.1 middle cut to 1,351 public file views
+assigns the wrong address to 287,486 of 583,449 complete rows.
+Reading back the printed number returns identical text in 10,212
+of those cases. Counting the omitted line breaks corrects every
+complete row. In the actual editor, using the printed numbers for one
+insertion on each side of a cut in 96 files placed 96 of 192 markers
+correctly before the change and all 192 afterwards.
+In a debugger exercise Qwen2.5-Coder wrapped all 288 replies in
+Markdown, failing a strict JSON contract. Accepting one fence yields
+14 correct answer pairs on 96 corrected views and none on the
+originals. Translating the original answers in the host yields 16.
+The compact correction uses 13.78\% fewer Qwen tokens across the
+1,351 clipped views than the original formatter. On 62,632 archived
+editor responses a separate, reversible change to padding saves
+8,115,492 tokens under each of two tokenizers. The outcomes are
+addresses, reader decisions and context use. Changes in repository
+issue resolution remain unmeasured.
+\end{abstract}
+
+\section{The same text in the wrong place}
+
+An agent wants to put a marker after the first statement in a test
+function. The editor shows line 230. Asking the editor to read just
+line 230 returns the same text. In a public test module from
+\texttt{chaostoolkit-aws}, the function actually begins on line 882
+and its first statement is on line 883~\cite{fixture}. The two reads
+agree because the line occurs 30 times. The insert operation succeeds
+and places the marker 653 lines early.
+
+A line number tells the reader where a passage belongs and supplies
+an argument for the next tool. The second role gives us an exact
+test. Freeze the file, take a number printed next to a complete row,
+and use it to address that row in the same file. An insertion after
+the row must change the intended boundary even when every row has
+identical text.
+
+This example illustrates a broader question in agent interface
+design~\cite{agent,oh}. Better FS Tools described the numbering
+issue in an earlier OpenHands SDK~\cite{better}. The SDK notice
+itself recommends a fresh search with \texttt{grep -n}. The cost
+of padded numbers has also been discussed for Claude Code, which
+introduced compact line numbers in release 2.1.86~\cite{cc,issue}.
+We ask how often labels fail on snapshots of files agents actually
+requested, which evidence can be preserved within the old budget,
+and how the correction compares with alternatives that also have
+access to the source.
+
+\section{A sufficient statistic for the cut}
+
+Fix one decoded snapshot. Normalize CRLF and bare CR to LF as in
+the editor. Split only on LF. A final LF ends the last line, with
+no extra empty row. The first line of the requested range has
+absolute number $b$. We consider the numbered text path, excluding
+directories, images and alternative renderers. The OpenHands tools
+and SDK wheels at 1.73.1 contain byte-identical copies of the four
+relevant files from the pinned repository revision~\cite{sdk,wheels}.
+
+For a string longer than 16,000 characters the implementation
+retains the first and last 7,875 characters. A fixed notice of 250
+characters with no LF separates them. The budget applies before
+adding numbers, a header or chat framing. Write $P M S$ for the
+original text, $M$ for the omitted middle, and $P W S$ for the
+result with notice $W$. Let $L$ count LF characters and set
+\[
+              h=b+L(P),\qquad d=L(M).
+\]
+Consecutive numbering assigns $h$ to the row containing the join.
+Its fragments may belong to different source lines and either can
+be empty.
+
+\paragraph{Address identity.}
+For number $i$ in the shortened view, the following rule gives
+the original file address of every retained row outside the join.
+\[
+           A(i)=\begin{cases}
+                     i & i<h,\\
+                     \text{undefined} & i=h,\\
+                     i+d & i>h.
+                  \end{cases}
+\]
+An address is the starting number plus the count of preceding line
+breaks. Before the join that count is unchanged. Every complete row
+after the join has lost precisely the $d$ breaks in $M$. The join
+itself need not identify any row of the original. The rule still
+holds for $d=0$ or a range starting partway into a file. It declines
+to label even a join containing a recognizable fragment.
+\hfill$\square$
+
+\paragraph{Why the visible string is insufficient.}
+Fix $P$, $S$ and the length $k$ of $M$, with a complete line in $S$
+after its first LF. Fill $M$ with $j$ breaks and $k-j$ ordinary
+characters, for $0\leq j\leq k$. Every consecutive-number display is
+identical, including its length. The address of the chosen line takes
+$k+1$ distinct values. A decoder of the displayed bytes alone must
+fail on at least one source. Even with the cut position and $k$
+provided, a fixed-width supplement needs at least
+$\lceil\log_2(k+1)\rceil$ bits to distinguish these possibilities.
+The count $d$ attains this bound. The receiver here has no separate
+line count, search result or source snapshot.
+
+\paragraph{Two implementations.}
+The patch counts the omitted breaks in the existing buffer, prints
+an ellipsis in place of the joined row's number, and adds $d$ to
+later addresses. The extra scan costs $O(|M|)$ time with constant
+additional words of storage for the count. It needs no further
+file read. An alternative leaves the display unchanged. A host
+that knows the reply refers exclusively to this view can translate
+it with $A$. It must reject the join and out-of-display answers.
+Applying the map to a number from a traceback or another read can
+move an already correct absolute address. Both approaches require
+a stable file revision.
+
+\section{How many addresses change?}
+
+\subsection{What was observed and what was reconstructed}
+
+The Nebius SWE-rebench archive records Qwen3-Coder-480B-A35B-Instruct
+using OpenHands 0.54.0~\cite{rebench}. From 67,074 runs we take one
+trajectory per repository and issue, choosing the smallest SHA-256
+digest of the trajectory identifier. Repositories whose lowercased
+names hash to a hexadecimal first digit of 0, 1 or 2 supply 1,605
+development issues. The other 1,473 repositories supply 4,701
+evaluation issues and 299,479 assistant turns. We did not filter
+on success. The local plan specified the split, a primary test of
+retries after end-of-file errors (Section~\ref{sec:eof}), and a
+separate clipping test before evaluation. The all-view padding
+study and the later edit analysis are exploratory.
+
+The historical editor retained a prefix~\cite{aci}. Its records
+identify which files were requested. We reconstruct what the
+newer two-sided renderer would have returned at each issue's base
+revision. For the first clipped whole-file read in each issue, we
+require a single paired editor call, a path under the corresponding
+checkout, a public UTF-8 file of at most 10 MiB, and exact agreement
+with the reconstructed historical response. This includes the first
+16,000 characters, notice, path, line labels and whitespace. Of
+1,373 such issues, nine files were unavailable and 13 prefixes
+differed. The remaining 1,351 observations span 632 repositories
+and 1,300 distinct raw file contents.
+
+A matching prefix says little about an unobserved suffix. Later
+same-file reads confirm 47,603 of the 287,486 complete tail rows in
+the reconstruction, with some confirmation in 602 views and complete
+confirmation in 47. The newer formatter's errors below concern the
+pinned base files. Attributing them to the earlier agents would be
+unjustified.
+
+\subsection{Checking every complete row}
+
+For each retained row we compute the source position independently
+from the prefixes ending at the cut boundaries. We compare both the
+address and the string at that address. Of 583,449 complete rows,
+295,963 have correct addresses under the consecutive rule. All
+287,486 remaining rows are in the tail. They constitute 49.27\%
+of displayed complete rows, with a 95\% interval of 48.83--49.78\%
+from 10,000 paired repository resamples. Counting each raw file
+content once gives 277,887 of 564,263, or 49.25\%. The median number
+of omitted breaks is 196 across views, with a maximum of 60,500.
+
+Exactly 277,274 wrong addresses return a different string. The
+remaining 10,212 pass a string comparison. All 1,347 views with a
+complete tail have a displaced row. Inserting a distinct sentinel
+after the last displaced nonempty row in an in-memory line list
+misses the boundary in all 1,347 original views and reaches it in
+every corrected view. No historical \texttt{insert} call was
+observed in this evaluation split. These operations are probes.
+
+\subsection{Later requests as a measure of usefulness}
+
+One can avoid the defect by showing only a prefix. To compare which
+addresses would be useful, hold the recorded future requests fixed.
+Of 4,737 later requests for ranges in the same file, 3,323 return
+exactly the expected numbered text from the base snapshot. An
+interval counts as covered only if every requested source row
+appears with its correct address. A second proxy uses the 1,541
+successful string edits whose old string occurs exactly once in
+the base file. For these we require all rows touched by that string.
+The historical string editor can operate without line numbers, so
+this measures the availability of addressed evidence.
+
+\begin{table}[ht]
+\centering
+\caption{Complete, correctly addressed coverage of later requests.
+The prefix control can devote the entire retained source budget
+to the front of the file.}
+\label{tab:later}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Earlier view & Ranges (3,323) & String edits (1,541)\\
+\midrule
+Consecutive head and tail & 807 & 516\\
+Compact prefix only & 1,588 & 1,009\\
+Corrected head and tail & 1,927 & 957\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The prefix control uses complete rows from the first 15,750 source
+characters, compact numbers and a short notice. It stays within
+the original response's character and Qwen token counts. The
+corrected view covers 937 ranges missed by the prefix and loses 598.
+The net gain is 10.20 percentage points, with a repository interval
+of 6.55--13.87. Taking only the first later range per issue and
+requiring the same match leaves 910 comparisons. The three counts
+in Table~\ref{tab:later} become 208, 421 and 528. String edits
+favor the prefix by 52. The best use of a limited source budget
+therefore depends on the next operation. The historical prefix
+display may itself have influenced which operations occurred.
+
+\section{An experiment with the actual editor}
+
+The historical replay implements the two renderers independently.
+For a direct check we also run the pinned SDK, first unchanged and
+then with the patch. From the matched views, retain parseable Python
+files up to 500,000 characters satisfying the published scope filter.
+Each must contain two uniquely named functions, one on either side.
+The declaration and first statement after an optional docstring must
+both fit within complete lines in the same retained fragment. A
+compound statement has to fit in full. We exclude a nested definition
+as the first statement, and a statement on the signature line.
+
+There are 605 eligible records in 342 repositories. Seeded digest
+order chooses one file per repository, then 96 repositories, two
+targets and the order in which to ask for them. The 96 files have
+distinct content. The number of omitted breaks ranges from 10 to
+3,081, with median 200.5. This favors files with substantial Python
+code near both ends. The two probes per file deliberately balance
+the sides of the cut.
+
+\subsection{Read, then insert}
+
+On a fresh temporary copy per probe, obtain the number printed next
+to the selected row. Use the public file editor to request just that
+number and then to insert a marker after that number. Compare the
+entire resulting line list against the expected list constructed
+from the source and the syntax tree position. The source is treated
+as inert text. We also check the public view against the stored
+renderer output and verify all 43,087 corrected numeric rows by
+address. Table~\ref{tab:sdk} counts both operations.
+
+\begin{table}[ht]
+\centering
+\caption{Real SDK actions on temporary copies. Counts are out of 96
+per side. The reconstructed line sequence distinguishes a misplaced
+marker even when a single-row read cannot.}
+\label{tab:sdk}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Same text on read} &\multicolumn{2}{c}{Correct insertion}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Renderer & Head & Tail & Head & Tail\\
+\midrule
+Original &96&1&96&0\\
+Corrected &96&96&96&96\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The single accidental match is the example in the introduction.
+Five new regression cases fail on the original implementation. All
+181 file-editor tests pass with the change. The added cases cover
+whole and ranged views, final newlines, a literal copy of the notice
+in the source, and an interior Unicode line separator. None of the
+results imply a 50\% error rate on typical insertions. The original
+rate in Table~\ref{tab:sdk} follows from the balanced design.
+
+As a post hoc implementation check we then ran both SDK versions
+on all 1,351 issue views, using normalized text in temporary files.
+Every public view body agreed with the independent renderer. The
+largest display, including the archived path, was 23,499 characters.
+All compact views expanded to their original corrected bytes. We
+repeated the 1,347 displaced-tail probes from Section~3 using real
+insert calls. None of the original insertions landed at the desired
+boundary and all 1,347 corrected insertions did. This deliberately
+selects affected lines and overlaps the smaller sample.
+
+\subsection{Can the model locate the statement?}
+
+For each file a fresh Qwen2.5-Coder-7B-Instruct request asks for the
+two original line numbers in a specified order, with zero allowed for
+an unknown answer. It sees the complete editor response under the
+fixed path \texttt{/workspace/module.py}. There are no other tools.
+We compare original, corrected and corrected with the left padding
+of the labels removed. The notice, source fragments, tab delimiters
+and instructions remain fixed. We shuffle the order of the three
+calls within each file and use greedy decoding through the pinned
+four-bit MLX conversion~\cite{mlx}. All 288 replies count, with a
+limit of 32 new tokens and two separate warm-ups.
+
+The fixed primary outcome is a JSON array of two integers, both
+correct, allowing outer whitespace. As a strong control, translate
+the original answer using the display's join, omitted break count
+and last displayed address. This costs no new request. It uses
+neither the target lines nor the names of the functions. For a
+second format check we also accept one outer Markdown fence. We
+added the latter check after a synthetic warm-up returned a fenced
+answer, during generation and before reading the study replies.
+
+\begin{table}[ht]
+\centering
+\caption{Debugger answers from Qwen2.5-Coder, 96 files per row.
+Every strict pair fails to parse. The next three columns allow one
+outer Markdown fence. Translation reuses the first row's replies.}
+\label{tab:live}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& Strict & \multicolumn{3}{c}{After fence handling} & Input\\
+\cmidrule(lr){3-5}
+Display or host rule & pair & Head & Tail & Pair & tokens\\
+\midrule
+Original &0&32&0&0&578,906\\
+Translate original &0&32&36&16&578,906\\
+Corrected &0&29&44&14&580,812\\
+Corrected, compact &0&24&28&12&494,542\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A formatting failure.}
+All 288 replies enclose the array in a Markdown JSON fence. All
+therefore fail the primary endpoint. No call hit the length cap.
+The secondary parser accepts all 288 replies. Under this rule, on 36
+files the model supplies exactly the wrong number printed next to
+the desired tail statement. The original display never yields a
+correct tail answer. Correcting the labels yields 44. The model
+still misses more than half of the tail targets.
+
+With fence handling, correction gains 14 correct pairs and loses none
+against the original (14.58 percentage points, 95\% paired file
+interval 7.29--21.88, exact two-sided sign $p=0.00012$).
+This is a secondary comparison after the parser change. Compact
+against padded correction wins seven and loses nine, an interval
+of $-10.42$ to $6.25$ points. It would be unsafe to infer equivalent
+accuracy. Corrected against translated wins five and loses seven.
+Translation is the strongest of these four rules on exact pairs.
+
+\paragraph{Time per call and per correct pair.}
+Measured from prompt assembly through greedy generation, the compact
+calls were faster than the original on all 96 files. Total elapsed
+time fell from 489.2 to 417.2 seconds, a 14.71\% reduction (paired
+interval 14.14--15.26\%). Corrected padded calls took 488.6 seconds.
+Under the secondary parser this gives 34.9 seconds per correct pair
+for corrected, 34.8 for compact and 30.6 for translation. Under
+the strict parser all three ratios are undefined. The timing
+comparison is exploratory. It excludes model loading, file access
+and host postprocessing, and describes one Apple silicon machine
+with other work in progress. Intervals in this section resample whole
+files together with their alternate replies 10,000 times.
+
+
+For this narrow task, a Python parser supplied with the full source
+and both names already knows the answer. A search with trustworthy
+line numbers is also a practical option. The experiment asks what
+a reader can do with the view it received, conditional on the needed
+code being visible. It does not establish a benefit from paying a
+model to answer a parser query.
+
+\section{The token cost of a usable address}
+
+Correcting a label can add digits. With the six-column gutter of the
+original formatter, the patch leaves the character count unchanged
+on this sample, but it increases Qwen tokens in 271 of 1,351 views.
+The aggregate increase is 0.525\%. A character budget cannot settle
+the token question.
+
+\begin{table}[ht]
+\centering
+\caption{Tokens for the same 1,351 clipped views, including path and
+tool framing. The second tokenizer sees the same strings encoded
+as ordinary text. The first four rows retain the complete notice.}
+\label{tab:wire}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Labels & Correct rows & Qwen3-Coder & \texttt{o200k\_base}\\
+\midrule
+Consecutive, padded &295,963 &8,162,593&7,073,972\\
+Corrected, padded &583,449 &8,205,406&7,118,594\\
+Consecutive, compact &295,963 &6,992,993&5,904,372\\
+Corrected, compact &583,449 &7,037,499&5,950,687\\
+Corrected, compact, short notice &583,449 &6,982,407&5,893,155\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Removing the spaces before the decimal label or the ellipsis
+preserves the separating tab and all following text, including
+source indentation. Corrected compact views with the full notice
+cost 13.78\% fewer Qwen tokens and 15.88\% fewer
+\texttt{o200k\_base} tokens than the original views. Every Qwen
+response is smaller, by at least two tokens. Compact consecutive
+labels are cheaper still. They retain the original address errors.
+
+The prespecified budget check uses a shorter notice that identifies
+the cut and the number of omitted breaks. It checks character and
+wrapped token limits on the result, reducing the source budget in
+128-character steps if either limit is exceeded. It can abstain if
+no attempted display fits. All 1,351 views fit on the first attempt.
+The full-notice comparison isolates the cost of the labels. Neither
+result is a universal token bound for arbitrary text.
+
+\subsection{All eligible historical views}
+
+We next change a different object. Take the \emph{original archived}
+responses, including short reads. Require the expected header and path
+from a single paired call, consecutive decimal labels in their
+canonical six-column form, and an immediately following assistant
+turn. Four of 62,640 candidate responses lack that turn and four
+have unexpected numbering. For the other 62,632 remove only the
+padding, with no change to addresses or file content. Every response
+is recovered byte for byte by restoring the field width. The eight
+excluded responses stay in the histories at their full cost.
+
+There are 4,058,122 numbered rows. If $r$ is the number of decimal
+digits, the empirical reduction in tokens per response is exactly
+\[
+                   \sum_{\text{rows}}\min(2,\max(6-r,0)).
+\]
+We verify this equality against the tokenization of each complete
+wrapped response independently for each tokenizer~\cite{qwen,tik}.
+The 4,057,394 rows with one to four digits contribute two apiece,
+704 five-digit labels contribute one apiece, and 24 six-digit labels
+contribute zero. In each encoding one response ties and none grows.
+The formula describes these data. A different separator, surrounding
+text, vocabulary or tokenizer can change it.
+
+\begin{table}[ht]
+\centering
+\caption{Removing padding from eligible historical observations.
+The last two rows count histories whose largest reconstructed input
+exceeds the stated capacity, with no decoding allowance reserved.}
+\label{tab:gutter}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Quantity & Padded & Compact & Reduction\\
+\midrule
+Qwen observation tokens &56,687,652&48,572,160&8,115,492\\
+\texttt{o200k\_base} tokens &51,002,396&42,886,904&8,115,492\\
+Histories over 32,768 &4,413&4,341&72\\
+Histories over 65,536 &949&820&129\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Charging a growing history}
+
+For history $j$ let $p_{jt}$ be the size of the reconstructed input
+to assistant call $t$, including system text, tool schemas, observations
+and previous outputs. Let $F$ sum the final input sizes, let
+$C=\sum_{j,t}p_{jt}-F$, and let $O$ count assistant output tokens.
+We assume each growing request reuses the entire preceding input as
+a prefix. A previous completion enters the next input as fresh text.
+Illustrative warm and cold prices are
+\[
+           B_{\rm warm}=F+0.1 C+4 O,\qquad
+           B_{\rm cold}=F+C+4 O .
+\]
+In the original Qwen reconstruction these counts are $F=251{,}093{,}995$,
+$C=9{,}700{,}618{,}562$ and $O=64{,}442{,}459$. Unpadding reduces
+$F$ by 8,115,492 and $C$ by 388,239,049. Holding all later behavior
+fixed gives 3.174\% lower warm cost (repository interval
+3.076--3.262\%) and 3.882\% lower cold cost. These are scenarios
+without cache eviction, block rounding, context management, serving
+overhead or a price for local work. In particular, the 129 newly
+fitting histories in Table~\ref{tab:gutter} concern reconstructed
+input lengths. No production context limit was changed.
+
+\section{When can a read eliminate a turn?}\label{sec:eof}
+
+A separate result concerns a historical validation error. A request
+for lines $a$ through $b$ in a stable, authorized snapshot of $N$
+lines has a unique natural upper clamp if $1\leq a\leq N<b$. The
+pinned SDK already performs this clamp. For tools that reject the
+request, return lines $a$ through $N$ with a note giving the last
+line, provided the complete wrapped result fits a specified cap.
+Keep the ordinary error otherwise. Leave an invalid start untouched.
+Among 95 invalid starts, only 42 led to another same-path read and
+the intended start was unknown.
+
+Of 77,329 archived paired editor reads, 2,138 hit exactly the valid-start
+error above. On 1,976 the very next assistant action is a single read
+of the same interval through EOF, without accompanying prose. Two
+responses fail a completeness check. The plan requires a full numbered
+body and sets the main cap at 1,024 Qwen tokens, including the note.
+
+\begin{table}[ht]
+\centering
+\caption{Immediate repeated reads replaceable in a fixed replay.
+The denominator is 2,138 rejected requests in 4,701 issues.}
+\label{tab:cap}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Cap &128&256&512&1,024&2,048&4,096\\
+\midrule
+Repeated reads &123&659&1,363&1,849&1,965&1,973\\
+Issues affected &118&590&1,115&1,425&1,495&1,500\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The main cap covers 86.48\% of these errors and 30.31\% of issues,
+yet only 0.617\% of all assistant turns. Of the 1,849 matches, 1,482
+have a literal payload match before the new note. In 367 whole-file
+responses we discard one final numbered empty field produced by a
+terminal newline. Charge the original error on 125 known over-budget
+cases. For the remaining 164 uncertain cases charge the larger of
+the full cap and the original error, with no reduction in calls.
+Removing just the verified retry turns in this scenario saves
+118,937 generated tokens and 0.427\% of warm cost (repository
+interval 0.391--0.465\%). It makes 124 histories more expensive.
+These savings overlap the other scenarios and cannot be added.
+
+On SWE-smith, 1,086 of 1,188 such errors are followed by the same
+interval, but 385 of those responses include prose~\cite{smith}.
+In two further samples of 2,500 Open-SWE-Traces runs, all 258 and
+286 respective interval matches include recorded reasoning~\cite{other}.
+Matching tool arguments alone provides no guarantee that a deleted
+turn had no other value. We claim no savings on these archives.
+
+\section{Scope and reproduction}
+
+For a caller that will reuse the label, preserving the identity of the
+line is the first requirement. A trusted adapter can restore field
+padding deterministically. It cannot, in general, restore an omitted
+line count from an old clipped reply. A downstream serializer can also
+cut an already numbered display a second time. The adapter checks the trusted path, layout and
+source budget. The caller must separately check the transport limit.
+For example, 7,292 lines each containing a single $\pi$ character
+and LF fit the source budget. With our fixed path the padded response
+has 65,691 characters. Its compact form has exactly 50,000 and survives
+all three tested SDK serialization paths. Adding one character makes
+even the compact response subject to a second cut. In this example
+two narrower ranges preserve every numbered row.
+The correction supplies no protection against a changed file between
+read and write.
+
+The accompanying \texttt{research-toolrounds} supplement contains
+the trajectory plan, pinned inputs, independent renderer, counters
+and repository resampling code. The \texttt{research-address}
+supplement contains the five regression tests, SDK patch, reversible
+adapter, 96 snapshot identifiers and hashes, display and prompt hashes,
+model replies and offline scorers. The model plan was committed
+before the study calls. Both plans are local records without external
+registration. An offline check needs no model access. Regeneration
+depends on public files remaining available at the recorded revisions.
+
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem{fixture}
+Chaos Toolkit contributors.
+\href{https://github.com/chaostoolkit-incubator/chaostoolkit-aws/blob/f84c1a20cf5cbe0c13bbe266771c6fd8cfeca309/tests/asg/test_asg_actions.py\#L882-L883}
+{\texttt{test\_asg\_actions.py}, lines 882--883}. Revision
+\texttt{f84c1a20cf5c}.
+
+\bibitem{agent}
+J.~Yang, C.~E.~Jimenez, A.~Wettig, K.~Lieret, S.~Yao,
+K.~Narasimhan and O.~Press.
+\href{https://arxiv.org/abs/2405.15793}{SWE-agent. Agent-computer
+interfaces enable automated software engineering}. 2024.
+
+\bibitem{oh}
+X.~Wang et al.
+\href{https://arxiv.org/abs/2407.16741}{OpenHands. An open platform
+for AI software developers as generalist agents}. 2024.
+
+\bibitem{better}
+Better FS Tools.
+\href{https://betterfs.dev/comparisons/openhands}{OpenHands comparison},
+Read tool, output budget and numbering after a middle cut.
+
+\bibitem{cc}
+Anthropic.
+\href{https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\#2186}
+{Claude Code changelog, release 2.1.86}. Compact line numbers.
+
+\bibitem{issue}
+Claude Code issue
+\href{https://github.com/anthropics/claude-code/issues/20223}{\#20223}.
+File loading overhead from line-number formatting.
+
+\bibitem{sdk}
+OpenHands contributors.
+\href{https://github.com/OpenHands/software-agent-sdk/blob/72acd635ccd02dbec55b1f03aedc106754f13646/openhands-tools/openhands/tools/file_editor/editor.py}
+{File editor},
+\href{https://github.com/OpenHands/software-agent-sdk/blob/72acd635ccd02dbec55b1f03aedc106754f13646/openhands-sdk/openhands/sdk/utils/truncate.py}
+{truncation utility} and
+\href{https://github.com/OpenHands/software-agent-sdk/blob/72acd635ccd02dbec55b1f03aedc106754f13646/openhands-sdk/openhands/sdk/llm/message.py}
+{message serializer}. Revision \texttt{72acd635ccd0}.
+
+\bibitem{wheels}
+OpenHands.
+\href{https://pypi.org/project/openhands-tools/1.73.1/}{Tools}
+and \href{https://pypi.org/project/openhands-sdk/1.73.1/}{SDK}
+1.73.1 distributions.
+
+\bibitem{rebench}
+Trofimova et al.
+\href{https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories/tree/35455389ab51bf5e2306bfd436ef72d0f98bf882}
+{SWE-rebench OpenHands trajectories}
+and \href{https://huggingface.co/datasets/nebius/SWE-rebench/tree/89cdfbab4ab1bd8f5a658bb212d1b63624f4f881}
+{SWE-rebench task archive}. Nebius.
+
+\bibitem{aci}
+OpenHands.
+\href{https://github.com/OpenHands/OpenHands/blob/4aae68ae53477d05010a509f1f1e3f02e61b1831/pyproject.toml}
+{Version 0.54.0 dependencies} and
+\href{https://pypi.org/project/openhands-aci/0.3.1/}{ACI 0.3.1}.
+
+\bibitem{mlx}
+Qwen and MLX Community.
+\href{https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/tree/019cc73c45c770444708a6dd8690c66243cc5c80}
+{Qwen2.5-Coder-7B-Instruct, four-bit MLX conversion}.
+
+\bibitem{qwen}
+Qwen.
+\href{https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/tree/9d90cf8fca1bf7b7acca42d3fc9ae694a2194069}
+{Qwen3-Coder-480B-A35B-Instruct tokenizer and chat template}.
+
+\bibitem{tik}
+OpenAI.
+\href{https://github.com/openai/tiktoken}{Tiktoken},
+\texttt{o200k\_base} encoding.
+
+\bibitem{smith}
+SWE-bench contributors.
+\href{https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/tree/08e109b4a59eaeebf80e4675cd125d42e7ac99a4}
+{SWE-smith trajectories}.
+
+\bibitem{other}
+P0u4a.
+\href{https://huggingface.co/datasets/P0u4a/Open-SWE-Traces/tree/b2a38bbb486d2b42d0867bca0b217ae00e058799}
+{Open-SWE-Traces}, SWE-rebench-v2 trajectories.
+\end{thebibliography}
+\end{document}

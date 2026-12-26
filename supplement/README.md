@@ -22,6 +22,11 @@ python3 -B answers-next/bill.py
 (cd research-mechanisms && python3 -B score.py)
 python3 -B research-lookahead/verify.py
 python3 -B research-rescue/verify.py
+(cd research-toolrounds && python3 -B test_lineview.py && python3 -B audit.py)
+(cd research-address && python3 -B test_codec.py && python3 -B score.py --sdk-only)
+(cd research-address && python3 -B score.py | cmp - results.json)
+(cd research-address && python3 -B tolerant.py | cmp - sensitivity.json)
+(cd research-address && python3 -B timing.py live.jsonl | cmp - timing.json)
 ```
 
 These are replays and accounting checks. A recorded outcome can be
@@ -143,6 +148,15 @@ unchanged artifact. The [offline checks](research-rescue/verify.py)
 recalculate the bounds and verify both analysis manifests.
 [Reconstruction](research-rescue/README.md) uses the public JetBrains
 SWE-TaskFlow archive. No archived command is executed.
+
+**14 · [Can a coding agent trust a line number?](../pdf/14-addresses.pdf).**
+[Line numbering and read costs](research-toolrounds/README.md) compares
+renderers, token costs and retries using the Nebius SWE-rebench archive.
+[The SDK and reader study](research-address/README.md) includes a
+[patch](research-address/openhands-line-addresses.patch), a reversible
+[display adapter](research-address/codec.md), insertion probes on public
+files and replies from a local coding model. Each guide gives pinned
+inputs and explains the scope of the measurements.
 
 ## Optional reconstruction from upstream data
 
