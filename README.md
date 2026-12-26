@@ -40,7 +40,8 @@ recover the answers it skipped and measure the cost of spending the same
 call budget on retries. The [staged implementation](supplement/research-colab/phases.md)
 runs locally. It recorded [all choices](supplement/research-colab/routing.json)
 before sending any of the selected prompts. Fifty tasks have one locally
-confirmed answer, leaving 334 first requests. Reserved outcomes are unknown.
+confirmed answer, leaving 334 first requests. [All 868 responses](supplement/research-gate/choices.json)
+across both models are committed by digest before reserved grading.
 
 [Can a new filename predict a whole tool call?](supplement/research-draft/archive.md)
 On 4,701 held-out trajectories a fixed draft matched the entire next
@@ -90,7 +91,9 @@ bound. The model still sees the full answer.
 On [development data](supplement/research-guard/development.json), allowing
 two passing spellings or requiring agreement after removing each visible
 example selected 27 additional edits. All 27 passed their reserved checks.
-We will test this rule on the 384 new problems before drawing a conclusion.
+[Selections on 384 new problems](supplement/research-guard/choices.json)
+add 22 proposals, twelve from pairs and ten from larger sets. The
+preceding rule and these alternatives were fixed before grading.
 
 [22 · Can the replacement predict the rest of an edit?](preprints/22-edit-suffix.pdf)
 Earlier file views let a decoder predict 5,273 complete suffixes in
