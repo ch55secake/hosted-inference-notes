@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "body_chars": 25709613,
+    "complete": 583449,
+    "correct": 295963,
+    "landed": 0,
+    "max_chars": 23499,
+    "over_50000": 0,
+    "probes": 1347,
+    "views": 1351
+  },
+  "display_sha256": "b79105b06f725fa8b64de8f021151a501e402d581fb486c091e9397475e2ac9d",
+  "renderer": "before"
+}
