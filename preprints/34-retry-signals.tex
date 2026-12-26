@@ -1,0 +1,587 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Can Shell Exit Codes Tell a Coding Agent When to Retry?},
+  pdfauthor={},
+  pdfsubject={Working paper 34},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\belowcaptionskip}{5pt}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Can Shell Exit Codes Tell a Coding Agent\\When to Retry?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A coding agent can see its own shell results even when the acceptance
+tests are hidden. We evaluate a rule that buys a fresh attempt after
+any nonzero exit among the last three completed shell results. Across
+150 GPT-6.3 Astra attempts on 50 Zero2Repo tasks, 14 of 18 flagged
+attempts failed. Yet the rule missed every task on which another
+recorded attempt could turn failure into success. Across 200 attempts
+on 40 Terminal-Bench tasks, the rule gained one success in 800 ordered
+pairs. Recorded solver seconds per returned success rose by 11.0\%
+and 10.0\%, respectively. We derive an exact bound for policies that
+must pay for a second solve before observing its results. Even allowing
+hindsight choices based on task identity and the exact last three
+exit codes, no such policy improved successes per solver hour on
+either panel. The bound concerns these retained attempts and a
+uniform fresh draw from the remaining attempts on the same task.
+\end{abstract}
+
+\section{A decision after the agent stops}
+
+An agent submits a repository. Its final shell command succeeded,
+but a recent command returned a nonzero code. Should the host
+discard the result and start over? A plausible rule uses the last few
+shell receipts. It needs no additional model call or access to the
+hidden tests. Its value depends on which failures it detects.
+A correct warning on a task where every attempt fails can spend time
+without giving the user a better result.
+
+We study a single clean retry, with the original instructions and
+no feedback from the first attempt. Our primary outcome is the
+fraction of requests for which the returned attempt passes the
+benchmark's final check. We also ask how much solver time the host
+spends per returned success. A useful gain in productivity
+requires both a higher pass rate and lower time per success.
+
+The distinction matters even when the retry rule beats a blind
+policy with the same time budget. On Terminal-Bench, the rule
+returns one more success than blind retries. Yet spending the same
+time on additional first attempts would yield more successes at
+the observed average rate, assuming a steady queue of similar tasks.
+
+\paragraph{Related work.}
+Z.~Yang et al.~\cite{anytime} replay intermediate patches and ask
+when to stop after a coding agent runs its own tests. Kim et
+al.~\cite{scaling} use summaries of prior runs to compare candidates
+and guide further work. Badertdinov and Golubev~\cite{behavior}
+classify actions from coding trajectories, including test execution.
+Here we use only the exit status of a completed shell interaction.
+A nonzero status can arise during ordinary exploration. An exit of
+zero can accompany a program that fails an unseen requirement.
+Neither status identifies a test run.
+
+\newpage
+\section{Two panels of recorded attempts}
+
+\paragraph{Repository construction.}
+Zero2Repo gives an agent requirements, a public interface contract
+and an empty workspace. The benchmark checks the submission against
+hidden acceptance tests in a separate environment~\cite{zero}.
+Our population comes from the 25 December trajectory release
+and its reviewed index~\cite{index}. A prior study screened 64
+case labels for scope and retained 50. We keep all three GPT-6.3
+Astra attempts per retained case. Every trial carries a timely submission
+flag, so a host stopping on submission alone would always accept
+the first result. We use the final binary reward, including failures, and the
+reported solve time.
+
+The requested and resolved labels agree with Astra throughout.
+Each native log has one turn context naming Astra at high effort
+and records Codex CLI 0.166.0. This is limited evidence about the
+session. It cannot identify the model serving each individual request.
+
+\paragraph{Terminal tasks.}
+The transfer uses an official GPT-6.3 Astra submission to
+Terminal-Bench 4.1.0~\cite{terminal}. A prior screen retained 51
+of 66 task labels. A fixed split assigned 11 to development and 40
+to evaluation. We used the 11 only to map tool receipts to the
+previously fixed rule. The 40 evaluation tasks contribute all five
+retained trials each. We verify trial IDs, a common task reference
+within each task and agreement of the job reward with both public
+grade fields. The harness is Codex 0.177.1 at maximum requested
+effort. All 200 trajectory headers and 9,612 agent steps name Astra.
+The two panels have different tasks, harnesses and timing fields.
+We compare policies within each one.
+
+\paragraph{Reuse and timing of decisions.}
+These are the same Astra outcomes used in a study of retry order
+with a reliable verifier~\cite{order}. Some records also support a
+separate study of shell polling~\cite{poll}. We knew earlier aggregate findings,
+including that two Zero2Repo attempts could attain 86 successes in
+300 ordered pairs. An initial format check of the first five case
+directories preceded identification of the existing scope list.
+Two lay outside it and contribute nothing to this analysis. We
+fixed the rules before tabulating exit values or joining them to
+grades, then fixed the transfer mapping before evaluating the 40
+tasks. These internal records document a new comparison on
+previously studied data.
+
+\subsection{Which status reaches the host?}
+
+The input is a sequence of returned observations, in recorded order.
+We match each result to a unique earlier call ID in its session.
+We retain \texttt{exec\_command} and \texttt{write\_stdin}.
+Both command launches and subsequent terminal interactions can
+supply a completed exit. A running notice does not establish a
+final status. We never infer failure from a missing exit. For
+Terminal-Bench we read the results stored with each agent step in
+the Agent Trajectory Interchange Format~\cite{atif}.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Census of shell results. Each column's first four rows sum
+to the matched count. The last row is a subset of completed exits.}
+\label{tab:receipts}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Observed header & Zero2Repo & Terminal-Bench\\
+\midrule
+Direct exit & 3,348 & 8,780\\
+Wrapped exit & 1,097 & 279\\
+Process still running & 178 & 3,014\\
+Unrecognized & 29 & 57\\
+\midrule
+Matched shell results & 4,652 & 12,130\\
+Nonzero completed exits & 218 & 766\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The direct header starts with a chunk identifier and wall time,
+followed by an exit code or a running notice. In a second format,
+an outer wall-time header immediately encloses an exit-code and
+wall-time header. We require the complete fixed prefix in each case.
+A parser using literal fields agreed with the regular expressions
+on all 16,782 matched shell results (Table~\ref{tab:receipts}). All
+shell calls had unique matches. We omit 755 other tool results on
+Terminal-Bench. No command arguments, program output bodies,
+reasoning, patches or hidden grades enter the signal. We ran no
+archived code and made no model calls.
+
+Header agreement establishes reproducible extraction. Text in a
+wrapper could mimic metadata, so we also report a direct-header
+comparison. A live host can record a trusted integer exit code at
+the tool boundary. Its correspondence to these archive headers
+would require validation.
+
+\section{A paid retry and a returned result}
+
+Keep a queue of the last three completed exits. Count its nonzero
+entries as $H_i$ for attempt $i$ and set $F_i=\mathbf 1\{H_i>0\}$.
+A short queue uses all available entries. An empty queue gives zero.
+All 350 retained attempts have at least three completed observations.
+The host sees $F_i$ before the hidden grade.
+
+Our primary rule returns $i$ if the flag is clear. On an alert it
+buys one fresh attempt $j$ and returns $j$. We also test two ways
+to keep a promising first result. After paying for $j$, the host
+either requires $F_j=0$ to switch or requires $H_j<H_i$.
+Both keep the first on ties. Running both attempts on every request
+and choosing the lower count yields the same choices as the latter
+rule, since a zero count cannot improve.
+
+For each task with $m$ recorded attempts we evaluate every ordered
+pair of distinct attempts, weighting each pair equally. This draws
+$i$ uniformly, then draws $j$ uniformly from the other $m-1$ slots
+if needed. Each task has weight $1/50$ or $1/40$ in its own panel.
+The 300 and 800 pairs reuse observations. They are not additional
+independent attempts. The second solve uses a separate copy of the
+task, receiving neither the first workspace nor the first grade.
+A real restart could behave differently.
+
+\subsection{What must vary within a task?}
+
+Write $Y_i$ for the recorded binary outcome. Let $S=\sum_iY_i$,
+$F=\sum_i F_i$ and $A=\sum_iF_iY_i$ on one task.
+Switching on the first alert recovers $(F-A)S$ successes and
+displaces $A(m-S)$ successes. Its net change in successful ordered
+pairs is therefore
+\begin{equation}
+ D=(F-A)S-A(m-S)=FS-mA .
+ \label{eq:gain}
+\end{equation}
+The rule that keeps the first when both raise alerts has the same
+net change. The two directions of each doubly flagged pair cancel.
+If every attempt has the same grade or every attempt has the same
+flag, then $D=0$. A reliable check of the first grade could instead
+recover $S(m-S)$ successes by retrying every failure. We use that
+infeasible check as a reference.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Number of tasks by alerts $F$ and passes $S$. A dash
+means no tasks. The only occupied cell with variation in both
+quantities is in bold.}
+\label{tab:overlap}
+\begin{tabular}[t]{@{}crrrr@{}}
+\toprule
+\multicolumn{5}{c}{Zero2Repo}\\
+\midrule
+$F\backslash S$&0&1&2&3\\
+\midrule
+0&24&2&1&8\\
+1&9&--&--&4\\
+2&1&--&--&--\\
+3&1&--&--&--\\
+\bottomrule
+\end{tabular}\qquad
+\begin{tabular}[t]{@{}crrrrrr@{}}
+\toprule
+\multicolumn{7}{c}{Terminal-Bench}\\
+\midrule
+$F\backslash S$&0&1&2&3&4&5\\
+\midrule
+0&6&--&2&2&1&21\\
+1&--&\textbf{1}&--&--&--&5\\
+2&--&--&--&--&--&--\\
+3&--&--&--&--&--&--\\
+4&--&--&--&--&--&2\\
+5&--&--&--&--&--&--\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent Table~\ref{tab:overlap} explains the primary result. In Zero2Repo,
+14 of 18 flagged attempts failed, compared with 96 of 132 unflagged
+attempts. All 14 flagged failures came from tasks with zero passes.
+Only three tasks contained both a success and a failure, and none
+raised any alert. The host paid for 36 second solves over the 300
+pairs without recovering or displacing a single success.
+
+In Terminal-Bench, 13 of 14 flagged attempts passed. Among the 186
+unflagged attempts, 142 passed. Yet switching gained one success.
+The explanation is the single task in the bold cell. Its one
+alert lay on a failure, so the four possible second attempts
+contributed one success and three failures. All 13 flagged passes
+lay on tasks with five passes, where switching could do no damage.
+The pooled failure rate among flagged attempts gives the wrong
+intuition about which panel can benefit.
+
+\subsection{How much evidence is there?}
+
+Our primary test concerns a positive change on Zero2Repo at the
+one-sided 5\% level. Under exchangeability of grades among a task's
+attempts conditional on its margins, the integer weight for $A=a$
+is $\binom{F}{a}\binom{m-F}{S-a}$. We convolve the weights across
+tasks, assuming independent allocations, and divide by the product
+of $\binom{m}{S}$. Equation~\eqref{eq:gain} puts favorable outcomes
+in the lower tail of the sum of $A$. For Zero2Repo all 27 possible
+grade allocations give the same change, so $p=1$. In the descriptive
+transfer, four out of five placements of the sole pass in the bold
+cell miss the alert, giving $p=0.80$. Exchangeability could fail
+under changing conditions across attempts.
+
+We also resample whole tasks 10,000 times with replacement, keeping
+policies paired. The 250th and 9,750th sorted changes in pass rate
+are both zero for Zero2Repo. Resampling cannot introduce a task
+with the missing combination of variation. The corresponding
+Terminal-Bench range is 0 to 0.375 percentage points around the
+observed 0.125. Omitting one task at a time gives 0 throughout
+Zero2Repo and 0 to 0.128 points on Terminal-Bench. These ranges
+describe the limited variation present in the panels.
+
+\newpage
+\section{Time per returned success}
+
+We add the recorded solver duration of every paid attempt, including
+every failure. Zero2Repo reports solve seconds. Terminal-Bench
+reports the agent execution phase. We divide total time by the
+number of requests for mean time and by the number of returned
+passes for seconds per success. These rates omit any additional
+verification, queueing, setup or handoff costs.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Equal-weight replay. Time columns give seconds per request
+and per returned pass. Blind policies give expectations. The last
+policy in each panel needs the hidden first grade.}
+\label{tab:time}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Policy & Starts & Switches & Passes & Per request & Per pass\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Zero2Repo, 300 ordered pairs}}\\
+First only &300&0&80&934.0&3,502.4\\
+Switch on alert &336&36&80&1,036.8&3,887.9\\
+Require clear second &336&28&80&1,036.8&3,887.9\\
+Switch if count falls &336&28&80&1,036.8&3,887.9\\
+Run both, prefer lower &600&28&80&1,867.9&7,004.8\\
+Blind, match starts &336&36&80&1,046.0&3,922.7\\
+Blind, match time &333.0&33.0&80&1,036.8&3,887.9\\
+Retry every failure &520&220&86&1,736.8&6,058.5\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Terminal-Bench, 800 ordered pairs}}\\
+First only &800&0&620&1,049.4&1,354.1\\
+Switch on alert &856&56&621&1,156.4&1,489.8\\
+Require clear second &856&32&621&1,156.4&1,489.8\\
+Switch if count falls &856&32&621&1,156.4&1,489.8\\
+Run both, prefer lower &1,600&32&621&2,098.9&2,703.9\\
+Blind, match starts &856&56&620&1,122.9&1,448.9\\
+Blind, match time &881.6&81.6&620&1,156.4&1,492.2\\
+Retry every failure &980&180&652&1,309.1&1,606.2\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A blind retry buys and returns the second run with a constant
+probability. Either position has the same grade distribution.
+The expected number of passes therefore equals first-only. We set
+the probability to the observed alert fraction to match starts.
+To match time instead, divide the extra time paid on alerts by
+the time for first-only. This gives 11.01\% in Zero2Repo and
+10.20\% in Terminal-Bench, compared with 12\% and 7\% of attempts
+flagged. The controls use cohort means for accounting.
+
+The primary rule missed 6 and 31 of the additional successes
+available under reliable checking. It increased seconds per success
+by 11.0\% and 10.0\% (Table~\ref{tab:time}). The paired central
+95\% resampling ranges for the increases were 174 to 812 seconds
+and 22 to 294 seconds. All ratios were defined. Even the reliable
+check spent more time per success when used to retry every failure.
+It pays for another attempt on each task where every run fails.
+
+\section{How much can a better decision rule recover?}
+
+After seeing the results we derived a bound that lets a designer
+optimize the rule in hindsight. It separates the value of better
+selection from the cost of observing a second attempt.
+
+\paragraph{Available information.}
+For an attempt let $x_i$ denote what the designer can use.
+A rule sees $a=x_i$ and buys a second attempt with probability
+$r_a$. Only after paying can it see $b=x_j$ and decide which
+result to return. Write $t_i$ for the recorded solver time.
+All sums below range over the same equally weighted ordered pairs
+within tasks. The first-only totals are $T_0=\sum_{i,j}t_i$ and
+$W_0=\sum_{i,j}Y_i$. Define
+\begin{align}
+ C_a&=\sum_{i,j:x_i=a} t_j, &
+ B_{ab}&=\sum_{i,j:x_i=a,\,x_j=b}(Y_j-Y_i), &
+ G_a&=\sum_b\max(0,B_{ab}).
+ \label{eq:cells}
+\end{align}
+In particular, $C_a$ charges \emph{every} possible second slot
+following state $a$, even if its result will be discarded.
+
+\paragraph{Exact bound.}
+For fixed purchase probabilities, added time equals $\sum_a r_a C_a$.
+Expected additional successes cannot exceed $\sum_a r_aG_a$.
+To see this, a switch probability $s_{ab}\in[0,1]$ contributes
+$r_as_{ab}B_{ab}$ in cell $(a,b)$. Choosing the second result
+exactly when $B_{ab}>0$ attains the bound. This choice uses
+aggregate grades in hindsight and provides a ceiling on any rule
+with these observations.
+
+Thus a strict improvement in seconds per success is possible
+within this class exactly when some state with $G_a>0$ has
+\begin{equation}
+ \frac{C_a}{G_a}<\frac{T_0}{W_0}.
+ \label{eq:rate}
+\end{equation}
+If none does, summing $W_0r_aC_a\ge T_0r_aG_a$ proves the claim.
+If one does, buying on that state alone suffices with the optimal
+selector. The best overall rate follows by sorting profitable
+candidates by ascending $C_a/G_a$ and adding them while they lower
+the current ratio. At the resulting ratio $R$, all included terms
+$C_a-RG_a$ are nonpositive and the excluded terms are nonnegative.
+This choice minimizes the difference between total time and $R$
+times total passes, attaining zero. Fractional purchases cannot
+lower the ratio further.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Retrospective ceilings. Extra passes are the most additional
+successful pairs attainable at any expenditure. The cheapest increment
+is the minimum $C_a/G_a$ in seconds. The final column optimizes
+overall seconds per success. A dash means no positive increment.}
+\label{tab:ceiling}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Information & States & Extra passes & Cheapest increment & Best overall\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Zero2Repo}}\\
+Count only &3&0&--&3,502.4\\
+Task and ordered codes &66&0&--&3,502.4\\
+Individual attempt &150&6&628.1&3,329.0\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Terminal-Bench}}\\
+Count only &2&1&85,595.6&1,354.1\\
+Task and ordered codes &50&1&11,446.7&1,354.1\\
+Individual attempt &200&32&426.5&1,338.8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Interpretation.}
+Table~\ref{tab:ceiling} first allows every rule on $H_i$, then
+permits memorizing a separate rule for every task and exact ordered
+triple of integer exit codes. In Terminal-Bench, using the count
+alone groups together all 14 flagged first attempts. Buying after
+each means paying for $14\times4=56$ second attempts in the paired
+sum. The single additional pass costs 85,596 solver seconds.
+
+Knowing the task and codes isolates the single useful
+flagged first attempt. Its four possible second slots still cost
+11,447 seconds for one extra pass, well above the 1,354-second
+break-even value. The same calculation in expectation divides
+both the added time and the gain by four.
+
+As a final information limit, suppose the designer can identify
+each recorded first attempt, including its grade, and fit a separate
+purchase decision to it. Even here the second slot remains unknown
+until paid for. This permits skipping failures on consistently
+unsolved tasks. On Zero2Repo the rate optimum buys 10 more solves
+in the paired sum and gains six passes. On Terminal-Bench it buys
+28 and gains 16. The reductions in overall seconds per pass are
+4.95\% and 1.13\%. This uses unavailable hindsight, illustrating
+how much room remains for richer observations under the stipulated
+fresh draw.
+
+\paragraph{Checks.}
+We compared the bound with all 25 deterministic policies on each
+of 240 synthetic two-task panels with binary states, and all 729
+policies on each of 56 three-state panels. Each first state permits
+stopping or buying and choosing any subset of second states in
+which to switch. All optima agreed. A second implementation grouped
+the real observations by task and state, reconstructed the paired
+totals and intervals, and enumerated every subset of first states
+with positive potential gain. At most 15 such states occurred.
+
+\section{Sensitivity to recording and deployment}
+
+\begin{table}[!ht]
+\centering\small
+\caption{Prespecified changes to the shell signal. Alerts count
+attempts. Gains and losses count ordered pairs relative to first-only.
+Time is solver seconds per returned success.}
+\label{tab:windows}
+\begin{tabular}{@{}lrrrr@{\qquad}rrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Zero2Repo}&\multicolumn{4}{c}{Terminal-Bench}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Rule&Alerts&Gain&Loss&Time&Alerts&Gain&Loss&Time\\
+\midrule
+Last exit&0&0&0&3,502&3&0&0&1,399\\
+Last three&18&0&0&3,888&14&1&0&1,490\\
+Last five&38&0&0&4,386&27&6&2&1,548\\
+All exits&83&0&0&5,518&196&32&32&2,686\\
+Direct only&18&0&0&3,888&15&1&0&1,496\\
+Unknown as error&29&0&0&4,197&59&3&7&1,819\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:windows} changes one feature at a time. The last
+two rows retain a three-result window. Treating an unrecognized
+receipt as an error still ignores explicit running notices. On
+Terminal-Bench, expanding to five exits gained six pairs and
+displaced two. Looking at all exits displaced every gain in
+aggregate. None improved time per returned success.
+
+Two further checks were post hoc. First, the Terminal-Bench archive
+contains 1,880 agent steps with multiple shell calls. All results
+follow request order. Ordering by actual completion could differ.
+In 31 attempts the final three completed exits cut through a step's
+results. Allowing arbitrary within-step permutations can change
+the nonzero count in three attempts and the flag in two. The four
+possible flag assignments give 619 or 621 successes, against 620
+first-only. Seconds per pass range from 1,480 to 1,502. Second, 26
+retained trials report prior platform retries whose cost may be
+absent from the retained duration. On the 33 tasks where all five
+trials have zero prior retries, alerting changes 492 to 493
+successes in 660 ordered pairs. Seconds per pass rise from 1,384
+to 1,429.
+
+\paragraph{Scope.}
+A task with three recorded failures can admit a successful fourth
+attempt. Recorded identifiers cannot establish independent randomness
+or identical environments. Our ceilings assume one uniform draw from
+the other retained attempts. Changing the model, providing feedback
+or repairing a partial solution could alter costs and outcomes.
+
+\section{Implications for a host}
+
+Before using shell exits to trigger restarts, record repeated
+outcomes on the same tasks. Count how many tasks vary in both
+grades and alerts. For each group of first attempts with
+the same visible information, charge the cost of \emph{all} second
+attempts. Compare the most favorable cost per extra success in
+each group with the current cost per success. If every group
+fails this comparison, changing the rule for choosing between two
+results cannot raise throughput.
+
+In these two panels, retaining the first result maximizes
+throughput among rules using the final three exit codes. In a
+workflow where a failed delivery is particularly costly, the
+operator may still value an additional success over solver time.
+That is a separate decision. Evidence from a trusted build check
+or a targeted regression test could also change the conclusion.
+The shell status alone cannot tell us whether such a check ran.
+
+\paragraph{Reproduction.}
+The \texttt{research-judge} package contains the plans, source
+digests, aggregate tables, independent recount and synthetic tests.
+It distributes no archive text. Each task bootstrap uses seed 342026.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}
+\bibitem{anytime}
+Z. Yang et al.
+\href{https://arxiv.org/abs/2611.22901v2}{Done, But Still Working:
+Anytime Evaluation of When Coding Agents Should Stop}.
+arXiv 2611.22901, version 2, 2026.
+\bibitem{scaling}
+J. Kim et al.
+\href{https://arxiv.org/abs/2604.16529}{Scaling Test-Time Compute
+for Agentic Coding}. arXiv 2604.16529, 2026.
+\bibitem{behavior}
+I. Badertdinov and A. Golubev.
+\href{https://arxiv.org/abs/2611.17440}{Interpreting Coding Agents
+Through Their Behavioral Trajectories}. arXiv 2611.17440, 2026.
+\bibitem{zero}
+P. Yang et al.
+\href{https://arxiv.org/abs/2609.38269v5}{Zero2Repo: A Benchmark
+for Real-World Vibe Coding}. arXiv 2609.38269, version 5, 2026.
+\bibitem{index}
+Amorth710.
+\href{https://huggingface.co/datasets/Amorth710/Zero2repo_Trajectory/tree/df4217feaee3921e169986d3b462efe3d50c58d7}
+{Zero2Repo trajectories and reviewed index}. Revision df4217f,
+25 December 2026.
+\bibitem{terminal}
+Terminal-Bench contributors.
+\href{https://www.tbench.ai/leaderboard/terminal-bench/4.1}{Terminal-Bench
+4.1},
+\href{https://github.com/harbor-framework/terminal-bench/blob/567c989ec147751f955f5e29f6c2d57a51f636f2/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json}
+{Astra submission} and \href{https://hub.harborframework.com/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6}{public job}.
+December 2026.
+\bibitem{order}
+\emph{How Much Can Retry Order Save in Coding Agents?}
+Working paper 30 in this series, 26 December 2026.
+\bibitem{poll}
+\emph{Does a Running Command Need Another Model Call?}
+Working paper 31 in this series, 26 December 2026.
+\bibitem{atif}
+Harbor contributors.
+\href{https://github.com/harbor-framework/harbor/blob/459ff6ec99417589b7f679d14ddf3b3f0ae4f1dc/rfcs/0001-trajectory-format.md}
+{Agent Trajectory Interchange Format}, v1.7.
+\bibitem{fractional}
+W. Dinkelbach.
+\href{https://doi.org/10.1287/mnsc.13.7.492}{On Nonlinear Fractional
+Programming}. \emph{Management Science} 13, 492--498, 1967.
+\end{thebibliography}
+\end{document}

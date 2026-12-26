@@ -63,9 +63,21 @@ found small local savings under explicit shell assumptions. Reusing
 a file view across attempts could return stale text even after two
 earlier attempts agreed.
 
-Three follow-ups examine [shell failures as a retry signal](supplement/research-judge/protocol.md),
-[Claude's explicit waits](supplement/research-sleep/protocol.md) and
-[recovering Claude cost estimates](supplement/research-usage/protocol.md).
+[34 · Can shell exit codes tell a coding agent when to retry?](preprints/34-retry-signals.pdf)
+A nonzero status among the last three completed shell results gained
+zero successes in 300 ordered Astra pairs on Zero2Repo and one in 800
+on Terminal-Bench. [Time per success](supplement/research-judge/README.md)
+rose by 11% and 10%, respectively.
+
+[35 · Explicit waits and the time cost of retry order](preprints/35-explicit-waits.pdf)
+On the 39 tasks with consistent Claude labels, explicit waits account
+for about 385 of 1,223 extra seconds per task with Sonnet first under
+the timing assumptions. Even [granting every detected wait](supplement/research-sleep/README.md)
+to Sonnet and choosing the most favorable trial pairing leaves a
+558-second gap. The logs cannot identify which waits were safe to skip.
+
+A [separate accounting study](supplement/research-usage/protocol.md)
+tests whether client logs can recover hidden Claude price fields.
 
 ## Earlier studies and paused experiments
 
