@@ -1,0 +1,907 @@
+{
+  "arch": "arm64",
+  "measurements": [
+    {
+      "ns": 14484791,
+      "round": 1,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 26991166,
+      "round": 1,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 5159333,
+      "round": 1,
+      "task": "c_palette"
+    },
+    {
+      "ns": 6571042,
+      "round": 1,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 25420166,
+      "round": 1,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 1900500,
+      "round": 1,
+      "task": "c_usage"
+    },
+    {
+      "ns": 22031333,
+      "round": 1,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 23390167,
+      "round": 1,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 6588917,
+      "round": 1,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 26244792,
+      "round": 1,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 7572333,
+      "round": 1,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 7721958,
+      "round": 1,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 6279792,
+      "round": 1,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 3540417,
+      "round": 1,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 25358125,
+      "round": 1,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 7502333,
+      "round": 1,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 25164125,
+      "round": 1,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 24955959,
+      "round": 1,
+      "task": "i_split"
+    },
+    {
+      "ns": 7463416,
+      "round": 2,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 25278042,
+      "round": 2,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 24682042,
+      "round": 2,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 20887792,
+      "round": 2,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 13791292,
+      "round": 2,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 26548209,
+      "round": 2,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 20992542,
+      "round": 2,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 6295917,
+      "round": 2,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 6334000,
+      "round": 2,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 3467000,
+      "round": 2,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 4971792,
+      "round": 2,
+      "task": "c_palette"
+    },
+    {
+      "ns": 7593041,
+      "round": 2,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 1854625,
+      "round": 2,
+      "task": "c_usage"
+    },
+    {
+      "ns": 24880458,
+      "round": 2,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 6193375,
+      "round": 2,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 7471750,
+      "round": 2,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 25344833,
+      "round": 2,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 24990709,
+      "round": 2,
+      "task": "i_split"
+    },
+    {
+      "ns": 26113584,
+      "round": 3,
+      "task": "i_split"
+    },
+    {
+      "ns": 6328416,
+      "round": 3,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 6205750,
+      "round": 3,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 25385042,
+      "round": 3,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 7670458,
+      "round": 3,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 7549333,
+      "round": 3,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 24928209,
+      "round": 3,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 25129208,
+      "round": 3,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 1802375,
+      "round": 3,
+      "task": "c_usage"
+    },
+    {
+      "ns": 21842125,
+      "round": 3,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 6827792,
+      "round": 3,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 3601958,
+      "round": 3,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 4993875,
+      "round": 3,
+      "task": "c_palette"
+    },
+    {
+      "ns": 26864375,
+      "round": 3,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 7810959,
+      "round": 3,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 26384750,
+      "round": 3,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 14126958,
+      "round": 3,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 21080250,
+      "round": 3,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 7604167,
+      "round": 4,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 4869834,
+      "round": 4,
+      "task": "c_palette"
+    },
+    {
+      "ns": 25219916,
+      "round": 4,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 26736250,
+      "round": 4,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 21305250,
+      "round": 4,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 13729833,
+      "round": 4,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 7557666,
+      "round": 4,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 26188209,
+      "round": 4,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 20752417,
+      "round": 4,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 3371750,
+      "round": 4,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 6244875,
+      "round": 4,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 1810959,
+      "round": 4,
+      "task": "c_usage"
+    },
+    {
+      "ns": 6210583,
+      "round": 4,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 26235000,
+      "round": 4,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 24893333,
+      "round": 4,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 27958209,
+      "round": 4,
+      "task": "i_split"
+    },
+    {
+      "ns": 7547375,
+      "round": 4,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 6297458,
+      "round": 4,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 21165083,
+      "round": 5,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 25150208,
+      "round": 5,
+      "task": "i_split"
+    },
+    {
+      "ns": 24666791,
+      "round": 5,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 6297625,
+      "round": 5,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 25012958,
+      "round": 5,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 7607084,
+      "round": 5,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 25021459,
+      "round": 5,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 26238084,
+      "round": 5,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 3389209,
+      "round": 5,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 6235708,
+      "round": 5,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 4829916,
+      "round": 5,
+      "task": "c_palette"
+    },
+    {
+      "ns": 7522417,
+      "round": 5,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 1865834,
+      "round": 5,
+      "task": "c_usage"
+    },
+    {
+      "ns": 20609417,
+      "round": 5,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 6337500,
+      "round": 5,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 25126416,
+      "round": 5,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 7543583,
+      "round": 5,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 13628542,
+      "round": 5,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 26468208,
+      "round": 6,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 24925667,
+      "round": 6,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 26290834,
+      "round": 6,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 4823375,
+      "round": 6,
+      "task": "c_palette"
+    },
+    {
+      "ns": 24690750,
+      "round": 6,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 6172084,
+      "round": 6,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 21095250,
+      "round": 6,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 20634333,
+      "round": 6,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 3343584,
+      "round": 6,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 25070667,
+      "round": 6,
+      "task": "i_split"
+    },
+    {
+      "ns": 13993958,
+      "round": 6,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 6135667,
+      "round": 6,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 7498167,
+      "round": 6,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 7487500,
+      "round": 6,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 7479792,
+      "round": 6,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 6267583,
+      "round": 6,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 1861584,
+      "round": 6,
+      "task": "c_usage"
+    },
+    {
+      "ns": 27110792,
+      "round": 6,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 25368166,
+      "round": 7,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 6372291,
+      "round": 7,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 20930458,
+      "round": 7,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 7633250,
+      "round": 7,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 25310000,
+      "round": 7,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 3405417,
+      "round": 7,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 7962791,
+      "round": 7,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 25844083,
+      "round": 7,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 27199042,
+      "round": 7,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 21052083,
+      "round": 7,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 1875292,
+      "round": 7,
+      "task": "c_usage"
+    },
+    {
+      "ns": 6353917,
+      "round": 7,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 7886042,
+      "round": 7,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 6400375,
+      "round": 7,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 13846875,
+      "round": 7,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 25385334,
+      "round": 7,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 26242541,
+      "round": 7,
+      "task": "i_split"
+    },
+    {
+      "ns": 4798542,
+      "round": 7,
+      "task": "c_palette"
+    },
+    {
+      "ns": 6217042,
+      "round": 8,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 25289500,
+      "round": 8,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 1964166,
+      "round": 8,
+      "task": "c_usage"
+    },
+    {
+      "ns": 3368208,
+      "round": 8,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 25100833,
+      "round": 8,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 25514875,
+      "round": 8,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 4778125,
+      "round": 8,
+      "task": "c_palette"
+    },
+    {
+      "ns": 7501416,
+      "round": 8,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 6260042,
+      "round": 8,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 7570792,
+      "round": 8,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 20899667,
+      "round": 8,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 13609000,
+      "round": 8,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 25442333,
+      "round": 8,
+      "task": "i_split"
+    },
+    {
+      "ns": 20634542,
+      "round": 8,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 25039792,
+      "round": 8,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 25232083,
+      "round": 8,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 7536375,
+      "round": 8,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 6285875,
+      "round": 8,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 25146917,
+      "round": 9,
+      "task": "i_split"
+    },
+    {
+      "ns": 25276916,
+      "round": 9,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 25429875,
+      "round": 9,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 6254125,
+      "round": 9,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 6236208,
+      "round": 9,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 7591500,
+      "round": 9,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 25067709,
+      "round": 9,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 22135084,
+      "round": 9,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 6325875,
+      "round": 9,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 25449750,
+      "round": 9,
+      "task": "i_zip_broadcast"
+    },
+    {
+      "ns": 7485375,
+      "round": 9,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 26243166,
+      "round": 9,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 20979708,
+      "round": 9,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 1812084,
+      "round": 9,
+      "task": "c_usage"
+    },
+    {
+      "ns": 7481250,
+      "round": 9,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 13640875,
+      "round": 9,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 4972250,
+      "round": 9,
+      "task": "c_palette"
+    },
+    {
+      "ns": 5430458,
+      "round": 9,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 25159583,
+      "round": 10,
+      "task": "i_bucket"
+    },
+    {
+      "ns": 25351208,
+      "round": 10,
+      "task": "i_split"
+    },
+    {
+      "ns": 25223209,
+      "round": 10,
+      "task": "i_ichunked"
+    },
+    {
+      "ns": 7676167,
+      "round": 10,
+      "task": "c_conversion"
+    },
+    {
+      "ns": 13659958,
+      "round": 10,
+      "task": "v_literal_prerelease"
+    },
+    {
+      "ns": 6341125,
+      "round": 10,
+      "task": "v_input_types"
+    },
+    {
+      "ns": 7468708,
+      "round": 10,
+      "task": "v_literal_equality"
+    },
+    {
+      "ns": 21096208,
+      "round": 10,
+      "task": "c_env_hint"
+    },
+    {
+      "ns": 6220166,
+      "round": 10,
+      "task": "v_subclass_repr"
+    },
+    {
+      "ns": 21008708,
+      "round": 10,
+      "task": "c_defaults"
+    },
+    {
+      "ns": 4858584,
+      "round": 10,
+      "task": "c_palette"
+    },
+    {
+      "ns": 7506833,
+      "round": 10,
+      "task": "v_specifier_inputs"
+    },
+    {
+      "ns": 6700459,
+      "round": 10,
+      "task": "v_replace_arguments"
+    },
+    {
+      "ns": 25924375,
+      "round": 10,
+      "task": "i_value_chain"
+    },
+    {
+      "ns": 3529834,
+      "round": 10,
+      "task": "c_short_help"
+    },
+    {
+      "ns": 1824333,
+      "round": 10,
+      "task": "c_usage"
+    },
+    {
+      "ns": 25371875,
+      "round": 10,
+      "task": "i_seekable"
+    },
+    {
+      "ns": 26583875,
+      "round": 10,
+      "task": "i_zip_broadcast"
+    }
+  ],
+  "os": "Darwin",
+  "python": "3.15.3"
+}
