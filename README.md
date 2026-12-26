@@ -79,6 +79,12 @@ two passing spellings or requiring agreement after removing each visible
 example selected 27 additional edits. All 27 passed their reserved checks.
 We will test this rule on the 384 new problems before drawing a conclusion.
 
+[Can the replacement predict the rest of an edit?](supplement/research-inverse/protocol.md)
+A decoder can sometimes reconstruct the entire old text from earlier
+file views after the model has written the new text. On 5,003 development
+triggers, matching both ends recovered 2,084 complete suffixes. Fixing
+the old text to the new text’s line count recovered 985.
+
 ## Contents
 
 | PDF | Question |
