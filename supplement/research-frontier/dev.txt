@@ -1,0 +1,11 @@
+terminal-bench/ctr-optimization
+terminal-bench/takens-embedding-lean
+terminal-bench/fp8-rmsnorm-gemm
+terminal-bench/production-planning
+terminal-bench/embedding-drift-monitor
+terminal-bench/pretrain-shard-corruption
+terminal-bench/jax-speedrun-gpu
+terminal-bench/freight-dispatch-shift
+terminal-bench/payments-pipeline-fix
+terminal-bench/sound-change-cascade
+terminal-bench/medical-claims-processing

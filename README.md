@@ -17,7 +17,14 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-This series uses recorded runs of recent coding agents. A
+This series uses recorded runs of recent coding agents.
+[Which coding agent should try first?](supplement/research-frontier/protocol.md)
+compares both orders of two clean attempts when a reliable automatic
+check is available. The Terminal-Bench 4.1 study reserves 40 tasks
+for Claude Sonnet 5.6 and Opus 5.6 in Claude Code and GPT-6.3 Astra in
+Codex, with five trials per system on each task.
+
+A
 [project reservation](supplement/research-claude-sources/reservation.md)
 keeps 110 TestSuiteBench projects from 102 owners for a comparison of
 reasoning effort. All runs from the same owner stay together. The
