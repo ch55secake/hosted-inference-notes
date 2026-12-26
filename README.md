@@ -32,7 +32,9 @@ A
 keeps 110 TestSuiteBench projects from 102 owners for a comparison of
 reasoning effort. All runs from the same owner stay together. The
 [release pins](supplement/research-claude-sources/pins.json) identify
-the public sources.
+the public sources. The [fixed dispatch rule](supplement/research-claude-sources/protocol.md)
+uses only specification length. It must beat a random choice of
+reasoning settings at the same expected cost.
 
 ## In progress
 
