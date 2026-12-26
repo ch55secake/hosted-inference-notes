@@ -108,6 +108,12 @@ whether folding repeated line labels first can beat that control.
 A [separate study](supplement/research-duplex-transfer/protocol.md)
 tests compression between an agent and a sandbox.
 
+[Can exact edit history fit in fewer tokens?](supplement/research-spans/protocol.md)
+In 582 development edits a reference to an immutable source snapshot
+reduced the total size of the complete retained events from 519,735
+to 436,924 tokens. A snapshot-free control used 472,414. The planned
+test on 1,541 edits also measures the cost of breaking prefix reuse.
+
 ## Contents
 
 | PDF | Question |
