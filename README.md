@@ -22,7 +22,10 @@ This series uses recorded runs of recent coding agents.
 compares both orders of two clean attempts when a reliable automatic
 check is available. The Terminal-Bench 4.1 study reserves 40 tasks
 for Claude Sonnet 5.6 and Opus 5.6 in Claude Code and GPT-6.3 Astra in
-Codex, with five trials per system on each task.
+Codex, with five trials per system on each task. Development logs
+include differences between the model requested by a job and the
+model named in the trace. The [identity audit](supplement/research-frontier/identity.md)
+defines which records can support a model-specific comparison.
 
 A
 [project reservation](supplement/research-claude-sources/reservation.md)
