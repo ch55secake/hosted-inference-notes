@@ -40,6 +40,14 @@ reduces the median view from 373 nonblank rows to 54. The [zero-call search](sup
 70 issues with five guesses. The short view loses all visible targets
 on 57 issues, which count as misses.
 
+[Can a repair agent skip the first request?](supplement/research-gate/protocol.md)
+The [new sample](supplement/research-gate/membership.json) contains 384
+previously unused problems and 34,993 reserved input/output checks.
+A [live controller](supplement/research-gate/router.py) can take one
+locally confirmed proposal before asking the model. Subsequent requests
+recover the answers it skipped and measure the cost of spending the same
+call budget on retries.
+
 ## Contents
 
 | PDF | Question |
