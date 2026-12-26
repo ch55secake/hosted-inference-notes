@@ -1,0 +1,177 @@
+{
+  "changed": [
+    [
+      2184446,
+      "6bac41aa787cf57383cc3cc16d606a4d4186a71427beaae1895feb8b5345fedb",
+      "changed"
+    ],
+    [
+      2184446,
+      "979bf7f87a8fe322eec694e2f929831a00535b6e81d6ad8870efd6ed14ecf4ce",
+      "changed"
+    ],
+    [
+      510268,
+      "cabced763b78be7f0f3870c55c6b79267580bce8ffc089b27df9ed49ee33816a",
+      "changed"
+    ]
+  ],
+  "sensitivity": {
+    "after-rewrite": {
+      "calls_per_solve": 1.5606060606060606,
+      "gains": 0,
+      "losses": 0,
+      "solved": 264
+    },
+    "after-source": {
+      "calls_per_solve": 1.5147058823529411,
+      "gains": 0,
+      "losses": 0,
+      "solved": 272
+    },
+    "four": {
+      "calls_per_solve": 3.850467289719626,
+      "gains": 0,
+      "losses": 0,
+      "solved": 107
+    },
+    "indent": {
+      "calls_per_solve": 6.5396825396825395,
+      "gains": 0,
+      "losses": 0,
+      "solved": 63
+    },
+    "one": {
+      "calls_per_solve": 4.03921568627451,
+      "gains": 0,
+      "losses": 0,
+      "solved": 102
+    },
+    "placed": {
+      "calls_per_solve": 3.0294117647058822,
+      "gains": 0,
+      "losses": 0,
+      "solved": 136
+    },
+    "placed-then-rewrite": {
+      "calls_per_solve": 2.8619246861924688,
+      "gains": 0,
+      "losses": 0,
+      "solved": 239
+    },
+    "range": {
+      "calls_per_solve": 9.80952380952381,
+      "gains": 0,
+      "losses": 0,
+      "solved": 42
+    },
+    "range-then-rewrite": {
+      "calls_per_solve": 3.425438596491228,
+      "gains": 0,
+      "losses": 0,
+      "solved": 228
+    },
+    "retry": {
+      "calls_per_solve": 2.446280991735537,
+      "gains": 0,
+      "losses": 0,
+      "solved": 242
+    },
+    "rewrite": {
+      "calls_per_solve": 1.823008849557522,
+      "gains": 0,
+      "losses": 0,
+      "solved": 226
+    },
+    "rewrite-retry": {
+      "calls_per_solve": 1.9926470588235294,
+      "gains": 0,
+      "losses": 0,
+      "solved": 272
+    },
+    "rewrite-then-search": {
+      "calls_per_solve": 2.52991452991453,
+      "gains": 0,
+      "losses": 0,
+      "solved": 234
+    },
+    "rewrite1-retry": {
+      "calls_per_solve": 2.2509803921568627,
+      "gains": 0,
+      "losses": 0,
+      "solved": 255
+    },
+    "search": {
+      "calls_per_solve": 2.921985815602837,
+      "gains": 0,
+      "losses": 0,
+      "solved": 141
+    },
+    "search-then-rewrite": {
+      "calls_per_solve": 2.9267241379310347,
+      "gains": 0,
+      "losses": 0,
+      "solved": 232
+    },
+    "source": {
+      "calls_per_solve": null,
+      "gains": 0,
+      "losses": 0,
+      "solved": 121
+    },
+    "source-first": {
+      "calls_per_solve": 1.0114503816793894,
+      "gains": 0,
+      "losses": 0,
+      "solved": 262
+    },
+    "source-retry": {
+      "calls_per_solve": 1.886120996441281,
+      "gains": 0,
+      "losses": 0,
+      "solved": 281
+    },
+    "source1-retry": {
+      "calls_per_solve": 2.1165413533834587,
+      "gains": 0,
+      "losses": 0,
+      "solved": 266
+    },
+    "syntax": {
+      "calls_per_solve": 6.242424242424242,
+      "gains": 0,
+      "losses": 0,
+      "solved": 66
+    },
+    "two": {
+      "calls_per_solve": 3.5213675213675213,
+      "gains": 0,
+      "losses": 0,
+      "solved": 117
+    },
+    "unique-rewrite": {
+      "calls_per_solve": 1.6954732510288066,
+      "gains": 0,
+      "losses": 0,
+      "solved": 243
+    },
+    "unique-source": {
+      "calls_per_solve": 1.6284584980237153,
+      "gains": 0,
+      "losses": 0,
+      "solved": 253
+    }
+  },
+  "totals": {
+    "blind_timeout": 8,
+    "changed": 3,
+    "distinct_per_start": 1623,
+    "green_original": 689,
+    "green_recheck": 692,
+    "initial_disagreement": 0,
+    "joint_original": 641,
+    "joint_recheck": 641,
+    "recheck_timeout": 6,
+    "starts": 412
+  }
+}

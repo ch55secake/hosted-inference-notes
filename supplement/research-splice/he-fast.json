@@ -1,0 +1,285 @@
+{
+  "burden": {
+    "reference": {
+      "calls": 185,
+      "calls_per_solve": 1.4230769230769231,
+      "false_green": 17,
+      "green": 147,
+      "input": 67976,
+      "input4_per_solve": 895.0461538461539,
+      "model_seconds": 263.397,
+      "output": 12095,
+      "precision": 0.8843537414965986,
+      "rate": 0.7926829268292683,
+      "solved": 130,
+      "starts": 164
+    },
+    "sensitivity": {
+      "before-call": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 10410,
+          "slope": 2968,
+          "threshold": 3.507412398921833
+        },
+        "allowance_seconds": 106.2134,
+        "generation_and_worker_time_per_solve_saved_pct": 37.96436572643619,
+        "generation_seconds": 128.8179,
+        "inner_seconds": 4.8933,
+        "outer_timeouts": 0,
+        "searches": 164,
+        "visible_runs": 14330,
+        "worker_seconds": 16.9852
+      },
+      "before-call-unique": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 4570,
+          "slope": 684,
+          "threshold": 6.681286549707602
+        },
+        "allowance_seconds": 42.8663,
+        "generation_and_worker_time_per_solve_saved_pct": 9.979418260761241,
+        "generation_seconds": 216.4785,
+        "inner_seconds": 4.8933,
+        "outer_timeouts": 0,
+        "searches": 164,
+        "visible_runs": 14330,
+        "worker_seconds": 16.9852
+      },
+      "early32": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 1040,
+          "slope": 520,
+          "threshold": 2.0
+        },
+        "allowance_seconds": 9.8927,
+        "generation_and_worker_time_per_solve_saved_pct": 2.8686496672567285,
+        "generation_seconds": 253.5044,
+        "inner_seconds": 0.7794,
+        "outer_timeouts": 0,
+        "searches": 21,
+        "visible_runs": 2382,
+        "worker_seconds": 2.3368
+      },
+      "late": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 740,
+          "slope": 322,
+          "threshold": 2.298136645962733
+        },
+        "allowance_seconds": 8.1045,
+        "generation_and_worker_time_per_solve_saved_pct": 2.2708231903223908,
+        "generation_seconds": 263.3971,
+        "inner_seconds": 0.6809,
+        "outer_timeouts": 0,
+        "searches": 17,
+        "visible_runs": 2030,
+        "worker_seconds": 1.9392
+      },
+      "rewrite-retry": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 1800,
+          "slope": 616,
+          "threshold": 2.9220779220779223
+        },
+        "allowance_seconds": 19.1887,
+        "generation_and_worker_time_per_solve_saved_pct": 6.300976241801393,
+        "generation_seconds": 248.2606,
+        "inner_seconds": 0.7794,
+        "outer_timeouts": 0,
+        "searches": 21,
+        "visible_runs": 2382,
+        "worker_seconds": 2.3368
+      },
+      "rewrite1-retry": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 1205,
+          "slope": 79,
+          "threshold": 15.253164556962025
+        },
+        "allowance_seconds": 12.801,
+        "generation_and_worker_time_per_solve_saved_pct": 3.883179518700053,
+        "generation_seconds": 256.6745,
+        "inner_seconds": 0.7794,
+        "outer_timeouts": 0,
+        "searches": 21,
+        "visible_runs": 2382,
+        "worker_seconds": 2.3368
+      },
+      "source-retry": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 1670,
+          "slope": 616,
+          "threshold": 2.711038961038961
+        },
+        "allowance_seconds": 17.8124,
+        "generation_and_worker_time_per_solve_saved_pct": 5.718189580768063,
+        "generation_seconds": 249.6369,
+        "inner_seconds": 0.9544,
+        "outer_timeouts": 0,
+        "searches": 21,
+        "visible_runs": 2115,
+        "worker_seconds": 2.5192
+      },
+      "source1-retry": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "all",
+          "intercept": 945,
+          "slope": -51,
+          "threshold": null
+        },
+        "allowance_seconds": 10.2138,
+        "generation_and_worker_time_per_solve_saved_pct": 2.8554109705847486,
+        "generation_seconds": 259.2616,
+        "inner_seconds": 0.9544,
+        "outer_timeouts": 0,
+        "searches": 21,
+        "visible_runs": 2115,
+        "worker_seconds": 2.5192
+      },
+      "unique-then-late": {
+        "aborted": 0,
+        "acceptance_penalty_in_calls": {
+          "case": "below",
+          "intercept": 1390,
+          "slope": 322,
+          "threshold": 4.316770186335404
+        },
+        "allowance_seconds": 14.8271,
+        "generation_and_worker_time_per_solve_saved_pct": 4.600469223784387,
+        "generation_seconds": 256.6745,
+        "inner_seconds": 0.7794,
+        "outer_timeouts": 0,
+        "searches": 21,
+        "visible_runs": 2382,
+        "worker_seconds": 2.3368
+      }
+    }
+  },
+  "delta": {
+    "after-rewrite": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "after-source": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "before-call": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "before-call-unique": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "early32": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "late": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "rewrite-retry": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "rewrite1-retry": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "source-first": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "source-retry": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "source1-retry": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    },
+    "unique-then-late": {
+      "calls": 0,
+      "changed_outcomes": 0,
+      "false_green": 0,
+      "solved": 0
+    }
+  },
+  "rewrite": {
+    "changed_first_index": 0,
+    "changed_n": 0,
+    "changed_sha": 0,
+    "new": {
+      "aborts": 0,
+      "max_worker_seconds": 0.19471100000000002,
+      "searches": 21,
+      "timeouts": 0,
+      "worker_seconds": 2.3368
+    },
+    "old": {
+      "aborts": 0,
+      "max_worker_seconds": 0.170041,
+      "searches": 21,
+      "timeouts": 0,
+      "worker_seconds": 1.9668
+    }
+  },
+  "source": {
+    "changed_first_index": 0,
+    "changed_n": 0,
+    "changed_sha": 0,
+    "new": {
+      "aborts": 0,
+      "max_worker_seconds": 0.43474,
+      "searches": 164,
+      "timeouts": 0,
+      "worker_seconds": 16.9852
+    },
+    "old": {
+      "aborts": 0,
+      "max_worker_seconds": 0.43259699999999995,
+      "searches": 164,
+      "timeouts": 0,
+      "worker_seconds": 14.1841
+    }
+  }
+}

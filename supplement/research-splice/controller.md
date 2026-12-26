@@ -11,7 +11,7 @@ proposal. They cannot certify a change for delivery.
 from controller import Rule, propose
 
 decision = propose(
-    Rule.LOCAL,
+    Rule.SOURCE_UNIQUE,
     rewrite=client.rewrite_and_check,
     retry=client.retry_with_feedback_and_check,
     on_source=client.search_original,
@@ -39,6 +39,7 @@ experiment logs outside the project.
 | `LOCAL` | After the first failure, before retrying. |
 | `UNIQUE` | Same, but require exactly one local survivor. |
 | `SOURCE` | After the first failure, search the supplied program. |
+| `SOURCE_UNIQUE` | After the first failure, search the supplied program and accept exactly one survivor. |
 | `BEFORE` | Before either model call, search the supplied program. |
 | `BEFORE_UNIQUE` | Same, with exactly one local survivor. |
 | `DEFER` | Only after both model calls fail. Search the first failed answer. |

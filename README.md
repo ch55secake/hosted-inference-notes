@@ -1,6 +1,6 @@
 # Hosted Inference Notes
 
-**Boxing Day edition · 26 December 2026 · 14 working papers**
+**Boxing Day edition · 26 December 2026 · 15 working papers**
 
 [Read the collection (PDF)](pdf/hosted-inference-notes.pdf) · [Experiments and data](supplement/README.md) · [LaTeX sources](src/)
 
@@ -19,19 +19,6 @@ A [second reader](supplement/research-address/replication.md) will take
 the [paper 14](pdf/14-addresses.pdf) debugger exercise on the same files.
 The first reader wrapped all 288 replies in Markdown. We are keeping both
 the strict and the fence-tolerant scores.
-
-[Where should the next repair attempt start?](supplement/research-splice/protocol.md)
-The follow-up compares bounded changes to a rejected program with a second
-model request. It includes 412 Python submissions on 154 RunBugRun problems
-and a separate transfer check on the 164 HumanEvalFix functions. The
-[enrollment record](supplement/research-splice/membership.json) fixes the
-samples and input digests before grading. The
-[independent counter](supplement/research-splice/verify.py) reproduces
-the pilot from the numeric records. The [controller](supplement/research-splice/controller.md)
-uses only the visible checks to decide whether to retry. The
-[first decisions and retry choices](supplement/research-splice/choices.json)
-and the [shorter search](supplement/research-splice/deadline.md) are fixed
-for all 576 starts before scoring against the reserved tests.
 
 [Selecting a row on a real issue](supplement/research-handles/protocol.md).
 On 144 different repositories the next study asks which visible row
@@ -71,8 +58,17 @@ on 57 issues, which count as misses.
 | [12 · How much time can perfect tool-result prediction save?](pdf/12-lookahead.pdf) | How much of the wait between calls can early generation hide? |
 | [13 · Who should submit the patch?](pdf/13-finalization.pdf) | Can the harness issue a fixed final command after inspecting the patch? |
 | [14 · Can a coding agent trust a line number?](pdf/14-addresses.pdf) | What must a tool preserve when it cuts out the middle of a file? |
+| [15 · Where should a coding agent search after a failed repair?](pdf/15-repair-search.pdf) | What would the retry displaced by a local edit have done? |
 
 ## Decisions for a coding agent
+
+- **When should a repair agent retry?** In [15](pdf/15-repair-search.pdf),
+  searching the original after a failed rewrite and requiring one passing
+  variant reduced calls from 592 to 563 and raised verified repairs from
+  242 to 266 in replay. Calls per solve fell 13.48%. Two more proposals
+  passed the examples and failed the reserved checks. On 164 injected bugs,
+  only three retries were avoided. The [controller](supplement/research-splice/controller.md)
+  uses visible checks, with independent review still needed.
 
 - **Can the next tool use this address?** In [14](pdf/14-addresses.pdf),
   counting omitted line breaks raised correctly placed insertions from

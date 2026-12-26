@@ -81,7 +81,15 @@ def independently_count(data, report, retry):
             continue
         assert bool(w) != ("retry" in direct)
         last = direct.get("retry", 0)
-        for name, picked in (("retry", w), ("rewrite-retry", w or child)):
+        src = r["local"]["source"]
+        choices = (
+            ("retry", w),
+            ("rewrite-retry", w or child),
+            ("rewrite1-retry", w or grade(local, local["n"] == 1)),
+            ("source-retry", w or grade(src, src["n"] > 0)),
+            ("source1-retry", w or grade(src, src["n"] == 1)),
+        )
+        for name, picked in choices:
             value = picked or last
             counts[name, "solved"] += value == 2
             counts[name, "false_green"] += value == 1

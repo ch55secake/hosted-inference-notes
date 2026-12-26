@@ -121,6 +121,7 @@ def measure(part, ledger, fast):
         "source-first",
         "rewrite-retry",
         "source-retry",
+        "source1-retry",
         "rewrite1-retry",
         *ordering.POLICIES,
     ):

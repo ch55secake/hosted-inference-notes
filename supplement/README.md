@@ -31,6 +31,7 @@ python3 -B research-rescue/verify.py
 (cd research-address && python3 -B score.py | cmp - results.json)
 (cd research-address && python3 -B tolerant.py | cmp - sensitivity.json)
 (cd research-address && python3 -B timing.py live.jsonl | cmp - timing.json)
+(cd research-splice && python3 -B verify.py && python3 -B test_controller.py test.jsonl he.jsonl)
 ```
 
 These are replays and accounting checks. A recorded outcome can be
@@ -161,6 +162,15 @@ renderers, token costs and retries using the Nebius SWE-rebench archive.
 [display adapter](research-address/codec.md), insertion probes on public
 files and replies from a local coding model. Each guide gives pinned
 inputs and explains the scope of the measurements.
+
+**15 · [Where should a coding agent search after a failed repair?](../pdf/15-repair-search.pdf).**
+[Decisions and measurements](research-splice/README.md) for 412 natural
+submissions and 164 injected bugs. The [plan](research-splice/protocol.md)
+compares placement, local edits and feedback. [Decision digests](research-splice/choices.json)
+cover the two nonpilot cohorts before reserved scoring. The
+[offline verifier](research-splice/verify.py) reconstructs costs and paired
+intervals. See [the controller](research-splice/controller.md) for usage
+and [reproduction](research-splice/reproduce.md) for the separate macOS runs.
 
 ## Optional reconstruction from upstream data
 

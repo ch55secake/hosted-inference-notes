@@ -38,10 +38,18 @@ def analyze(data):
     old = summary(base)
     total = sum(x.generation for x in base)
     work = {}
-    for name in ("rewrite-retry", "rewrite1-retry", "source-retry", *POLICIES):
+    for name in (
+        "rewrite-retry",
+        "rewrite1-retry",
+        "source-retry",
+        "source1-retry",
+        *POLICIES,
+    ):
         timing = wall = runs = count = outer = aborted = 0
         selected = []
-        source = name == "source-retry" or name.startswith("before-call")
+        source = name in ("source-retry", "source1-retry") or name.startswith(
+            "before-call"
+        )
         for row in data:
             details = row["local"]["source" if source else "rewrite"]
             first = row["meta"]["rewrite"]["green"]

@@ -1,0 +1,36 @@
+{
+  "changed": [
+    [
+      75,
+      "2b5cf513d65d9a339f45774143be256165fce7daf7714c289e95de05a08c4a8c",
+      "changed"
+    ],
+    [
+      75,
+      "9792cc453ad0024834c1f9e6a408acc9b9d0a128346a59f6109d28873bcc2a41",
+      "changed"
+    ],
+    [
+      103,
+      "5406e4d4c8990ef9b5df60de4d39b1166a5683347f639c390042b3f9a7815fdb",
+      "changed"
+    ],
+    [
+      103,
+      "ea7d072f93e4f0ea24b80cc7ced69fe374d98ad4d48ad2fd2c431f9868026df5",
+      "changed"
+    ]
+  ],
+  "totals": {
+    "blind_timeout": 11,
+    "changed": 4,
+    "distinct_per_start": 696,
+    "green_original": 470,
+    "green_recheck": 470,
+    "initial_disagreement": 0,
+    "joint_original": 389,
+    "joint_recheck": 393,
+    "recheck_timeout": 1,
+    "starts": 164
+  }
+}

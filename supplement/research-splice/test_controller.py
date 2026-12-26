@@ -51,6 +51,14 @@ class TestController(unittest.TestCase):
             replay(Rule.BEFORE, visible, False), Decision("rewrite", "rewrite", 1)
         )
 
+    def test_unique_original_after_failure(self):
+        for n in range(3):
+            d = replay(Rule.SOURCE_UNIQUE, {"source": n, "rewrite": 0, "retry": 1})
+            actual = ("source", 1) if n == 1 else ("retry", 2)
+            self.assertEqual((d.proposal, d.requests), actual)
+        d = replay(Rule.SOURCE_UNIQUE, {"rewrite": 1})
+        self.assertEqual((d.proposal, d.requests), ("rewrite", 1))
+
     def test_distinct(self):
         for count, late in product(range(3), range(2)):
             visible = {"rewrite": 0, "local": count, "retry": late}

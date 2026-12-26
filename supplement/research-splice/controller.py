@@ -15,6 +15,7 @@ class Rule(str, Enum):
     LOCAL = "rewrite-retry"
     UNIQUE = "rewrite1-retry"
     SOURCE = "source-retry"
+    SOURCE_UNIQUE = "source1-retry"
     BEFORE = "before-call"
     BEFORE_UNIQUE = "before-call-unique"
     DEFER = "late"
@@ -85,8 +86,8 @@ def propose(
     if initial.passed:
         return Decision(initial.text, "rewrite", 1)
     saved = None
-    if has_examples and rule == Rule.SOURCE:
-        found = on_source().first
+    if has_examples and rule in (Rule.SOURCE, Rule.SOURCE_UNIQUE):
+        found = on_source().choose(rule == Rule.SOURCE_UNIQUE)
         if found is not None:
             return Decision(found, "source", 1)
     if has_examples and rule in (Rule.LOCAL, Rule.UNIQUE, Rule.UNIQUE_DEFER):

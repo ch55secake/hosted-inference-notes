@@ -1,0 +1,49 @@
+{
+  "language": {
+    "range": {
+      "absent": 3,
+      "compile_rejected": 234,
+      "name_guard": 0,
+      "starts": 412,
+      "uses_sys": 15
+    },
+    "retry": {
+      "compile_rejected": 2,
+      "name_guard": 0,
+      "starts": 180,
+      "uses_sys": 15
+    },
+    "rewrite": {
+      "compile_rejected": 2,
+      "name_guard": 0,
+      "starts": 412,
+      "uses_sys": 17
+    },
+    "search": {
+      "absent": 45,
+      "compile_rejected": 3,
+      "name_guard": 0,
+      "starts": 412,
+      "uses_sys": 10
+    }
+  },
+  "ranges": {
+    "empty_replacement": 0,
+    "nonempty_joint": 92,
+    "nonempty_visible": 95,
+    "zero_joint": 2,
+    "zero_visible": 2,
+    "zero_width_hint": 0
+  },
+  "tree": {
+    "altered_failed": 133,
+    "altered_local_green": 35,
+    "altered_local_joint": 27,
+    "invalid_failed": 2,
+    "invalid_local_green": 0,
+    "invalid_local_joint": 0,
+    "unchanged_failed": 45,
+    "unchanged_local_green": 15,
+    "unchanged_local_joint": 11
+  }
+}

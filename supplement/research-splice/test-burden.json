@@ -1,0 +1,171 @@
+{
+  "reference": {
+    "calls": 592,
+    "calls_per_solve": 2.446280991735537,
+    "false_green": 6,
+    "green": 248,
+    "input": 371893,
+    "input4_per_solve": 2616.6322314049585,
+    "model_seconds": 1419.418,
+    "output": 65333,
+    "precision": 0.9758064516129032,
+    "rate": 0.587378640776699,
+    "solved": 242,
+    "starts": 412
+  },
+  "sensitivity": {
+    "before-call": {
+      "aborted": 4,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 67746,
+        "slope": 6118,
+        "threshold": 11.073226544622425
+      },
+      "allowance_seconds": 585.3246,
+      "generation_and_worker_time_per_solve_saved_pct": 17.89634827956664,
+      "generation_seconds": 1004.1894,
+      "inner_seconds": 275.9046,
+      "outer_timeouts": 4,
+      "searches": 412,
+      "visible_runs": 53064,
+      "worker_seconds": 300.8596
+    },
+    "before-call-unique": {
+      "aborted": 4,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 38542,
+        "slope": 588,
+        "threshold": 65.54761904761905
+      },
+      "allowance_seconds": 344.4078,
+      "generation_and_worker_time_per_solve_saved_pct": 2.801751486529558,
+      "generation_seconds": 1209.9139,
+      "inner_seconds": 275.9046,
+      "outer_timeouts": 4,
+      "searches": 412,
+      "visible_runs": 53064,
+      "worker_seconds": 300.8596
+    },
+    "early32": {
+      "aborted": 0,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 18400,
+        "slope": 1828,
+        "threshold": 10.065645514223196
+      },
+      "allowance_seconds": 171.7007,
+      "generation_and_worker_time_per_solve_saved_pct": 8.964843949441159,
+      "generation_seconds": 1353.2942,
+      "inner_seconds": 23.7908,
+      "outer_timeouts": 0,
+      "searches": 180,
+      "visible_runs": 27205,
+      "worker_seconds": 34.9873
+    },
+    "late": {
+      "aborted": 0,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 18944,
+        "slope": 2228,
+        "threshold": 8.502692998204667
+      },
+      "allowance_seconds": 187.6917,
+      "generation_and_worker_time_per_solve_saved_pct": 9.61706298977354,
+      "generation_seconds": 1419.4183,
+      "inner_seconds": 22.9715,
+      "outer_timeouts": 0,
+      "searches": 164,
+      "visible_runs": 25000,
+      "worker_seconds": 33.1349
+    },
+    "rewrite-retry": {
+      "aborted": 0,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 29860,
+        "slope": 2724,
+        "threshold": 10.961820851688692
+      },
+      "allowance_seconds": 282.569,
+      "generation_and_worker_time_per_solve_saved_pct": 15.518672904568366,
+      "generation_seconds": 1312.8103,
+      "inner_seconds": 23.7908,
+      "outer_timeouts": 0,
+      "searches": 180,
+      "visible_runs": 27205,
+      "worker_seconds": 34.9873
+    },
+    "rewrite1-retry": {
+      "aborted": 0,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 12052,
+        "slope": 164,
+        "threshold": 73.48780487804878
+      },
+      "allowance_seconds": 119.7145,
+      "generation_and_worker_time_per_solve_saved_pct": 5.664840710461283,
+      "generation_seconds": 1375.9536,
+      "inner_seconds": 23.7908,
+      "outer_timeouts": 0,
+      "searches": 180,
+      "visible_runs": 27205,
+      "worker_seconds": 34.9873
+    },
+    "source-retry": {
+      "aborted": 1,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 38092,
+        "slope": 3638,
+        "threshold": 10.470588235294118
+      },
+      "allowance_seconds": 376.1848,
+      "generation_and_worker_time_per_solve_saved_pct": 17.139834682880885,
+      "generation_seconds": 1271.9828,
+      "inner_seconds": 82.665,
+      "outer_timeouts": 1,
+      "searches": 180,
+      "visible_runs": 26727,
+      "worker_seconds": 93.6916
+    },
+    "source1-retry": {
+      "aborted": 1,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 21226,
+        "slope": 340,
+        "threshold": 62.42941176470588
+      },
+      "allowance_seconds": 215.3037,
+      "generation_and_worker_time_per_solve_saved_pct": 7.794716266143675,
+      "generation_seconds": 1344.8833,
+      "inner_seconds": 82.665,
+      "outer_timeouts": 1,
+      "searches": 180,
+      "visible_runs": 26727,
+      "worker_seconds": 93.6916
+    },
+    "unique-then-late": {
+      "aborted": 0,
+      "acceptance_penalty_in_calls": {
+        "case": "below",
+        "intercept": 23300,
+        "slope": 2228,
+        "threshold": 10.457809694793538
+      },
+      "allowance_seconds": 231.1565,
+      "generation_and_worker_time_per_solve_saved_pct": 12.20632985827601,
+      "generation_seconds": 1375.9536,
+      "inner_seconds": 23.7908,
+      "outer_timeouts": 0,
+      "searches": 180,
+      "visible_runs": 27205,
+      "worker_seconds": 34.9873
+    }
+  }
+}
