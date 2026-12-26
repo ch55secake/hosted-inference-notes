@@ -43,6 +43,14 @@ and a separate transfer check on the 164 HumanEvalFix functions. The
 [enrollment record](supplement/research-splice/membership.json) fixes the
 samples and input digests before grading.
 
+[Selecting a row on a real issue](supplement/research-handles/protocol.md).
+On 144 different repositories the next study asks which visible row
+a reference patch changed. Simple text retrieval finds one on 22 issues.
+The [four displays](supplement/research-handles/README.md) have identical
+source content. Changing the label alphabet reduces the two local
+models’ input totals from 771,386 to 654,511 tokens each. The experiment
+checks how much of this survives when we charge per correct selection.
+
 ## Contents
 
 | PDF | Question |
