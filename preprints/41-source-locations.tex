@@ -1,0 +1,484 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Can a List of Source Locations Replace a Search?},
+  pdfauthor={},
+  pdfsubject={Working paper 41},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Can a List of Source Locations Replace a Search?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A coding agent often searches for a name before reading the surrounding
+source. Can a short list of locations remove that search? We compare
+84 fresh repair sessions on 34 single-file Python tasks. The primary
+comparison covers sixteen new cases. Adding up to 384 bytes of
+locations ranked in part by two execution traces reduces reads from
+36 to 29 and total host operations from 68 to 61. Both conditions
+solve the same eleven cases. Replies shrink by 4.1\%. Operations per
+success fall 10.3\%, with an interval reaching zero change under
+file-level resampling. A simpler list using words and exception
+frames costs 63 operations for twelve successes. On a separate
+eighteen-case repeat panel, trace-based locations reduce total
+operations but lose a pass, raising operations per success by 2.2\%.
+Every submission fixes the public example. Additional checks reveal
+nineteen incomplete repairs. A short list can replace a search on
+this interface. The evidence for tracing over static locations is
+weak.
+\end{abstract}
+
+\section{Motivation}
+
+Between a failing test and a proposed repair, an agent can ask where
+a definition is and then request the code. One way to save an
+interaction is to send some of that code immediately. Another is to
+send only the address. That distinction matters when the agent needs
+more context than a short excerpt supplies. A useful range could allow
+the first read to cover the right function. A misleading range could
+require another search.
+
+In an earlier study \cite{prior}, adding a short excerpt ranked by
+execution paths reduced the number of source lookups from 33 to 26 on
+eighteen Python issues. Total service replies grew by 5.15\%. Only
+two participants submitted a correct edit without requesting additional
+source. We use those observations to motivate a different report.
+We fix the intervention, recruit fresh participants and reserve sixteen
+additional changes for the primary evaluation.
+
+Repository maps and structural search are established developer tools.
+Aider supplies selected definitions in its repository map \cite{aider}.
+Agentless narrows a search in stages \cite{agentless}. AutoCodeRover
+offers structure-aware search and can incorporate fault localization
+\cite{rover}. Sepidband and colleagues study the influence of several
+queryable code representations on agent workflows \cite{maps}.
+Our comparison concerns a smaller decision. The host already knows
+the file. It has a budget of 384 bytes for a list of locations before
+the first optional source request. The interface for reading code
+remains fixed.
+
+\section{Reports and host}
+
+Every report gives a short description, module length, one public
+example and its expected and observed behavior. For exceptions the
+agent receives the source line and coordinate from each traceback
+frame in the target file. The ordinary arm stops here. The two other
+arms append a ranked list. Each row has a qualified name, the inclusive
+line range of the containing definition and one candidate line.
+A single heading explains the three fields. Up to eight rows may fit
+within the byte budget. There are no additional source excerpts.
+
+\subsection{Generating a location}
+
+The ranker from the previous study scores each nonempty,
+noncomment source line. It sums inverse document frequency weights
+for distinct matching terms from the public report, discounts long
+lines and smooths with neighbors up to two lines away. We normalize
+this score to a maximum of at most three. An exception frame adds
+between five and six points, with later frames receiving more.
+The lexical treatment uses these scores.
+
+For the execution treatment, the host observes the public example and
+one related passing example. Let $b_i,g_i$ denote their respective
+line execution counts. For any $i$ with $b_i>0$, add
+\[
+  1+\frac{|b_i-g_i|}{\max(b_i,g_i)}+2D_i .
+\]
+Here $D_i=1$ if both cases execute $i$ and some successor of $i$ in
+the same invocation appears in only one of the two sets of edges.
+The host records program locations without variable values. It does
+not provide the passing example to the model. The host never uses
+the reference edit to rank locations.
+
+We visit lines in descending score order, breaking ties by line
+number. A line must match a query term, occur in a frame or, for
+the execution treatment, have a failing trace event. The parser
+provides the innermost named declaration spanning that line, including
+its decorators. For code at module scope we use its top-level
+statement. We keep the first candidate in each distinct block and
+skip rows that do not fit. In particular, a large gap between a
+function definition and the failing line costs very few bytes to
+describe. Reading that function can still be expensive.
+
+\subsection{What counts as an interaction}
+
+Each participant requests the issue once. It can then ask for numbered
+ranges or perform a case-insensitive literal search in the target file.
+One read can batch both types of selector. The host merges overlapping
+results and prints them in source order up to a 12\,KiB limit, with a
+separate message on truncation. Participants can use several reads
+or proceed directly to submission. A submission supplies up to 24
+nonoverlapping replacements. Each original string must occur exactly
+once. A malformed or ambiguous edit elicits an error and the participant
+can try again. Acceptance closes the session. Tests provide no feedback
+until all participants have finished.
+
+We count every recorded host request, including issue delivery and
+each rejected attempt. We sum the UTF-8 bytes returned to the participant,
+including the common instructions, errors and acknowledgments. Edit
+bodies travel in the other direction and are recorded separately.
+No assumption connects a host operation to a particular number of
+inferences. The agent can combine shell commands, deliberate between
+them or perform reasoning hidden from the host.
+
+\section{Experiment}
+
+\subsection{Construction and assignment}
+
+Three case authors working separately from the intervention produced
+sixteen further maintenance tasks in eleven Python files. All qualified
+before participant assignment. We use the library shipped with
+CPython 3.15.3. Fourteen tasks undo a change in the release. Two start
+from an affected version in the release and apply the reference change
+in the corrected version. The supplement records exact substitutions,
+upstream pointers and adaptations. Each task starts from its own
+source copy, even when two changes affect the same file. Two changes
+concern separate behaviors of the same method in \texttt{doctest}.
+The \texttt{inspect} example involving a cached property carries an
+upstream feature label. We retain both types of overlap and group
+tasks by file in a sensitivity analysis.
+
+
+The sixteen new tasks form the transfer panel. A separate repeat
+panel contains the original eighteen tasks from our earlier study.
+Each transfer task receives one independent session in each of the
+three arms. Each repeat task receives an ordinary report and an
+execution report in fresh sessions. The historical participants do
+not contribute any observations to these contrasts.
+
+We committed the design, case definitions, grading rules, report
+hashes and assignment schedule to the private repository before
+launch. Task identifiers sorted by a seeded hash determine the
+starting arms. Arms rotate across successive blocks, giving each
+task a different arm per block and balancing arm counts within a
+panel and block to within one. A second hash interleaves the panels
+within a block. We launch in schedule order with up to three agents
+concurrent. Every agent starts with a fresh conversation and the same
+initial request apart from an opaque six-character identifier. We
+use the default agent available to the session with no override. The
+host has no independent record of the serving checkpoint. These data
+cannot support a comparison between model vendors.
+
+\subsection{Grading}
+
+The transfer tasks each have twelve behavioral checks. One failure
+is public, a neighboring passing case is available to the report
+generator, and the other ten are reserved for grading. In all, 130
+checks distinguish the starting and reference versions and 62 check
+preservation. The repeat panel uses 144 initial checks plus 394
+additional checks from the earlier study. We report a sensitivity
+using the initial eight checks per task alone. As before, we remove
+volatile object addresses at two designated control positions in
+the repeat panel. We never compare edit text to the upstream solution
+to assign credit.
+
+We inspect the proposed changes before executing them. The host
+applies each accepted edit to the exact source whose digest accompanied
+the assignment. A fresh CPython process runs that session's checks
+with a 25-second limit. A solution must match the entire list of
+reference observations, including any expected exceptions. An
+abstention, an invalid final edit, an execution failure or a timeout
+counts as an unsuccessful assignment. Matching all tested behavior
+leaves open the possibility of regressions on other inputs.
+
+
+\subsection{Comparison}
+
+For arm $a$ and task $i$, let $c_{ai}$ count operations and $s_{ai}$
+indicate a pass. We compare
+\[
+  R_a = \frac{\sum_i c_{ai}}{\sum_i s_{ai}}, \qquad
+  \Delta = R_{\mathrm{path}}-R_{\mathrm{ordinary}}, \qquad
+  \rho = \frac{R_{\mathrm{path}}}{R_{\mathrm{ordinary}}}-1.
+\]
+The numerator includes failed repairs. The rate is undefined for
+zero passes. The primary comparison uses only the transfer panel.
+The design reserves a stronger description of a reduction without
+a measured tradeoff for cases with at least as many passes and no
+increase in total reply bytes. Matching counts alone cannot establish
+equivalent quality.
+
+We resample whole matched tasks with replacement 20,000 times,
+using seed 2026122641, and report the 2.5th and 97.5th percentiles
+with linear interpolation. We repeat the calculation using source
+files as the resampling unit, retaining all tasks in a sampled file.
+We also drop each file in turn. We report the direction of operation
+changes, a descriptive two-sided sign test excluding ties, and costs
+on common successes. Conditioning on success can select different
+tasks for different contrasts. We therefore keep that diagnostic
+separate from the primary comparison. One observation per cell
+precludes a separate estimate of sampling variation within a task.
+
+\section{Results}
+
+All 84 sessions returned an applicable edit on their first submission.
+We recorded 331 operations and no rejected request. Every agent first
+read some source. Every submission reproduced the requested public
+behavior. Evaluation on the full set of inputs accepted 65 repairs.
+A check limited to the reported example would therefore have obscured
+all differences in acceptance.
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Panel & Report & Passes & Reads & Ops. & Bytes & Ops./pass \\
+\midrule
+New & Ordinary & 11/16 & 36 & 68 & 273,817 & 6.18 \\
+New & Names & 12/16 & 31 & 63 & 261,110 & 5.25 \\
+New & Paths & 11/16 & 29 & 61 & 262,573 & 5.55 \\
+\midrule
+Repeat & Ordinary & 16/18 & 35 & 71 & 262,028 & 4.44 \\
+Repeat & Paths & 15/18 & 32 & 68 & 260,444 & 4.53 \\
+\midrule
+Initial & Ordinary & 17/18 & 35 & 71 & 262,028 & 4.18 \\
+Initial & Paths & 17/18 & 32 & 68 & 260,444 & 4.00 \\
+\bottomrule
+\end{tabular}
+\caption{All assigned repairs. Names uses terms and exception frames.
+Paths also uses two line traces. Bytes count every host reply.
+Initial regrades the repeat sessions with just eight checks per task.
+Those rows add no sessions.}
+\label{tab:main}
+\end{table}
+
+\subsection{New tasks}
+
+Execution-ranked locations remove seven of 36 reads relative to
+ordinary reports, with the same eleven repairs passing in both arms
+(Table~\ref{tab:main}). Each read saved removes exactly one operation
+because the issue and submission counts are fixed. Operations per
+success fall by 0.64 or 10.3\%. The matched task interval for the
+absolute change is $[-1.33,-0.08]$. The module interval is
+$[-1.38,0.00]$. Including 4,985 extra bytes in the reports, the
+total responses still fall by 11,244 bytes. This meets the prespecified
+descriptive criterion. The task interval for relative byte change
+runs from $-12.7\%$ to $+4.9\%$. Uncertainty about the direction of
+byte savings remains substantial.
+
+On eight cases the execution arm requests fewer operations, on two
+it requests more and on six it ties ($p=0.109$ by the sign calculation).
+It uses 40 operations on the eleven common successes, versus 45
+in the ordinary arm. The remaining two operations saved come from
+failures. Thus five of the seven avoided requests occur where both
+arms meet the full acceptance criterion.
+
+
+The text-only ranking is competitive. Against ordinary reports it
+uses fewer operations on five tasks and ties on eleven ($p=0.063$).
+On common passes it uses 41 operations. The one additional pass is
+in \texttt{annotationlib.type\_repr}. All three submissions fix the
+name of a bound built-in method. Only the lexical submission also
+renders a class with a missing module name as \texttt{Record} instead
+of \texttt{None.Record}. The pass advantage rests on this single
+case. Against lexical locations, paths save two operations overall
+(four lower, two higher, ten tied, $p=0.688$), use 40 versus 41 on
+common successes and lose that pass. The lexical arm has the lowest
+observed operations per pass, even though the execution arm makes
+the fewest reads.
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Panel & Ratio & Change & Task interval & File interval & Omit one file \\
+\midrule
+New & P/O & -10.3 & [-18.8, -1.4] & [-20.0, 0.0] & [-13.6, -7.9] \\
+New & N/O & -15.1 & [-32.4, -4.3] & [-33.4, -4.2] & [-17.3, -7.8] \\
+New & P/N & 5.6 & [-7.0, 31.0] & [-8.2, 31.4] & [-1.7, 10.0] \\
+Repeat & P/O & 2.2 & [-9.7, 19.7] & [-7.8, 18.2] & [-3.1, 4.7] \\
+Initial & P/O & -4.2 & [-12.9, 5.2] & [-10.7, 1.5] & [-6.3, -3.0] \\
+\bottomrule
+\end{tabular}
+\caption{Relative change in operations per pass, in percent. Each ratio
+uses the first letter of the reports in Table~\ref{tab:main}.
+The two middle intervals cover the central 95\% of the resamples.
+All draws have positive pass counts. The final column gives the
+range over single-file exclusions.}
+\label{tab:intervals}
+\end{table}
+
+\subsection{Repeat panel}
+
+The execution arm takes 68 operations against 71, six cases lower,
+two higher and ten tied ($p=0.289$). Responses fall by 1,584 bytes
+after including 5,992 bytes of additional locations. Of the fifteen
+common successes, ordinary reports use 59 operations and execution
+reports use 58. Their reply totals on these same successes are
+219,380 and 224,633 bytes respectively. The reduction in bytes
+over all assignments comes from outside the common successes.
+
+The execution arm solves one fewer case. Its rate rises by 0.096
+operations per pass, with task interval $[-0.44,0.89]$. Regrading
+the very same submissions on the eight original checks gives
+seventeen passes in each arm and a reduction of 0.176 operations per
+pass. There are 67 and 65 operations on those seventeen common
+successes. Table~\ref{tab:intervals} shows how the direction changes
+under the stronger grade.
+
+\paragraph{What changed the estimate.}
+The sole discordant task concerns a square root of a product in
+\texttt{statistics}. The execution arm switches to an exact calculation
+for subnormal products. Two small \emph{normal} products still round
+one floating-point step above the desired result. To check the reference
+independently, let $r$ be its output, with adjacent floats $r_-$ and
+$r_+$. Using exact fractions for the input floats $x,y$ we verified
+\[
+  \left((r_-+r)/2\right)^2 < xy <
+  \left((r+r_+)/2\right)^2.
+\]
+Both numbers are positive, so the reference is strictly nearer to
+the exact root than either neighbor. The execution-arm answer is $r_+$
+on both examples. The ordinary repair handles a wider interval.
+The traces disclose neither of these grading inputs. The observation
+shows why a pass can move the rate, without establishing that a
+different report caused the numerical mistake.
+
+
+\section{What the agents asked for}
+
+We use the recorded selectors for an exploratory account of the
+operation savings. A text request contains at least one literal.
+A range request contains at least one line number or interval. A
+single read may be both. On the new tasks, eleven ordinary first
+reads contain only text selectors. The corresponding counts are
+one under the lexical report and zero under the execution report.
+Eight execution first reads combine a range with a search and eight
+supply only ranges. Every task where the execution arm saves an
+operation starts with a pure search in the ordinary arm.
+
+The change in the sequence is clearer than the change in the number
+of searches. Twelve of sixteen participants use a search somewhere
+under each of the ordinary and execution conditions. Reads with at
+least one text selector actually rise from 15 to 19. Relative to the
+ordinary report, the execution arm spends 80,934 more bytes on first
+reads and 97,163 fewer on later reads. After paying for the locations,
+the net saving is 11,244 bytes. The observed change is consistent with
+agents combining discovery and inspection in one request. We lack
+a direct observation of their reasons for choosing a range.
+
+For example, consider missing inherited documentation on a cached
+property in \texttt{inspect.py}. The ordinary participant searches for
+the descriptor and several function names, then issues two more reads.
+The execution list begins with \texttt{getdoc} at lines 793--813 and
+\texttt{\_finddoc} at 717--776. Its participant asks for lines
+661--825, a second short range and two literals in a single read.
+Both repairs agree with the reference on all twelve checks. Total
+response size falls from 14,575 to 9,823 bytes.
+
+\paragraph{Location coverage.}
+We compared the union of the reported line ranges with the
+differences between the starting and reference versions. For a pure
+insertion we require the union to include both flanking source lines
+where they exist. The list covers at least one complete change in
+twelve lexical and fourteen execution reports. It covers every
+change in eight and eleven, respectively. Over the sixteen issues,
+the unions contain 7,979 and 7,788 lines. Broad declarations make
+coverage relatively easy. The agent chooses what to inspect within
+those ranges. Better coverage does not imply more successful repairs.
+
+\section{Limits and implications}
+
+All 192 recorded observations in the primary comparison agree between
+the two arms, including incorrect outputs. In identical-pair data
+a matched bootstrap must reproduce the same zero pass difference.
+This arithmetic property says little about how often two fresh
+attempts would disagree. The same 538 checks graded on the repeat
+panel differ in exactly two positions. None of the intervals includes
+a separate source of variability for the choice of test cases.
+
+Several failures reflect strict compatibility. Three participants
+preserve styling in wrapped help where the reference drops it.
+Others recover a line number for a string where the reference returns
+no location. These are failures against a specific behavior, even
+when another implementation might be defensible. The exact examples
+and observations accompany the paper.
+
+The interface grants access to one already identified file. Tracing
+uses a related input that a production incident may lack. The tests
+are small and trusted. Trace collection on a slow, stateful or
+untrusted project can be costly or unsuitable. The byte account omits
+computation, test setup, model prompts outside the host and internal
+reasoning. No elapsed-time, token or pricing claim follows. The source
+and changes are public and could have appeared in training. Agents
+received separate contexts with instructions limiting access to a
+shared filesystem. The host can audit its own activity but cannot
+enforce operating system isolation.
+
+The most practical candidate for a next trial is the short lexical
+list. It works without executing the code and wins the secondary
+rate comparison on new tasks. We did not assign it on the repeat
+panel. More trials on different projects and with alternate first
+read budgets would be needed before recommending a default.
+
+\section{Reproduction}
+
+The accompanying \texttt{research-map} directory includes the schedule,
+frozen protocol, cases, release file identifiers, grading observations
+and receipts. It uses the companion to paper 37. Default verification
+replays the service logic and recomputes the estimates from recorded
+observations. An optional mode runs the reviewed changes on
+CPython 3.15.3. It gives the same observations in a second run. A
+standalone command prints the lexical list for a Python module and
+can opt into a pair of trusted unit tests. No model credentials are
+required for these checks.
+
+\begin{thebibliography}{9}
+
+\bibitem{prior}
+Hosted Inference Notes.
+\emph{Can Better Failure Reports Save a Repair Agent a Source Lookup?}
+Working paper 37, 2026.
+
+\bibitem{aider}
+Aider.
+\href{https://aider.chat/docs/repomap.html}{Repository map}.
+Documentation, accessed 26 December 2026.
+
+\bibitem{agentless}
+C.~S. Xia, Y.~Deng, S.~Dunn and L.~Zhang.
+\href{https://arxiv.org/abs/2407.01489}{Agentless: Demystifying
+LLM-based Software Engineering Agents}.
+arXiv:2407.01489, 2024.
+
+\bibitem{rover}
+Y.~Zhang, H.~Ruan, Z.~Fan and A.~Roychoudhury.
+\href{https://arxiv.org/abs/2404.05427}{AutoCodeRover: Autonomous
+Program Improvement}.
+arXiv:2404.05427, 2024.
+
+\bibitem{maps}
+M.~Sepidband, J.~Shin, S.~Wang and H.~Hemmati.
+\href{https://arxiv.org/abs/2611.07286}{How Should Agents See Code?
+Rethinking Code Representations for Agentic Software Engineering}.
+arXiv:2611.07286, 2026.
+
+\end{thebibliography}
+\end{document}

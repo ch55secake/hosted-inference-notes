@@ -17,13 +17,13 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-**Papers 30–40** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
+**Papers 30–41** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
 
-These eleven studies draw on **4,471 archived observations** from
+These twelve studies draw on **4,471 archived observations** from
 2,746 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
-The total counts each record once across studies. A separate live trial
-assigned 54 new repair sessions to three failure reports. Its model
-identifier could not be independently verified.
+The total counts each record once across studies. Two live experiments
+assigned 138 fresh repair sessions to different reports. The host
+could not independently verify the serving model.
 
 For direct use, try the [retry-order audit](supplement/research-frontier/README.md),
 the [Claude Code meter](supplement/research-usage/README.md) or the
@@ -131,10 +131,15 @@ It saved 13.1% in the reserved rounds. Using concise on every task saved
 15.4% with the same 21 of 24 full passes. In the [repeatability check](supplement/research-early/README.md),
 substituting an identical baseline run could flip two decisions.
 
-A [follow-up experiment](supplement/research-map/protocol.md) tests
-whether sending names and line locations alone can reduce both the number
-of interactions and the bytes returned. The primary panel covers sixteen
-additional issues.
+[41 · Can a list of source locations replace a search?](preprints/41-source-locations.pdf)
+In 84 new sessions, every edit fixed the reported example. Further checks
+found 19 incomplete repairs. On 16 new issues, adding up to 384 bytes of
+locations ranked partly by execution reduced reads from 36 to 29 and
+host operations from 68 to 61. Both arms passed the same 11 issues,
+with 4.1% fewer bytes returned using locations. A [static list](supplement/research-map/README.md)
+used 63 operations for 12 passes. On the 18 repeat issues, one lost pass
+outweighed three saved reads. The whole-file interval for the primary
+change extends to zero.
 
 A [Claude Code component study](supplement/research-components/protocol.md)
 will compare individual settings in 649 Sonnet 5.6 sessions. These include

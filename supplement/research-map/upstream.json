@@ -1,0 +1,18 @@
+{
+  "files": {
+    "LICENSE.txt": "20cf39097c68baa17cc566b64e76d34ebf034044",
+    "_ast_unparse.py": "426edbf512e19f89226d2016bb3138f5db011fe0",
+    "_pydatetime.py": "fedc3447711ba1fb6e0e2bbfb14ab401f5ef8316",
+    "_strptime.py": "746b0907c1d9f4eb2ea92ae05a19fd2fe0936ef4",
+    "_weakrefset.py": "d1c7fcaeec9821c80861f7039d4aaca5a70644e6",
+    "annotationlib.py": "864ef831195421039365767932542325a79f07d6",
+    "argparse.py": "bae204ac5a4d24f5785ac86973369ac11c2a5c69",
+    "doctest.py": "0ae214dec4ebac37a3ce78fdc83001953b1592f7",
+    "enum.py": "f536a3eae2b6e356dc8c042d9bfcc3aa2fe1d8d5",
+    "fractions.py": "c1b12e7a1c091c698b7398986ca1f3c95eb69204",
+    "inspect.py": "945f696bf0abe177a6a598c5fdf7e5a5be2a673d",
+    "unittest/util.py": "0681163c97958700233baf048727a47f1710f062"
+  },
+  "tag": "v3.15.3",
+  "tree": "3c3c05ec04b647b404a16fc93ec6ab8bd2e1e2d3"
+}

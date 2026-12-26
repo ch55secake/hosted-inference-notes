@@ -1,0 +1,53 @@
+{
+  "repeat-paths": {
+    "any_search": 14,
+    "checks": 538,
+    "different": 2,
+    "first": 156937,
+    "later": 67469,
+    "less_after_search": 5,
+    "reports": 35858,
+    "search_reads": 15,
+    "truncated": 2
+  },
+  "repeat-plain": {
+    "any_search": 16,
+    "checks": 538,
+    "first": 95393,
+    "later": 136589,
+    "reports": 29866,
+    "search_reads": 19,
+    "truncated": 0
+  },
+  "transfer-names": {
+    "any_search": 11,
+    "checks": 192,
+    "different": 1,
+    "first": 139514,
+    "later": 90787,
+    "less_after_search": 5,
+    "reports": 30649,
+    "search_reads": 19,
+    "truncated": 2
+  },
+  "transfer-paths": {
+    "any_search": 12,
+    "checks": 192,
+    "different": 0,
+    "first": 146355,
+    "later": 85387,
+    "less_after_search": 8,
+    "reports": 30671,
+    "search_reads": 19,
+    "truncated": 3
+  },
+  "transfer-plain": {
+    "any_search": 12,
+    "checks": 192,
+    "first": 65421,
+    "later": 182550,
+    "reports": 25686,
+    "search_reads": 15,
+    "truncated": 5
+  }
+}

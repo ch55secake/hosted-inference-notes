@@ -1,0 +1,3371 @@
+{
+  "01280f": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "aaee619edf5a192a731a2122d0e4772b2c0f15274337fb9df9651982dfa37b5a",
+      "size": 1979
+    },
+    {
+      "cmd": [
+        "read",
+        "40-240",
+        "_split_lines",
+        "ansi",
+        "textwrap",
+        "strip_color",
+        "visible"
+      ],
+      "ok": true,
+      "sha256": "fbe5497c5df26fd35061897ccf3aa427f96a8b56a9ea56505734981ba48420b3",
+      "size": 8091
+    },
+    {
+      "cmd": [
+        "read",
+        "559-635",
+        "735-843",
+        "_decolor"
+      ],
+      "ok": true,
+      "sha256": "781d77bfe03152633e417144d1243a566ae5d01cdd0660cf7d03de7fed2b66b0",
+      "size": 8809
+    },
+    {
+      "cmd": [
+        "read",
+        "509-559",
+        "698-735"
+      ],
+      "ok": true,
+      "sha256": "8a76aaecdffb1bad367470001be9b4136efdfcab6076179a7ec66d23dd6804a1",
+      "size": 4088
+    },
+    {
+      "attempt": "[{\"old\":\"    def _split_lines(self, text, width):\\n        text = self._whitespace_matcher.sub(' ', text).strip()\\n        # The textwrap module is used only for formatting help.\\n        # Delay its import for speeding up the common usage of argparse.\\n        import textwrap\\n        return textwrap.wrap(text, width)\\n\\n    def _fill_text(self, text, width, indent):\\n        text = self._whitespace_matcher.sub(' ', text).strip()\\n        import textwrap\\n        return textwrap.fill(text, width,\\n                             initial_indent=indent,\\n                             subsequent_indent=indent)\",\"new\":\"    def _wrap_text(self, text, width, indent=''):\\n        text = self._whitespace_matcher.sub(' ', text).strip()\\n        # The textwrap module is used only for formatting help.\\n        # Delay its import for speeding up the common usage of argparse.\\n        import textwrap\\n        wrapper = textwrap.TextWrapper(width, initial_indent=indent,\\n                                       subsequent_indent=indent)\\n        if '\\\\x1b[' not in text:\\n            return wrapper.wrap(text)\\n\\n        # Wrap the visible characters, keeping a styled copy of each one.\\n        # SGR codes can occur even when the formatter's theme is disabled.\\n        plain = []\\n        styled = []\\n        codes = []\\n        for token in _re.findall(r'\\\\x1b\\\\[[0-9;:]*m|.', text):\\n            if len(token) > 1:\\n                codes.append(token)\\n                if styled and token in ('\\\\x1b[m', '\\\\x1b[0m'):\\n                    styled[-1] += ''.join(codes)\\n                    codes.clear()\\n            elif token == ' ':\\n                # Collapse spaces separated by color codes, keeping trailing\\n                # codes with the preceding word if this space is dropped.\\n                if plain and plain[-1] != ' ':\\n                    styled[-1] += ''.join(codes)\\n                    codes.clear()\\n                    plain.append(' ')\\n                    styled.append(' ')\\n            else:\\n                plain.append(token)\\n                styled.append(''.join(codes) + token)\\n                codes.clear()\\n\\n        if plain and plain[-1] == ' ':\\n            plain.pop()\\n            codes.insert(0, styled.pop()[1:])\\n        visible = ''.join(plain)\\n        lines = wrapper.wrap(visible)\\n        if not lines:\\n            return [indent + text]\\n        styled[-1] += ''.join(codes)\\n        pos = 0\\n        for i, line in enumerate(lines):\\n            line = line[len(indent):]\\n            start = visible.index(line, pos)\\n            pos = start + len(line)\\n            lines[i] = indent + ''.join(styled[start:pos])\\n        return lines\\n\\n    def _split_lines(self, text, width):\\n        return self._wrap_text(text, width)\\n\\n    def _fill_text(self, text, width, indent):\\n        return '\\\\n'.join(self._wrap_text(text, width, indent))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "0bfb49": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "db1360bb20e556f0d12cc65772bb6172e17f36501ed6496f2dd75a30c650c22b",
+      "size": 1578
+    },
+    {
+      "cmd": [
+        "read",
+        "75-106",
+        "1660-1765",
+        "_is_single_bit("
+      ],
+      "ok": true,
+      "sha256": "4bf2044004c7e95618e3e7c59e16780a871bf50322034e767e31dcd014fc0122",
+      "size": 5341
+    },
+    {
+      "attempt": "[{\"old\":\"    if _is_single_bit(self):\",\"new\":\"    if _is_single_bit(self._value_):\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "0e09b4": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "eb1bd21c209b406837a955a453c9a0cab73c21707f2a9b04ee33ce00709777b6",
+      "size": 1874
+    },
+    {
+      "cmd": [
+        "read",
+        "616-724",
+        "873-946"
+      ],
+      "ok": true,
+      "sha256": "3d95bcd9b5aadb7403edc7c185ed54779df63fad5e211a64b0f7d05490081281",
+      "size": 9416
+    },
+    {
+      "attempt": "[{\"old\":\"        else:\\n            return float(a) ** b\\n\",\"new\":\"        elif isinstance(b, (float, complex)):\\n            return float(a) ** b\\n        return NotImplemented\\n\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "0eed25": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "160541d3a1001a29a606108d2531094f242f4afec234865f89c973be7baded99",
+      "size": 2025
+    },
+    {
+      "cmd": [
+        "read",
+        "1-253"
+      ],
+      "ok": true,
+      "sha256": "c0b0e5f9c56abbda338b7646236b762ff49ebd662c7697698b33ca064cf4b030",
+      "size": 12290
+    },
+    {
+      "cmd": [
+        "read",
+        "248-448"
+      ],
+      "ok": true,
+      "sha256": "9743e6b04cf3c00c1a5c75aeb29b7d8df4e508ec5c6c895374fb59187177e8e6",
+      "size": 10237
+    },
+    {
+      "cmd": [
+        "read",
+        "449-677"
+      ],
+      "ok": true,
+      "sha256": "06bed17a1117297c1ad61dce9afcd7e23c99f5a909e7ed8480ec8f6d2708bff2",
+      "size": 11228
+    },
+    {
+      "cmd": [
+        "read",
+        "month"
+      ],
+      "ok": true,
+      "sha256": "9c228de8815c7165e84a4fb9817c44f25d42717e51af59424f67b0124c9ea594",
+      "size": 2584
+    },
+    {
+      "attempt": "[\n  {\"old\":\"class TimeRE(dict):\",\"new\":\"def _month_pattern(month):\\n    # Lowercasing İ produces i followed by a combining dot, but IGNORECASE\\n    # matches İ against i alone. Accept both spellings of the month.\\n    return re_escape(month).replace('i\\\\u0307', 'i\\\\u0307?')\\n\\n\\ndef _month_index(months, name):\\n    try:\\n        return months.index(name.lower())\\n    except ValueError:\\n        # Use the same matching rules as the directive for case variants\\n        # whose lowercase spelling differs from the locale's.\\n        for index, month in enumerate(months):\\n            if re.fullmatch(_month_pattern(month), name, IGNORECASE):\\n                return index\\n        raise\\n\\n\\nclass TimeRE(dict):\"},\n  {\"old\":\"        regex = '|'.join(re_escape(stuff) for stuff in to_convert)\",\"new\":\"        escape = _month_pattern if directive in ('B', 'b') else re_escape\\n        regex = '|'.join(escape(stuff) for stuff in to_convert)\"},\n  {\"old\":\"month = locale_time.f_month.index(found_dict['B'].lower())\",\"new\":\"month = _month_index(locale_time.f_month, found_dict['B'])\"},\n  {\"old\":\"month = locale_time.a_month.index(found_dict['b'].lower())\",\"new\":\"month = _month_index(locale_time.a_month, found_dict['b'])\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "108812": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c9d64930e62436dd2e84b862ed4f6977de48c04f0a7252d2bc4a3e39af011e5f",
+      "size": 2051
+    },
+    {
+      "cmd": [
+        "read",
+        "1-243"
+      ],
+      "ok": true,
+      "sha256": "ac4cc219c74b8b248dacef7d2dfa9fae0701bfc4898f7dbb54de278a863326cf",
+      "size": 12266
+    },
+    {
+      "cmd": [
+        "read",
+        "244-471"
+      ],
+      "ok": true,
+      "sha256": "9bdd663fab4afe4af2d147c97cb4cb5d97a635d15f9e92671c83bf3bbc164c9d",
+      "size": 11542
+    },
+    {
+      "cmd": [
+        "read",
+        "472-706"
+      ],
+      "ok": true,
+      "sha256": "08ebe49526ba16c34852bf374db94d38490c3c31bd363709730b9efc3ddbd0d3",
+      "size": 11635
+    },
+    {
+      "attempt": "[\n  {\"old\":\"        regex = '|'.join(re_escape(stuff) for stuff in to_convert)\",\"new\":\"        regex = '|'.join(re_escape(stuff) for stuff in to_convert)\\n        if directive in ('B', 'b'):\\n            # Lowercasing İ produces i plus a combining dot, but IGNORECASE\\n            # matches the single character İ against i alone.\\n            regex = regex.replace('i\\\\u0307', 'i\\\\u0307?')\"},\n  {\"old\":\"def _strptime(data_string, format=\\\"%a %b %d %H:%M:%S %Y\\\"):\",\"new\":\"def _month_index(names, value):\\n    value = value.lower()\\n    try:\\n        return names.index(value)\\n    except ValueError:\\n        # The month pattern also accepts plain i for a dotted capital İ.\\n        value = value.replace('i\\\\u0307', 'i')\\n        for index, name in enumerate(names):\\n            if name.lower().replace('i\\\\u0307', 'i') == value:\\n                return index\\n        raise\\n\\n\\ndef _strptime(data_string, format=\\\"%a %b %d %H:%M:%S %Y\\\"):\"},\n  {\"old\":\"month = locale_time.f_month.index(found_dict['B'].lower())\",\"new\":\"month = _month_index(locale_time.f_month, found_dict['B'])\"},\n  {\"old\":\"month = locale_time.a_month.index(found_dict['b'].lower())\",\"new\":\"month = _month_index(locale_time.a_month, found_dict['b'])\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "115218": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c7682bb2d7965656fb7208fc4adbbf3d23d9f89df0cfb3765d9b9eb9a589d498",
+      "size": 1557
+    },
+    {
+      "cmd": [
+        "read",
+        "def __contains__",
+        "_missing_",
+        "_hashable_values_",
+        "_unhashable_values_",
+        "_value2member_map_"
+      ],
+      "ok": true,
+      "sha256": "18a1ae7bceafa4ab28001397f0b067cd280c4bc012380b92c7e8fcc109443d0f",
+      "size": 3091
+    },
+    {
+      "cmd": [
+        "read",
+        "699-784",
+        "1153-1235",
+        "1410-1575"
+      ],
+      "ok": true,
+      "sha256": "91c58d16f27fc7ed450e5544f821dea6d86004a80d363ca44562e21573985f5e",
+      "size": 12301
+    },
+    {
+      "cmd": [
+        "read",
+        "274-329",
+        "1537-1588",
+        "1792-1947"
+      ],
+      "ok": true,
+      "sha256": "20ee87658745da306b1ee604e893016b51a4f42a7c907941db268a58c75b6d18",
+      "size": 12295
+    },
+    {
+      "attempt": "[{\"old\":\"        try:\\n            cls(value)\\n            return True\\n        except ValueError:\\n            return (\\n                    value in cls._unhashable_values_    # both structures are lists\\n                    or value in cls._hashable_values_\\n                    )\",\"new\":\"        if Flag is not None and issubclass(cls, Flag):\\n            # Flags can create pseudo-members for combinations of bits.\\n            try:\\n                cls(value)\\n                return True\\n            except ValueError:\\n                pass\\n        else:\\n            # Check registered values without invoking the _missing_ hook.\\n            try:\\n                if value in cls._value2member_map_:\\n                    return True\\n            except TypeError:\\n                pass\\n        return (\\n                value in cls._unhashable_values_    # both structures are lists\\n                or value in cls._hashable_values_\\n                )\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "149b05": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "9299d3e0563ce832f759a25fae7bf96c3c010403de2ab63a9611da59a49f337c",
+      "size": 1735
+    },
+    {
+      "cmd": [
+        "read",
+        "1-251"
+      ],
+      "ok": true,
+      "sha256": "c0b0e5f9c56abbda338b7646236b762ff49ebd662c7697698b33ca064cf4b030",
+      "size": 12290
+    },
+    {
+      "cmd": [
+        "read",
+        "244-485"
+      ],
+      "ok": true,
+      "sha256": "c1c4cc2c754a66d7fa692a2891aaadc5d5e7b89c7b05d95bbcee230d0cbbda41",
+      "size": 12299
+    },
+    {
+      "cmd": [
+        "read",
+        "488-703"
+      ],
+      "ok": true,
+      "sha256": "d7e208ef0be464f2e36ac57c47144ba793d1bd1b8ac958aa92c8ffb68e8951e1",
+      "size": 10413
+    },
+    {
+      "attempt": "[\n  {\"old\":\"        regex = '|'.join(re_escape(stuff) for stuff in to_convert)\\n        if altregex is not None:\", \"new\":\"        regex = '|'.join(re_escape(stuff) for stuff in to_convert)\\n        if directive in ('B', 'b'):\\n            # Lowercasing İ adds a combining dot, but IGNORECASE matches\\n            # the original letter with just i. Accept both spellings.\\n            regex = regex.replace('i\\\\u0307', 'i\\\\u0307?')\\n        if altregex is not None:\"},\n  {\"old\":\"def _calc_julian_from_U_or_W(year, week_of_year, day_of_week, week_starts_Mon):\", \"new\":\"def _month_index(months, name):\\n    name = name.lower()\\n    try:\\n        return months.index(name)\\n    except ValueError:\\n        # Account for the optional combining dot in the month pattern.\\n        name = name.replace('i\\\\u0307', 'i')\\n        for index, month in enumerate(months):\\n            if month.lower().replace('i\\\\u0307', 'i') == name:\\n                return index\\n        raise\\n\\n\\ndef _calc_julian_from_U_or_W(year, week_of_year, day_of_week, week_starts_Mon):\"},\n  {\"old\":\"month = locale_time.f_month.index(found_dict['B'].lower())\", \"new\":\"month = _month_index(locale_time.f_month, found_dict['B'])\"},\n  {\"old\":\"month = locale_time.a_month.index(found_dict['b'].lower())\", \"new\":\"month = _month_index(locale_time.a_month, found_dict['b'])\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "1517c8": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "6f18cd1f681fa4ad22b484e1ad4bbff355e4e8a4d83fa6b3e1d964f0bb08426e",
+      "size": 1600
+    },
+    {
+      "cmd": [
+        "read",
+        "delimiter",
+        "_OPTCRE",
+        "_OPT_",
+        "_handle_option"
+      ],
+      "ok": true,
+      "sha256": "564e672f9a84889a89537adeac16184b09b6727d03aa086a0c2ac00fccee35ad",
+      "size": 2175
+    },
+    {
+      "cmd": [
+        "read",
+        "587-692",
+        "1065-1194"
+      ],
+      "ok": true,
+      "sha256": "989b9e1ec857d9d302f884a0526a4e9cfd92780603be286a9ac9d0cdda72629d",
+      "size": 12259
+    },
+    {
+      "attempt": "[\n  {\"old\":\"            (?:\\\\s+(?:(?!{delim})\\\\S)+)*)    # optionally more words\\n        \\\\s*(?P<vi>{delim})\\\\s*              # any number of space/tab,\", \"new\":\"            (?:                            # optionally more words\\n                (?:(?!{delim})\\\\s)+         # whitespace may be a delimiter\\n                (?:(?!{delim})\\\\S)+\\n            )*)\\n        \\\\s*?(?P<vi>{delim})\\\\s*             # as little whitespace as possible,\"},\n  {\"old\":\"            (?:\\\\s+(?:(?!{delim})\\\\S)+)*)    # optionally more words\\n        \\\\s*(?:                             # any number of space/tab,\", \"new\":\"            (?:                            # optionally more words\\n                (?:(?!{delim})\\\\s)+         # whitespace may be a delimiter\\n                (?:(?!{delim})\\\\S)+\\n            )*)\\n        \\\\s*?(?:                            # as little whitespace as possible,\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "15e1d7": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c7b0fba4fce05fac458f071f9c48d7cb0ac5086c9a024a930f6b68f059df4260",
+      "size": 1925
+    },
+    {
+      "cmd": [
+        "read",
+        "680-820",
+        "cached_property",
+        "import functools"
+      ],
+      "ok": true,
+      "sha256": "d974fc3d78fbc512cf9bf68ebfa50197b398e36783d5d3ca27d4742603446aa7",
+      "size": 5712
+    },
+    {
+      "cmd": [
+        "read",
+        "elif ismethoddescriptor(obj) or isdatadescriptor(obj)",
+        "_finddoc("
+      ],
+      "ok": true,
+      "sha256": "7c50f40a779d343fac017b2fa9c05b2a5cb1ce5a8da4634365a2dc993bec9263",
+      "size": 194
+    },
+    {
+      "attempt": "[{\"old\":\"    elif ismethoddescriptor(obj) or isdatadescriptor(obj):\",\"new\":\"    # Should be tested before ismethoddescriptor().\\n    elif isinstance(obj, functools.cached_property):\\n        name = obj.attrname\\n        cls = _findclass(obj.func)\\n        if cls is None or name is None or getattr(cls, name) is not obj:\\n            return None\\n    elif ismethoddescriptor(obj) or isdatadescriptor(obj):\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "199364": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "475b92ceb6f65bb2e9ba49b432cb2e4f261ef88cb475ed5951dec0c95ab7bba0",
+      "size": 1863
+    },
+    {
+      "cmd": [
+        "read",
+        "700-795",
+        "1173-1232",
+        "1460-1568"
+      ],
+      "ok": true,
+      "sha256": "5012c52be5bc16e6ef1fc51e56d4e3a703852f694ab011fdb41f6458642441c6",
+      "size": 12303
+    },
+    {
+      "cmd": [
+        "read",
+        "_hashable_values_",
+        "_unhashable_values_",
+        "_value2member_map_",
+        "Flag is not None",
+        "def _missing_",
+        "1248-1315",
+        "1559-1568"
+      ],
+      "ok": true,
+      "sha256": "a79d6fdb7fa0465b42b57efd7b3027cf54e30b8655f0a24efea7a030beab3499",
+      "size": 6404
+    },
+    {
+      "cmd": [
+        "read",
+        "1770-1950",
+        "810-837",
+        "Flag = None"
+      ],
+      "ok": true,
+      "sha256": "890c53cf610dacdeace69f5ef6cf0bb3cd7a055a5d51142d49edaa465dce10ce",
+      "size": 10875
+    },
+    {
+      "cmd": [
+        "read",
+        "1-45",
+        "525-560",
+        "1410-1455",
+        "__func__"
+      ],
+      "ok": true,
+      "sha256": "666f99acd784e3549828e7295b194e5d4ff5d524cf2b3e83af99e63460cc6391",
+      "size": 5455
+    },
+    {
+      "attempt": "[{\"old\":\"        try:\\n            cls(value)\\n            return True\\n        except ValueError:\\n            return (\\n                    value in cls._unhashable_values_    # both structures are lists\\n                    or value in cls._hashable_values_\\n                    )\",\"new\":\"        # Look up registered values without invoking a custom _missing_ hook.\\n        try:\\n            if value in cls._value2member_map_:\\n                return True\\n        except TypeError:\\n            # An unhashable value can equal a hashable one (e.g. set and frozenset).\\n            if value in cls._hashable_values_:\\n                return True\\n        if value in cls._unhashable_values_:\\n            return True\\n        if Flag is not None and issubclass(cls, Flag) and cls._member_map_:\\n            # Flags also accept pseudo-members that have not been cached yet.\\n            try:\\n                Flag._missing_.__func__(cls, value)\\n            except ValueError:\\n                return False\\n            return True\\n        return False\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "1f2a29": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "1138fc3bfbdfc8242beed780ea034a20386825b49d7faefab0514771780a40b4",
+      "size": 1708
+    },
+    {
+      "cmd": [
+        "read",
+        "215-276",
+        "No negative inputs allowed"
+      ],
+      "ok": true,
+      "sha256": "8bacd4fa6cec1e6b0f155dcae998a0464ed4f31172a7b2b8efd46ce23af31254",
+      "size": 2120
+    },
+    {
+      "attempt": "[{\"old\":\"raise StatisticsError('No negative inputs allowed', x)\",\"new\":\"raise StatisticsError(f'No negative inputs allowed: {x!r}')\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "1fa855": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "2dac496cca409ae53ec3349deddf856ac8e0b32a62af50f471c8ea53a2fc68c1",
+      "size": 1917
+    },
+    {
+      "cmd": [
+        "read",
+        "1-187"
+      ],
+      "ok": true,
+      "sha256": "8fd8930d310013d86fd327453c538a23d4a62a3240848d4ccd5d72e39a9b604d",
+      "size": 6933
+    },
+    {
+      "attempt": "[\n  {\"old\":\"if s[j] == elem:\", \"new\":\"if s[j] is elem or s[j] == elem:\"},\n  {\"old\":\"if other_elem == elem:\", \"new\":\"if other_elem is elem or other_elem == elem:\"},\n  {\"old\":\"if t[j] == elem:\", \"new\":\"if t[j] is elem or t[j] == elem:\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "20a0ac": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "2cba4014d75f2c773faad36dc3ebc827dcd2943a8c7ae0395d9bd67749f9bc06",
+      "size": 1805
+    },
+    {
+      "cmd": [
+        "read",
+        "2055-2110",
+        "2450-2650",
+        "obj in ("
+      ],
+      "ok": true,
+      "sha256": "0c5c259c6b375fb0b4bca045b1cea24a4b9b2f1484addd3dafd4d68754581797",
+      "size": 12027
+    },
+    {
+      "cmd": [
+        "read",
+        "_signature_get_user_defined_method",
+        " in obj.__mro__",
+        "obj ==",
+        "== obj",
+        "obj !=",
+        "(type, object)",
+        "1870-1930"
+      ],
+      "ok": true,
+      "sha256": "e6b7c04d7aec25fcdbb3f742e065af1bb426ab63445c2e70dae7f7205b8e876b",
+      "size": 4064
+    },
+    {
+      "attempt": "[\n  {\"old\":\"            obj in (type, object))\",\"new\":\"            obj is type or obj is object)\"},\n  {\"old\":\"        if type not in obj.__mro__:\",\"new\":\"        if all(base is not type for base in obj.__mro__):\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "22bdf6": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "dd4aa7b7c3737464f33820593fe2ee6dfb8dab1e9ce3ed080b7eb0013ffe3ec5",
+      "size": 1931
+    },
+    {
+      "cmd": [
+        "read",
+        "1639-1696",
+        "_get_optional_kwargs",
+        "long_option_strings",
+        "2615-2657"
+      ],
+      "ok": true,
+      "sha256": "61dcc49bf3f3395dd029150119da41f6782e8cba4576e49ea940a001a6685045",
+      "size": 5585
+    },
+    {
+      "cmd": [
+        "read",
+        "1760-1843"
+      ],
+      "ok": true,
+      "sha256": "e6fa56d63ff258dd638460b1af716a73b9de3427fe98c8163f2cbe44c9a98e3b",
+      "size": 4150
+    },
+    {
+      "attempt": "[{\"old\":\"                dest_option_string = option_strings[0]\",\"new\":\"                # Prefer the first multi-character name over short aliases.\\n                dest_option_string = next(\\n                    (opt for opt in option_strings if len(opt) > 2),\\n                    option_strings[0])\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "231c4c": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "98aaf355540fe5bb3d8ea35f5f1286e7f551f7507abc64d950554a4a1047ffb8",
+      "size": 1575
+    },
+    {
+      "cmd": [
+        "read",
+        "def _find",
+        "cached",
+        "inspect.",
+        "functools",
+        "unwrap"
+      ],
+      "ok": true,
+      "sha256": "6b578d56e793dac2cd4cb2d131de75eff499d3ee8bc4b0c9cc6cf52e5e9b5909",
+      "size": 1960
+    },
+    {
+      "cmd": [
+        "read",
+        "883-1109"
+      ],
+      "ok": true,
+      "sha256": "d60f1ad93ceb7a4e2308de0f10581d08723b24e02fb528adba260aab562e6a50",
+      "size": 11192
+    },
+    {
+      "cmd": [
+        "read",
+        "90-185",
+        "1110-1202",
+        "806-881"
+      ],
+      "ok": true,
+      "sha256": "5dde36b22a234a2baf0d57be21b26f4bf2e0d37e270b929e1219ea1b6af97b9e",
+      "size": 12298
+    },
+    {
+      "attempt": "[\n  {\"old\":\"import difflib\\nimport inspect\",\"new\":\"import difflib\\nimport functools\\nimport inspect\"},\n  {\"old\":\"        if module is False:\\n            module = None\\n        elif module is None:\\n            module = inspect.getmodule(obj)\",\"new\":\"        source_obj = self._get_source_object(obj)\\n        if module is False:\\n            module = None\\n        elif module is None:\\n            module = inspect.getmodule(source_obj)\"},\n  {\"old\":\"            file = inspect.getsourcefile(obj)\",\"new\":\"            file = inspect.getsourcefile(source_obj)\"},\n  {\"old\":\"                file = inspect.getfile(obj)\",\"new\":\"                file = inspect.getfile(source_obj)\"},\n  {\"old\":\"        if module is None:\\n            return True\\n        elif inspect.getmodule(object) is not None:\",\"new\":\"        if isinstance(object, functools.cached_property):\\n            object = object.func\\n        if module is None:\\n            return True\\n        elif inspect.getmodule(object) is not None:\"},\n  {\"old\":\"    def _is_routine(self, obj):\\n        \\\"\\\"\\\"\\n        Safely unwrap objects and determine if they are functions.\\n        \\\"\\\"\\\"\\n        maybe_routine = obj\\n        try:\\n            maybe_routine = inspect.unwrap(maybe_routine)\\n        except ValueError:\\n            pass\\n        return inspect.isroutine(maybe_routine)\",\"new\":\"    @staticmethod\\n    def _unwrap(obj):\\n        try:\\n            return inspect.unwrap(obj)\\n        except ValueError:\\n            return obj  # Wrapper loop.\\n\\n    def _is_routine(self, obj):\\n        return inspect.isroutine(self._unwrap(obj))\\n\\n    def _get_source_object(self, obj):\\n        \\\"\\\"\\\"Use the same underlying object for source file and line lookup.\\\"\\\"\\\"\\n        if inspect.ismethod(obj):\\n            obj = obj.__func__\\n        if isinstance(obj, property):\\n            obj = obj.fget\\n        elif isinstance(obj, functools.cached_property):\\n            obj = obj.func\\n        # functools.cache and lru_cache return callable wrappers.\\n        if callable(obj) and not inspect.isclass(obj):\\n            obj = self._unwrap(obj)\\n        return obj\"},\n  {\"old\":\"                      isinstance(val, property)) and\",\"new\":\"                      isinstance(val, (property, functools.cached_property))) and\"},\n  {\"old\":\"        if inspect.ismethod(obj): obj = obj.__func__\\n        if isinstance(obj, property):\\n            obj = obj.fget\\n        if inspect.isfunction(obj) and getattr(obj, '__doc__', None):\\n            # We don't use `docstring` var here, because `obj` can be changed.\\n            obj = inspect.unwrap(obj)\\n            try:\\n                obj = obj.__code__\\n            except AttributeError:\\n                # Functions implemented in C don't necessarily\\n                # have a __code__ attribute.\\n                # If there's no code, there's no lineno\\n                return None\",\"new\":\"        obj = self._get_source_object(obj)\\n        if inspect.isfunction(obj) and getattr(obj, '__doc__', None):\\n            obj = obj.__code__\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "24904b": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "59e4e44f12b3f2862abf0980644e46ed60cc28dfc9b2c603b08a02a35eeb6b41",
+      "size": 1960
+    },
+    {
+      "cmd": [
+        "read",
+        "300-540"
+      ],
+      "ok": true,
+      "sha256": "eaff11b4e529d4487b05565adfbe1267e06a011ecf0190c365a1528c8d853315",
+      "size": 9511
+    },
+    {
+      "cmd": [
+        "read",
+        "295-300",
+        "1000-1024",
+        "1586-1618",
+        "1904-1961",
+        "_is_ascii_digit"
+      ],
+      "ok": true,
+      "sha256": "18a93e50d7ef71273d9e41af8443cfcab5555f0178ca91294c1a981be79b1675",
+      "size": 5634
+    },
+    {
+      "attempt": "[\n  {\"old\":\"def _parse_isoformat_date(dtstr):\",\"new\":\"def _parse_isoformat_int(field):\\n    # int() also accepts signs, whitespace, underscores and non-ASCII digits.\\n    if not (field.isascii() and field.isdigit()):\\n        raise ValueError(\\\"Invalid isoformat string\\\")\\n    return int(field)\\n\\n\\ndef _parse_isoformat_date(dtstr):\"},\n  {\"old\":\"year = int(dtstr[0:4])\",\"new\":\"year = _parse_isoformat_int(dtstr[0:4])\"},\n  {\"old\":\"weekno = int(dtstr[pos:pos + 2])\",\"new\":\"weekno = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"dayno = int(dtstr[pos:pos + 1])\",\"new\":\"dayno = _parse_isoformat_int(dtstr[pos:pos + 1])\"},\n  {\"old\":\"month = int(dtstr[pos:pos + 2])\",\"new\":\"month = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"day = int(dtstr[pos:pos + 2])\",\"new\":\"day = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"time_comps[comp] = int(tstr[pos:pos+2])\",\"new\":\"time_comps[comp] = _parse_isoformat_int(tstr[pos:pos+2])\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "26fbaf": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "a7c0109252ee8e69ac4d0316a43d8f703899b0efc068029089485cb9589d4b39",
+      "size": 1949
+    },
+    {
+      "cmd": [
+        "read",
+        "850-1110"
+      ],
+      "ok": true,
+      "sha256": "1322fbcb4ec75dc7ee7be28cdce67f2773cfb0e49523c19d5f819e573d5e3eea",
+      "size": 12263
+    },
+    {
+      "cmd": [
+        "read",
+        "1090-1178",
+        "import ast",
+        "import tokenize",
+        "import re",
+        "__test__"
+      ],
+      "ok": true,
+      "sha256": "07d944560eed3ef66a5b0fd598374b76a96d4520793081bfccabd20b3c4c8432",
+      "size": 4643
+    },
+    {
+      "cmd": [
+        "read",
+        "76-122",
+        "2840-2905",
+        "ast.",
+        "lineno is None"
+      ],
+      "ok": true,
+      "sha256": "56aa49fa6c7e4bd80aa834f240231d8b16b373d5da0193e201d2924e56360317",
+      "size": 3971
+    },
+    {
+      "attempt": "[{\"old\":\"import __future__\\nimport difflib\",\"new\":\"import __future__\\nimport ast\\nimport difflib\"},{\"old\":\"import sys\\nimport traceback\\nimport types\",\"new\":\"import sys\\nimport tokenize\\nimport traceback\\nimport types\"},{\"old\":\"        lineno = None\\n        docstring = getattr(obj, '__doc__', None)\",\"new\":\"        # Strings in __test__ have no source position of their own.\\n        # Match the entire literal, since tests may share opening lines.\\n        if isinstance(obj, str):\\n            if not source_lines:\\n                return None\\n            source = StringIO(''.join(source_lines))\\n            try:\\n                for token in tokenize.generate_tokens(source.readline):\\n                    if token.type != tokenize.STRING:\\n                        continue\\n                    try:\\n                        value = ast.literal_eval(token.string)\\n                    except (SyntaxError, ValueError):\\n                        continue\\n                    if value == obj:\\n                        return token.start[0] - 1\\n            except (tokenize.TokenError, SyntaxError):\\n                pass\\n            return None\\n\\n        lineno = None\\n        docstring = getattr(obj, '__doc__', None)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "27802d": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "d7c6645b7f7117dd56433b19e1c4c8121309a12752aa9beb8d277e161ec4318a",
+      "size": 1575
+    },
+    {
+      "cmd": [
+        "read",
+        "expand",
+        "_format(",
+        "_width",
+        "allowance"
+      ],
+      "ok": true,
+      "sha256": "03d3025fd614e86156363a36a3dd062339679441b8e426eaebebd34334ef8984",
+      "size": 6980
+    },
+    {
+      "cmd": [
+        "read",
+        "112-401"
+      ],
+      "ok": true,
+      "sha256": "85adee99c3ecfee081490e5299a8afe27e0fac314a44eddb5ba1a68b62fca81d",
+      "size": 12270
+    },
+    {
+      "cmd": [
+        "read",
+        "396-678"
+      ],
+      "ok": true,
+      "sha256": "6c9d2c068e707fd34dda0315f399c04af8101c4ff020295dcea03e94c916cb46",
+      "size": 12244
+    },
+    {
+      "cmd": [
+        "read",
+        "677-947"
+      ],
+      "ok": true,
+      "sha256": "d1034471fe7f74cfa50055221b2db8fd18c31fdeff3f4674a00c814f15bb79ee",
+      "size": 12285
+    },
+    {
+      "cmd": [
+        "read",
+        "1-114",
+        "932-947"
+      ],
+      "ok": true,
+      "sha256": "e3f189a77ef53f5237a782a8c00e827b0771fd66b4f81759b043c8c75e8e8217",
+      "size": 5004
+    },
+    {
+      "cmd": [
+        "read",
+        "174-235",
+        "403-483",
+        "532-581"
+      ],
+      "ok": true,
+      "sha256": "ec230b408314e6f886053cdd7c43139626145d8b3b05911386b0a9e3e87024ac",
+      "size": 8198
+    },
+    {
+      "attempt": "[\n  {\"old\":\"class PrettyPrinter:\\n\",\"new\":\"class _ColumnWriter:\\n    \\\"\\\"\\\"Track the output column independently of the block indentation.\\\"\\\"\\\"\\n\\n    def __init__(self, stream, column):\\n        self._stream = stream\\n        self.column = column\\n\\n    def write(self, text):\\n        newline = text.rfind('\\\\n')\\n        if newline < 0:\\n            self.column += len(text)\\n        else:\\n            self.column = len(text) - newline - 1\\n        return self._stream.write(text)\\n\\n    def __getattr__(self, name):\\n        return getattr(self._stream, name)\\n\\n\\nclass PrettyPrinter:\\n\"},\n  {\"old\":\"        max_width = self._width - indent - allowance\\n\",\"new\":\"        column = indent\\n        if self._expand:\\n            # A key or other prefix occupies space on this line only.\\n            if not isinstance(stream, _ColumnWriter):\\n                stream = _ColumnWriter(stream, indent)\\n            column = stream.column\\n        max_width = self._width - column - allowance\\n\"},\n  {\"old\":\"        max_width1 = max_width = self._width - indent\\n        for i, line in enumerate(lines):\\n            rep = repr(line)\",\"new\":\"        max_width = self._width - indent\\n        first_width = max_width\\n        if self._expand and level > 1:\\n            first_width = self._width - stream.column\\n        for i, line in enumerate(lines):\\n            max_width1 = max_width if chunks else first_width\\n            rep = repr(line)\"},\n  {\"old\":\"                max_width2 = max_width\\n                current = ''\\n                for j, part in enumerate(parts):\",\"new\":\"                current = ''\\n                for j, part in enumerate(parts):\\n                    max_width2 = max_width if chunks else first_width\"},\n  {\"old\":\"        for rep in _wrap_bytes_repr(object, self._width - indent, allowance):\",\"new\":\"        prefix = stream.column - indent if self._expand else 0\\n        for rep in _wrap_bytes_repr(object, self._width - indent, allowance, prefix):\"},\n  {\"old\":\"                self._child_indent(indent, len(rep) + 2),\\n                allowance if last else 1,\",\"new\":\"                self._child_indent(indent, len(rep) + 2),\\n                allowance if last and not self._expand else 1,\"},\n  {\"old\":\"                    self._child_indent(indent, len(key) + 1),\\n                    allowance if last else 1,\",\"new\":\"                    self._child_indent(indent, len(key) + 1),\\n                    allowance if last and not self._expand else 1,\"},\n  {\"old\":\"def _wrap_bytes_repr(object, width, allowance):\",\"new\":\"def _wrap_bytes_repr(object, width, allowance, prefix=0):\"},\n  {\"old\":\"        if len(repr(candidate)) > width:\\n            if current:\\n                yield repr(current)\",\"new\":\"        if len(repr(candidate)) > width - prefix:\\n            if current:\\n                yield repr(current)\\n                prefix = 0\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "2c6e00": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "eca21053e6b7d2f3379b03fa288400041b6e31afe068117737b7e9e78dcf4aad",
+      "size": 1917
+    },
+    {
+      "cmd": [
+        "read",
+        "1-187"
+      ],
+      "ok": true,
+      "sha256": "8fd8930d310013d86fd327453c538a23d4a62a3240848d4ccd5d72e39a9b604d",
+      "size": 6933
+    },
+    {
+      "attempt": "[\n  {\"old\":\"if s[j] == elem:\", \"new\":\"if s[j] is elem or s[j] == elem:\"},\n  {\"old\":\"if other_elem == elem:\", \"new\":\"if other_elem is elem or other_elem == elem:\"},\n  {\"old\":\"if t[j] == elem:\", \"new\":\"if t[j] is elem or t[j] == elem:\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "2ccfcd": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "4b104478240bf12156e77ba5d873045b2e3286c6f19e7179f8791a423b20222d",
+      "size": 1548
+    },
+    {
+      "cmd": [
+        "read",
+        "format",
+        "zero",
+        "padding",
+        "grouping"
+      ],
+      "ok": true,
+      "sha256": "4fb0ab9206e7f8c157216e6f9f34d9b4399d227d4d9c33eee87aa1637a930d1d",
+      "size": 3538
+    },
+    {
+      "cmd": [
+        "read",
+        "141-184",
+        "461-614"
+      ],
+      "ok": true,
+      "sha256": "95e9b7dd396db9038d8a2c9709c9738ca65d2d0ac436b913276f24887348db8b",
+      "size": 9291
+    },
+    {
+      "attempt": "[{\"old\":\"        zeropad = bool(match[\\\"zeropad\\\"])\",\"new\":\"        zeropad = bool(match[\\\"zeropad\\\"]) or (fill == \\\"0\\\" and align == \\\"=\\\")\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "344bf2": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "d45e8becc8cbf4bebda66decd336a8bf1b5f57f893d798e5835ba507025030fc",
+      "size": 1630
+    },
+    {
+      "cmd": [
+        "read",
+        "isoformat",
+        "_parse_",
+        "int("
+      ],
+      "ok": true,
+      "sha256": "a057a1f63c93979a608727e2f36579efb20a1d7298e064696e973a1b78ccb41a",
+      "size": 2763
+    },
+    {
+      "cmd": [
+        "read",
+        "297-526",
+        "1005-1023",
+        "1590-1620",
+        "1909-1960"
+      ],
+      "ok": true,
+      "sha256": "afc60040ab126242611bde3c96fbd0a994933c2b45a04431bc3f18687c199f18",
+      "size": 12288
+    },
+    {
+      "cmd": [
+        "read",
+        "_is_ascii_digit",
+        "isdecimal",
+        "isdigit",
+        "isascii",
+        "1923-1953"
+      ],
+      "ok": true,
+      "sha256": "cc95b29dce6fce31e680c1cdd93f254746765615d548313d9cb365bb3dbee4a5",
+      "size": 1857
+    },
+    {
+      "attempt": "[\n  {\"old\":\"def _parse_isoformat_date(dtstr):\\n    # It is assumed that this is an ASCII-only string of lengths 7, 8 or 10,\",\"new\":\"def _parse_isoformat_int(field):\\n    # int() also accepts whitespace, signs, underscores and non-ASCII digits.\\n    if not (field.isascii() and field.isdecimal()):\\n        raise ValueError(\\\"Invalid isoformat string\\\")\\n    return int(field)\\n\\n\\ndef _parse_isoformat_date(dtstr):\\n    # Only lengths 7, 8 and 10 are supported,\"},\n  {\"old\":\"year = int(dtstr[0:4])\",\"new\":\"year = _parse_isoformat_int(dtstr[0:4])\"},\n  {\"old\":\"weekno = int(dtstr[pos:pos + 2])\",\"new\":\"weekno = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"dayno = int(dtstr[pos:pos + 1])\",\"new\":\"dayno = _parse_isoformat_int(dtstr[pos:pos + 1])\"},\n  {\"old\":\"month = int(dtstr[pos:pos + 2])\",\"new\":\"month = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"day = int(dtstr[pos:pos + 2])\",\"new\":\"day = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"time_comps[comp] = int(tstr[pos:pos+2])\",\"new\":\"time_comps[comp] = _parse_isoformat_int(tstr[pos:pos + 2])\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "3522f9": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "43b3056affdbb626ff30bac7f3d18040ca0b40e7a2393f0c541a4cda9bec9e31",
+      "size": 1511
+    },
+    {
+      "cmd": [
+        "read",
+        "160-385"
+      ],
+      "ok": true,
+      "sha256": "24c859353c782c46a6e9f862cc9ee8429047093cb1642ca8c1442ccf1f9d3402",
+      "size": 11034
+    },
+    {
+      "attempt": "[{\"old\":\"        if self.break_long_words:\\n            end = space_left\",\"new\":\"        if self.break_long_words:\\n            # An empty chunk would hide trailing whitespace on a full line.\\n            if space_left == 0:\\n                return\\n            end = space_left\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "36d8d9": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "d33804a30bf588567e32e532744442953f12b117a9ec7625611bc7099f817001",
+      "size": 1746
+    },
+    {
+      "cmd": [
+        "read",
+        "80-145",
+        "1660-1810",
+        "_sqrtprod"
+      ],
+      "ok": true,
+      "sha256": "1e9a9ac4c007aed73155e5a04ac7cfa8068a756df5b249656046c20df082d1cd",
+      "size": 8706
+    },
+    {
+      "attempt": "[{\"old\":\"    h = sqrt(x * y)\\n\\n    if not isfinite(h):\",\"new\":\"    product = x * y\\n    h = sqrt(product)\\n\\n    if not isfinite(h):\"},{\"old\":\"    if not h:\\n        if x and y:\\n            # Non-zero inputs underflowed, so scale up, and recompute.\\n            # Scale:  1 / sqrt(sys.float_info.min * sys.float_info.epsilon)\\n            scale = 2.0 ** 537\\n            return _sqrtprod(scale * x, scale * y) / scale\\n        return h\",\"new\":\"    if product < sys.float_info.min:\\n        if not x or not y:\\n            return h\\n        # A subnormal or zero product may have lost significant bits.\\n        # Take the square root of the exact product before rounding.\\n        nx, dx = x.as_integer_ratio()\\n        ny, dy = y.as_integer_ratio()\\n        return _float_sqrt_of_frac(nx * ny, dx * dy)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "375adf": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "0636bf698f26c49124c2e9759a39c3ae08093e9a0fb66098789646578329b1bc",
+      "size": 1879
+    },
+    {
+      "cmd": [
+        "read",
+        "1310-1450",
+        "__annotate__"
+      ],
+      "ok": true,
+      "sha256": "bdf5b7a86a016bd39ed9e5b335928382890c6d8835ec4bd715d824ff95b6f0ea",
+      "size": 6808
+    },
+    {
+      "attempt": "[{\"old\":\"    init_annotate = newcls.__init__.__annotate__\",\"new\":\"    init_annotate = getattr(newcls.__init__, \\\"__annotate__\\\", None)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "38de29": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "dac84dd8d395adfb46fc0a5a8157194ed5cd6ddab23546ce16a3ac7528e97905",
+      "size": 1868
+    },
+    {
+      "cmd": [
+        "read",
+        "885-1130"
+      ],
+      "ok": true,
+      "sha256": "bbb6e505cb75f8fc5d62c3d0cd966fcf42fc31a2984a37e73c751d56ae469ded",
+      "size": 10446
+    },
+    {
+      "cmd": [
+        "read",
+        "10-65",
+        "classmethod",
+        "staticmethod",
+        "FunctionType"
+      ],
+      "ok": true,
+      "sha256": "11c8d1424999813ba4c1e773a5ebf08acaf680f5215daef26d685b64d521a9e8",
+      "size": 2985
+    },
+    {
+      "attempt": "[{\"old\":\"        if not args:\\n            funcname = getattr(self._unbound.func, '__name__',\\n                               'singledispatchmethod method')\\n            raise TypeError(f'{funcname} requires at least '\\n                            '1 positional argument')\\n        method = self._dispatch(args[0].__class__)\\n        if hasattr(method, \\\"__get__\\\"):\\n            method = method.__get__(self._obj, self._cls)\",\"new\":\"        # An instance method called through the class has an explicit self.\\n        index = 0\\n        if (self._obj is None and\\n                not isinstance(self._unbound.func, (classmethod, staticmethod)) and\\n                hasattr(self._unbound.func, '__get__')):\\n            index = 1\\n        if len(args) <= index:\\n            funcname = getattr(self._unbound.func, '__name__',\\n                               'singledispatchmethod method')\\n            required = '2 positional arguments' if index else '1 positional argument'\\n            raise TypeError(f'{funcname} requires at least {required}')\\n        method = self._dispatch(args[index].__class__)\\n        is_descriptor = hasattr(method, \\\"__get__\\\")\\n        # Only an unbound instance method needs the explicit self.\\n        if index and (not is_descriptor or isinstance(method, (classmethod, staticmethod))):\\n            args = args[1:]\\n        if is_descriptor:\\n            method = method.__get__(self._obj, self._cls)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "3e1eca": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "14ef3550d25bf19dd79e8ebfab488705568b7b13ea563e13134843dc2ccb6f5f",
+      "size": 1796
+    },
+    {
+      "cmd": [
+        "read",
+        "1-179"
+      ],
+      "ok": true,
+      "sha256": "fd1a0ce8eb37b6190bf625acbcfa7c5ce5d8f38a7341c92575a9989f58fed466",
+      "size": 6619
+    },
+    {
+      "attempt": "[{\"old\":\"from collections import namedtuple, Counter\\n\",\"new\":\"from collections import namedtuple, Counter\\nfrom itertools import groupby\\n\"},{\"old\":\"            missing.extend(expected[i:])\\n            unexpected.extend(actual[j:])\",\"new\":\"            missing.extend(e for e, _ in groupby(expected[i:]))\\n            unexpected.extend(a for a, _ in groupby(actual[j:]))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "3e8b11": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c5f784d80fe5ba6e9d902abab543e0ed80cb9ef2c5e2ea6a8af3f83ba8ba1c18",
+      "size": 1589
+    },
+    {
+      "cmd": [
+        "read",
+        "cached_property",
+        "_finddoc",
+        "_findclass",
+        "def getdoc",
+        "functools"
+      ],
+      "ok": true,
+      "sha256": "d9d493067207c58a7227d7ec55a24b6478f4c5541104356813e0507c07ed1058",
+      "size": 1370
+    },
+    {
+      "cmd": [
+        "read",
+        "650-840"
+      ],
+      "ok": true,
+      "sha256": "bd79484ce9b4e048bc0301fe9500047251260744b23b49a90682b176ef5e41b1",
+      "size": 7762
+    },
+    {
+      "cmd": [
+        "read",
+        "186-270"
+      ],
+      "ok": true,
+      "sha256": "78d5dbec32fa3eb874f1c8c4aa784c6a2406315adadab8e38557bc484c78ae74",
+      "size": 3844
+    },
+    {
+      "attempt": "[{\"old\":\"    elif ismethoddescriptor(obj) or isdatadescriptor(obj):\\n        name = obj.__name__\\n        cls = obj.__objclass__\",\"new\":\"    # Should be tested before ismethoddescriptor().\\n    elif isinstance(obj, functools.cached_property):\\n        name = obj.attrname\\n        cls = _findclass(obj.func)\\n        if name is None or cls is None or getattr(cls, name) is not obj:\\n            return None\\n    elif ismethoddescriptor(obj) or isdatadescriptor(obj):\\n        name = obj.__name__\\n        cls = obj.__objclass__\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "3ead05": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "a9c6f2891605945740e1c6c40ea5d872dd4cb03e673c286d3b41aa0c408c11b0",
+      "size": 1603
+    },
+    {
+      "cmd": [
+        "read",
+        "DocTestFinder",
+        "__test__",
+        "_find_lineno",
+        "import ast",
+        "import inspect",
+        "import tokenize"
+      ],
+      "ok": true,
+      "sha256": "4f50a35f406ff9bf11e1a3360cc0fd021a2f867a49360b8fae0ca2ffff89ec29",
+      "size": 1427
+    },
+    {
+      "cmd": [
+        "read",
+        "839-1109"
+      ],
+      "ok": true,
+      "sha256": "6cdf067d5bf17a205ab0d0d381b804c8c492718e4c00d4b97a0f5202781f97b6",
+      "size": 12284
+    },
+    {
+      "cmd": [
+        "read",
+        "80-120",
+        "1073-1190",
+        "2870-2938"
+      ],
+      "ok": true,
+      "sha256": "327e64862fb00340bf69fa844c078606a0c68eecf8839850bc60e4a518753ade",
+      "size": 9908
+    },
+    {
+      "cmd": [
+        "read",
+        "lineno",
+        "ast.",
+        "tokenize"
+      ],
+      "ok": true,
+      "sha256": "514f93d3ce2395cc9be8cc123a64f6eadd502ecf02bc3ce89f52cd9934af957d",
+      "size": 3968
+    },
+    {
+      "attempt": "[\n  {\"old\":\"import __future__\\nimport difflib\",\"new\":\"import __future__\\nimport ast\\nimport difflib\"},\n  {\"old\":\"        lineno = None\\n        docstring = getattr(obj, '__doc__', None)\\n\\n        # Find the line number for modules.\",\"new\":\"        # Strings in __test__ have no code object. Match the entire\\n        # decoded literal, since examples can share their opening lines.\\n        if isinstance(obj, str):\\n            if not obj or not source_lines:\\n                return None\\n            try:\\n                tree = ast.parse(''.join(source_lines))\\n            except (SyntaxError, ValueError):\\n                return None\\n            return min((node.lineno - 1 for node in ast.walk(tree)\\n                        if isinstance(node, ast.Constant) and node.value == obj),\\n                       default=None)\\n\\n        lineno = None\\n        docstring = getattr(obj, '__doc__', None)\\n\\n        # Find the line number for modules.\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "43be79": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "dbae5cd5dcaebf776a3a1367da7e8b6ded907dafa28f55aca4e0c9d549ae8bf6",
+      "size": 1878
+    },
+    {
+      "cmd": [
+        "read",
+        "1240-1430",
+        "_update_func_cell_for__class__",
+        "cell_contents"
+      ],
+      "ok": true,
+      "sha256": "efc9ff355b432834fd60f745d2078a56ac7f9c195497d13ef6dfe7c097c6086d",
+      "size": 8647
+    },
+    {
+      "attempt": "[{\"old\":\"    # Fix the cell to point to the new class, if it's already pointing\\n    # at the old class.  I'm not convinced that the \\\"is oldcls\\\" test\\n    # is needed, but other than performance can't hurt.\\n    closure = f.__closure__[idx]\\n    if closure.cell_contents is oldcls:\",\"new\":\"    closure = f.__closure__[idx]\\n    try:\\n        contents = closure.cell_contents\\n    except ValueError:\\n        # The __class__ cell is empty.\\n        return False\\n    # Leave methods borrowed from other classes alone.\\n    if contents is oldcls:\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "44dd2b": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "cafab6498a28dd21229a9556ac5c870bb4962cb9f5ba21e3cb8e9ff19ce27989",
+      "size": 1821
+    },
+    {
+      "cmd": [
+        "read",
+        "145-368"
+      ],
+      "ok": true,
+      "sha256": "a287a59b4681f3e6244fe646764279534801525a6d06fb69d45a87df75f90064",
+      "size": 10833
+    },
+    {
+      "attempt": "[{\"old\":\"        if self.break_long_words:\\n            end = space_left\",\"new\":\"        if self.break_long_words:\\n            # An empty chunk would hide any trailing whitespace.\\n            if space_left == 0:\\n                return\\n            end = space_left\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "466b93": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c0ee583c958cfd88d4959981c20a1d97ed98adfb6e7012cc0f36f6d507283f9b",
+      "size": 1514
+    },
+    {
+      "cmd": [
+        "read",
+        "singledispatchmethod",
+        "920-1190"
+      ],
+      "ok": true,
+      "sha256": "33a543383eb156bc04ab8c49491cd24bdf09e2c6f202372ac81960d05127af8f",
+      "size": 11612
+    },
+    {
+      "cmd": [
+        "read",
+        "1-50",
+        "390-501",
+        "FunctionType",
+        "staticmethod"
+      ],
+      "ok": true,
+      "sha256": "5d9fec7915e1ace477fb785ab42d6c0e1b19e5e7cae011d2261acd35847b4d73",
+      "size": 7267
+    },
+    {
+      "attempt": "[{\"old\":\"        if not args:\\n            funcname = getattr(self._unbound.func, '__name__',\\n                               'singledispatchmethod method')\\n            raise TypeError(f'{funcname} requires at least '\\n                            '1 positional argument')\\n        method = self._dispatch(args[0].__class__)\\n        if hasattr(method, \\\"__get__\\\"):\\n            method = method.__get__(self._obj, self._cls)\",\"new\":\"        # An instance method accessed through the class takes an explicit self.\\n        index = 0\\n        if self._obj is None:\\n            func = self._unbound.func\\n            if (hasattr(func, '__get__') and\\n                    not isinstance(func, (staticmethod, classmethod))):\\n                index = 1\\n        if len(args) <= index:\\n            funcname = getattr(self._unbound.func, '__name__',\\n                               'singledispatchmethod method')\\n            required = '2 positional arguments' if index else '1 positional argument'\\n            raise TypeError(f'{funcname} requires at least {required}')\\n        method = self._dispatch(args[index].__class__)\\n        get = getattr(method, '__get__', None)\\n        # Only an unbound instance implementation needs the explicit self.\\n        if index and (get is None or isinstance(method, (staticmethod, classmethod))):\\n            args = args[1:]\\n        if get is not None:\\n            method = get(self._obj, self._cls)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "471cac": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "b0683c505d40f02c8dd779db6153086700678ff6423d45f4c1a67c9b9ee8bddd",
+      "size": 1526
+    },
+    {
+      "cmd": [
+        "read",
+        "class HelpFormatter",
+        "action_max_length",
+        "def add_argument",
+        "def _format_action",
+        "ansi",
+        "theme",
+        "width"
+      ],
+      "ok": true,
+      "sha256": "b878f786bb910fc1a4c474f18bc757fe6df954568e6f01e927c18e9c618e0570",
+      "size": 4028
+    },
+    {
+      "cmd": [
+        "read",
+        "156-343",
+        "577-668"
+      ],
+      "ok": true,
+      "sha256": "c3c3617c2a1bab79f1a514a12fd46eb7fcf40b0fa8e695f95100802bc44758ad",
+      "size": 12029
+    },
+    {
+      "attempt": "[{\"old\":\"            # find all invocations\\n            get_invocation = self._format_action_invocation\\n            invocation_lengths = [len(get_invocation(action)) + self._current_indent]\\n            for subaction in self._iter_indented_subactions(action):\\n                invocation_lengths.append(len(get_invocation(subaction)) + self._current_indent)\",\"new\":\"            # Measure each invocation without color codes at its own indent.\\n            def invocation_length(action):\\n                invocation = self._format_action_invocation(action)\\n                return len(self._decolor(invocation)) + self._current_indent\\n\\n            invocation_lengths = [invocation_length(action)]\\n            for subaction in self._iter_indented_subactions(action):\\n                invocation_lengths.append(invocation_length(subaction))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "4b7628": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "ba8ce119359079f81218814d92752a0a23c3753fe9810ebe003b58c1c832e744",
+      "size": 1551
+    },
+    {
+      "cmd": [
+        "read",
+        "__pow__",
+        "__rpow__",
+        "_operator_fallbacks",
+        "complex",
+        "float(a)"
+      ],
+      "ok": true,
+      "sha256": "b138ee56eb0cda961ca8977e4754e7378da306c09eb744189634094f044d3968",
+      "size": 2119
+    },
+    {
+      "cmd": [
+        "read",
+        "659-723",
+        "885-943"
+      ],
+      "ok": true,
+      "sha256": "f3295234bca3e44327012de3aa19de142035fc9b96574a39c2b7b6ea5120353b",
+      "size": 6266
+    },
+    {
+      "attempt": "[{\"old\":\"        else:\\n            return float(a) ** b\\n\",\"new\":\"        elif isinstance(b, (float, complex)):\\n            return float(a) ** b\\n        else:\\n            return NotImplemented\\n\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "51f816": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "565d08a824b738cb72c2f606b3878c72f904b82c19dc9d2530a2641ea9cf3e9d",
+      "size": 1558
+    },
+    {
+      "cmd": [
+        "read",
+        "1-147"
+      ],
+      "ok": true,
+      "sha256": "324d76dd30e4483262ceb5541eeca1543592fad0d0158378003b4bfe3035f687",
+      "size": 4991
+    },
+    {
+      "attempt": "[{\"old\":\"    def intersection_update(self, other):\",\"new\":\"    def _update_with_refs(self, update, other):\\n        # These set operations can temporarily store weakrefs outside\\n        # self.data. Keep the referents alive until their callbacks can\\n        # remove the weakrefs from self.data.\\n        keepalive = []\\n\\n        def refs():\\n            for item in other:\\n                keepalive.append(item)\\n                yield ref(item, self._remove)\\n\\n        update(refs())\\n\\n    def intersection_update(self, other):\"},{\"old\":\"        self.data.intersection_update(ref(item) for item in other)\",\"new\":\"        self._update_with_refs(self.data.intersection_update, other)\"},{\"old\":\"            self.data.symmetric_difference_update(ref(item, self._remove) for item in other)\",\"new\":\"            self._update_with_refs(self.data.symmetric_difference_update, other)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "55284c": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "a6fa8474b4304c9a1a0cbb422148bb2138fb9da53550f7e1f578678686c2a9af",
+      "size": 1529
+    },
+    {
+      "cmd": [
+        "read",
+        "def __dir__",
+        "_member_names_",
+        "_member_map_",
+        "class Flag"
+      ],
+      "ok": true,
+      "sha256": "597abce3a080f6536a9d4b67d73ff9ce49dc13ffe953b9f928e95150d27736a4",
+      "size": 3408
+    },
+    {
+      "cmd": [
+        "read",
+        "740-834",
+        "290-315",
+        "643-677",
+        "Flag is not None",
+        "issubclass(cls, Flag)"
+      ],
+      "ok": true,
+      "sha256": "87207e8e2f5a770f234bf6a238d6758bde015ccd9ca04719996dd5b544be5c0a",
+      "size": 7274
+    },
+    {
+      "attempt": "[{\"old\":\"        interesting = set([\\n                '__class__', '__contains__', '__doc__', '__getitem__',\\n                '__iter__', '__len__', '__members__', '__module__',\\n                '__name__', '__qualname__',\\n                ]\\n                + cls._member_names_\\n                )\",\"new\":\"        interesting = {\\n                '__class__', '__contains__', '__doc__', '__getitem__',\\n                '__iter__', '__len__', '__members__', '__module__',\\n                '__name__', '__qualname__',\\n                }\\n        if Flag is not None and issubclass(cls, Flag):\\n            # Flag iteration omits named combinations, zero, and aliases.\\n            interesting.update(cls._member_map_)\\n        else:\\n            interesting.update(cls._member_names_)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "5b7473": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "e2724cb4eafd5ce10ff6e2670cee09557f92f57d11f514e121f01b83c96e09d3",
+      "size": 1631
+    },
+    {
+      "cmd": [
+        "read",
+        "1-187"
+      ],
+      "ok": true,
+      "sha256": "8fd8930d310013d86fd327453c538a23d4a62a3240848d4ccd5d72e39a9b604d",
+      "size": 6933
+    },
+    {
+      "attempt": "[\n  {\"old\":\"if s[j] == elem:\", \"new\":\"if s[j] is elem or s[j] == elem:\"},\n  {\"old\":\"if other_elem == elem:\", \"new\":\"if other_elem is elem or other_elem == elem:\"},\n  {\"old\":\"if t[j] == elem:\", \"new\":\"if t[j] is elem or t[j] == elem:\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "6127cd": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "7cc116b7a46fc452fab115c0a89c1763cae6c102c4a7ae3f9a12af2709eb5a9b",
+      "size": 1979
+    },
+    {
+      "cmd": [
+        "read",
+        "35-105",
+        "150-230",
+        "577-630",
+        "742-843",
+        "ansi",
+        "textwrap",
+        "decolor",
+        "strip_color"
+      ],
+      "ok": true,
+      "sha256": "55c6ddc49924321107d755fa04880765baa3fe46dcc3da3e8ccec1ffe772dbbf",
+      "size": 12310
+    },
+    {
+      "cmd": [
+        "read",
+        "492-577",
+        "665-742",
+        "color"
+      ],
+      "ok": true,
+      "sha256": "e22122f8f82ffe91b656bf44c5bf0f3c60fa33bc010ce390e8770c8a585851a9",
+      "size": 10898
+    },
+    {
+      "attempt": "[{\"old\":\"        return textwrap.wrap(text, width)\",\"new\":\"        if '\\\\x1b[' not in text:\\n            return textwrap.wrap(text, width)\\n\\n        # Let textwrap choose breaks using only visible characters. SGR\\n        # sequences can also separate runs of whitespace.\\n        tokens = _re.findall(r'\\\\x1b\\\\[[0-9;:]*m|.', text)\\n        plain = ''.join(token for token in tokens if len(token) == 1)\\n        plain = self._whitespace_matcher.sub(' ', plain).strip()\\n        wrapped = textwrap.fill(plain, width)\\n\\n        # Replay the original tokens, keeping resets with the preceding\\n        # word and skipping whitespace discarded by wrapping.\\n        result = []\\n        pos = 0\\n        for token in tokens:\\n            if (wrapped.startswith('\\\\n', pos) and\\n                    token not in ('\\\\x1b[0m', '\\\\x1b[m', '\\\\x1b[39m', '\\\\x1b[49m')):\\n                result.append('\\\\n')\\n                pos += 1\\n            if len(token) > 1:\\n                result.append(token)\\n            elif wrapped.startswith(token, pos):\\n                result.append(token)\\n                pos += 1\\n        return ''.join(result).split('\\\\n')\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "663fe3": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "fd34839c616020ece4a0f0b1027ad368d51b40386d94c40ec481e339533adc1c",
+      "size": 1796
+    },
+    {
+      "cmd": [
+        "read",
+        "1-179"
+      ],
+      "ok": true,
+      "sha256": "fd1a0ce8eb37b6190bf625acbcfa7c5ce5d8f38a7341c92575a9989f58fed466",
+      "size": 6619
+    },
+    {
+      "attempt": "[\n  {\"old\":\"from collections import namedtuple, Counter\",\"new\":\"from collections import namedtuple, Counter\\nfrom itertools import groupby\"},\n  {\"old\":\"            missing.extend(expected[i:])\\n            unexpected.extend(actual[j:])\",\"new\":\"            missing.extend(item for item, _ in groupby(expected[i:]))\\n            unexpected.extend(item for item, _ in groupby(actual[j:]))\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "6a8ab6": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "4138831f6dcf763531e30970915cb5b9db440085c47b41fbcdaa6cb902e85b29",
+      "size": 1583
+    },
+    {
+      "cmd": [
+        "read",
+        "type_repr",
+        "__module__",
+        "builtin",
+        "annotations_to_string"
+      ],
+      "ok": true,
+      "sha256": "e89ec049e2662dfa32331e0261c65a51a75de40ac070360d1532de435097dad2",
+      "size": 1449
+    },
+    {
+      "cmd": [
+        "read",
+        "1-45",
+        "1095-1212"
+      ],
+      "ok": true,
+      "sha256": "753ae93efedf0c61aaa2b5cec2471b6b0b7926ec43ad32c3830650f608a0615a",
+      "size": 6047
+    },
+    {
+      "attempt": "[{\"old\":\"        if value.__module__ == \\\"builtins\\\":\\n            return value.__qualname__\\n        return f\\\"{value.__module__}.{value.__qualname__}\\\"\",\"new\":\"        module = value.__module__\\n        if module is None and isinstance(value, types.BuiltinMethodType):\\n            # Built-in methods can be bound to an instance or a class.\\n            owner = value.__self__\\n            if not isinstance(owner, type):\\n                owner = type(owner)\\n            module = owner.__module__\\n        if module == \\\"builtins\\\":\\n            return value.__qualname__\\n        return f\\\"{module}.{value.__qualname__}\\\"\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "71f746": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "68454151a2d2bb00fd525203976fd4db2d70ebf5810bc458d10fcb12f4634359",
+      "size": 2031
+    },
+    {
+      "cmd": [
+        "read",
+        "170-310",
+        "1620-1645",
+        "_wrap_strftime",
+        "def timetuple"
+      ],
+      "ok": true,
+      "sha256": "3ed0656e604688c6cf01dfd5da663645383dd16fecaf07ff9d57ef3562c6275e",
+      "size": 7498
+    },
+    {
+      "attempt": "[{\"old\":\"object.year < 1000 and _need_normalize_century()\",\"new\":\"timetuple[0] < 1000 and _need_normalize_century()\"},{\"old\":\"                        year = object.year\\n                    if ch == 'C':\",\"new\":\"                        year = timetuple[0]\\n                    if ch == 'C':\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "76a1b6": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "d04534c1b7a84e885a295da1dbb426676eb878e6f56e30874b0ece4411478979",
+      "size": 1602
+    },
+    {
+      "cmd": [
+        "read",
+        "1650-1688",
+        "unknown action"
+      ],
+      "ok": true,
+      "sha256": "b38fc8f4085729c3b59fdd8f493633c2ce5477a8810a2629d70cdac87daa7ff4",
+      "size": 2017
+    },
+    {
+      "attempt": "[{\"old\":\"raise ValueError('unknown action {action_class!r}')\",\"new\":\"raise ValueError(f'unknown action {action_class!r}')\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "7b0c90": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "70d2f8248e868eea4b839009b8c6698006a0ee28ae07eb377e4e6c8e28c8005a",
+      "size": 1825
+    },
+    {
+      "cmd": [
+        "read",
+        "650-720",
+        "def isclass",
+        "unwrap("
+      ],
+      "ok": true,
+      "sha256": "80fe15c2cad343da603dd832157a818afefb8289cc766e4753dab1a7125b3f97",
+      "size": 3354
+    },
+    {
+      "cmd": [
+        "read",
+        "180-198",
+        "2460-2482"
+      ],
+      "ok": true,
+      "sha256": "ccb44af974008703eb69e2b1dd923739a1c1b6399d0d5c4abddef1f1374eb446",
+      "size": 1759
+    },
+    {
+      "attempt": "[{\"old\":\"   object in the chain.\\n\\n   *stop* is an optional callback\",\"new\":\"   object in the chain. Unwrapping stops at a class, even if it has a\\n   ``__wrapped__`` attribute.\\n\\n   *stop* is an optional callback\"},{\"old\":\"    while _is_wrapper(func):\",\"new\":\"    while not isclass(func) and _is_wrapper(func):\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "7c2200": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "14f8b88df2140c7a3d7bb3c96e63c0b1b1a1f06586717f485d42567b156e0d06",
+      "size": 1509
+    },
+    {
+      "cmd": [
+        "read",
+        "def unwrap",
+        "__wrapped__",
+        "def isclass"
+      ],
+      "ok": true,
+      "sha256": "17537b54916ce6dce52b1804e2dd83b0e2dae24d19659738987f215d7ccca3fd",
+      "size": 469
+    },
+    {
+      "cmd": [
+        "read",
+        "174-196",
+        "656-715"
+      ],
+      "ok": true,
+      "sha256": "cadb1588da9ada9ff6df056b921550b4d2ca4294a28f0b3dfe9131d2f03b7099",
+      "size": 3483
+    },
+    {
+      "attempt": "[{\"old\":\"   Follows the chain of :attr:`__wrapped__` attributes returning the last\\n   object in the chain.\",\"new\":\"   Follows the chain of :attr:`__wrapped__` attributes returning the last\\n   object in the chain. A class always ends the chain.\"},{\"old\":\"    while _is_wrapper(func):\",\"new\":\"    while not isclass(func) and _is_wrapper(func):\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "7cfb19": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "a84e6c307c6de343841e17d193fb671f34dd146f42e738b609d122b5dd1d4224",
+      "size": 1972
+    },
+    {
+      "cmd": [
+        "read",
+        "580-698",
+        "1091-1202",
+        "optcre",
+        "delimiter"
+      ],
+      "ok": true,
+      "sha256": "e36bef3deeba87eefd12097fdd772b48f98ed3246abbc280aa879585b9a1cb9c",
+      "size": 12302
+    },
+    {
+      "attempt": "[\n  {\"old\":\"            (?:\\\\s+(?:(?!{delim})\\\\S)+)*)    # optionally more words\\n        \\\\s*(?P<vi>{delim})\\\\s*              # any number of space/tab,\",\"new\":\"            (?:(?:(?!{delim})\\\\s)+          # whitespace before another word\\n               (?:(?!{delim})\\\\S)+)*)       # optionally more words\\n        \\\\s*?(?P<vi>{delim})\\\\s*             # stop at the first delimiter,\"},\n  {\"old\":\"            (?:\\\\s+(?:(?!{delim})\\\\S)+)*)    # optionally more words\\n        \\\\s*(?:                             # any number of space/tab,\",\"new\":\"            (?:(?:(?!{delim})\\\\s)+          # whitespace before another word\\n               (?:(?!{delim})\\\\S)+)*)       # optionally more words\\n        \\\\s*?(?:                            # stop at the first delimiter,\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "7e277f": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3ce633d42da6c09a3413090b088e49ce0cff5eb94ff7cce2ef524e79e905ec88",
+      "size": 1803
+    },
+    {
+      "cmd": [
+        "read",
+        "1-147"
+      ],
+      "ok": true,
+      "sha256": "324d76dd30e4483262ceb5541eeca1543592fad0d0158378003b4bfe3035f687",
+      "size": 4991
+    },
+    {
+      "attempt": "[\n  {\"old\":\"    def intersection_update(self, other):\",\"new\":\"    def _iter_refs(self, other, keepalive):\\n        # Both updates can stage references in a temporary set. Keep the\\n        # referents alive until their callbacks can remove them from self.data.\\n        for item in other:\\n            keepalive.append(item)\\n            yield ref(item, self._remove)\\n\\n    def intersection_update(self, other):\"},\n  {\"old\":\"        self.data.intersection_update(ref(item) for item in other)\",\"new\":\"        keepalive = []\\n        self.data.intersection_update(self._iter_refs(other, keepalive))\"},\n  {\"old\":\"            self.data.symmetric_difference_update(ref(item, self._remove) for item in other)\",\"new\":\"            keepalive = []\\n            self.data.symmetric_difference_update(self._iter_refs(other, keepalive))\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "808049": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "f1b7c32e7f40e3706b1333a4698910270812cde3967efea26ebe58a59fe0400e",
+      "size": 1607
+    },
+    {
+      "cmd": [
+        "read",
+        "def _bind",
+        "missing a required",
+        "positional-only argument"
+      ],
+      "ok": true,
+      "sha256": "f8d02b403921c06106bc4de5c476f9687b9d4ee18e4a489f28a4c5925284a456",
+      "size": 309
+    },
+    {
+      "cmd": [
+        "read",
+        "3090-3270"
+      ],
+      "ok": true,
+      "sha256": "9054f75b32d8be7e0dee17c1a151cded7dcab67d0bcda770e56f0ebd49f95ef6",
+      "size": 8955
+    },
+    {
+      "attempt": "[{\"old\":\"            if kwargs_param is not None:\\n                # Process our '**kwargs'-like parameter\",\"new\":\"            if kwargs_param is not None:\\n                # A matching keyword goes into **kwargs and cannot satisfy\\n                # a required positional-only parameter.\\n                if not partial:\\n                    for param in pos_only_param_in_kwargs:\\n                        if param.default is _empty:\\n                            raise TypeError(\\n                                'missing a required positional-only argument: '\\n                                f'{param.name!r}'\\n                            )\\n                # Process our '**kwargs'-like parameter\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "82408a": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "d7fa519693495002a2155e77e76760aa9439ba8250a2868c6349abf20ed45ee0",
+      "size": 1957
+    },
+    {
+      "cmd": [
+        "read",
+        "514-725",
+        "ftstring"
+      ],
+      "ok": true,
+      "sha256": "e59605da4fdd8f34563b15cf8219aa78df5f2ab33eec32b312e7c6281aea576b",
+      "size": 10238
+    },
+    {
+      "attempt": "[{\"old\":\"            value = node.value.replace(\\\"{\\\", \\\"{{\\\").replace(\\\"}\\\", \\\"}}\\\")\\n\\n            if is_format_spec:\",\"new\":\"            value = node.value\\n            if is_format_spec:\"},{\"old\":\"                value = value.replace(\\\"\\\\n\\\", \\\"\\\\\\\\n\\\")\\n            self.write(value)\",\"new\":\"                value = value.replace(\\\"\\\\n\\\", \\\"\\\\\\\\n\\\")\\n                # Doubled braces are not literal braces in a format specifier.\\n                value = value.replace(\\\"{\\\", \\\"\\\\\\\\x7b\\\").replace(\\\"}\\\", \\\"\\\\\\\\x7d\\\")\\n            else:\\n                value = value.replace(\\\"{\\\", \\\"{{\\\").replace(\\\"}\\\", \\\"}}\\\")\\n            self.write(value)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "88cccd": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "6e179e3b32dcfeb2eb708ac9f46d90511c8f9c440db347993d5e0f14bc40c283",
+      "size": 1637
+    },
+    {
+      "cmd": [
+        "read",
+        "textwrap",
+        "color",
+        "ansi",
+        "_split_lines",
+        "_fill_text",
+        "width"
+      ],
+      "ok": true,
+      "sha256": "acfa5e614e2e53be0120ce6d6f0e93b7fe0fe3dbb097ba80845f54acff31782d",
+      "size": 5467
+    },
+    {
+      "cmd": [
+        "read",
+        "540-821"
+      ],
+      "ok": true,
+      "sha256": "521a1762cf200b54846fdbd8962e57975ec53d371706927bbc7ac0d52b9782f5",
+      "size": 12260
+    },
+    {
+      "cmd": [
+        "read",
+        "80-249"
+      ],
+      "ok": true,
+      "sha256": "f59c148e5a05111b35605b2edf14243c28e14d89fbd097ffb5fc0b5c2eb7fde0",
+      "size": 6008
+    },
+    {
+      "attempt": "[{\"old\":\"    def _split_lines(self, text, width):\\n        text = self._whitespace_matcher.sub(' ', text).strip()\\n        # The textwrap module is used only for formatting help.\\n        # Delay its import for speeding up the common usage of argparse.\\n        import textwrap\\n        return textwrap.wrap(text, width)\\n\\n    def _fill_text(self, text, width, indent):\\n        text = self._whitespace_matcher.sub(' ', text).strip()\\n        import textwrap\\n        return textwrap.fill(text, width,\\n                             initial_indent=indent,\\n                             subsequent_indent=indent)\",\"new\":\"    def _wrap_text(self, text, width, indent=''):\\n        # The textwrap module is used only for formatting help.\\n        # Delay its import for speeding up the common usage of argparse.\\n        import textwrap\\n        wrapper = textwrap.TextWrapper(width, initial_indent=indent,\\n                                       subsequent_indent=indent)\\n        text = self._whitespace_matcher.sub(' ', text).strip()\\n        if '\\\\x1b[' not in text:\\n            return wrapper.wrap(text)\\n\\n        # Record SGR sequences at their offsets in the visible text.\\n        # Removing a sequence can bring two spaces together.\\n        visible = []\\n        escapes = []\\n        for i, part in enumerate(_re.split(r'(\\\\x1b\\\\[[0-9;:]*m)', text)):\\n            if i % 2:\\n                escapes.append((len(visible), part))\\n            else:\\n                if visible and visible[-1] == ' ':\\n                    part = part.lstrip(' ')\\n                visible.extend(part)\\n\\n        plain = ''.join(visible)\\n        lines = wrapper.wrap(plain.strip())\\n        if not lines:\\n            return [''.join(code for _, code in escapes)] if escapes else []\\n\\n        # Match each wrapped line in order, skipping whitespace dropped by\\n        # textwrap. Keep resets before a discarded space on the same line\\n        # as the word they follow.\\n        escapes.reverse()\\n        end = 0\\n        for i, line in enumerate(lines):\\n            body = line[len(indent):]\\n            start = plain.index(body, end)\\n            end = start + len(body)\\n            parts = [indent]\\n            while escapes and escapes[-1][0] <= end:\\n                pos, code = escapes.pop()\\n                parts.append(plain[start:pos])\\n                parts.append(code)\\n                start = max(start, pos)\\n            parts.append(plain[start:end])\\n            lines[i] = ''.join(parts)\\n        lines[-1] += ''.join(code for _, code in reversed(escapes))\\n        return lines\\n\\n    def _split_lines(self, text, width):\\n        return self._wrap_text(text, width)\\n\\n    def _fill_text(self, text, width, indent):\\n        return '\\\\n'.join(self._wrap_text(text, width, indent))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "8e5a50": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "9e7541cffeb33e47ea24d809e76df7bcbf112e72fa10bf69ec2073fd9774e696",
+      "size": 2193
+    },
+    {
+      "cmd": [
+        "read",
+        "1260-1430",
+        "cell_contents"
+      ],
+      "ok": true,
+      "sha256": "6adbad78093f2bef6a6bb0abb45f6c7c1c96caee379fa2bb0df5d544fe9642f7",
+      "size": 7776
+    },
+    {
+      "attempt": "[{\"old\":\"    # Fix the cell to point to the new class, if it's already pointing\\n    # at the old class.  I'm not convinced that the \\\"is oldcls\\\" test\\n    # is needed, but other than performance can't hurt.\\n    closure = f.__closure__[idx]\\n    if closure.cell_contents is oldcls:\",\"new\":\"    closure = f.__closure__[idx]\\n    try:\\n        contents = closure.cell_contents\\n    except ValueError:\\n        # An empty __class__ cell has no reference to update.\\n        return False\\n    # Leave methods borrowed from other classes alone.\\n    if contents is oldcls:\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "92fc8e": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "e19f7c3395694e92dd33623667674ed72233eab0105fc4107a56400ff26d5da2",
+      "size": 1748
+    },
+    {
+      "cmd": [
+        "read",
+        "1-147"
+      ],
+      "ok": true,
+      "sha256": "324d76dd30e4483262ceb5541eeca1543592fad0d0158378003b4bfe3035f687",
+      "size": 4991
+    },
+    {
+      "attempt": "[{\"old\":\"    def intersection_update(self, other):\",\"new\":\"    def _refs_for_update(self, other, keepalive):\\n        # The set may buffer weak references before inserting them. Keep\\n        # their referents alive until the removal callbacks can find them.\\n        for item in other:\\n            keepalive.append(item)\\n            yield ref(item, self._remove)\\n\\n    def intersection_update(self, other):\"},{\"old\":\"        self.data.intersection_update(ref(item) for item in other)\",\"new\":\"        keepalive = []\\n        self.data.intersection_update(self._refs_for_update(other, keepalive))\"},{\"old\":\"            self.data.symmetric_difference_update(ref(item, self._remove) for item in other)\",\"new\":\"            keepalive = []\\n            self.data.symmetric_difference_update(\\n                self._refs_for_update(other, keepalive))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "968bd3": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "9fb2dfcf6107bbf43d2ea75540188ecf3cc634c3980a8b86768854d0229c4a52",
+      "size": 2262
+    },
+    {
+      "cmd": [
+        "read",
+        "405-557",
+        "821-856",
+        "1248-1267"
+      ],
+      "ok": true,
+      "sha256": "aa1e6062276e79b6b6cd303103ab60e6b28f2d9011283781c595b8d11294186a",
+      "size": 9917
+    },
+    {
+      "attempt": "[{\"old\":\"                if \\\"$\\\" in v:\",\"new\":\"                if v is None:\\n                    continue\\n                if \\\"$\\\" in v:\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "a23061": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "0ca76d7ac1fd0615a363b6d6deff1a7687a9cd9dc927893034491da11329594f",
+      "size": 1768
+    },
+    {
+      "cmd": [
+        "read",
+        "190-320",
+        "1617-1645",
+        "_wrap_strftime"
+      ],
+      "ok": true,
+      "sha256": "5c878fc99cf72e948cce314d67dff1a95fb4745deabda9a152e5569b5b0fb42f",
+      "size": 7418
+    },
+    {
+      "attempt": "[{\"old\":\"object.year < 1000 and _need_normalize_century()\",\"new\":\"timetuple[0] < 1000 and _need_normalize_century()\"},{\"old\":\"year = object.year\\n                    if ch == 'C':\",\"new\":\"year = timetuple[0]\\n                    if ch == 'C':\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "a93f36": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3759207484e57a0640fbd3d01ad6dbb5d476880bb8a8299b68c8c28daf699f10",
+      "size": 1885
+    },
+    {
+      "cmd": [
+        "read",
+        "139-182",
+        "450-612"
+      ],
+      "ok": true,
+      "sha256": "5952a765ecc0b9b0e9e106835a49a80773bbffe663e2ca03948bfe72d2b6f1b5",
+      "size": 9541
+    },
+    {
+      "attempt": "[{\"old\":\"        zeropad = bool(match[\\\"zeropad\\\"])\",\"new\":\"        zeropad = bool(match[\\\"zeropad\\\"]) or (fill == \\\"0\\\" and align == \\\"=\\\")\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "ab3c63": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "d1fc1a91af4ef09dab35b6fda9e2e7a34b28fd9de3afb2cdd6eee352b58c3495",
+      "size": 1836
+    },
+    {
+      "cmd": [
+        "read",
+        "def __dir__",
+        "_member_names_",
+        "_member_map_"
+      ],
+      "ok": true,
+      "sha256": "2219ffbdc97099a575cf9488a1c10d7e6cca31c7ad0c02068693d501d3c07d7c",
+      "size": 3330
+    },
+    {
+      "cmd": [
+        "read",
+        "747-830",
+        "issubclass(",
+        "Flag =",
+        "280-318",
+        "640-679"
+      ],
+      "ok": true,
+      "sha256": "aa31a23ed7beb5b2ce94e0b81ccc705f539bba2716bdf939a52bd9bf80522103",
+      "size": 8000
+    },
+    {
+      "attempt": "[{\"old\":\"        interesting = set([\\n                '__class__', '__contains__', '__doc__', '__getitem__',\\n                '__iter__', '__len__', '__members__', '__module__',\\n                '__name__', '__qualname__',\\n                ]\\n                + cls._member_names_\\n                )\",\"new\":\"        interesting = {\\n                '__class__', '__contains__', '__doc__', '__getitem__',\\n                '__iter__', '__len__', '__members__', '__module__',\\n                '__name__', '__qualname__',\\n                }\\n        if Flag is not None and issubclass(cls, Flag):\\n            # Include named combinations, zero values, and aliases.\\n            interesting.update(cls._member_map_)\\n        else:\\n            interesting.update(cls._member_names_)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "abfec8": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "979b0fca78ee5f4c2a01c4ec1fb621a550fc264f298a82a13f01b2612b227d77",
+      "size": 1862
+    },
+    {
+      "cmd": [
+        "read",
+        "701-800",
+        "1173-1232",
+        "def __contains__",
+        "_unhashable_values_",
+        "_hashable_values_"
+      ],
+      "ok": true,
+      "sha256": "40423f5100ddcba2f539aa53f9c6f509d3088576eb4761ef0bc2c66ec80a8916",
+      "size": 8865
+    },
+    {
+      "cmd": [
+        "read",
+        "1233-1272",
+        "1441-1573",
+        "1810-1954",
+        "Flag = None"
+      ],
+      "ok": true,
+      "sha256": "152f4de7b0fea40592d7ca85bb9d9006bdee4b96091f4cb016ff40186adbed3e",
+      "size": 12276
+    },
+    {
+      "cmd": [
+        "read",
+        "Flag = ",
+        "Flag is not None",
+        "285-331",
+        "1910-1955"
+      ],
+      "ok": true,
+      "sha256": "dbd82cf4ce46e88b4c7c4f5dae1350b000a639e0e8b8f907a5a0beb42fcb1c71",
+      "size": 5493
+    },
+    {
+      "attempt": "[{\"old\":\"        try:\\n            cls(value)\\n            return True\\n        except ValueError:\\n            return (\\n                    value in cls._unhashable_values_    # both structures are lists\\n                    or value in cls._hashable_values_\\n                    )\",\"new\":\"        if Flag is not None and issubclass(cls, Flag):\\n            # Flags can create pseudo-members for combinations of values.\\n            try:\\n                cls(value)\\n                return True\\n            except ValueError:\\n                pass\\n        else:\\n            # Look up registered values without invoking _missing_.\\n            try:\\n                if value in cls._value2member_map_:\\n                    return True\\n            except TypeError:\\n                pass\\n        return (\\n                value in cls._unhashable_values_    # both structures are lists\\n                or value in cls._hashable_values_\\n                )\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "b1d2fe": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "54eff28038fe0ad056cee34d4e21b78deac81dafe21ebf29f40a11ea51aff38b",
+      "size": 1874
+    },
+    {
+      "cmd": [
+        "read",
+        "91-98",
+        "1530-1620",
+        "1694-1756",
+        "_is_single_bit("
+      ],
+      "ok": true,
+      "sha256": "5b97e089ff455a28d50f658cd505e70fd98de1cec634b3cd005a376beb2f3ca1",
+      "size": 7145
+    },
+    {
+      "attempt": "[{\"old\":\"    if _is_single_bit(self):\",\"new\":\"    if _is_single_bit(self._value_):\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "b71cf5": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "cf12001097a0a6706e0c2d4f954e7149e861ca4e6490f8cfde0c8dbb7bb99ba1",
+      "size": 1919
+    },
+    {
+      "cmd": [
+        "read",
+        "965-1196",
+        "functools",
+        "unwrap"
+      ],
+      "ok": true,
+      "sha256": "8b553b4e9e27825d93969d862fafe15593e33b06cbbd1abbbf1af098572cc90d",
+      "size": 11462
+    },
+    {
+      "cmd": [
+        "read",
+        "95-169",
+        "844-966",
+        "cached_property",
+        "functools",
+        "ismethoddescriptor"
+      ],
+      "ok": true,
+      "sha256": "bb6be4520f18907125c72da51910a8c8d03c899c06964a25e907dae719b4f65e",
+      "size": 9461
+    },
+    {
+      "cmd": [
+        "read",
+        "inspect.isroutine",
+        "inspect.isfunction"
+      ],
+      "ok": true,
+      "sha256": "55bee362a55323242f1ce6c349c7485fbf76a2fa5aa320d56f0878e99909c8e7",
+      "size": 339
+    },
+    {
+      "attempt": "[\n  {\"old\":\"import difflib\\nimport inspect\",\"new\":\"import difflib\\nimport functools\\nimport inspect\"},\n  {\"old\":\"        try:\\n            file = inspect.getsourcefile(obj)\",\"new\":\"        source_obj = self._get_source_object(obj)\\n        try:\\n            file = inspect.getsourcefile(source_obj)\"},\n  {\"old\":\"                file = inspect.getfile(obj)\",\"new\":\"                file = inspect.getfile(source_obj)\"},\n  {\"old\":\"        if module is None:\\n            return True\\n        elif inspect.getmodule(object) is not None:\",\"new\":\"        if isinstance(object, functools.cached_property):\\n            object = object.func\\n        if module is None:\\n            return True\\n        elif inspect.getmodule(object) is not None:\"},\n  {\"old\":\"    def _find_lineno(self, obj, source_lines):\",\"new\":\"    def _get_source_object(self, obj):\\n        # Use the same underlying function for the source file and line number.\\n        if isinstance(obj, property):\\n            obj = obj.fget\\n        elif isinstance(obj, functools.cached_property):\\n            obj = obj.func\\n        if inspect.isroutine(obj):\\n            try:\\n                obj = inspect.unwrap(obj)\\n            except ValueError:\\n                # A wrapper loop has no underlying function.\\n                return None\\n        if inspect.ismethod(obj):\\n            obj = obj.__func__\\n        return obj\\n\\n    def _find_lineno(self, obj, source_lines):\"},\n  {\"old\":\"        if inspect.ismethod(obj): obj = obj.__func__\\n        if isinstance(obj, property):\\n            obj = obj.fget\\n        if inspect.isfunction(obj) and getattr(obj, '__doc__', None):\\n            # We don't use `docstring` var here, because `obj` can be changed.\\n            obj = inspect.unwrap(obj)\\n            try:\\n                obj = obj.__code__\\n            except AttributeError:\\n                # Functions implemented in C don't necessarily\\n                # have a __code__ attribute.\\n                # If there's no code, there's no lineno\\n                return None\",\"new\":\"        func = self._get_source_object(obj)\\n        if inspect.isfunction(func) and func.__doc__:\\n            obj = func.__code__\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "be7fdb": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3f57fef31b86c72bf6bd00ae4730611a73814c4bd6e7b8d7c7f3f1723f75a332",
+      "size": 1565
+    },
+    {
+      "cmd": [
+        "read",
+        "def _signature",
+        "skip_bound_arg",
+        "staticmethod",
+        "follow_wrapper"
+      ],
+      "ok": true,
+      "sha256": "8e282566d5a6b6ad304c51e8ea30213f20093849e0a949778b83705053899d08",
+      "size": 2179
+    },
+    {
+      "cmd": [
+        "read",
+        "1900-1952",
+        "2425-2637"
+      ],
+      "ok": true,
+      "sha256": "ab39fbd984166ae0d74a76d1546b5d1a791d9f934db8124fac002dff9a7c63a3",
+      "size": 12280
+    },
+    {
+      "cmd": [
+        "read",
+        "def _descriptor_get",
+        "def unwrap",
+        "def ismethoddescriptor",
+        "2043-2086"
+      ],
+      "ok": true,
+      "sha256": "433b9193be67b3fdd0be81522e9f4c2c642b48488a0a079d470bb37b1a78f1b3",
+      "size": 2049
+    },
+    {
+      "cmd": [
+        "read",
+        "183-220",
+        "665-721",
+        "2410-2425"
+      ],
+      "ok": true,
+      "sha256": "5746ee41cb75ffca8f73e0f423961cb96440815c45845bf8a37b6a4d0eddf0b6",
+      "size": 4904
+    },
+    {
+      "attempt": "[{\"old\":\"    if follow_wrapper_chains:\\n        meth = unwrap(meth, stop=(lambda m: hasattr(m, \\\"__signature__\\\")\",\"new\":\"    descriptor = meth\\n    if follow_wrapper_chains:\\n        meth = unwrap(meth, stop=(lambda m: hasattr(m, \\\"__signature__\\\")\"},{\"old\":\"    if method_name != '__new__':\\n        meth = _descriptor_get(meth, cls)\\n        if follow_wrapper_chains:\\n            meth = unwrap(meth, stop=lambda m: hasattr(m, \\\"__signature__\\\"))\\n    return meth\",\"new\":\"    if method_name != '__new__':\\n        # The original descriptor determines whether the method is bound.\\n        # Let _signature_from_callable unwrap the function once it has\\n        # accounted for that binding.\\n        return _descriptor_get(descriptor, cls)\\n    return meth\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "c29227": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "5c1ce736487744ed8437f4ce1ced3f45d3ab9caf0bf78b207e4fbca6a1baed54",
+      "size": 1920
+    },
+    {
+      "cmd": [
+        "read",
+        "1-55",
+        "1080-1212",
+        "type_repr",
+        "__module__",
+        "BoundMethod"
+      ],
+      "ok": true,
+      "sha256": "e8c9341f20e9c10b2bbc32107ade4bce7f01ff21377314c60b275c7fdfcd9dad",
+      "size": 7342
+    },
+    {
+      "attempt": "[{\"old\":\"        if value.__module__ == \\\"builtins\\\":\\n            return value.__qualname__\\n        return f\\\"{value.__module__}.{value.__qualname__}\\\"\",\"new\":\"        module = value.__module__\\n        if module is None and isinstance(value, types.BuiltinMethodType):\\n            # Built-in methods can be bound to either an instance or a class.\\n            owner = value.__self__\\n            if not isinstance(owner, type):\\n                owner = type(owner)\\n            module = owner.__module__\\n        if module == \\\"builtins\\\":\\n            return value.__qualname__\\n        return f\\\"{module}.{value.__qualname__}\\\"\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "c4aa72": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c205fec12ce73c55982a53fb066aaa4082da28951aa7e81b7fa9e87873a2534f",
+      "size": 1975
+    },
+    {
+      "cmd": [
+        "read",
+        "225-262",
+        "No negative inputs allowed"
+      ],
+      "ok": true,
+      "sha256": "7edda35458af536fe7e6717cca40b5a236d88f868a2b6bfa692aa27bcea5ee96",
+      "size": 1319
+    },
+    {
+      "attempt": "[{\"old\":\"raise StatisticsError('No negative inputs allowed', x)\",\"new\":\"raise StatisticsError(f'No negative inputs allowed: {x!r}')\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "ce8fd2": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "384b771d259fe2263d8b86d4bca2a8c43cfbdec6f1e03ba41c8def1672d4bf0f",
+      "size": 1939
+    },
+    {
+      "cmd": [
+        "read",
+        "1639-1696",
+        "1780-1830",
+        "2615-2657",
+        "long_option_strings"
+      ],
+      "ok": true,
+      "sha256": "b5418923886c60d51a1516eeb8bd85c7531e0547136f173a76222ef4cec60db5",
+      "size": 7856
+    },
+    {
+      "attempt": "[{\"old\":\"                dest_option_string = option_strings[0]\",\"new\":\"                # Prefer the first multi-character name over short aliases.\\n                dest_option_string = next(\\n                    (s for s in option_strings if len(s) > 2),\\n                    option_strings[0])\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "d1cd48": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "e2156d755b3df58ece11b289492f72c40ff221bd708b19e01caa668432a9117a",
+      "size": 1527
+    },
+    {
+      "cmd": [
+        "read",
+        "1-179"
+      ],
+      "ok": true,
+      "sha256": "fd1a0ce8eb37b6190bf625acbcfa7c5ce5d8f38a7341c92575a9989f58fed466",
+      "size": 6619
+    },
+    {
+      "attempt": "[{\"old\":\"from collections import namedtuple, Counter\",\"new\":\"from collections import namedtuple, Counter\\nfrom itertools import groupby\"},{\"old\":\"            missing.extend(expected[i:])\\n            unexpected.extend(actual[j:])\",\"new\":\"            missing.extend(value for value, _ in groupby(expected[i:]))\\n            unexpected.extend(value for value, _ in groupby(actual[j:]))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "d1feb4": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "8c47a51cdedab2318f424923b19e18c998fcb781d90703dcbad8b27be1fe98b5",
+      "size": 1960
+    },
+    {
+      "cmd": [
+        "read",
+        "297-542",
+        "1004-1020",
+        "1589-1615",
+        "1908-1959"
+      ],
+      "ok": true,
+      "sha256": "758454b7a32db786825594941d99731378529862ce5bd20080992f66331fd074",
+      "size": 12310
+    },
+    {
+      "cmd": [
+        "read",
+        "1917-1959",
+        "_parse_isoformat_int",
+        "_is_ascii_digit"
+      ],
+      "ok": true,
+      "sha256": "7412deb734238f551fff415f34acb6ed73a0a36a9b43f835c13c18466d19f581",
+      "size": 2362
+    },
+    {
+      "attempt": "[\n  {\"old\":\"def _parse_isoformat_date(dtstr):\",\"new\":\"def _parse_isoformat_int(s):\\n    # int() also accepts whitespace, signs, underscores and non-ASCII digits.\\n    if not (s.isascii() and s.isdigit()):\\n        raise ValueError(\\\"Invalid isoformat string\\\")\\n    return int(s)\\n\\n\\ndef _parse_isoformat_date(dtstr):\"},\n  {\"old\":\"year = int(dtstr[0:4])\",\"new\":\"year = _parse_isoformat_int(dtstr[0:4])\"},\n  {\"old\":\"weekno = int(dtstr[pos:pos + 2])\",\"new\":\"weekno = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"dayno = int(dtstr[pos:pos + 1])\",\"new\":\"dayno = _parse_isoformat_int(dtstr[pos:pos + 1])\"},\n  {\"old\":\"month = int(dtstr[pos:pos + 2])\",\"new\":\"month = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"day = int(dtstr[pos:pos + 2])\",\"new\":\"day = _parse_isoformat_int(dtstr[pos:pos + 2])\"},\n  {\"old\":\"time_comps[comp] = int(tstr[pos:pos+2])\",\"new\":\"time_comps[comp] = _parse_isoformat_int(tstr[pos:pos+2])\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "d2378f": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3c231d24c6968405bf3e0d9362a10aa273611c20e8480932e5752a8a5d7c7c02",
+      "size": 1920
+    },
+    {
+      "cmd": [
+        "read",
+        "1-60",
+        "390-441",
+        "1020-1212",
+        "type_repr"
+      ],
+      "ok": true,
+      "sha256": "bcd15420ce95ef48441da3893429b3f3c64c3d1327d1e17173f8547be1e3b1fb",
+      "size": 12311
+    },
+    {
+      "cmd": [
+        "read",
+        "__module__",
+        "__self__",
+        "BuiltinFunctionType",
+        "qualname",
+        "1199-1212"
+      ],
+      "ok": true,
+      "sha256": "a9dc46a52d5e35d4fb773015bd9abfed91425bacb2699f9527b20bad3a18e79d",
+      "size": 1162
+    },
+    {
+      "attempt": "[{\"old\":\"        if value.__module__ == \\\"builtins\\\":\\n            return value.__qualname__\\n        return f\\\"{value.__module__}.{value.__qualname__}\\\"\",\"new\":\"        module = value.__module__\\n        if module is None and isinstance(value, types.BuiltinFunctionType):\\n            # A built-in method can be bound to an instance or a class.\\n            owner = value.__self__\\n            if not isinstance(owner, type):\\n                owner = type(owner)\\n            module = owner.__module__\\n        if module is None or module == \\\"builtins\\\":\\n            return value.__qualname__\\n        return f\\\"{module}.{value.__qualname__}\\\"\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "d568b9": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "39c9246a5e84aad165c57a5dec0f6fa14209ee8cfe467ccc9b9281e4e8a8fd6a",
+      "size": 1885
+    },
+    {
+      "cmd": [
+        "read",
+        "139-182",
+        "461-611"
+      ],
+      "ok": true,
+      "sha256": "f2bb42aad3fd1f4f5aa28508b8a5dfa83da30db53191bf6673a31faba0fcc508",
+      "size": 9104
+    },
+    {
+      "attempt": "[{\"old\":\"        zeropad = bool(match[\\\"zeropad\\\"])\",\"new\":\"        zeropad = bool(match[\\\"zeropad\\\"]) or (fill == \\\"0\\\" and align == \\\"=\\\")\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "dbbd0f": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "87c23f2c780f1997c502e46891013b22e11872559b2c823418fe70cab1d453ff",
+      "size": 1934
+    },
+    {
+      "cmd": [
+        "read",
+        "903-1172"
+      ],
+      "ok": true,
+      "sha256": "33ff13574c0a4e61985779ab371f563577d4d6a4e51e57eb0b64243c4a1d2b72",
+      "size": 12246
+    },
+    {
+      "cmd": [
+        "read",
+        "1155-1175",
+        "import ast",
+        "import tokenize",
+        "__test__",
+        "527-562",
+        "837-903"
+      ],
+      "ok": true,
+      "sha256": "2dda0870652bc6104ce3b4645a1449c3029d4347ad7fd31ce7ca30b53e5f1e05",
+      "size": 6691
+    },
+    {
+      "cmd": [
+        "read",
+        "75-125",
+        "2864-2930",
+        "import warnings",
+        "ast."
+      ],
+      "ok": true,
+      "sha256": "73027e35f5564cd91517955fa070882877eede3738529c9d43aee76c50ce9b93",
+      "size": 4514
+    },
+    {
+      "attempt": "[{\"old\":\"import __future__\\nimport difflib\",\"new\":\"import __future__\\nimport ast\\nimport difflib\"},{\"old\":\"        lineno = None\\n        docstring = getattr(obj, '__doc__', None)\",\"new\":\"        # Strings in a module's __test__ dictionary have no code object.\\n        # Match the entire decoded literal, since examples can share\\n        # opening lines and the source may contain escape sequences.\\n        if isinstance(obj, str):\\n            if not source_lines:\\n                return None\\n            try:\\n                tree = ast.parse(''.join(source_lines))\\n            except (SyntaxError, ValueError, RecursionError):\\n                return None\\n            return min((node.lineno - 1 for node in ast.walk(tree)\\n                        if isinstance(node, ast.Constant) and node.value == obj),\\n                       default=None)\\n\\n        lineno = None\\n        docstring = getattr(obj, '__doc__', None)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "dda4c5": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "37137d2e1261a4e6be7235f21cc4414c0321e70e7da76bde2058e942fa542a83",
+      "size": 1880
+    },
+    {
+      "cmd": [
+        "read",
+        "380-570",
+        "823-860"
+      ],
+      "ok": true,
+      "sha256": "739724b41ea2b8ac10533e250266962c68ba2afd04676eb95d073fdbec80b996",
+      "size": 10162
+    },
+    {
+      "attempt": "[\n  {\"old\":\"                if \\\"%\\\" in v:\",\"new\":\"                if v is None:\\n                    continue\\n                if \\\"%\\\" in v:\"},\n  {\"old\":\"                if \\\"$\\\" in v:\",\"new\":\"                if v is None:\\n                    continue\\n                if \\\"$\\\" in v:\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "de866b": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "2e2fe67feee254dfebec270e7d91df23f6d5ffd0cc3eb6ed4e3d95e70bd522a3",
+      "size": 1491
+    },
+    {
+      "cmd": [
+        "read",
+        "_sqrtprod",
+        "import ",
+        "ldexp",
+        "frexp",
+        "float_info"
+      ],
+      "ok": true,
+      "sha256": "a5f6a74bd0bc173fc2c6fade02f6e87824ac635e9c1f1d6dd9f892dc32c290ef",
+      "size": 1466
+    },
+    {
+      "cmd": [
+        "read",
+        "1680-1820",
+        "695-746"
+      ],
+      "ok": true,
+      "sha256": "9a2750565998147bcc92065a9c99c856200474df2912bfaac845a55b86ddb2dc",
+      "size": 8397
+    },
+    {
+      "attempt": "[{\"old\":\"    if not h:\\n        if x and y:\\n            # Non-zero inputs underflowed, so scale up, and recompute.\\n            # Scale:  1 / sqrt(sys.float_info.min * sys.float_info.epsilon)\\n            scale = 2.0 ** 537\\n            return _sqrtprod(scale * x, scale * y) / scale\\n        return h\",\"new\":\"    # A product of two binary64 values can have up to 106 significant\\n    # bits.  Below 2**-968, even the correction can lose bits to underflow.\\n    if h < 2.0 ** -484:\\n        if not x or not y:\\n            return h\\n        nx, dx = x.as_integer_ratio()\\n        ny, dy = y.as_integer_ratio()\\n        return _float_sqrt_of_frac(nx * ny, dx * dy)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "df3bcd": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "65dc18f2dcdba0909a3352d76ad98c17946a6b69b16a3cf6dd554760548bb768",
+      "size": 1895
+    },
+    {
+      "cmd": [
+        "read",
+        "160-348",
+        "550-685"
+      ],
+      "ok": true,
+      "sha256": "e60338003067cf07883d76eb0d3890c7f7116b193819a16913478f531dd0a342",
+      "size": 12312
+    },
+    {
+      "cmd": [
+        "read",
+        "_decolor",
+        "_action_max_length",
+        "648-686",
+        "_iter_indented_subactions"
+      ],
+      "ok": true,
+      "sha256": "10955507a8dbe808b3a862f169ccfa65ebdbf438a8e3ac417d906bf89f88b614",
+      "size": 3031
+    },
+    {
+      "attempt": "[{\"old\":\"            get_invocation = self._format_action_invocation\\n            invocation_lengths = [len(get_invocation(action)) + self._current_indent]\\n            for subaction in self._iter_indented_subactions(action):\\n                invocation_lengths.append(len(get_invocation(subaction)) + self._current_indent)\",\"new\":\"            def invocation_length(action):\\n                invocation = self._format_action_invocation(action)\\n                return len(self._decolor(invocation)) + self._current_indent\\n\\n            invocation_lengths = [invocation_length(action)]\\n            for subaction in self._iter_indented_subactions(action):\\n                invocation_lengths.append(invocation_length(subaction))\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "e1d0ae": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "6e898d91b30e164a6523e160b39beec236bd770cf65f86d4ec6fdc01b6ebf90c",
+      "size": 2215
+    },
+    {
+      "cmd": [
+        "read",
+        "1291-1456",
+        "__annotate__"
+      ],
+      "ok": true,
+      "sha256": "1680cb03c2449a4fce03603039d880b0595d226f37659257e32d7354fd482027",
+      "size": 7938
+    },
+    {
+      "attempt": "[{\"old\":\"    init_annotate = newcls.__init__.__annotate__\",\"new\":\"    init_annotate = getattr(newcls.__init__, \\\"__annotate__\\\", None)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "e29293": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "e13f58788b5dadb5997844fd42e78b27fe549d48bea23123a305be955310aab6",
+      "size": 1892
+    },
+    {
+      "cmd": [
+        "read",
+        "661-825",
+        "cached_property",
+        "import functools",
+        "196-217"
+      ],
+      "ok": true,
+      "sha256": "984c09a8d5e83056c10d8c36368fe04081487c426db9744c9904b9d6a852650c",
+      "size": 7921
+    },
+    {
+      "attempt": "[{\"old\":\"    elif ismethoddescriptor(obj) or isdatadescriptor(obj):\\n        name = obj.__name__\\n        cls = obj.__objclass__\",\"new\":\"    # Should be tested before ismethoddescriptor().\\n    elif isinstance(obj, functools.cached_property):\\n        name = obj.attrname\\n        cls = _findclass(obj.func)\\n        if cls is None or getattr(cls, name) is not obj:\\n            return None\\n    elif ismethoddescriptor(obj) or isdatadescriptor(obj):\\n        name = obj.__name__\\n        cls = obj.__objclass__\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "e33779": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "2a94dd4918dd463810c63233120e26f7bed5f260d61d41222c36f6c46c490144",
+      "size": 1581
+    },
+    {
+      "cmd": [
+        "read",
+        "_get_optional_kwargs",
+        "long_option_strings",
+        "prefix_chars"
+      ],
+      "ok": true,
+      "sha256": "6479a2cfa19923a381bc247817d00c5d2a66f0ceb60a5e3ef32976dabdb5948e",
+      "size": 1714
+    },
+    {
+      "cmd": [
+        "read",
+        "1634-1689",
+        "1776-1835",
+        "2613-2660"
+      ],
+      "ok": true,
+      "sha256": "eea20e807086d2f8dff1034a261d15dfa6f9665fef44c9b35f9c8cd9724ccd09",
+      "size": 8263
+    },
+    {
+      "attempt": "[{\"old\":\"            else:\\n                dest_option_string = option_strings[0]\\n            dest = dest_option_string.lstrip(self.prefix_chars)\",\"new\":\"            else:\\n                # With a single prefix, prefer the first multi-character name.\\n                dest_option_string = next(\\n                    (s for s in option_strings if len(s) > 2), option_strings[0])\\n            dest = dest_option_string.lstrip(self.prefix_chars)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "e485be": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "cf4e139ba7aece85ed2d502b3072c6352b6f525f22fb3c6d60c89d60d0583629",
+      "size": 1952
+    },
+    {
+      "cmd": [
+        "read",
+        "1-269"
+      ],
+      "ok": true,
+      "sha256": "7afc0528a25c8ad321cd16269f54e0d7fc945c8ab48d58fde262af4d787e2cfa",
+      "size": 11261
+    },
+    {
+      "cmd": [
+        "read",
+        "270-497"
+      ],
+      "ok": true,
+      "sha256": "cb6a3a1baf62b77d1cd72ecf5b8d4e781b73855b8b233ada2394040dbfa5562a",
+      "size": 9881
+    },
+    {
+      "cmd": [
+        "read",
+        "498-759"
+      ],
+      "ok": true,
+      "sha256": "dd0bbefd6b0252322ecaf2fbabed3cfc5ac22457f456bd22013666d579d243e2",
+      "size": 11812
+    },
+    {
+      "cmd": [
+        "read",
+        "757-947"
+      ],
+      "ok": true,
+      "sha256": "fafe777bc5b9f4614b9ea3377d86ccf6eeb0f9751fc22e7613234c81995a6cd4",
+      "size": 8639
+    },
+    {
+      "cmd": [
+        "read",
+        "_child_indent",
+        "allowance if last",
+        "max_width"
+      ],
+      "ok": true,
+      "sha256": "e59c598386305c9a881af02a1911cc79214d6fe10cefc9182985f0839d77a5f3",
+      "size": 1182
+    },
+    {
+      "cmd": [
+        "read",
+        "189-240",
+        "532-582"
+      ],
+      "ok": true,
+      "sha256": "875faf00b850a5b985e1b1d0e285863aec088ee1a5e77130af2a6d94e329c9b4",
+      "size": 4523
+    },
+    {
+      "cmd": [
+        "read",
+        "404-483",
+        "932-947"
+      ],
+      "ok": true,
+      "sha256": "f005489eaa2d32a784a52f68ac0485c761e96e7bb014bf56f9107102f9efb63a",
+      "size": 4026
+    },
+    {
+      "attempt": "[\n  {\"old\":\"class PrettyPrinter:\\n\",\"new\":\"class _ColumnTrackingStream:\\n    \\\"\\\"\\\"Track the current column separately from the block indentation.\\\"\\\"\\\"\\n\\n    def __init__(self, stream, column):\\n        self._stream = stream\\n        self.column = column\\n\\n    def write(self, text):\\n        result = self._stream.write(text)\\n        newline = text.rfind('\\\\n')\\n        if newline < 0:\\n            self.column += len(text)\\n        else:\\n            self.column = len(text) - newline - 1\\n        return result\\n\\n    def __getattr__(self, name):\\n        return getattr(self._stream, name)\\n\\n\\nclass PrettyPrinter:\\n\"},\n  {\"old\":\"        max_width = self._width - indent - allowance\\n\",\"new\":\"        column = indent\\n        if self._expand:\\n            # A key or other prefix occupies space on this line only.\\n            if not isinstance(stream, _ColumnTrackingStream):\\n                stream = _ColumnTrackingStream(stream, indent)\\n            column = stream.column\\n        max_width = self._width - column - allowance\\n\"},\n  {\"old\":\"        max_width1 = max_width = self._width - indent\\n        for i, line in enumerate(lines):\\n\",\"new\":\"        max_width = self._width - indent\\n        first_width = max_width\\n        if level > 1 and self._expand:\\n            first_width = self._width - stream.column\\n        for i, line in enumerate(lines):\\n            max_width1 = first_width if not chunks else max_width\\n\"},\n  {\"old\":\"                max_width2 = max_width\\n                current = ''\",\"new\":\"                max_width2 = first_width if not chunks else max_width\\n                current = ''\"},\n  {\"old\":\"                            chunks.append(repr(current))\\n                        current = part\",\"new\":\"                            chunks.append(repr(current))\\n                            max_width2 = max_width\\n                        current = part\"},\n  {\"old\":\"        for rep in _wrap_bytes_repr(object, self._width - indent, allowance):\",\"new\":\"        column = stream.column if self._expand else indent\\n        for rep in _wrap_bytes_repr(object, self._width - indent, allowance,\\n                                    self._width - column):\"},\n  {\"old\":\"def _wrap_bytes_repr(object, width, allowance):\\n    current = b''\",\"new\":\"def _wrap_bytes_repr(object, width, allowance, first_width=None):\\n    line_width = width if first_width is None else first_width\\n    current = b''\"},\n  {\"old\":\"        if i == last:\\n            width -= allowance\\n        if len(repr(candidate)) > width:\\n            if current:\\n                yield repr(current)\",\"new\":\"        if i == last:\\n            line_width -= allowance\\n        if len(repr(candidate)) > line_width:\\n            if current:\\n                yield repr(current)\\n                line_width = width\"},\n  {\"old\":\"        write = stream.write\\n        indent += self._indent_per_level\\n        delimnl = ',\\\\n' + ' ' * indent\",\"new\":\"        write = stream.write\\n        indent += self._indent_per_level\\n        if self._expand:\\n            # Only the comma follows the last value on its line.\\n            allowance = 1\\n        delimnl = ',\\\\n' + ' ' * indent\"},\n  {\"old\":\"    def _format_namespace_items(self, items, stream, indent, allowance, context, level):\\n        write = stream.write\",\"new\":\"    def _format_namespace_items(self, items, stream, indent, allowance, context, level):\\n        write = stream.write\\n        if self._expand:\\n            allowance = 1\"},\n  {\"old\":\"        indent += self._indent_per_level\\n        self._write_indent_padding(write)\\n        delimnl\",\"new\":\"        indent += self._indent_per_level\\n        self._write_indent_padding(write)\\n        if self._expand:\\n            allowance = 1\\n        delimnl\"},\n  {\"old\":\"                self._format(m, stream, indent, allowance + 1, context, level)\",\"new\":\"                self._format(m, stream, indent, 1 if self._expand else allowance + 1,\\n                             context, level)\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "e5604e": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "86fc9ab0872bb1bc82eda3486e1b4c4941d217156dcb67f7e66b9605e7f62612",
+      "size": 1926
+    },
+    {
+      "cmd": [
+        "read",
+        "3100-3260"
+      ],
+      "ok": true,
+      "sha256": "7316c45d42592e94e01370d2fc74a8ddc22a2d5173a30661f623cbbde30dc90c",
+      "size": 8104
+    },
+    {
+      "attempt": "[{\"old\":\"            if kwargs_param is not None:\\n                # Process our '**kwargs'-like parameter\",\"new\":\"            if kwargs_param is not None:\\n                # A keyword captured by **kwargs cannot supply a positional-only\\n                # argument with the same name.\\n                if not partial and pos_only_param_in_kwargs:\\n                    for param in pos_only_param_in_kwargs:\\n                        if param.default is _empty:\\n                            raise TypeError(\\n                                'missing a required positional-only argument: '\\n                                f'{param.name!r}')\\n                # Process our '**kwargs'-like parameter\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "f0c615": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "aad5fe091dbc6bad6e14b1309499d6f96fc0636635232628bf6a10ad0f082f8e",
+      "size": 2087
+    },
+    {
+      "cmd": [
+        "read",
+        "2728-2826",
+        "SUPPRESS"
+      ],
+      "ok": true,
+      "sha256": "696e58d2951d0568a86440eca9a3e2d0e8a17f48c8949f1ab82b70b6d48b498e",
+      "size": 5900
+    },
+    {
+      "cmd": [
+        "read",
+        "2170-2188",
+        "2242-2271",
+        "2460-2497"
+      ],
+      "ok": true,
+      "sha256": "f4150051eb1f73d1ebd5baab2e592bd02b1ae985fc4dc19eb3c69c61b4654617",
+      "size": 4635
+    },
+    {
+      "attempt": "[{\"old\":\"            if isinstance(value, str):\\n                value = self._get_value(action, value)\",\"new\":\"            if isinstance(value, str) and value is not SUPPRESS:\\n                value = self._get_value(action, value)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "f3b5a9": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3ae61afd1e851b87876a24a261ca1f935d90ef2bd766a8b544f972fcede81dc4",
+      "size": 1970
+    },
+    {
+      "cmd": [
+        "read",
+        "1639-1696",
+        "1833-1835",
+        "unknown action"
+      ],
+      "ok": true,
+      "sha256": "59b43e49b4d3d4eb298f833f5421b2e1c0a11c5d43fc00cbb61457c1e10249e1",
+      "size": 3152
+    },
+    {
+      "attempt": "[{\"old\":\"raise ValueError('unknown action {action_class!r}')\",\"new\":\"raise ValueError(f'unknown action {action_class!r}')\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "f3ef57": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "fa07dc8719bb852a0355e65b373482fffaf46a5774335983f6796ad8c8c80c39",
+      "size": 1950
+    },
+    {
+      "cmd": [
+        "read",
+        "520-750",
+        "_write_ftstring_inner",
+        "format_spec"
+      ],
+      "ok": true,
+      "sha256": "b0036cf2e9c7b7a6f171597ab86f91d0909ac7a4fc2c3557bc61760f37f6eb4d",
+      "size": 10938
+    },
+    {
+      "attempt": "[\n  {\"old\":\"            value = node.value.replace(\\\"{\\\", \\\"{{\\\").replace(\\\"}\\\", \\\"}}\\\")\\n\\n            if is_format_spec:\",\"new\":\"            value = node.value\\n            if is_format_spec:\"},\n  {\"old\":\"                value = value.replace(\\\"\\\\n\\\", \\\"\\\\\\\\n\\\")\\n            self.write(value)\",\"new\":\"                value = value.replace(\\\"\\\\n\\\", \\\"\\\\\\\\n\\\")\\n                # Doubled braces do not escape literal braces in format specs.\\n                value = value.replace(\\\"{\\\", \\\"\\\\\\\\x7b\\\").replace(\\\"}\\\", \\\"\\\\\\\\x7d\\\")\\n            else:\\n                value = value.replace(\\\"{\\\", \\\"{{\\\").replace(\\\"}\\\", \\\"}}\\\")\\n            self.write(value)\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "f5a0f4": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "a21d047f97e2fa75bdfe7544005973295903fbf360132803e169ff7adc4a1f11",
+      "size": 1635
+    },
+    {
+      "cmd": [
+        "read",
+        "format_spec",
+        "FormattedValue",
+        "JoinedStr",
+        "FSTRING",
+        "brace",
+        "templatestr"
+      ],
+      "ok": true,
+      "sha256": "157d262c242ec7ff55a5b8043004c506037c357402b0a021a840f14ae02c68fd",
+      "size": 983
+    },
+    {
+      "cmd": [
+        "read",
+        "485-705"
+      ],
+      "ok": true,
+      "sha256": "605924b5bb4d92eaa251137bff3a9084aa19abf06d3df10e9933645d42fd1601",
+      "size": 10698
+    },
+    {
+      "attempt": "[{\"old\":\"            value = node.value.replace(\\\"{\\\", \\\"{{\\\").replace(\\\"}\\\", \\\"}}\\\")\\n\\n            if is_format_spec:\",\"new\":\"            value = node.value\\n            if is_format_spec:\"},{\"old\":\"                value = value.replace(\\\"\\\\n\\\", \\\"\\\\\\\\n\\\")\\n            self.write(value)\",\"new\":\"                value = value.replace(\\\"\\\\n\\\", \\\"\\\\\\\\n\\\")\\n                # Doubled braces have a different meaning inside format specs.\\n                value = value.replace(\\\"{\\\", \\\"\\\\\\\\x7b\\\").replace(\\\"}\\\", \\\"\\\\\\\\x7d\\\")\\n            else:\\n                value = value.replace(\\\"{\\\", \\\"{{\\\").replace(\\\"}\\\", \\\"}}\\\")\\n            self.write(value)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "fb8566": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "82f7e1e3cae1112915d53f0c5ce1b27468e07b0075587b8c5b1e59203ecce757",
+      "size": 2116
+    },
+    {
+      "cmd": [
+        "read",
+        "2070-2105",
+        "2427-2627"
+      ],
+      "ok": true,
+      "sha256": "7807628068da7226c9261949f92a9d052177bbad9014ccdc9889d91579a68771",
+      "size": 11583
+    },
+    {
+      "cmd": [
+        "read",
+        "in obj.__mro__",
+        "obj in (",
+        "def _signature_get_user_defined_method",
+        "1880-1955",
+        "670-699"
+      ],
+      "ok": true,
+      "sha256": "2313143997d5664b2ee8c6010e925dee0562d54a8209aa7beeccfb084e9fa569",
+      "size": 4800
+    },
+    {
+      "cmd": [
+        "read",
+        " in _static_getmro",
+        "_is_type(",
+        "type in ",
+        "type not in ",
+        "obj == ",
+        "obj != "
+      ],
+      "ok": true,
+      "sha256": "e296e5e7218801a43ea4026a1639189e442a5476bdd3b55e8c354cd9d8da6f43",
+      "size": 437
+    },
+    {
+      "cmd": [
+        "read",
+        "1700-1815"
+      ],
+      "ok": true,
+      "sha256": "91b6fda280e61bb225adb7391bfe4defd29205e0578fbdc322add70af67fd30d",
+      "size": 5115
+    },
+    {
+      "attempt": "[{\"old\":\"            obj in (type, object))\",\"new\":\"            obj is type or obj is object)\"},{\"old\":\"        if type not in obj.__mro__:\",\"new\":\"        if all(base is not type for base in obj.__mro__):\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "fc63fe": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3ef1105fc995f760b4ca2825f8644a9bee5c9cadb1baa1cdd25867036934c035",
+      "size": 1836
+    },
+    {
+      "cmd": [
+        "read",
+        "def __dir__",
+        "680-830",
+        "_member_map_"
+      ],
+      "ok": true,
+      "sha256": "f8366a25a839fa5c6502846dac4c4df3177be3bef7aafca504eec82cd6dfd39d",
+      "size": 8318
+    },
+    {
+      "cmd": [
+        "read",
+        "Flag is not None",
+        "292-322",
+        "1288-1320",
+        "Flag = None"
+      ],
+      "ok": true,
+      "sha256": "ec07135eae6575a7ac21c6a90a0c8349d4c3e1b01a4aceb53be44393b4509808",
+      "size": 3658
+    },
+    {
+      "attempt": "[{\"old\":\"    def __dir__(cls):\\n        interesting = set([\\n                '__class__', '__contains__', '__doc__', '__getitem__',\\n                '__iter__', '__len__', '__members__', '__module__',\\n                '__name__', '__qualname__',\\n                ]\\n                + cls._member_names_\\n                )\",\"new\":\"    def __dir__(cls):\\n        interesting = {\\n                '__class__', '__contains__', '__doc__', '__getitem__',\\n                '__iter__', '__len__', '__members__', '__module__',\\n                '__name__', '__qualname__',\\n                }\\n        if Flag is not None and issubclass(cls, Flag):\\n            # Include named combinations, zero-valued members, and aliases.\\n            interesting.update(cls._member_map_)\\n        else:\\n            interesting.update(cls._member_names_)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "fc9486": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "96ca122fb040b39a18721ce05cda7ef0f5afd15bcc3bcbe4195e201018bd6f21",
+      "size": 1924
+    },
+    {
+      "cmd": [
+        "read",
+        "835-1080"
+      ],
+      "ok": true,
+      "sha256": "1e6dd6092c878a0fe30251b173086f433c14821733a4246bbb9fbdc808e7b377",
+      "size": 12278
+    },
+    {
+      "cmd": [
+        "read",
+        "1072-1200",
+        "functools",
+        "unwrap",
+        "cache",
+        "80-135"
+      ],
+      "ok": true,
+      "sha256": "35a2bec537ca7279284ef92a111d3d782a4ca8a67c64249933b0ec96f5420c10",
+      "size": 9299
+    },
+    {
+      "cmd": [
+        "read",
+        "property",
+        "_is_routine",
+        "ismethod",
+        "__wrapped__",
+        "isfunction"
+      ],
+      "ok": true,
+      "sha256": "804e1a3f86435cd8886b42bfd4b5c131bf7d6fe0c1045c88c164d2fa42a20c4a",
+      "size": 572
+    },
+    {
+      "attempt": "[\n  {\"old\":\"import difflib\\nimport inspect\",\"new\":\"import difflib\\nimport functools\\nimport inspect\"},\n  {\"old\":\"        elif module is None:\\n            module = inspect.getmodule(obj)\",\"new\":\"        elif module is None:\\n            module = inspect.getmodule(\\n                obj.func if isinstance(obj, functools.cached_property) else obj)\"},\n  {\"old\":\"            file = inspect.getsourcefile(obj)\",\"new\":\"            source_obj = self._get_source_object(obj)\\n            file = inspect.getsourcefile(source_obj)\"},\n  {\"old\":\"                file = inspect.getfile(obj)\",\"new\":\"                file = inspect.getfile(source_obj)\"},\n  {\"old\":\"        if module is None:\\n            return True\\n        elif inspect.getmodule(object) is not None:\",\"new\":\"        if isinstance(object, functools.cached_property):\\n            object = object.func\\n        if module is None:\\n            return True\\n        elif inspect.getmodule(object) is not None:\"},\n  {\"old\":\"        maybe_routine = obj\\n        try:\\n            maybe_routine = inspect.unwrap(maybe_routine)\\n        except ValueError:\\n            pass\\n        return inspect.isroutine(maybe_routine)\",\"new\":\"        return inspect.isroutine(self._unwrap(obj))\\n\\n    @staticmethod\\n    def _unwrap(obj):\\n        try:\\n            return inspect.unwrap(obj)\\n        except ValueError:\\n            # A wrapper loop prevents unwrapping.\\n            return obj\\n\\n    def _get_source_object(self, obj):\\n        \\\"\\\"\\\"Find the object whose source contains the docstring.\\\"\\\"\\\"\\n        if isinstance(obj, property):\\n            obj = obj.fget\\n        elif isinstance(obj, functools.cached_property):\\n            obj = obj.func\\n        if inspect.ismethod(obj):\\n            obj = obj.__func__\\n        # A decorated function may be a callable object without __code__.\\n        if callable(obj) and not inspect.isclass(obj):\\n            obj = self._unwrap(obj)\\n        return obj\"},\n  {\"old\":\"                      isinstance(val, property)) and\",\"new\":\"                      isinstance(val, (property, functools.cached_property))) and\"},\n  {\"old\":\"        if inspect.ismethod(obj): obj = obj.__func__\\n        if isinstance(obj, property):\\n            obj = obj.fget\\n        if inspect.isfunction(obj) and getattr(obj, '__doc__', None):\\n            # We don't use `docstring` var here, because `obj` can be changed.\\n            obj = inspect.unwrap(obj)\",\"new\":\"        obj = self._get_source_object(obj)\\n        if inspect.isfunction(obj) and getattr(obj, '__doc__', None):\"}\n]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "fca91a": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "c730776e724ff10c14dc449d038502c951c4568ffea68cd8dcf4bb4838147bce",
+      "size": 2031
+    },
+    {
+      "cmd": [
+        "read",
+        "170-300",
+        "1620-1641",
+        "_wrap_strftime("
+      ],
+      "ok": true,
+      "sha256": "226b74faa39294906b7509707e5c4a3fbfa1bd35f3e180636ac23323e786c156",
+      "size": 6894
+    },
+    {
+      "attempt": "[{\"old\":\"object.year < 1000 and _need_normalize_century()\",\"new\":\"timetuple[0] < 1000 and _need_normalize_century()\"},{\"old\":\"                        year = object.year\\n\",\"new\":\"                        year = timetuple[0]\\n\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "ffa3ed": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "3aca9b31990fa5d6b587bcb296451834e77faecd61ec98212ee22d57d37b7042",
+      "size": 2470
+    },
+    {
+      "cmd": [
+        "read",
+        "2161-2197",
+        "2247-2264",
+        "2450-2505",
+        "2743-2812",
+        "SUPPRESS"
+      ],
+      "ok": true,
+      "sha256": "2cdabe22b7e86a2a51aa02df36aaa99633b3cd98bbe9650af4810793b25d1db6",
+      "size": 10307
+    },
+    {
+      "attempt": "[{\"old\":\"            if isinstance(value, str):\\n                value = self._get_value(action, value)\",\"new\":\"            if value is not SUPPRESS and isinstance(value, str):\\n                value = self._get_value(action, value)\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ],
+  "ffe735": [
+    {
+      "cmd": [
+        "issue"
+      ],
+      "ok": true,
+      "sha256": "26aae0e6745f017cab3d404219af84a343ec11cb0ae1913bef821a78b15ac304",
+      "size": 1904
+    },
+    {
+      "cmd": [
+        "read",
+        "1926-1949",
+        "2425-2625"
+      ],
+      "ok": true,
+      "sha256": "3b3d88930b9ce4bbeb0fb29581af72742c347038840d559973b35451559eb10c",
+      "size": 11066
+    },
+    {
+      "cmd": [
+        "read",
+        "196-217",
+        "670-699",
+        "1911-1925",
+        "1950-2001",
+        "_descriptor_get",
+        "_NonUserDefinedCallables",
+        "_signature_is_builtin"
+      ],
+      "ok": true,
+      "sha256": "f16d8d4e9c8a206745c7efdf02589411929155df899cd545f3539eb63d1bb128",
+      "size": 6007
+    },
+    {
+      "cmd": [
+        "read",
+        "2030-2080",
+        "2400-2424"
+      ],
+      "ok": true,
+      "sha256": "fb1fa3d40d42fbb372df03a17511b7ca2d99e9e35edb878a79ac7d04dac90d9b",
+      "size": 3272
+    },
+    {
+      "attempt": "[{\"old\":\"    if follow_wrapper_chains:\\n        meth = unwrap(meth, stop=(lambda m: hasattr(m, \\\"__signature__\\\")\\n                                  or _signature_is_builtin(m)))\\n    if isinstance(meth, _NonUserDefinedCallables):\",\"new\":\"    target = meth\\n    if follow_wrapper_chains:\\n        target = unwrap(meth, stop=(lambda m: hasattr(m, \\\"__signature__\\\")\\n                                    or _signature_is_builtin(m)))\\n    if isinstance(target, _NonUserDefinedCallables):\"},{\"old\":\"    if method_name != '__new__':\\n        meth = _descriptor_get(meth, cls)\\n        if follow_wrapper_chains:\\n            meth = unwrap(meth, stop=lambda m: hasattr(m, \\\"__signature__\\\"))\\n    return meth\",\"new\":\"    if method_name == '__new__':\\n        return target\\n\\n    # Binding is determined by the descriptor stored on the class.  Keep\\n    # bound methods intact so _signature_from_callable can skip the receiver\\n    # after following the wrapper chain on the underlying function.\\n    meth = _descriptor_get(meth, cls)\\n    if follow_wrapper_chains:\\n        meth = unwrap(meth, stop=(lambda m: hasattr(m, \\\"__signature__\\\")\\n                                  or isinstance(m, types.MethodType)))\\n    return meth\"}]\n",
+      "cmd": [
+        "submit"
+      ],
+      "ok": true,
+      "sha256": "24cf576987b0e2a35eb30af21f324bdff6866cf764c133083aa9e4ddeb663dbd",
+      "size": 10
+    }
+  ]
+}

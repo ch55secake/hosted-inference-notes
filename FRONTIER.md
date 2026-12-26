@@ -36,6 +36,9 @@ no external submission or review status implied.
   whether switching a Claude Code setting after failure beats repeating.
 * [40 · Two reruns](preprints/40-two-reruns.pdf) measures how often the
   choice of a baseline run changes a configuration decision.
+* [41 · Source locations](preprints/41-source-locations.pdf) tests short
+  lists of names and ranges. The [local tool](supplement/research-map/README.md)
+  can produce them without executing the selected file.
 
 ## Evidence and overlap
 
@@ -52,8 +55,9 @@ Each source row counts once even when a later study reuses it. The two
 HalfToken subsets are disjoint. Public labels, task selection, effort,
 telemetry and grading rules vary. Records from the same issue can be
 dependent. These counts give coverage, with no pooled performance claim.
-Paper 37 has its own 54 fresh agent sessions and no serving-model
-attribution. None of the archived programs is executed by the analyses.
+Papers 37 and 41 add 54 and 84 live repair sessions respectively, with
+no verified serving-model attribution. The same eighteen issues recur
+across those papers. Paper 41 also includes sixteen new issues. None of the archived programs is executed by the analyses.
 
 ## Verify offline
 
@@ -65,12 +69,17 @@ python3 -B supplement/verify_frontier.py 30 36 --verbose
 ```
 
 To repeat the behavioral checks on the reviewed edits with CPython 3.15.3,
-use `python3 -B supplement/research-slices/verify.py --retest`. The
+run the following commands in a trusted disposable environment. The
 default checks do not execute submitted repairs.
 
-The first command uses bundled observations, digests, frozen estimates and
-unit tests. The second selects two studies. Neither command calls a model
-or downloads data. Some studies release aggregates only. The individual
+```sh
+python3 -B supplement/research-slices/verify.py --retest
+python3 -B supplement/research-map/verify.py --retest
+```
+
+The general verifier uses bundled observations, digests, frozen estimates
+and unit tests. The numbered example selects two studies. No command
+above calls a model or downloads data. Some studies release aggregates only. The individual
 study guides distinguish arithmetic and fixture checks from regeneration
 with separate pinned input archives. Full model traces are not distributed.
 
