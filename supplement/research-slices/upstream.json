@@ -1,0 +1,60 @@
+{
+  "tag": "v3.15.3",
+  "files": {
+    "LICENSE.txt": {
+      "path": "LICENSE",
+      "blob": "20cf39097c68baa17cc566b64e76d34ebf034044",
+      "installed": "20cf39097c68baa17cc566b64e76d34ebf034044"
+    },
+    "argparse.py": {
+      "path": "Lib/argparse.py",
+      "blob": "bae204ac5a4d24f5785ac86973369ac11c2a5c69",
+      "installed": "bae204ac5a4d24f5785ac86973369ac11c2a5c69"
+    },
+    "configparser.py": {
+      "path": "Lib/configparser.py",
+      "blob": "930afd4b5311cca21c868a4d064f20ad130f711b",
+      "installed": "930afd4b5311cca21c868a4d064f20ad130f711b"
+    },
+    "dataclasses.py": {
+      "path": "Lib/dataclasses.py",
+      "blob": "ac5ec129b4bc0650f7c6ffdc501b481f46d03c8a",
+      "installed": "ac5ec129b4bc0650f7c6ffdc501b481f46d03c8a"
+    },
+    "enum.py": {
+      "path": "Lib/enum.py",
+      "blob": "f536a3eae2b6e356dc8c042d9bfcc3aa2fe1d8d5",
+      "installed": "f536a3eae2b6e356dc8c042d9bfcc3aa2fe1d8d5"
+    },
+    "fractions.py": {
+      "path": "Lib/fractions.py",
+      "blob": "c1b12e7a1c091c698b7398986ca1f3c95eb69204",
+      "installed": "c1b12e7a1c091c698b7398986ca1f3c95eb69204"
+    },
+    "functools.py": {
+      "path": "Lib/functools.py",
+      "blob": "c5aaa15f3d5e3349811c81870a0a1e6d6227ff9a",
+      "installed": "c5aaa15f3d5e3349811c81870a0a1e6d6227ff9a"
+    },
+    "inspect.py": {
+      "path": "Lib/inspect.py",
+      "blob": "945f696bf0abe177a6a598c5fdf7e5a5be2a673d",
+      "installed": "945f696bf0abe177a6a598c5fdf7e5a5be2a673d"
+    },
+    "pprint.py": {
+      "path": "Lib/pprint.py",
+      "blob": "6b574218277a57321af9015213867fd79564bc37",
+      "installed": "6b574218277a57321af9015213867fd79564bc37"
+    },
+    "statistics.py": {
+      "path": "Lib/statistics.py",
+      "blob": "01ca6c51dafcafe7aa69567270619e6c4559956a",
+      "installed": "01ca6c51dafcafe7aa69567270619e6c4559956a"
+    },
+    "textwrap.py": {
+      "path": "Lib/textwrap.py",
+      "blob": "41366fbf443a4fc46768a6745d0b9e64c1d3b056",
+      "installed": "41366fbf443a4fc46768a6745d0b9e64c1d3b056"
+    }
+  }
+}
