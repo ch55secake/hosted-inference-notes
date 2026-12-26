@@ -36,19 +36,27 @@ See the [765-trial audit](supplement/research-claude-bench/README.md)
 and the [follow-up comparisons](supplement/research-frontier/robustness.md).
 All amounts are estimates from recorded runs.
 
-A
-[project reservation](supplement/research-claude-sources/reservation.md)
-keeps 110 TestSuiteBench projects from 102 owners for a comparison of
-reasoning effort. All runs from the same owner stay together. The
-[release pins](supplement/research-claude-sources/pins.json) identify
-the public sources. The [fixed dispatch rule](supplement/research-claude-sources/protocol.md)
-uses only specification length. It must beat a random choice of
-reasoning settings at the same expected cost. A [cost audit](supplement/research-claude-sources/usage-clarification.md)
-distinguishes whole-session usage from the last reply.
+The [Zero2Repo transfer](supplement/research-transfer/protocol.md)
+checks the two orders with Claude 5.5 on 50 repository construction
+projects. A [separate comparison](supplement/research-transfer/astra.md)
+checks time with GPT-6.3 Astra.
 
-An independent [tool replay](supplement/research-parallel/protocol.md)
-will measure repeated reads and the cost of launching a utility to
-write text that a command already contains.
+[32 · Can specification length guide reasoning effort?](preprints/32-reasoning-effort.pdf)
+On 110 held-out TestSuiteBench applications, selecting low or medium
+effort by specification length saved 7.9% against constant medium for
+Astra at similar average test scores. Its edge over an equally costly
+random mixture was inconclusive and changed sign with Opus 5.5.
+[The cost audit](supplement/research-claude-sources/README.md)
+shows why the last local usage record understated aggregate Opus
+costs by 36.4% across 990 runs.
+
+[33 · Eliminating a utility launch from literal file writes](preprints/33-literal-writes.pdf)
+A restricted shell rewrite matched 1,149 Sonnet and 2,037 Opus
+commands in consistently labelled 5.6 sessions. The
+[tool replay and timing study](supplement/research-parallel/README.md)
+found small local savings under explicit shell assumptions. Reusing
+a file view across attempts could return stale text even after two
+earlier attempts agreed.
 
 ## Earlier studies and paused experiments
 

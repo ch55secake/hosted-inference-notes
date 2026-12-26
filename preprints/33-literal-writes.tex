@@ -1,0 +1,443 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,textcomp}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Eliminating a Utility Launch from Literal File Writes},
+  pdfauthor={},
+  pdfsubject={Working paper 33},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\belowcaptionskip}{4pt}
+\setlength{\tabcolsep}{5pt}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\newcommand{\sq}{\textquotesingle{}}
+\title{Eliminating a Utility Launch from Literal File Writes}
+\author{}
+\date{26 December 2026}
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begin{center}
+    {\LARGE\@title\par}
+    \vspace{0.7em}{\large\@date\par}
+  \end{center}}
+\makeatother
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Coding agents often pass a shell the entire text of a file to write.
+We test a local rewrite that performs the write with a Bash builtin
+and leaves the remaining commands intact. On 40 held-out Terminal-Bench
+tasks, 1,149 of 16,439 Claude Sonnet 5.6 tool calls matched the rule.
+On Sonnet, even a cache of the file bodies had zero hits.
+The rewrite could therefore avoid 6.99 external utility invocations
+per 100 tool calls (task bootstrap interval 5.00--9.51).
+The corresponding estimates were 12.54 for Claude Opus 5.6 and zero for
+GPT-6.3 Astra. In 84 paired synthetic checks the file bytes, permissions
+and tested shell behavior matched. On one host the rewrite saved a median
+1.10--1.78 milliseconds at three sizes through 8 KiB and slowed larger
+writes. Reusing file reads by exact arguments across retries produced
+different replies even after two earlier trials agreed. These results
+support a narrow implementation change under explicit conditions.
+It saves no model requests or agent tool calls.
+\end{abstract}
+
+\section{Which work can a tool runner avoid?}
+
+An agent can save a program and run it with one shell call. The write
+often launches a separate utility even though the agent supplied every
+byte. A runner could put these bytes to use on the very first attempt.
+How often would this help? Could a cache also reuse observations when
+later attempts ask to read the same files?
+
+Shell compilers such as PaSh-JIT use runtime information to account for
+dynamic state~\cite{kallas}. We test one local transformation. Traces
+establish how often the syntax occurs. An experiment on synthetic data
+measures what an avoided utility launch is worth. Separate replay tests
+compare predictions from a read cache with the replies actually returned.
+
+\section{A write with a known body}
+
+In this example both commands write a line of text and count the bytes
+in the file. The runner can substitute the block on the right under the
+conditions below.
+
+\begin{center}
+\small
+\begin{tabular}{@{}l@{\hspace{28pt}}l@{}}
+\toprule
+Original command & Rewritten command\\
+\midrule
+\texttt{cat > note <{}<\sq END\sq} &
+\texttt{printf \sq\%s\%.0s\sq{} \sq O\sq\textbackslash\sq\sq Brien finished 50\%}\\
+\texttt{O\sq Brien finished 50\%} &
+\texttt{\sq{} cat > note}\\
+\texttt{END} & \\
+\texttt{wc -c < note} & \texttt{wc -c < note}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Recognition.}
+The direct rule accepts a leading \texttt{cat} without file arguments
+and exactly two redirections, in either order. One supplies a
+here-document with a quoted identifier as delimiter. The other appends
+to or overwrites a simple file path. Reject background and interactive
+requests, substitutions in the destination, parent components, unquoted
+delimiters and tab-stripping here-documents. Bound the nonempty UTF-8
+body at 64 KiB and each command at 96 KiB before and after the rewrite.
+Only the first write is eligible. Preserve the suffix byte for byte.
+A secondary rule also permits a preceding literal change of directory.
+
+\paragraph{Local equivalence.}
+Suppose an ordinary noninteractive Bash resolves \texttt{cat} to an
+external copy utility and \texttt{printf} to its builtin. Require an
+isolated regular file and successful redirections and writes. The
+quoted delimiter prevents expansion of the body~\cite{bash}. With
+no operands, \texttt{cat} copies its standard input to standard
+output~\cite{cat}. To reproduce these bytes, single-quote the body and
+replace each apostrophe with a closing quote, an escaped apostrophe
+and a new opening quote. The first string conversion prints this one
+literal argument in full. The second consumes the final argument
+\texttt{cat} with precision zero~\cite{printf}, preserving Bash's
+previous-argument variable \verb|$_|. The extra blank line keeps
+subsequent line numbers fixed. Both writes return success and leave
+the same bytes under the same redirect.
+
+This argument covers only the stated effects. Shell hooks, tracing,
+history expansion, observers of process identity, timing or command
+source, and concurrent file access can distinguish the programs. An
+error might also change diagnostics. A host must enforce the conditions
+and keep the original agent request in its log. Syntax alone cannot
+certify them.
+
+\section{A fixed comparison on agent trajectories}
+
+We used 51 of the 66 tasks in three public
+Terminal-Bench 4.1.0 jobs~\cite{bench}. A task-name screen excluded
+15 sensitive or uncertain tasks before the comparison. A fixed hash
+order assigned 11 tasks to development and 40 to evaluation. The
+development sample informed the grammar and the selection of Sonnet
+as primary. An exploratory study of repeated reads in SWE-TaskFlow
+motivated the cache controls. The tasks overlap earlier analyses in this collection. The plan and implementation were frozen in the
+project repository before this held-out replay.
+
+Each job scheduled five attempts per task. Claude Code 2.1.354 was the
+agent for Sonnet and Opus, and Codex 0.177.1 for Astra. We counted
+tool invocations in the agent steps of the recorded ATIF
+trajectories~\cite{atif}. We required the model name in the header and
+every named agent step to match the requested model, with at least one
+named step. All 600 files were present. Thirteen Opus trials failed this
+test, including all five trials on one task. The main analysis therefore
+covers 587 attempts and 45,556 tool calls. Eligibility is independent of
+task success. We used no grades and ran no archived commands.
+
+\paragraph{Estimand.}
+For task $i$ let $T_i$ count every tool invocation, including tools other
+than the shell. Let $D_i$ count direct writes. Credit an optimistic
+cache with $B_i$ hits, one for each recurrence of the same eligible
+body within a task and system, even when the destination, write mode
+or continuation differs. This assumes the cache can implement the
+required write on every hit without launching the utility. The extra
+opportunity per 100 tool calls is
+\[
+       R=100\,\frac{\sum_i (D_i-B_i)}{\sum_i T_i}.
+\]
+The numerator counts distinct eligible bodies across task-specific
+caches. Their counts are invariant to the order of the five attempts.
+A second control requires the entire eligible command to repeat.
+
+We resampled 40 whole tasks with replacement 10,000 times using the
+same draws for each comparison. The 250th and 9,750th sorted values
+give descriptive 95\% percentile intervals. These assume comparable
+independent tasks. Heavy tool users contribute more to $R$. The
+selected tasks and versions limit generalization, and the transfer
+checks carry no adjustment for multiple comparisons.
+
+\section{Frequency and practical scale}
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Held-out opportunity for one fewer external utility
+invocation. Shell is the subset of all tools sent to a shell.
+Direct counts eligible commands. Reuse credits the body cache.
+The last column reports $R$ and its task bootstrap interval.}
+\label{tab:primary}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+System & Trials & Shell & All tools & Direct & Reuse & Extra per 100 tools \\
+\midrule
+% BEGIN primary
+Sonnet & 200 & 12,680 & 16,439 & 1,149 & 0 & 6.99 [5.00, 9.51] \\
+Opus & 187 & 14,628 & 16,232 & 2,037 & 2 & 12.54 [9.30, 16.45] \\
+Astra & 200 & 9,114 & 12,885 & 0 & 0 & 0.00 [0.00, 0.00] \\
+% END primary
+\bottomrule
+\end{tabular}
+\end{table}
+
+No direct command repeated within a task and system. Both body cache hits were on Opus
+(Table~\ref{tab:primary}). Sonnet averaged 6.99 eligible invocations per
+100 tools and Opus 12.55 before subtracting reuse. These are 9.06 and
+13.93 per 100 shell calls, respectively. Astra supplied no matches in
+9,114 shell requests. Its degenerate bootstrap interval describes the
+observed sample only. As a scale check, zero events in 40 independent
+tasks leaves a one-sided 95\% upper bound of
+$1-0.05^{1/40}=7.2\%$ on the probability of any match in a new task.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Reach of the direct rule and alternative scopes. Trials and
+tasks count those with at least one direct write among those observed.
+Clear removes missing or flagged results. Small restricts bodies to
+8 KiB. Extended also admits a preceding change of directory. The final
+column averages direct matches over all included attempts.}
+\label{tab:scope}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+System & Trials & Tasks & Clear & Small & Extended & Per trial\\
+\midrule
+% BEGIN sensitivity
+Sonnet & 123/200 & 36/40 & 1,116 & 1,133 & 2,829 & 5.75 \\
+Opus & 143/187 & 38/39 & 1,977 & 1,935 & 3,570 & 10.89 \\
+Astra & 0/200 & 0/40 & 0 & 0 & 0 & 0.00 \\
+% END sensitivity
+\bottomrule
+\end{tabular}
+\end{table}
+
+The broader grammar in Table~\ref{tab:scope} presumes the shell reaches
+the write after changing directories. A command's error flag can
+reflect a later operation. In fact 3,175 of the 3,186 direct writes
+continued with further commands. The substitution increased the byte
+length of matched shell requests by 4.3\% for Sonnet and 4.2\% for Opus.
+Adding just the explicitly Opus-labelled steps from eight mixed trials
+changes the direct count to 2,144 of 16,843 tools, or 12.73 per 100.
+Across tasks with tool calls, the median direct rates were 5.62 for
+Sonnet and 15.03 for Opus.
+
+\section{A controlled measurement}
+
+We instrumented the external utility on authored fixtures. Seven bodies,
+two redirection modes and three forms of the command ran on Bash 3.2
+and 5.3. They included multiline UTF-8, apostrophes, literal shell syntax
+and a 64 KiB body. Across all 84 paired comparisons the original invoked
+the external utility once and the substitute never did. The resulting
+bytes, file mode, exit status, standard output and standard error matched.
+The continuation exposed the status, previous argument, line number
+and pipeline status before deliberately returning a nonzero code.
+
+For timing we removed instrumentation and started a fresh Bash 5.3.9
+on Apple silicon for each run. The timed section included recognition
+and rewriting on the intervention side. We verified each file outside
+the timer. The 40 pairs per size used randomized, balanced order.
+The input was fixed synthetic text with apostrophes and backslashes.
+The continuation was a shell no-op.
+
+\begin{figure}[ht]
+\centering
+\small
+\setlength{\unitlength}{1pt}
+\begin{picture}(398,136)(0,-6)
+% BEGIN timing
+\put(0.00,123.00){\makebox(0,0)[l]{\textbf{Bytes}}}
+\put(184.00,123.00){\makebox(0,0){\textbf{Paired time saved (ms)}}}
+\put(323.00,123.00){\makebox(0,0){\textbf{Median}}}
+\put(376.00,123.00){\makebox(0,0){\textbf{Wins}}}
+\put(70.00,0.00){\makebox(0,0){$-3$}}
+\put(70.00,8.00){\line(0,1){4}}
+\put(108.00,0.00){\makebox(0,0){$-2$}}
+\put(108.00,8.00){\line(0,1){4}}
+\put(146.00,0.00){\makebox(0,0){$-1$}}
+\put(146.00,8.00){\line(0,1){4}}
+\put(184.00,0.00){\makebox(0,0){$0$}}
+\put(184.00,8.00){\line(0,1){4}}
+\put(222.00,0.00){\makebox(0,0){$1$}}
+\put(222.00,8.00){\line(0,1){4}}
+\put(260.00,0.00){\makebox(0,0){$2$}}
+\put(260.00,8.00){\line(0,1){4}}
+\put(298.00,0.00){\makebox(0,0){$3$}}
+\put(298.00,8.00){\line(0,1){4}}
+\put(70.00,12.00){\line(1,0){228}}
+\multiput(184,12)(0,4){26}{\line(0,1){1.5}}
+\put(40.00,103.00){\makebox(0,0)[r]{128}}
+\put(232.10,103.00){\line(1,0){29.46}}
+\put(232.10,100.50){\line(0,1){5}}
+\put(261.55,100.50){\line(0,1){5}}
+\put(247.55,103.00){\circle*{4.8}}
+\put(323.00,103.00){\makebox(0,0){$1.67$}}
+\put(376.00,103.00){\makebox(0,0){40/40}}
+\put(40.00,84.00){\makebox(0,0)[r]{1,024}}
+\put(234.43,84.00){\line(1,0){29.75}}
+\put(234.43,81.50){\line(0,1){5}}
+\put(264.18,81.50){\line(0,1){5}}
+\put(251.59,84.00){\circle*{4.8}}
+\put(323.00,84.00){\makebox(0,0){$1.78$}}
+\put(376.00,84.00){\makebox(0,0){40/40}}
+\put(40.00,65.00){\makebox(0,0)[r]{8,192}}
+\put(209.89,65.00){\line(1,0){31.20}}
+\put(209.89,62.50){\line(0,1){5}}
+\put(241.09,62.50){\line(0,1){5}}
+\put(225.86,65.00){\circle*{4.8}}
+\put(323.00,65.00){\makebox(0,0){$1.10$}}
+\put(376.00,65.00){\makebox(0,0){40/40}}
+\put(40.00,46.00){\makebox(0,0)[r]{32,768}}
+\put(149.84,46.00){\line(1,0){32.69}}
+\put(149.84,43.50){\line(0,1){5}}
+\put(182.53,43.50){\line(0,1){5}}
+\put(170.87,46.00){\circle*{4.8}}
+\put(323.00,46.00){\makebox(0,0){$-0.35$}}
+\put(376.00,46.00){\makebox(0,0){4/40}}
+\put(40.00,27.00){\makebox(0,0)[r]{65,536}}
+\put(81.53,27.00){\line(1,0){26.39}}
+\put(81.53,24.50){\line(0,1){5}}
+\put(107.91,24.50){\line(0,1){5}}
+\put(96.89,27.00){\circle*{4.8}}
+\put(323.00,27.00){\makebox(0,0){$-2.29$}}
+\put(376.00,27.00){\makebox(0,0){0/40}}
+% END timing
+\end{picture}
+\caption{Measured elapsed time for the original command minus the
+rewritten command on one machine. Dots show paired medians and bars
+span the empirical 10th to 90th percentiles. Wins count faster rewrites.
+The axis measures milliseconds per synthetic shell request.}
+\label{fig:time}
+\end{figure}
+
+Figure~\ref{fig:time} shows a reversal. At the three smaller sizes
+all 120 rewrites were faster. At the two larger sizes only four of
+80 were faster. Extra parsing and quoting can offset an avoided launch.
+This motivated the exploratory 8 KiB column in Table~\ref{tab:scope}.
+It retains 98.6\% of Sonnet matches and 95.0\% of Opus matches.
+The size threshold is specific to these fixtures.
+
+At 1,024 bytes the median elapsed times were 6.37 milliseconds with
+the external utility and 4.63 with the builtin. At 65,536 bytes they
+were 6.56 and 8.94 milliseconds. The chart takes differences within
+pairs before finding medians. Neither condition includes time to send a
+tool request or to run a useful continuation. A deployment would
+also pay to check commands that do not match.
+
+\paragraph{What would one second per attempt require?}
+Even if every direct match were eligible and on the critical path,
+with zero overhead elsewhere, saving one second on average would
+require $1000$ milliseconds divided by the mean direct count per trial.
+That is 174 milliseconds per Sonnet write and 92 per Opus write. We did not measure end-to-end latency.
+
+\section{Can an earlier file read replace a new one?}
+
+The two Claude jobs offered a separate \texttt{Read} interface. We
+keyed a memo by the entire argument object within a system and task,
+saving successful structured text results. Sonnet had 983 such results
+in 1,952 reads and Opus 153 in 1,118. For each eligible prediction we
+checked the returned content, file metadata and status. Missing or
+unverifiable replies counted as failures. We compared with the latest
+earlier step in the same trial, or the last stored value from an earlier
+trial in a fixed order by trial identifier. A stricter rule required at
+least two completed trials with stored values and no disagreement
+among their final stored values. Sibling calls could not see each other.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Different replies per prediction and affected tasks per
+task with a prediction. Every counted disagreement changed the
+visible content. Astra had no calls to this interface.}
+\label{tab:read}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Sonnet} & \multicolumn{2}{c}{Opus}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+History & Calls & Tasks & Calls & Tasks\\
+\midrule
+% BEGIN memo
+Earlier step & 12/26 & 8/10 & 2/2 & 2/2 \\
+Earlier trial & 43/325 & 15/26 & 15/35 & 8/9 \\
+Agreement & 2/159 & 2/17 & 0/2 & 0/2 \\
+% END memo
+\bottomrule
+\end{tabular}
+\end{table}
+
+Even after two earlier trials agreed, Sonnet received different
+content twice (Table~\ref{tab:read}). Order matters. In an exploratory
+enumeration of every ordering within each task, the earlier-trial
+rule changed 32--54 Sonnet replies and 14--15 Opus replies. Agreement
+changed 0--11 Sonnet replies, averaging 4.9 under uniform orders.
+The lower endpoint assumes hindsight. These are predictions at the
+observed requests. Once a reply differs, subsequent actions of an
+actual agent may diverge.
+
+\paragraph{Deployment boundary.}
+A runner needs more than a path and range to replay reads. It should
+bind the observation to a verified file version and rendering context.
+Even the same bytes might appear differently in a session that has
+already displayed them. The observed mismatches establish a failure of
+the exact-reply requirement without identifying the cause.
+
+For literal writes, the runner already has the requested bytes.
+It should apply the substitution only inside a controlled execution
+environment and preserve the intended write. If the prerequisites cannot be checked,
+the runner should leave the request to its existing execution policy.
+This work reduction is frequent in two jobs, absent in a third
+and confined to one utility inside each matching call.
+
+\paragraph{Reproduction.}
+The accompanying \texttt{research-parallel/} directory contains the
+design, implementation manifest, text-free counts, timing pairs and
+checks for all tables and the figure. The job identifiers and earlier
+screen are in \texttt{research-frontier/protocol.md}.
+
+\begin{thebibliography}{9}
+\small
+\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}
+\bibitem{kallas}
+K. Kallas et al.
+\href{https://www.usenix.org/conference/osdi22/presentation/kallas}
+{Practically Correct, Just-in-Time Shell Script Parallelization}.
+\emph{OSDI}, 2022.
+\bibitem{bash}
+C. Ramey and B. Fox.
+\href{https://www.gnu.org/software/bash/manual/bash.pdf}
+{Bash Reference Manual}, v5.3, sections 3.1, 3.6, 4.2 and 5.2, 2025.
+\bibitem{cat}
+Free Software Foundation.
+\href{https://www.gnu.org/software/coreutils/manual/coreutils.pdf}
+{GNU Coreutils}, section 3.1, \texttt{cat}.
+\bibitem{printf}
+IEEE and The Open Group.
+\href{https://man7.org/linux/man-pages/man1/printf.1p.html}
+{\texttt{printf}, formatted output}.
+\emph{POSIX Programmer's Manual}, 2017 edition.
+\bibitem{bench}
+Terminal-Bench contributors.
+\href{https://www.tbench.ai/}{Terminal-Bench 4.1}.
+Public jobs, December 2026.
+\bibitem{atif}
+Harbor contributors.
+\href{https://docs.harborframework.com/agents/atif}
+{Agent Trajectory Interchange Format}.
+Version 1, December 2026.
+\end{thebibliography}
+\end{document}

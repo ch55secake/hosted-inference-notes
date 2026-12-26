@@ -1,6 +1,18 @@
 # Experimental supplement
 
-## One offline command
+## Frontier coding studies
+
+* The [trial audit](research-claude-bench/README.md) joins the three
+  Terminal-Bench submissions to 765 matching trials. The
+  [two-attempt comparison](research-frontier/protocol.md) and
+  [external check](research-transfer/protocol.md) use distinct tasks.
+* [32 · Reasoning effort](research-claude-sources/README.md) checks the
+  cost comparison, usage accounting and project splits.
+* [33 · Literal file writes](research-parallel/README.md) verifies the
+  shell transformation on synthetic inputs, the archived counts and
+  the risk of reusing old views.
+
+## Earlier studies
 
 Run from `supplement/` with Python 3.11 or later and assertions enabled.
 
