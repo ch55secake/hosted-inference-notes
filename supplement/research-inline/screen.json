@@ -1,0 +1,16 @@
+{
+  "O": {
+    "contained_anywhere": 0,
+    "has_nonblank": 30,
+    "pure_reads": 7,
+    "pure_steps": 3,
+    "text": 30
+  },
+  "S": {
+    "contained_anywhere": 2,
+    "has_nonblank": 369,
+    "pure_reads": 232,
+    "pure_steps": 60,
+    "text": 369
+  }
+}
