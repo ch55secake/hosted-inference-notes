@@ -15,6 +15,15 @@ contains papers 01–07. The [full repository archive](https://github.com/ch55se
 includes this edition with its sources and measurements. The build below
 creates a PDF-only ZIP.
 
+## Frontier coding research · 26 December
+
+This series uses recorded runs of recent coding agents. A
+[project reservation](supplement/research-claude-sources/reservation.md)
+keeps 110 TestSuiteBench projects from 102 owners for a comparison of
+reasoning effort. All runs from the same owner stay together. The
+[release pins](supplement/research-claude-sources/pins.json) identify
+the public sources.
+
 ## In progress
 
 The [device time allocation](supplement/research-draft/resources.md)
