@@ -74,7 +74,13 @@ def validate_public(meta, row, margin):
 
 def prepare(source, size, split, margin, release=False):
     inventory = json.loads((HERE / "contexts.json").read_text())
-    packets = json.loads((HERE / "preflight.json").read_text())[size][split]
+    folder = HERE
+    if split == "test":
+        from forms import FINAL, check
+
+        check()
+        folder = FINAL
+    packets = json.loads((folder / "preflight.json").read_text())[size][split]
     assert [r["key"] for r in packets] == [r["key"] for r in inventory[split]["items"]]
     assert all(v["prefix_matches"] for v in packets)
     for field in ("content", "key", "repo"):

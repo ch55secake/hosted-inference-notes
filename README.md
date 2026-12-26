@@ -42,7 +42,10 @@ confirmed every match. The [external check](supplement/research-draft/README.md)
 found 21,919 matching actions on SWE-smith, including 16,285 with
 extra prose. A match on arguments alone can overstate how much of
 a reply is predictable. We are [testing verification speed](supplement/research-draft/design.md)
-using two local models. Predictions authorize no action.
+using two local models. In a [24-case pilot](supplement/research-draft/live.md),
+the two readers preferred different JSON formats. A confidence check
+prevented one change to the 4B reader’s reply. The [format and threshold](supplement/research-draft/live.sha256)
+are fixed for the 192-case study. Predictions authorize no action.
 
 [When a repair model repeats a failed program](supplement/research-retry/engineering.md).
 Of 180 feedback retries in paper 15, the model repeated the entire
