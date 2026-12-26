@@ -2,7 +2,7 @@
 
 [Live-study protocol](protocol.md) · [Membership](membership.json) ·
 [Display positions](positions.json) · [Fixed inputs](frozen.sha256) ·
-[Archive protocol](archive/protocol.md)
+[Archive measurements](archive/README.md) · [Archive protocol](archive/protocol.md)
 
 A number, a spreadsheet column name or another short label can point to a
 row when the host knows **which view issued it**. A label used this way
