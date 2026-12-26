@@ -72,6 +72,29 @@ correct pairs under the secondary rule was 34.9 seconds for corrected,
 34.8 for compact and 30.6 for translation. These timings come from one
 machine with other work running and do not predict hosted latency.
 
+## Qwen3-4B-Instruct-2507 on the same 96 files
+
+The [second reader](live2.jsonl) fenced 250 of 288 answers. All remaining
+answers parse as strict arrays. [Correction](results2.json) gained three
+strict pairs and lost none, a 3.13 percentage point improvement with a
+paired interval of 0.00–7.29. Under [one-fence handling](sensitivity2.json)
+the difference is 10.42 points (5.21–16.67). The two models see the same
+questions. They supply no additional independent files.
+
+| Display or host operation | Strict arrays | Strict pair | Pair after fence handling | Head | Tail |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original | 11 | 0 | 0 | 27 | 0 |
+| Translate the original pair | 11 | 3 | 11 | 27 | 18 |
+| Corrected | 15 | 3 | 10 | 27 | 18 |
+| Corrected, compact | 12 | 1 | 5 | 28 | 14 |
+
+Head and tail totals allow one fence. Compact calls were
+[faster](timing2.json) than padded corrected calls on 95 files. Their
+aggregate elapsed time divided by correct pairs allowing a fence was
+54.1 seconds, compared with 32.1 seconds for padded correction and 29.2
+for translation. Whether the faster interface is worth using depends
+on which decisions survive.
+
 ## Independent checks
 
 Run these commands in this directory with assertions enabled. The first
@@ -87,6 +110,9 @@ python3 -B test_codec.py
 python3 -B score.py | cmp - results.json
 python3 -B tolerant.py | cmp - sensitivity.json
 python3 -B timing.py live.jsonl | cmp - timing.json
+python3 -B score.py live2.jsonl | cmp - results2.json
+python3 -B tolerant.py live2.jsonl | cmp - sensitivity2.json
+python3 -B timing.py live2.jsonl | cmp - timing2.json
 ```
 
 The frozen files record the question design, prompts, selection,
@@ -174,4 +200,9 @@ uv pip install --python "$PY" --only-binary :all: -r mlx-requirements.txt
 "$PY" live.py "$DATA/model" "$RENDERS" "$DATA/live.jsonl"
 "$PY" score.py "$DATA/live.jsonl"
 "$PY" tolerant.py "$DATA/live.jsonl"
+"$PY" fetch_replication.py "$DATA/model2"
+"$PY" live.py "$DATA/model2" "$RENDERS" "$DATA/live2.jsonl"
+"$PY" audit_prompts.py "$DATA/model2" "$RENDERS" "$DATA/live2.jsonl"
+"$PY" score.py "$DATA/live2.jsonl"
+"$PY" tolerant.py "$DATA/live2.jsonl"
 ```

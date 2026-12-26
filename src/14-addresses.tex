@@ -45,6 +45,9 @@ In a debugger exercise Qwen2.5-Coder wrapped all 288 replies in
 Markdown, failing a strict JSON contract. Accepting one fence yields
 14 correct answer pairs on 96 corrected views and none on the
 originals. Translating the original answers in the host yields 16.
+On the same files, Qwen3-4B gets three corrected pairs under the
+strict rule and ten with fence handling. Removing padding makes
+its calls faster but halves the latter count.
 The compact correction uses 13.78\% fewer Qwen tokens across the
 1,351 clipped views than the original formatter. On 62,632 archived
 editor responses a separate, reversible change to padding saves
@@ -310,6 +313,16 @@ insert calls. None of the original insertions landed at the desired
 boundary and all 1,347 corrected insertions did. This deliberately
 selects affected lines and overlaps the smaller sample.
 
+A further implementation leaves the SDK unchanged. A host binds
+the captured response to the exact normalized source range, path,
+revision and request. It verifies the legacy rendering byte for byte
+and translates only a typed selection from this display. The sequence
+of legacy display digests remained identical. The host resolved all
+583,449 complete rows, rejected all 1,351 joins and placed all 1,347
+directed insertions correctly with the unmodified editor. It cannot
+tell whether an in-range integer was actually inferred from another
+source. The caller must enforce the selection contract.
+
 \subsection{Can the model locate the statement?}
 
 For each file a fresh Qwen2.5-Coder-7B-Instruct request asks for the
@@ -379,10 +392,57 @@ Under the secondary parser this gives 34.9 seconds per correct pair
 for corrected, 34.8 for compact and 30.6 for translation. Under
 the strict parser all three ratios are undefined. The timing
 comparison is exploratory. It excludes model loading, file access
-and host postprocessing, and describes one Apple silicon machine
-with other work in progress. Intervals in this section resample whole
+and host postprocessing. We used an Apple M5 Pro with 24 GB of
+unified memory, MLX 0.33.0 and MLX LM 0.32.2. Other work ran on
+the same machine. Intervals in this section resample whole
 files together with their alternate replies 10,000 times.
 
+
+\subsection{A second reader on the same files}
+
+Before inspecting the first reader's answers, we fixed a second
+comparison using Qwen3-4B-Instruct-2507~\cite{mlx}. It used its
+own chat template, the same questions and file order, greedy decoding
+and the same output limit. The three input totals matched the
+first reader's exactly. We keep the two models separate. Reusing
+the 96 files supplies no new independent sampling units.
+
+\begin{table}[ht]
+\centering
+\caption{Qwen3-4B responses on the same 96 files. The strict
+columns count valid arrays and correct pairs. The last three
+columns allow one Markdown fence.}\label{tab:second}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Strict} & \multicolumn{3}{c}{After fence handling}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Display or host rule & Valid & Pair & Head & Tail & Pair\\
+\midrule
+Original &11&0&27&0&0\\
+Translate original &11&3&27&18&11\\
+Corrected &15&3&27&18&10\\
+Corrected, compact &12&1&28&14&5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The model fenced 250 of 288 responses. All others were valid JSON
+and none hit the length cap. On the primary endpoint, correction
+gains three pairs over the original and loses none (3.13 points,
+paired interval 0.00--7.29, sign $p=0.25$). Translation finds the
+same three. With one fence allowed, correction gains ten pairs
+and loses none (10.42 points, 5.21--16.67, $p=0.00195$).
+Against translation it wins four and loses five. Compact against
+padded correction wins one and loses six ($-5.21$ points,
+$-10.42$ to $0.00$).
+
+Compact beats original on elapsed time in 95 of 96 files,
+reducing the total from 321.5 to 270.4 seconds (15.87\%,
+14.61--17.07\%). Padded correction takes 320.7 seconds.
+Under the fence rule, compact costs 54.1 seconds per correct pair,
+compared with 32.1 for padded correction and 29.2 for translation.
+Faster individual calls here coexist with a higher time cost per
+success. There are only five successes in the compact condition.
 
 For this narrow task, a Python parser supplied with the full source
 and both names already knows the answer. A search with trustworthy
@@ -574,9 +634,9 @@ the trajectory plan, pinned inputs, independent renderer, counters
 and repository resampling code. The \texttt{research-address}
 supplement contains the five regression tests, SDK patch, reversible
 adapter, 96 snapshot identifiers and hashes, display and prompt hashes,
-model replies and offline scorers. The model plan was committed
-before the study calls. Both plans are local records without external
-registration. An offline check needs no model access. Regeneration
+model replies and offline scorers. The two reader plans were
+committed before their respective study calls. All plans are local
+records without external registration. An offline check needs no model access. Regeneration
 depends on public files remaining available at the recorded revisions.
 
 \begin{thebibliography}{99}
@@ -645,7 +705,9 @@ OpenHands.
 \bibitem{mlx}
 Qwen and MLX Community.
 \href{https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/tree/019cc73c45c770444708a6dd8690c66243cc5c80}
-{Qwen2.5-Coder-7B-Instruct, four-bit MLX conversion}.
+{Qwen2.5-Coder-7B-Instruct} and
+\href{https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit/tree/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b}
+{Qwen3-4B-Instruct-2507}, four-bit MLX conversions.
 
 \bibitem{qwen}
 Qwen.

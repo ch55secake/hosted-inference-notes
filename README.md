@@ -11,14 +11,11 @@ and controlled examples. Each paper includes its own methods and references.
 
 **For offline reading**, download the collected PDF above. Its bookmarks
 and internal links work offline. The [earlier ZIP](https://github.com/ch55secake/hosted-inference-notes/releases/download/latex-2026/boxing-day-2026.zip)
-contains papers 01–07. The build below creates the ZIP for this edition.
+contains papers 01–07. The [full repository archive](https://github.com/ch55secake/hosted-inference-notes/archive/refs/heads/main.zip)
+includes this edition with its sources and measurements. The build below
+creates a PDF-only ZIP.
 
 ## In progress
-
-A [second reader](supplement/research-address/replication.md) will take
-the [paper 14](pdf/14-addresses.pdf) debugger exercise on the same files.
-The first reader wrapped all 288 replies in Markdown. We are keeping both
-the strict and the fence-tolerant scores.
 
 [Selecting a row on a real issue](supplement/research-handles/protocol.md).
 On 144 different repositories the next study asks which visible row
@@ -89,7 +86,9 @@ call budget on retries.
   removes padding while preserving every code character. Across 62,632
   historical views, unpadding saved 8,115,492 tokens on each of two
   tokenizers. [Regenerating the original views](supplement/research-toolrounds/README.md)
-  recovered every byte.
+  recovered every byte. On a [second reader](supplement/research-address/README.md),
+  compact corrected calls ran faster on 95 of 96 files, yet correct
+  answer pairs fell from ten to five under the same fence-tolerant rule.
 - **When can a harness finish the job?** In [13](pdf/13-finalization.pdf),
   matching a complete preview to the final artifact could eliminate at
   least 808 of 21,140 calls under a patch-only contract. The conservative

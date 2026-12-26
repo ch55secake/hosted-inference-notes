@@ -31,6 +31,9 @@ python3 -B research-rescue/verify.py
 (cd research-address && python3 -B score.py | cmp - results.json)
 (cd research-address && python3 -B tolerant.py | cmp - sensitivity.json)
 (cd research-address && python3 -B timing.py live.jsonl | cmp - timing.json)
+(cd research-address && python3 -B score.py live2.jsonl | cmp - results2.json)
+(cd research-address && python3 -B tolerant.py live2.jsonl | cmp - sensitivity2.json)
+(cd research-address && python3 -B timing.py live2.jsonl | cmp - timing2.json)
 (cd research-splice && python3 -B verify.py && python3 -B test_controller.py test.jsonl he.jsonl)
 ```
 
@@ -160,8 +163,9 @@ renderers, token costs and retries using the Nebius SWE-rebench archive.
 [The SDK and reader study](research-address/README.md) includes a
 [patch](research-address/openhands-line-addresses.patch), a reversible
 [display adapter](research-address/codec.md), insertion probes on public
-files and replies from a local coding model. Each guide gives pinned
-inputs and explains the scope of the measurements.
+files and replies from two local models. The [replication](research-address/replication.md)
+uses the same files and questions. Each guide gives pinned inputs and
+explains the scope of the measurements.
 
 **15 · [Where should a coding agent search after a failed repair?](../pdf/15-repair-search.pdf).**
 [Decisions and measurements](research-splice/README.md) for 412 natural
