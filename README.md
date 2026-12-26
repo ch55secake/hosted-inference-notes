@@ -34,7 +34,12 @@ reasoning effort. All runs from the same owner stay together. The
 [release pins](supplement/research-claude-sources/pins.json) identify
 the public sources. The [fixed dispatch rule](supplement/research-claude-sources/protocol.md)
 uses only specification length. It must beat a random choice of
-reasoning settings at the same expected cost.
+reasoning settings at the same expected cost. A [cost audit](supplement/research-claude-sources/usage-clarification.md)
+distinguishes whole-session usage from the last reply.
+
+An independent [tool replay](supplement/research-parallel/protocol.md)
+will measure repeated reads and the cost of launching a utility to
+write text that a command already contains.
 
 ## In progress
 
