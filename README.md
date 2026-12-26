@@ -90,6 +90,12 @@ A [file service experiment](supplement/research-inline/protocol.md)
 will compare methods for grouping reads from one Claude step. It counts
 backend work separately from calls made by the agent.
 
+Two plans use the [24–26 December HalfToken release](https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251).
+One tests [changing configurations on a retry](supplement/research-expansion/protocol.md)
+across 75 public issues. The other measures how much [repeating the
+baseline](supplement/research-early/protocol.md) can change a deployment
+decision.
+
 ## Earlier studies and paused experiments
 
 The notes below document the preceding research round. Plans recorded

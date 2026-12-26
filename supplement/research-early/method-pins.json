@@ -1,0 +1,9 @@
+{
+  "repository": "mertdurukan/halftoken",
+  "revision": "9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e",
+  "bench/arms.mjs": "e7d426cd6da78c3866b72f171d5851e301e4f5b9194b9e98c367371e9502f34b",
+  "bench/run.mjs": "c51c7a164bce76cb35c50ccead06692247d89090dee8599bdabaca883d8a54fa",
+  "bench/report.mjs": "fa0d60296ef0f3b9366bdc83a7285eeaa3a72501c4247da112699f65807156c4",
+  "design_fields": ["source", "task", "arm", "pair", "model", "claude"],
+  "sorted_design_sha256": "95d03f42bee6dd0a4143a608c19698e550761d070d1788255a1faed911e60c94"
+}
