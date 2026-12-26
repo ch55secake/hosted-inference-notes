@@ -27,6 +27,15 @@ include differences between the model requested by a job and the
 model named in the trace. The [identity audit](supplement/research-frontier/identity.md)
 defines which records can support a model-specific comparison.
 
+In the [40-task replay](supplement/research-frontier/results-test.json),
+trying Sonnet before Opus cut estimated spend per pass from $13.83 to
+$9.60 against the reverse order. Either order solves 84.4% by construction
+under a reliable verifier. The cheaper order took 25.9% more serial agent
+time. Restricting to consistent 5.6 names left 39 tasks and a 25.7% saving.
+See the [765-trial audit](supplement/research-claude-bench/README.md)
+and the [follow-up comparisons](supplement/research-frontier/robustness.md).
+All amounts are estimates from recorded runs.
+
 A
 [project reservation](supplement/research-claude-sources/reservation.md)
 keeps 110 TestSuiteBench projects from 102 owners for a comparison of
@@ -41,7 +50,11 @@ An independent [tool replay](supplement/research-parallel/protocol.md)
 will measure repeated reads and the cost of launching a utility to
 write text that a command already contains.
 
-## In progress
+## Earlier studies and paused experiments
+
+The notes below document the preceding research round. Plans recorded
+there describe the experiments at that point. The current round uses
+separate data and protocols.
 
 The [device time allocation](supplement/research-draft/resources.md)
 keeps the full primary samples. The ranking study uses one model,
