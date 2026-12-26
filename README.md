@@ -23,7 +23,8 @@ without asking the model to write a list. We will compare both approaches
 on 201 issues, including 57 additional repositories. A lexical shortlist
 reduces the median view from 373 nonblank rows to 54. The [zero-call search](supplement/research-ranking/coverage.json) hits
 70 issues with five guesses. The short view loses all visible targets
-on 57 issues, which count as misses.
+on 57 issues, which count as misses. We will run the paired comparison
+on a [separate CUDA runtime](supplement/research-colab/README.md).
 
 [Can a repair agent skip the first request?](supplement/research-gate/protocol.md)
 The [new sample](supplement/research-gate/membership.json) contains 384
