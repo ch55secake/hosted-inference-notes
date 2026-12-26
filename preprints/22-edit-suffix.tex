@@ -1,0 +1,517 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Can the Replacement Predict the Rest of an Edit?},
+  pdfauthor={},
+  pdfsubject={Working paper 22},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Can the Replacement Predict\\the Rest of an Edit?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When a coding agent gives an editor the replacement before the text to
+remove, the replacement can identify both ends of an earlier source
+passage. We use this observation to predict the entire remaining
+assistant output, including the command, closing tags and stop token.
+In a fixed Qwen rendering of 4,701 held-out OpenHands trajectories, the
+rule matches 5,273 of 13,362 eligible suffixes. Taking the replacement's
+line count from the same starting position matches 2,615. The gain is
+19.89 percentage points (95\% repository interval 18.64 to 21.15).
+The matched suffixes account for 1.64\% of all output tokens. The ranking
+reverses when a verifier can keep partial matches at a fixed block cost.
+In two other collections the original prefix never occurs.
+A variant that also guesses the path matches 22.45\% and 26.18\%
+of ordered argument suffixes. These are archival measurements of predictability.
+\end{abstract}
+
+\section{Finding the end of the old text}
+
+Suppose an agent has just supplied a path and the three replacement
+lines on the right. The editor previously displayed the lines on the
+left. The agent still has to say which text to remove.
+
+\begin{center}
+\small
+\begin{tabular}{@{}r@{\hspace{1.4em}}p{.43\linewidth}p{.43\linewidth}@{}}
+\toprule
+ & Earlier display & Replacement already emitted\\
+\midrule
+41 & \texttt{def total(xs):}           & \texttt{def total(xs):}\\
+42 & \texttt{\quad s = 0}              & \texttt{\quad s = sum(xs)}\\
+43 & \texttt{\quad for x in xs:}       & \texttt{\quad return s}\\
+44 & \texttt{\qquad s += x}            & \\
+45 & \texttt{\quad return s}           & \\
+46 & \texttt{print(total(items))}      & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The function header locates line 41. Copying three lines would end at
+the loop header. The replacement's last line points to line 45 instead.
+Those five original lines form a possible search string. The editor's
+syntax supplies the rest of the call. This example is constructed for
+illustration.
+
+A decoder can offer this continuation to a target model for verification.
+It has no grounds to execute the edit on its own. A repeated line could
+point to the wrong block, the display could be stale, or the model might
+be about to supply a different field. Our first question is how often one
+such proposal already contains every remaining token. Our second is
+whether the best way to finish the call also recovers the most tokens
+when partial agreement is useful.
+
+\section{An experiment at an argument boundary}
+
+\subsection{What counts as an opportunity}
+
+The SWE-rebench OpenHands release records 67,074 trajectories of
+Qwen3-Coder-480B-A35B-Instruct in OpenHands 0.54.0~\cite{data}.
+For each issue we use the trajectory with the smallest SHA-256 digest
+of its identifier. Repositories whose lowercase names have digests
+starting in 0, 1 or 2 supply 1,605 development issues in 350 repositories.
+The remaining 1,473 repositories supply 4,701 evaluation issues. We
+keep all outcomes. Earlier work used the same archives for other
+questions. We fixed this study's prediction rules, primary contrast
+and accounting after development and before scoring these predictions
+on the evaluation repositories.
+
+The archive stores structured messages. We render the assistant's text
+and tool arguments in stored key order with the public Qwen format and
+vocabulary~\cite{qwen}. This defines a reproducible token stream.
+A service may have reordered keys before storage, and the original
+generated tokens are unavailable. In particular, the prevalence of a
+field order below applies to this rendering.
+
+In each assistant turn, scan the emitted IDs until the first literal
+opening of \texttt{str\_replace\_editor} followed by a nonempty
+single-line \texttt{path} and a \texttt{new\_str} field through its
+closing tag and line feed. Earlier prose is allowed. The trigger
+consumes that final token and returns immediately. It does not inspect
+the next field, check that the operation is a replacement or consult
+the next tool result. The first such prefix is the only opportunity
+in a turn.
+
+The proposed continuation contains the \texttt{old\_str} field, a
+\texttt{command} field set to \texttt{str\_replace}, the function and
+tool closing tags and the end-of-message token. Encode this complete
+proposal independently. We require equality to every remaining token
+ID. Separately decoding and re-encoding the emitted prefix and the
+true suffix reproduced their IDs at every observed cut. A detector
+test supplies an iterator that raises an error on any read beyond the
+cut. Unexpected continuations remain in the denominator.
+
+\subsection{Where the proposal comes from}
+
+Maintain separate displays for each literal path in the same trajectory.
+Accept a numbered read or the snippet returned after an earlier
+replacement. Require a single editor call immediately before the result,
+a matching nonempty call ID and the literal header for the path.
+Remove consecutive line labels and their separating tabs. Stop before
+a clipped, malformed or unterminated row. Preserve whitespace and blank
+lines. Search distinct displays newest first. No source checkout is
+consulted. The contents can include several old revisions.
+
+Let the replacement have $w$ lines. For each interval $[i,j]$ within a
+display, require its first and last lines to equal the corresponding
+replacement lines. Put $\ell=j-i+1$. Let $p$ count the matching run
+forward at $i$ from the replacement's first line, and $q$ the matching
+run backward at $j$ from its last line. Choose the lexicographic maximum
+\begin{equation}
+  \left(\min(p+q,\ell,w),\ \min(p,q,\ell),\
+           -|\ell-w|,\ -r,\ -i,\ -j\right),
+  \label{eq:rank}
+\end{equation}
+where $r$ starts at zero for the newest distinct display. The first
+coordinate caps combined support when the runs overlap. The second
+favors support at both ends. Remaining ties favor similar lengths,
+recency and earlier positions.
+
+If no interval qualifies, take the longest matching replacement
+prefix at any display position, breaking ties by recency and then
+earliest start. If no first line matches, try the line $n$-gram rule
+below. Abstain if that also fails. This defines the \emph{primary} policy.
+
+\paragraph{Controls.}
+The \emph{fixed} control uses exactly the primary display, starting
+line and decision to draft. It takes $w$ lines from that start.
+A separate control selects a start by longest prefix and takes $w$
+lines. The $n$-gram rule finds a common run beginning on a nonblank
+line and maximizes its character count plus one per line. Align the
+run at its offset in the replacement, requiring a nonnegative start.
+Ties favor more lines, recency, earlier source occurrence and earlier
+replacement occurrence. Take $w$ lines from the aligned start.
+Every fixed-width rule stops if the display ends first. All search
+controls use exactly the same prior displays. We also copy the
+replacement itself and test the opening tag alone for partial credit.
+
+\section{How often is the entire suffix right?}
+
+On development, the primary rule matched 2,084 of 5,003 triggers.
+On evaluation, 13,359 of 23,529 replacement operations had the
+specified four fields in order. Three additional prefixes led to
+different continuations. All three drew proposals and all three
+missed. The 13,362 triggers occurred in 2,887 issues and 1,100
+repositories. The primary policy abstained 2,665 times, missed
+5,424 proposed suffixes and matched 5,273. At least one match
+occurred in 1,991 issues and 868 repositories.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Exact complete suffixes on evaluation. The trigger denominator
+is 13,362 throughout. Matched tokens include the terminal token and
+exclude the entire emitted prefix. The final three rows change the
+available evidence while retaining the primary search.}
+\label{tab:search}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Proposal & Attempts & Exact & \% triggers & Tokens & \% output\\
+\midrule
+Copy replacement    &13,362&468&3.50&72,754&0.11\\
+Matched prefix only &9,923&606&4.54&78,861&0.12\\
+Prefix start, $w$ lines &9,923&2,371&17.74&402,111&0.62\\
+Line $n$-gram       &10,691&2,448&18.32&397,940&0.62\\
+Fixed, same start   &10,697&2,615&19.57&426,223&0.66\\
+Both ends only      &7,054&4,858&36.36&1,014,163&1.57\\
+Primary             &10,697&5,273&39.46&1,058,153&1.64\\
+\midrule
+Reads only          &8,453&2,998&22.44&424,366&0.66\\
+Add stitched ranges &10,704&5,261&39.37&1,067,579&1.66\\
+Add confirmed creations &12,818&7,015&52.50&1,580,901&2.45\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{The primary comparison.}
+The primary rule matched 3,268 suffixes that fixed width missed and
+lost 610 in the other direction. The paired difference per trigger
+was 19.89 percentage points [18.64, 21.15]. The corresponding difference
+against line $n$-grams was 21.14 points [19.88, 22.40]. For all
+intervals we resample whole repositories with replacement 10,000 times,
+keeping methods paired, pooling counts within draws and taking order
+statistics 250 and 9,750. These marginal 95\% intervals describe
+variation among repositories. No draw had an undefined denominator.
+
+Among 9,054 edits with unequal line counts, primary matched 3,543 and
+fixed matched 341. Fixed width can succeed here by reaching the end of
+a display. Among 4,305 equal-length edits, fixed won 2,274 to 1,730.
+The decoder cannot know this split in advance.
+
+\paragraph{What was predictable.}
+The hit rate was 49.29\% [47.93, 50.68] among proposals and 39.46\%
+[38.36, 40.59] among triggers. Only 1.76\% [1.66, 1.86] of the 299,479
+assistant turns had an exact suffix match. Of 64,442,459 generated
+tokens, 4,220,629 had already been emitted in triggered turns and
+2,845,276 remained in them. Exact suffixes covered 37.19\%
+[35.93, 38.44] of those remaining tokens and 1.64\% [1.55, 1.74]
+of all output. Within the matches, 921,055 tokens lay wholly inside
+the old text, excluding even tokens that straddled a boundary.
+This accounts for 87.04\% of the matched tokens.
+
+\paragraph{The source limits coverage.}
+For 1,635 triggers there was no prior display of the path. A further
+1,981 had a display but lacked a complete, correctly framed answer
+obtainable from one contiguous interval of lines. In retrospect
+9,746 target suffixes, worth 1,800,635 tokens, were representable
+in that way. Even perfect selection within this class could cover
+only 2.79\% of total output. The primary rule recovered 54.10\%
+of the representable cases.
+
+Using edit snippets alongside reads added 17.03 percentage points of
+exact matches per trigger [15.98, 18.05]. Appending synthetic displays
+made from the latest visible row at each consecutive line number
+changed the rate by $-0.09$ points [$-0.36$, 0.16]. Such stitching
+can mix file revisions. Adding earlier file contents supplied by
+the assistant with an exact creation acknowledgment increased it
+by 13.04 points [12.29, 13.81]. Those contents are additional evidence,
+separate from the primary corpus of tool observations.
+
+\paragraph{What an exact match guarantees.}
+Of 5,273 matches, 393 lacked a following affirmative edit receipt.
+In 299 matches the old and new text were identical. None of the 468
+identical-text calls received an affirmative edit receipt. The model
+can be predictable even while asking for an ineffective operation.
+
+The tokenizer applies Unicode normalization form C (NFC).
+Seven proposals in one issue matched every token but differed
+from the recorded suffix in their raw UTF-8 bytes. The original scorer stopped because
+it searched raw displays for the normalized target. We corrected
+only that retrospective occurrence check, normalizing each complete
+display after drafting. This raised the representable count from
+9,739 to 9,746. The other 13,355 evaluation records and all development
+records agreed with the original scorer. The raw suffix matched on
+5,266 occasions. A verifier must use the target's decoded stream and
+preserve ordinary tool checks.
+
+\section{What a verifier could recover}
+
+Fix the next-token function, including tie breaking or randomness
+by position. Given history $x$ and draft $z$, score each $(x,z_{<i})$.
+Agreement through $k$ gives ordinary decoding the same history at
+$k+1$, by induction. Agreement through a stop determines the whole
+suffix. This requires identical decisions across execution shapes.
+Rounding and sampler state can matter. The archive supplies neither
+logits nor the original random draws.
+
+\subsection{Charging for every attempted block}
+
+Let $H$ be the number of tokens in exact matches, $A$ the number of
+attempts, $D$ the proposed tokens, $G$ the triggers and $T$ all output
+tokens. If a block costs $b$ ordinary decoding steps, a verifier that
+discards every failed block and regenerates the full remaining answer
+would save a fraction
+\begin{equation}
+                   (H-bA)/T
+                   \label{eq:full}
+\end{equation}
+of serial decoding work. The primary rule breaks even at $H/A=98.92$
+steps. At $b=4$ the estimate is 1.58\% [1.48, 1.67]. It excludes
+prompt work, search, tool latency and scheduling. It leaves the number
+of calls and the generated token count unchanged.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Complete-only accounting. A cap skips drafts whose proposed
+length exceeds it. The last four columns give the percentage of serial
+steps saved at selected block costs.}
+\label{tab:cost}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Cap & Attempts & Exact & Matched tokens & $b=1$ & $4$ & $16$ & $64$\\
+\midrule
+256 &8,617&3,979&498,133&0.76&0.72&0.56&$-0.08$\\
+512 &10,193&4,997&856,828&1.31&1.27&1.08&0.32\\
+None&10,697&5,273&1,058,153&1.63&1.58&1.38&0.58\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Drafts had median length 116 and maximum length 4,560. A 256-token
+cap retained 75.46\% of exact matches but only 47.08\% of their tokens.
+The 512-token cap retained 94.77\% and 80.97\% respectively.
+To charge for length as well, pay one step per trigger, four per
+attempt and $\alpha$ per proposed token. With $D=1{,}861{,}880$,
+the uncapped reduction $(H-4A-\alpha D-G)/T$ is 1.55\%, 1.27\%,
+0.83\% and 0.11\% at $\alpha=0,0.1,0.25,0.5$. It vanishes at
+$\alpha=0.538$.
+
+If the verifier requires full agreement, drafting only when both
+boundaries match retains 95.84\% of the matched tokens. The other
+3,643 attempts recover 43,990 tokens. Their contribution becomes
+negative in equation~\eqref{eq:full} above $b=12.08$ steps.
+
+\subsection{Why the ranking reverses with partial credit}
+
+For a draft with common prefix $k$ and remaining answer length $n$,
+an ideal verifier recovering the first different token can supply
+$\min(n,k+1)$ positions. A matching nonterminal draft needs an extra
+prediction to collect the bonus. Sum these positions over attempts
+to obtain $U$ and substitute it for $H$ in equation~\eqref{eq:full}.
+The primary policy recovers 1,404,199 positions before block charges.
+The fixed control recovers 1,463,234 at the same attempt count.
+At $b=4$, the corresponding reductions are 2.11\% and 2.20\%,
+compared with 0.06\% for drafting only the old-field opening.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Where partial credit changes the result. The split by availability
+of a matching pair is observable at proposal time. The breakdown and
+alternative policy are post hoc.}
+\label{tab:reverse}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & &\multicolumn{2}{c}{Exact suffixes}&\multicolumn{2}{c}{Positions $U$}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Evidence & Attempts & Primary & Fixed & Primary & Fixed\\
+\midrule
+Matching pair &7,054&4,858&1,832&1,190,012&1,117,043\\
+Fallback      &3,643&415&783&214,187&346,191\\
+\midrule
+All attempts  &10,697&5,273&2,615&1,404,199&1,463,234\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The difference in positions is $-0.092$ percentage points of total
+output [$-0.115$, $-0.070$]. On misses, fixed width recovers 1,037,011 positions
+against 346,046 for primary. It also proposes 202,333 extra tokens. At an additional charge of $59{,}035/202{,}333=0.292$ steps
+per proposed token, its advantage in this calculation disappears.
+
+Table~\ref{tab:reverse} suggests a different fallback. Where both
+boundaries are available, use the interval between them. Otherwise
+take the replacement's width from the selected start. On the same
+data this alternative matches 5,641 complete suffixes and recovers
+1,536,203 positions under partial credit. We devised it after seeing
+the evaluation results. We next test the choice on other repositories.
+
+\section{When the path comes last}
+
+We fixed a second plan for Open-SWE-Traces~\cite{other}, using the
+first Qwen3.8-Flash-Next medium-reasoning shard on SWE-rebench-v2
+in each of two harnesses. We excluded all repositories and issue IDs
+in the main archive or the first 120 rows of either shard, ignoring case. Only excluded repositories informed this study's format pilot.
+The two remaining sets share 531 repositories and 174 issues with
+each other. We analyze them separately.
+
+In neither set did the first tool call of a turn open with the editor's
+path then replacement. The pilot often put the command first and
+the path last. We therefore
+trigger when the first call is the editor and its first two argument
+pairs give \texttt{command} equal to \texttt{str\_replace} and a
+string \texttt{new\_str}. The parser stops there. Guess the path of
+the latest numbered display and retrieve from earlier displays of
+that path. Results lack paired identifiers, so we require a single
+adjacent request and the exact path-specific header, allowing each
+harness's observation wrapper.
+
+An exact prediction now requires \texttt{old\_str} and \texttt{path}
+as the two remaining arguments in that order, both raw string values
+correct, with no further call. Score these structured fields only.
+We make no claim about unseen tokens, closure syntax or timing on
+these records.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Ordered prediction on repositories absent from the main
+study. Percentages use all command-first triggers. The last row
+discloses the true path in advance for diagnosis.}
+\label{tab:transfer}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+ & OpenHands & SWE-agent\\
+\midrule
+Repositories / issues &900 / 1,610&889 / 1,610\\
+Assistant turns &70,112&71,393\\
+First call is a replacement &7,319&6,175\\
+Command then replacement &4,699&2,510\\
+Correct path guess &2,891&1,590\\
+Proposals, each method &2,872&1,575\\
+\midrule
+Fixed width &347 (7.38\%)&216 (8.61\%)\\
+Primary &1,048 (22.30\%)&641 (25.54\%)\\
+Alternative &1,055 (22.45\%)&657 (26.18\%)\\
+\midrule
+Alternative with path disclosed &1,346 (28.64\%)&895 (35.66\%)\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The planned contrast in this follow-up was alternative minus primary
+per trigger. It was 0.15 percentage points [$-0.23$, 0.53] in
+OpenHands and 0.64 [$-0.09$, 1.41] in SWE-agent. The evidence for
+a better fallback is inconclusive. The alternative exceeded fixed
+width by 15.07 points [13.71, 16.47] and 17.57 [15.52, 19.66].
+The intervals use the same paired repository procedure within each
+harness. Different tasks, model and tools preclude attributing the
+change in rates to field order alone.
+
+\section{Implications and scope}
+
+Speculative decoding verifies proposed tokens with a target
+model~\cite{lev}. ToolSpec uses schema constraints and retrieves
+earlier invocations~\cite{toolspec}. AgSpec indexes session, workspace
+and global text in forms coding agents can reuse, and adapts draft
+length to observed acceptance~\cite{agspec}. Work on code editing
+includes deterministic drafts for file rewrites~\cite{cursor},
+EfficientEdit's source reuse and edit-specific drafts~\cite{efficient},
+and Splice Editor's return to source copying after generating a
+change~\cite{splice}. Here the agent has already written its proposed
+change. We ask whether its boundaries identify an earlier span to
+quote in a later argument of the same request.
+
+A system designer should first measure how often the requisite
+arguments are available in order. A high complete-match rate on one
+format has little value if that prefix never appears. When it does
+appear, preserving the last line can be valuable for a verifier
+requiring complete agreement. Under partial acceptance the fallback
+and the marginal cost of extra positions can reverse the choice.
+None of the comparisons establishes a gain in wall time, billing
+or repair quality.
+
+\paragraph{Reproduction.}
+The supplement contains the two dated plans, pinned input manifest,
+streaming predictor, occurrence correction, integer event ledgers
+and repository resampling code. An independent structured parser and
+exhaustive search, without the tokenizer or serializer, reproduced
+every main trigger, attempt and exact-match decision across all ten
+policies on both splits. This checks the reconstruction against the
+stored fields. Neither parser can recover the original wire stream.
+No archived or proposed action was run.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\setlength{\itemsep}{2pt}
+\bibitem{data}
+M.~Trofimova et al.
+\href{https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories/tree/35455389ab51bf5e2306bfd436ef72d0f98bf882}
+{OpenHands trajectories with Qwen3-Coder-480B-A35B-Instruct}.
+Nebius, 2025.
+
+\bibitem{qwen}
+Qwen.
+\href{https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/tree/9d90cf8fca1bf7b7acca42d3fc9ae694a2194069}
+{Qwen3-Coder-480B-A35B-Instruct tokenizer and chat template}.
+
+\bibitem{other}
+P0u4a.
+\href{https://huggingface.co/datasets/P0u4a/Open-SWE-Traces/tree/b2a38bbb486d2b42d0867bca0b217ae00e058799}
+{Open-SWE-Traces}. OpenHands and SWE-agent on SWE-rebench-v2, 2026.
+
+\bibitem{lev}
+Y.~Leviathan, M.~Kalman and Y.~Matias.
+\href{https://arxiv.org/abs/2211.17192}{Fast inference from transformers
+via speculative decoding}. ICML, 2023.
+
+\bibitem{toolspec}
+H.~Xia, Y.~Li, C.~Du, M.~Song and W.~Li.
+\href{https://arxiv.org/abs/2604.13519}{ToolSpec. Accelerating tool
+calling via schema-aware and retrieval-augmented speculative decoding}.
+2026.
+
+\bibitem{agspec}
+S.~Lee, S.~Cho, S.~Lim and Y.~Kwon.
+\href{https://arxiv.org/abs/2610.01108}{AgSpec. Pushing the limits of
+retrieval-based speculative decoding in coding agent pipelines}. 2026.
+
+\bibitem{cursor}
+A.~Sanger.
+\href{https://cursor.com/blog/instant-apply}{Editing files at 1000 tokens
+per second}. Cursor, 2024.
+
+\bibitem{efficient}
+P.~Wang et al.
+\href{https://arxiv.org/abs/2506.02780}{EfficientEdit. Accelerating code
+editing via edit-oriented speculative decoding}. ASE, 2025.
+
+\bibitem{splice}
+S.~Kuhar.
+\href{https://arxiv.org/abs/2612.09699}{Splice Editor. Co-designing
+inference and training for agents that write code in edits}. 2026.
+\end{thebibliography}
+\end{document}

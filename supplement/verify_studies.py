@@ -129,6 +129,14 @@ def sixteen():
         run("handles", "recover.py", size, expected=f"fallback-{size}.json")
 
 
+def twenty_two():
+    fingerprints("inverse", "protocol.sha256")
+    fingerprints("inverse", "transfer.sha256")
+    fingerprints("inverse", "release.sha256")
+    run("inverse", "-m", "unittest", "test_inverse", "test_transfer")
+    run("inverse", "verify.py")
+
+
 def twenty_three():
     fingerprints("reread", "protocol.sha256")
     run("reread", "-m", "unittest", "discover")
@@ -140,6 +148,7 @@ STUDIES = {
     "14": fourteen,
     "15": fifteen,
     "16": sixteen,
+    "22": twenty_two,
     "23": twenty_three,
 }
 

@@ -92,15 +92,13 @@ two passing spellings or requiring agreement after removing each visible
 example selected 27 additional edits. All 27 passed their reserved checks.
 We will test this rule on the 384 new problems before drawing a conclusion.
 
-[Can the replacement predict the rest of an edit?](supplement/research-inverse/protocol.md)
-A decoder can sometimes reconstruct the entire old text from earlier
-file views after the model has written the new text. On 5,003 development
-triggers, matching both ends recovered 2,084 complete suffixes. Fixing
-the old text to the new text’s line count recovered 985. On held-out
-traces the two methods predicted 5,273 and 2,615 complete suffixes
-respectively in 13,362 attempts or abstentions. Counting partial
-prefixes reversed the ranking. A [follow-up on different repositories](supplement/research-inverse/transfer.md)
-tests a fallback suggested by those results.
+[22 · Can the replacement predict the rest of an edit?](preprints/22-edit-suffix.pdf)
+Earlier file views let a decoder predict 5,273 complete suffixes in
+13,362 opportunities after the new text was written, against 2,615
+when the proposed old text had to keep the same line count. Counting
+partial prefixes reversed the ranking. The [two-harness transfer](supplement/research-inverse/README.md)
+confirmed the value of matching both boundaries. The extra gain from
+a revised fallback was inconclusive.
 
 ## Contents
 
