@@ -1,5 +1,20 @@
 # Hosted Inference Notes
 
+**Latest research · 26 December 2026 · Frontier coding agents**
+
+[Read papers 30–43](pdf/frontier-coding-agents.pdf) · [Download the offline research bundle](downloads/frontier-coding-agents.zip) · [Reproduce the findings](FRONTIER.md)
+
+On 72 fresh repairs, [adding source locations](preprints/43-location-transfer.pdf)
+reduced host interactions per passing edit by **14.4%** with 3.25%
+more reply bytes. The [standalone Python script](supplement/research-packages/hint.py)
+needs one known file and an issue description. The [usage guide](supplement/research-packages/README.md)
+includes the exact tradeoff and a second test suite.
+
+In separate Claude Code records, a [restricted configuration](preprints/42-claude-settings.pdf)
+reduced Sonnet 5.6 tool requests from 138 to 90 on 26 Django issues.
+Both settings passed the same 22. On SymPy the restriction cost two
+passes. The configuration changes several settings at once.
+
 **Boxing Day edition · 26 December 2026 · 16 working papers**
 
 [Read the collection (PDF)](pdf/hosted-inference-notes.pdf) · [Experiments and data](supplement/README.md) · [LaTeX sources](src/)
@@ -17,12 +32,12 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-**Papers 30–42** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
+**Papers 30–43** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
 
-These thirteen studies draw on **4,810 archived observations** from
+These fourteen studies draw on **4,810 archived observations** from
 3,085 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
-The total counts each record once across studies. Two live experiments
-assigned 138 fresh repair sessions to different reports. The host
+The total counts each record once across studies. Three live experiments
+assigned 210 fresh repair sessions on 52 issues to different reports. The host
 could not independently verify the serving model.
 
 For direct use, try the [retry-order audit](supplement/research-frontier/README.md),
@@ -152,10 +167,15 @@ passes on SymPy. The [settings and offline comparison tool](supplement/research-
 include a check of how alternate pairings change the result on
 joint successes.
 
-A [balanced replication](supplement/research-packages/protocol.md)
-will compare ordinary and static location reports twice per issue on
-Click, more-itertools and packaging. The 18 cases have 216 behavioral
-checks.
+[43 · Do short source lists help on new packages?](preprints/43-location-transfer.pdf)
+On 18 issues in Click, more-itertools and packaging, the static
+list reduced reads from 92 to 78 and total operations from 165 to
+150. The number of passing repairs rose from 32 to 34 of 36. The
+[balanced experiment](supplement/research-packages/README.md) found
+a 14.44% drop in operations per pass (exact two-sided p = 0.00325).
+The two extra passes came from one issue. The test of total operations
+alone was inconclusive. Reply bytes rose 3.25%. With 432 additional
+checks both groups lost two passes and the reduction was 14.77%.
 
 ## Earlier studies and paused experiments
 

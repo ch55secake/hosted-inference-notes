@@ -3,7 +3,7 @@
 ## Frontier coding studies
 
 Run `python3 -B supplement/verify_frontier.py` from the repository root
-to check the bundled measurements for papers 30–42. Append paper numbers
+to check the bundled measurements for papers 30–43. Append paper numbers
 to select a subset. The [guide](../FRONTIER.md) covers data scope, the
 offline archive and independent builds.
 
@@ -38,6 +38,9 @@ offline archive and independent builds.
 * [42 · Claude Code settings](research-components/README.md) compares
   changes in single settings and gives exact bounds for alternative
   pairings of repeated trials.
+* [43 · Third-party packages](research-packages/README.md) checks
+  72 new assignments on 18 issues in Click, more-itertools and packaging.
+  It includes two calculations of the exact randomization test.
 
 ## Earlier studies
 
