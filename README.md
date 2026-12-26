@@ -32,7 +32,8 @@ previously unused problems and 34,993 reserved input/output checks.
 A [live controller](supplement/research-gate/router.py) can take one
 locally confirmed proposal before asking the model. Subsequent requests
 recover the answers it skipped and measure the cost of spending the same
-call budget on retries.
+call budget on retries. The [two-machine implementation](supplement/research-colab/phases.md)
+records all local choices before sending any of the selected prompts.
 
 [Can a new filename predict a whole tool call?](supplement/research-draft/archive.md)
 On 4,701 held-out trajectories a fixed draft matched the entire next
