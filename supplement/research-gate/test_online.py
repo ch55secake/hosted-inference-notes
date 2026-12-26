@@ -2,7 +2,7 @@
 
 from unittest import TestCase, main
 
-from online import as_decision, digest, first, indices
+from online import as_decision, digest, first, indices, pending_choice
 
 
 class TestOnline(TestCase):
@@ -36,6 +36,27 @@ class TestOnline(TestCase):
         key = task["id"]
         self.checks.append(key)
         return {"text": text, "green": key != 6}
+
+    def test_journal_gap(self):
+        routes = []
+        events = [
+            first(
+                t, self.ask, finder=self.find, checker=self.check, stage=routes.append
+            )
+            for t in self.tasks[:3]
+        ]
+        self.assertEqual([r["id"] for r in routes], [1, 2])
+        for logged in ([1], [1, 2]):
+            pending = pending_choice("first", events[:2], logged, 2, routes)
+            self.assertEqual(dict(pending, model=events[2]["model"]), events[2])
+        self.assertIsNone(pending_choice("first", events, [1, 2], None, routes))
+        for bad in ([0], [2, 1], [1, 2, 3]):
+            with self.assertRaises(ValueError):
+                pending_choice("first", events[:2], bad, 2, routes)
+        with self.assertRaises(ValueError):
+            pending_choice("first", events[:2], [1, 2], 2, routes[:1])
+        with self.assertRaises(ValueError):
+            pending_choice("first", events[:2], [1], 2, [dict(routes[0], id=2)])
 
     def test_all_stages(self):
         path = [

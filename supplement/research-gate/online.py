@@ -16,6 +16,8 @@ from router import Decision, Proposal, Search, first_pass, retry_indices
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "research-splice"))
 
+sys.path.insert(0, str(HERE.parent / "research-address"))
+from checkpoint import verify_snapshot
 from deadline import search
 from experiment import rows, run
 
@@ -59,7 +61,7 @@ def as_decision(r):
     )
 
 
-def first(task, ask, old=None, *, finder=search, checker=checked):
+def first(task, ask, old=None, *, finder=search, checker=checked, stage=None):
     fields = {"id": task["id"], "confirm": None, "model": None}
 
     def original():
@@ -90,6 +92,8 @@ def first(task, ask, old=None, *, finder=search, checker=checked):
         return proposal(item)
 
     def request():
+        if stage is not None:
+            stage(dict(fields))
         fields["model"] = ask(task)
         return proposal(fields["model"])
 
@@ -164,9 +168,38 @@ class Caller:
         return item
 
 
+def pending_choice(phase, finished, call_ids, next_id, routes):
+    """A crash can leave at most one issued request outside the event journal."""
+    closed = [r["id"] for r in finished if r["model"] is not None]
+    open_order = closed + ([next_id] if next_id is not None else [])
+    if call_ids != closed and call_ids != open_order:
+        raise ValueError("Call log out of order")
+    if phase != "first":
+        return None
+    planned = [r["id"] for r in routes]
+    if planned != closed and planned != open_order:
+        raise ValueError("Decision log out of order")
+    if len(planned) < len(call_ids):
+        raise ValueError("Missing pre-call choice")
+    prior = [dict(r, model=None) for r in finished if r["model"] is not None]
+    if prior != routes[: len(closed)]:
+        raise ValueError("Pre-call choices disagree with saved events")
+    if planned != closed:
+        if routes[-1]["model"] is not None:
+            raise ValueError("Unexpected model reply in pre-call log")
+        return routes[-1]
+    return None
+
+
 def execute(root, size, model_path, resume):
     from generate import call, load, prompt
 
+    if not __debug__:
+        raise RuntimeError("Enable assertions")
+    for item in (HERE / "frozen.sha256").read_text().splitlines():
+        expected, name = item.split()
+        assert file_digest(HERE / name) == expected, name
+    signature = verify_snapshot(model_path, size)
     tasks_path = root / "tasks.jsonl"
     assert (
         file_digest(tasks_path)
@@ -176,6 +209,9 @@ def execute(root, size, model_path, resume):
     assert all(len(r["examples"]) == 4 for r in tasks)
     folder = root / size
     folder.mkdir(exist_ok=resume)
+    startup_log = folder / "startup.jsonl"
+    if startup_log.exists() and any(r["model"] != signature for r in rows(startup_log)):
+        raise ValueError("Model mismatch")
     old = None
     if size == "4":
         src = root / "7" / "first.jsonl"
@@ -192,13 +228,15 @@ def execute(root, size, model_path, resume):
     for _ in range(2):
         call(model, tok, prompt(warmup, "rewrite"), 64)
     record(
-        folder / "startup.jsonl", {"ms": round((perf_counter_ns() - startup) / 1e6, 3)}
+        startup_log,
+        {"model": signature, "ms": round((perf_counter_ns() - startup) / 1e6, 3)},
     )
     initial = None
     for phase in PHASES:
         path = folder / (phase + ".jsonl")
         receipt = folder / (phase + ".json")
         journal = folder / (phase + "-calls.jsonl")
+        routes = folder / "routes.jsonl"
         sequence = indices(tasks, initial, phase)
         events = rows(path) if path.exists() else []
         assert [t["id"] for t in events] == [
@@ -212,6 +250,20 @@ def execute(root, size, model_path, resume):
             path.touch(exist_ok=True)
             journal.touch(exist_ok=True)
             ask = Caller(model, tok, journal)
+            if phase == "first":
+                routes.touch(exist_ok=True)
+            next_id = (
+                tasks[sequence[len(events)]]["id"]
+                if len(events) < len(sequence)
+                else None
+            )
+            pending = pending_choice(
+                phase,
+                events,
+                list(ask.done),
+                next_id,
+                rows(routes) if phase == "first" else [],
+            )
             for offset, i in enumerate(sequence):
                 task = tasks[i]
                 if offset < len(events):
@@ -219,7 +271,17 @@ def execute(root, size, model_path, resume):
                         ask.order.append(task["id"])
                     continue
                 if phase == "first":
-                    item = first(task, ask, None if old is None else old[i])
+                    if pending is None:
+                        item = first(
+                            task,
+                            ask,
+                            None if old is None else old[i],
+                            stage=lambda event: record(routes, event),
+                        )
+                    else:
+                        assert pending["id"] == task["id"]
+                        item = dict(pending, model=ask(task))
+                        pending = None
                 else:
                     prior = initial[i]["model"] if phase == "budget" else None
                     item = {"id": task["id"], "model": ask(task, prior)}
@@ -238,6 +300,7 @@ def execute(root, size, model_path, resume):
                 starts=len(events),
                 digest=file_digest(path),
                 log_digest=file_digest(journal),
+                routes_digest=file_digest(routes) if phase == "first" else None,
             )
             with receipt.open("x") as f:
                 print(encode(meta), file=f, flush=True)
@@ -247,6 +310,7 @@ def execute(root, size, model_path, resume):
         assert meta["starts"] == len(sequence) == len(events)
         assert meta["calls"] == len(rows(journal))
         if phase == "first":
+            assert file_digest(routes) == meta["routes_digest"]
             initial = events
         print("Closed", size, phase, meta["calls"], meta["digest"], flush=True)
 

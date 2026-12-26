@@ -33,7 +33,17 @@ def verify_raw(root, size):
             assert digest(m["text"]) == m["sha"]
         phases[phase] = decisions
         receipts[phase] = info
+    from checkpoint import signature
+
+    routes = folder / "routes.jsonl"
+    assert file_digest(routes) == receipts["first"]["routes_digest"]
+    assert rows(routes) == [
+        dict(r, model=None) for r in phases["first"] if r["model"] is not None
+    ]
     receipts["startup"] = rows(folder / "startup.jsonl")
+    assert receipts["startup"] and all(
+        t["model"] == signature(size) for t in receipts["startup"]
+    )
     budget = {v["id"]: v["model"] for v in phases["budget"]}
     shadow = {v["id"]: v["model"] for v in phases["shadow"]}
     initial = phases["first"]

@@ -11,14 +11,14 @@ from pathlib import Path
 from commitments import SIZES, assemble
 from online import HERE, digest, file_digest, rows, run
 
-RECHECK = HERE.parent / "research-splice" / "recheck.py"
+RECHECK = HERE / "long_audit.py"
 
 
 def repeat(task, labels, picks):
-    cmd = [sys.executable, "-I", "-B", str(RECHECK), "--worker"]
+    cmd = [sys.executable, "-I", "-B", str(RECHECK)]
     worker = subprocess.run(
         cmd,
-        input=json.dumps([task, labels, picks]).encode(),
+        input=json.dumps([labels, picks]).encode(),
         capture_output=True,
         timeout=120,
         env={},
@@ -26,7 +26,7 @@ def repeat(task, labels, picks):
     )
     data = json.loads(worker.stdout)
     assert data["id"] == task["id"]
-    return data["scores"]
+    return data["outcomes"]
 
 
 def grade(record):
