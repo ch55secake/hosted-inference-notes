@@ -22,6 +22,13 @@ original placed 96 correctly. Each file supplied one probe on either side
 of a middle cut. The [follow-up protocol](supplement/research-address/protocol.md)
 tests how often a coding model selects the correct lines from those views.
 
+[Where should the next repair attempt start?](supplement/research-splice/protocol.md)
+The follow-up compares bounded changes to a rejected program with a second
+model request. It includes 412 Python submissions on 154 RunBugRun problems
+and a separate transfer check on the 164 HumanEvalFix functions. The
+[enrollment record](supplement/research-splice/membership.json) fixes the
+samples and input digests before grading.
+
 ## Contents
 
 | PDF | Question |
