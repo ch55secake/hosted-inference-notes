@@ -56,6 +56,13 @@ extra prose. A match on arguments alone can overstate how much of
 a reply is predictable. We are [testing verification speed](supplement/research-draft/design.md)
 using two local models. Predictions authorize no action.
 
+[When a repair model repeats a failed program](supplement/research-retry/engineering.md).
+Of 180 feedback retries in paper 15, the model repeated the entire
+failed answer on 137. Those copies used [78.82% of retry generation
+time](supplement/research-retry/prior.json). We will test whether the
+model can recognize such a repeat in a single verification pass and
+when a different proposal helps.
+
 ## Contents
 
 | PDF | Question |
