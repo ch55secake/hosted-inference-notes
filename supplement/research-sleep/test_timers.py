@@ -213,6 +213,11 @@ class Extraction(unittest.TestCase):
         result(a)["subagent_trajectories"] = [{}]
         self.assertEqual(run_frames(a).counts["side_agent"], 1)
 
+    def test_atif_delegation(self):
+        a = frame()
+        result(a)["subagent_trajectory_ref"] = [{"trajectory_id": "synthetic"}]
+        self.assertEqual(run_frames(a).counts["side_agent"], 1)
+
     def test_step_time(self):
         for t in (ts(20), BASE + "10", None, "invalid"):
             b = {"timestamp": t, "source": "agent"}

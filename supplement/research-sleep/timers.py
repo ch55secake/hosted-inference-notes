@@ -140,6 +140,13 @@ def calls(step):
     return step.get("tool_calls") or []
 
 
+def linked(mapping_object):
+    return bool(
+        mapping_object.get("subagent_trajectory_ref")
+        or mapping_object.get("subagent_trajectories")
+    )
+
+
 def has_side_agent(step):
     extra = mapping(step.get("extra"))
     return bool(
@@ -147,13 +154,11 @@ def has_side_agent(step):
         or extra.get("agent_id") is not None
         or step.get("is_sidechain")
         or step.get("agent_id") is not None
-        or extra.get("subagent_trajectories")
-        or mapping(step.get("observation")).get("subagent_trajectories")
-        or step.get("subagent_trajectories")
+        or linked(extra)
+        or linked(mapping(step.get("observation")))
+        or linked(step)
         or any(
-            item.get("subagent_trajectories")
-            or mapping(item.get("extra")).get("subagent_trajectories")
-            for item in results(step)
+            linked(item) or linked(mapping(item.get("extra"))) for item in results(step)
         )
         or any(
             item.get("function_name") in ("Agent", "Task", "delegate", "spawn_agent")
