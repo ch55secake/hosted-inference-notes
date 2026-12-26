@@ -17,13 +17,19 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-**Papers 30–36** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
+**Papers 30–40** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
 
-The first seven studies draw on 3,525 distinct archived trials,
-including 1,800 Claude-labelled runs and 1,725 GPT-6.3 Astra runs.
-The counts represent the same trials when papers reuse them. They
-distinguish estimated cost, reported inferences, tool requests and
-measured local work.
+These eleven studies draw on **4,471 archived observations** from
+2,746 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
+The total counts each record once across studies. A separate live trial
+assigned 54 new repair sessions to three failure reports. Its model
+identifier could not be independently verified.
+
+For direct use, try the [retry-order audit](supplement/research-frontier/README.md),
+the [Claude Code meter](supplement/research-usage/README.md) or the
+[Python failure-report adapter](supplement/research-slices/README.md).
+The papers distinguish estimated cost, reported inferences, agent tools
+and file-service work.
 
 [30 · How much can retry order save in coding agents?](preprints/30-verified-retries.pdf)
 With a reliable check and two clean attempts, trying Sonnet before Opus
@@ -91,9 +97,14 @@ by default. It accepted 106 intact logs, all exact, and refused all
 108 targeted deletions. The reference is a client estimate. We have
 no invoices.
 
-A [live repair protocol](supplement/research-slices/protocol.md) tests
-whether attaching selected source lines to a failing check can save a
-lookup on 18 reconstructed Python bugs.
+[37 · Can better failure reports save a repair agent a source lookup?](preprints/37-failing-paths.pdf)
+In 54 fresh repair sessions, adding a small source view informed by
+test execution reduced lookups from 33 to 26 and all host interactions
+from 69 to 62. The reports returned 5.15% more bytes. Both arms solved
+17 of 18 tasks. With 394 extra checks both solved 16, on different tasks.
+Only two path reports avoided a lookup entirely. The primary test was
+inconclusive. The [unittest adapter](supplement/research-slices/README.md)
+prints the view locally.
 
 [38 · Batching file reads from coding agents](preprints/38-batched-reads.pdf)
 A service accepting batches of file ranges could save 106 requests

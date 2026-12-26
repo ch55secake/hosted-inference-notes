@@ -6,6 +6,7 @@ the included, reviewed repairs against the program examples.
 import argparse
 from collections import Counter
 import json
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -104,6 +105,11 @@ def basis():
         fixed = score_one(key, cases.source(key, repaired=True))
         assert isinstance(orig, list) and isinstance(fixed, list)
         assert orig[0] != fixed[0] and orig[1] == fixed[1]
+        # Only these unpatched controls include process-specific addresses.
+        # Neither string is in a ticket, reference grade or submission.
+        control = {"equality": 2, "type": 6}.get(key)
+        if control is not None:
+            orig[control] = re.sub(r" at 0x[0-9a-fA-F]+>", " at <address>>", orig[control])
         result[key] = {"original": orig, "reference": fixed}
     return result
 

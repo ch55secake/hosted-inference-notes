@@ -1,0 +1,468 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Can Better Failure Reports Save a Repair Agent a Source Lookup?},
+  pdfauthor={},
+  pdfsubject={Working paper 37},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Can Better Failure Reports\\Save a Repair Agent a Source Lookup?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Should a test runner attach source code to an agent's failure report?
+We compare ordinary reports, lexical search and search augmented by
+execution paths in 54 fresh repair sessions across eighteen reconstructed
+CPython bugs. The two enhanced reports have the same 2,048-byte source
+limit. A path report led to two correct repairs without another lookup,
+against zero with an ordinary report. This primary difference is
+inconclusive. Across all eighteen tasks, path reports cut explicit
+source requests from 33 to 26 and total service interactions from 69
+to 62. All three conditions passed the same seventeen tasks under the
+original checks. Path reports returned 5.2\% more bytes, and search
+alone saved four of the seven lookups in aggregate. An additional 394
+checks leave sixteen successes each for ordinary and path reports, on
+different tasks. We measure interactions with the repair service. The
+data cannot establish an inference-cost saving.
+\end{abstract}
+
+\section{The next source request}
+
+Consider a test of a text wrapper with an eight-character limit. The
+input starts with \texttt{one two} and a space. If a long word follows,
+an earlier version of the wrapper returns a first line with a trailing
+space. The failure report contains a useful counterexample but no
+exception in the library. To propose an edit the agent may need to search
+for whitespace handling, then for the code that splits a long word.
+A host that ran the test has another option. It can include the relevant
+lines with the failure and let the agent decide whether to inspect more.
+
+The distinction matters for an interactive editor. An automatic excerpt
+costs input even when ignored. Another request can obtain precisely the
+lines the agent wants but requires a round trip. A faster search service
+does little if it still waits for a new agent decision. We measure the
+number of explicit interactions with a small repair service and the
+number of bytes it returns. A proposed edit must also pass behavioral
+checks.
+
+\subsection{Related evidence}
+
+Comparisons of passing and failing executions are established tools
+for fault localization. Rezaalipour and Furia evaluate localization
+methods on actual Python faults \cite{python-fl}. Daxerer and colleagues
+find high accuracy from source alone on short programs supplied to
+coding agents \cite{ceiling}. Xiang and colleagues expose trace
+information through function-level debugger operations \cite{adi}.
+Wu and colleagues use execution snapshots to evaluate competing
+repairs \cite{trace}. Here the host sends no snapshots or variable
+values. The intervention changes which lines of a single file accompany
+the first issue report. The agent can search the entire file on demand.
+
+\section{Three failure reports}
+
+A ticket specifies the module name, length, public example, expected
+behavior and observed result. For an exception it includes the numbered
+source line from every frame in the target module, in call order. The
+control ends there. Two alternatives append an identical heading and at
+most 2,048 bytes of numbered source, including spaces and newlines. Both
+use the public issue, observed output and expected output as a query.
+
+\subsection{Source search}
+
+For a file of $L$ lines, let $d_w$ count lines containing query term $w$.
+The tokenizer extracts lower-case ASCII identifiers and their
+underscore-separated components, discarding terms shorter than three
+characters. Each term counts at most once per line. For line $i$ of
+length $\ell_i$ define
+\[
+ u_i=\frac{\sum_{w\in Q\cap W_i}\log((L+1)/(1+d_w))}
+               {1+\ell_i/100},\quad
+ v_i=\sum_{|j-i|\leq 2}\frac{u_j}{1+|j-i|},\quad
+ s_i=\frac{3v_i}{\max(1,\max_j v_j)} .
+\]
+Exception frame $j$ of $m$, indexed from one, adds $5+j/(m+1)$
+to its source line. If several frames point to one line, the last
+frame determines the bonus. This gives an ordinary traceback a strong
+position even when the error wording is unusual.
+
+\subsection{Execution paths}
+
+For the second alternative the host observes the failing example and
+one nearby passing check in the same module. It counts line events and
+records directed pairs of consecutive line events within each frame.
+Let $b_i$ and $g_i$ be the failing and passing counts. Define $D_i=1$ if
+both runs reach $i$ and an outgoing pair occurs in exactly one run.
+For $b_i>0$ the host adds
+\[
+ 1+2D_i+\frac{|b_i-g_i|}{\max(b_i,g_i)}
+\]
+to the search score including the frame bonus. Other lines retain
+their search score. A conditional visited in both runs can thus stand
+out even when its count stays constant. For instance, counts alone
+cannot distinguish two evaluations of a guard that take different
+branches. Changed successors can also arise from unrelated control
+flow. The score is a ranking heuristic.
+
+The recorder uses \texttt{sys.settrace} in the test thread \cite{trace-api}.
+It retains locations and counts. A cap of 200,000 target line events
+per invocation clears an overflowing trace. A missing or unusable failing
+trace falls back to search. A missing or unusable passing trace leaves
+only the one-point execution bonus. An active trace hook prevents
+installation. Our tests use one synchronous invocation per trace and a
+known source revision.
+
+\subsection{Packing}
+
+Both arms sort potential centers by descending score, with earlier lines
+first on ties. They skip comments, empty centers and centers within two
+lines of a row already selected. At each remaining center they try the
+line itself, then one above, one below, and so on out to seven in each
+direction. Each whole new line that fits consumes its UTF-8 size from
+the budget. The host restores file order. Line numbers expose gaps.
+Neighboring rows may contain comments or blank lines.
+
+\section{Repairs and checks}
+
+The source archive contains ten unmodified standard-library modules
+matching the CPython 3.15.3 release tag \cite{cpython}. The target
+files range from 475 to 3,515 lines. We selected eighteen public
+corrections that allowed compact, deterministic exercises. For seventeen
+we reversed the relevant change on that release. For the small-product
+calculation the defect was present in the release, so we applied the
+upstream correction to obtain the reference. We retained just the
+slots regression from the two fixes in issue 142214. The supplement
+records the exact commit, direction, source digest, coordinates and
+replacement at each site. The targets reconstruct behavior on one
+interpreter. Other code around a historical defect can differ from its
+original checkout.
+
+Each task has eight inputs. The first produces the public failure.
+The second passes before and after the fix. We chose that input while
+building the case, which is a potential advantage over automatic
+selection in an existing test suite. The remaining six check related
+behavior and preservation of ordinary cases. The host compares the
+returned representation or exception type and message with a reference
+module. Each check loads a fresh module. On every public example the reference and the faulty version give
+different results. An edit passes only if it
+applies, survives review for test manipulation and matches all eight
+checks. None of the agents receives grading feedback.
+
+\subsection{Assignment and interaction}
+
+The protocol, programs, questions, example checks, order and initial
+ticket digests were fixed in revision \texttt{c95ac4b} before repair
+work started. The investigator had seen the fixes, their tests and
+ordinary exception frames when designing the cases. The protocol is
+an internal commitment on a constructed sample.
+
+We assigned one fresh coding agent to each task and report type. The
+assignment used three blocks of eighteen tickets, one per task in each
+block. All six orders of the three conditions occurred three times.
+Independent contexts prevent an agent from carrying an edit over to
+a different arm. Up to three agents could run concurrently. We used
+the session's default coding agent without requesting a model change.
+We lack an independently verified serving identifier for these calls.
+The study therefore cannot assign the live result to any named
+commercial model or establish transfer to a second one.
+
+Every agent had the same instructions. One mandatory \texttt{issue}
+operation delivered the report. A \texttt{read} could combine arbitrary
+inclusive line ranges and literal searches, returning at most 12 KiB
+of numbered source per request. The \texttt{submit} operation accepted
+unique, nonoverlapping text substitutions. It allowed correction of
+a format or match error but gave no verdict on behavior. A replacement
+could target any unique substring, including one inferred from the
+issue alone. No line number or proof of reading was required. The
+participant could abstain.
+
+We counted explicit operations on this host. A shell can batch several
+invocations. We have no provider counts, token usage, billing or timing
+for model production. The host was the sole permitted source interface.
+We can verify its receipts but cannot audit other activity from those
+receipts. No participant's private reasoning enters the data.
+
+\subsection{Analysis}
+
+An immediate repair is an edit that passes all checks with just the
+initial issue and an accepted submission. The primary contrast is
+the difference in immediate repair rates between execution paths and
+ordinary reports. Its two-sided paired sign test conditions on the
+number of discordant tasks. We also compare both against search.
+Percentile intervals resample the eighteen tasks as complete triples
+20,000 times. A second analysis resamples the ten modules as clusters,
+retaining their task counts. Correlation within modules, one draw per
+cell and deliberate task selection limit inference. The intervals
+describe sensitivity to case mix. We report both total effort and
+effort per success to keep failed work in view.
+
+\section{Results}
+
+All 54 participants submitted edits whose text matched on the first try.
+Each arm passed the same 17 issues. Giving the agent an execution-informed
+excerpt produced two immediate repairs, against none in the ordinary
+arm. Both were message corrections. The primary difference of 11.1
+percentage points has a task interval from 0 to 27.8 points and a
+module interval from 0 to 25.0. There are only two discordant pairs.
+The exact two-sided probability is $0.50$. The data do not establish
+that the method routinely eliminates the need to inspect source.
+
+\begin{table}[ht]
+\caption{Outcomes across eighteen issues per report. Immediate repairs
+require no additional requests. Operations include issue delivery and
+submission. KiB counts all service replies, including instructions,
+excerpts and read results.}
+\centering
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Report & Immediate & Passed & Reads & Operations & Per pass & KiB \\
+\midrule
+% BEGIN TOTALS
+Ordinary & 0 & 17 & 33 & 69 & 4.06 & 249.4 \\
+Search & 1 & 17 & 29 & 65 & 3.82 & 263.8 \\
+Paths & 2 & 17 & 26 & 62 & 3.65 & 262.3 \\
+% END TOTALS
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Source requests}
+
+The ordinary reports required 33 reads. The execution-informed reports
+required 26, a 21.2\% reduction in reads. Seven tasks each saved one
+request. None required more. The paired mean difference is $-0.39$
+reads per task, with a task interval of $[-0.61,-0.17]$ and a module
+interval of $[-0.59,-0.09]$. Dropping any one module leaves a mean
+reduction between 0.29 and 0.44. Including the two fixed interactions,
+the total declines from 69 to 62, or 10.1\%. On the common successes
+alone the corresponding counts are 65 and 59. These are secondary
+outcomes.
+
+Search by itself saved four of the seven reads in aggregate. The
+increment from incorporating traces is $-0.17$ reads per case, with a
+task interval of $[-0.39,0.06]$. On the eight exceptions, the three
+totals in table order are 9, 8 and 7. On the ten wrong returns they
+are 24, 21 and 19. All five reads saved relative to ordinary reports
+on wrong returns arose in tickets where the agent still asked for
+additional source. A report can remove a search without removing
+the need to read the surrounding code.
+
+\begin{table}[ht]
+\caption{Extra reads per issue. E denotes an exception, R a wrong
+return. The view column marks a complete reference edit site in the
+initial ordinary (O), search (S) or path (P) report. A cross marks
+a patch that failed a check. Identifiers are CPython issues except
+where a pull request is indicated.}
+\centering
+\small
+\begin{tabular}{@{}llccrrr@{}}
+\toprule
+Issue & Behavior & Kind & View & Ordinary & Search & Paths \\
+\midrule
+% BEGIN DETAILS
+139065 & Word splitting & R & \texttt{--P} & 1 & 1 & 1 \\
+155596 & Nested layout & R & \texttt{--P} & 5 & 4 & 5 \\
+161259 & Small products & R & \texttt{---} & 2 & 2 & 2 \\
+PR149246 & Negative input & E & \texttt{OSP} & 1 & 0 & 0 \\
+119189 & Reflected power & R & \texttt{-SP} & 2 & 1 & 1 \\
+156353 & Space delimiter & R & \texttt{---} & 2 & 2 & 2 \\
+130941 & Valueless option & E & \texttt{-SP} & 1 & 1 & 1 \\
+134970 & Unknown action & E & \texttt{OSP} & 1 & 1 & 0 \\
+139736 & Colored help & R & \texttt{---} & 2 & 2 & 1 \\
+80259 & Missing default & E & \texttt{-SP} & 1 & 1 & 1 \\
+148947 & Empty closure & E & \texttt{OSP} & 1 & 1 & 1 \\
+142214 & Slots without init & E & \texttt{-SP} & 1 & 1 & 1 \\
+116600 & Flag labels & E & \texttt{OSP} & 1 & 1 & 1 \\
+137317 & Decorated method & R & \texttt{--P} & 4 & 4 & 3 \\
+118404 & Callable equality & E & \texttt{--P} & 2 & 2 & 2 \\
+130164 & Positional arguments & R & \texttt{---} & \textit{2}$^{\times}$ & \textit{1}$^{\times}$ & \textit{1}$^{\times}$ \\
+112006 & Class unwrapping & R & \texttt{--P} & 2 & 2 & 1 \\
+143535 & Generic method & R & \texttt{--P} & 2 & 2 & 2 \\
+% END DETAILS
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Showing a site versus fixing it}
+
+For a secondary location diagnostic, we aligned the faulty and fixed
+files with Python's sequence matcher, disabling its frequent-item
+heuristic. A site is a replacement or deletion hunk in the original
+text, or the two neighboring lines of a pure insertion. We counted
+only sites visible in full. Alternative edits can be correct elsewhere.
+
+At least one site appeared for 4, 8 and 14 tasks respectively. All
+sites appeared for 3, 8 and 11. In twelve of the fourteen cases with
+a visible site under path ranking the participant still requested
+source. Even for the two immediate repairs the original exceptions
+already showed a site. The larger view changed the information available
+about its surroundings. We cannot recover an individual's motivation
+from the command log.
+
+For the text-wrapping example, only the path report contained the
+reference site. All three participants still asked once for a broad
+region and inserted a guard against an empty chunk. For the callable
+equality case, only the path report contained the complete site and
+all three agents made two reads. All inspected a second comparison
+elsewhere in the file. A location hit alone is a poor substitute for
+a completed repair.
+
+\subsection{Bytes and time}
+
+The execution-informed arm returned 13,154 additional bytes compared
+with ordinary reports, a 5.15\% increase on the ordinary total.
+A 37,226-byte increase in initial ticket text was partly offset by
+24,072 fewer bytes from subsequent reads. The mean extra bytes per
+case have a task interval from $-544$ to $1{,}933$. Search returned
+1,565 bytes more than paths. Aggregating the raw submitted edit text
+separately gives 11,185, 11,610 and 10,887 bytes in table order.
+These byte counts do not measure tokens. Command arguments, shell
+framing, model computation and prefix reuse are outside the calculation.
+
+One way to interpret the trade is to value a host interaction at $c$
+and a byte returned at $b$ in common units. Relative to ordinary
+reports, the execution-informed version lowers $cN+bB$ on this
+sample just when $7c>13{,}154b$. That is about 1,879 returned bytes
+per avoided interaction. This simple threshold ignores trace overhead.
+It also assumes $c$ is constant even when operations share a model turn.
+
+We timed the report generator separately on an Apple M5 Pro with
+CPython 3.15.3. The plain condition invokes the failing example.
+Search also ranks and packs. Paths invokes the failing example and
+the comparison under tracing, then ranks and packs. Each mode starts
+with source, query, exception coordinates and example closures ready
+in memory. We shuffled the mode order in each block and discarded one
+warm-up block per case. For the next fifteen blocks we took the median
+paired time difference within each case. Across cases the median extra
+time was 3.54\,ms for search and 4.05\,ms for paths. The largest
+case medians were 6.36 and 6.79\,ms. These tiny exercises exclude
+test discovery, loading, cold process startup and communication.
+A slow comparison test could dominate the benefit of a saved request.
+
+\section{Additional checks}
+
+All three agents missed the same original check. Their fixes rejected
+the reported invalid call to \texttt{Signature.bind} but retained a
+different behavior for \texttt{bind\_partial}. This raised a question
+about how much the apparent agreement depended on the other checks.
+
+After collection we requested new examples from three separate coding
+agents. Each was assigned six issues. They received instructions to use
+only the public descriptions, modules and upstream changes. They had
+no assigned access to the participants' edits, experimental conditions
+or initial checks. The investigator had seen the proposals. This is
+a post hoc robustness check. Its code and reference behaviors were
+fixed in revision \texttt{6a2f60f} before evaluating the submitted
+edits on these examples.
+
+There are 394 further inputs. Of these, 233 distinguish the faulty and
+corrected modules and 161 check unchanged behavior. Both outputs were
+repeated in fresh processes for stability. Under the stricter requirement
+that every original and additional check pass, the ordinary, search and
+path arms solve 16, 15 and 16 issues respectively. Operations per success
+are 4.31, 4.33 and 3.88. The immediate success counts remain 0, 1 and 2.
+On the fifteen common successes, the total interaction counts are
+55, 52 and 50.
+
+Two examples explain why the aggregate tie conceals different repairs.
+For a decorated initializer, the search and path proposals handle
+the reported static method, but two other wrappers expose an extra
+receiver in the returned signature. The ordinary proposal handles
+both. For the square root of a product, the ordinary and search
+proposals handle subnormal products but miss two normal products
+whose small correction can itself underflow. Each returns the next
+larger representable number. As an independent check, let $r$ be
+the reference answer and $r_-,r_+$ its immediate floating-point
+neighbors. For both examples, treating the input floats as exact
+rationals gives
+\[
+ \left(\frac{r_-+r}{2}\right)^2 < xy
+ < \left(\frac{r+r_+}{2}\right)^2.
+\]
+Thus $r$ is the nearest representable square root. The path proposal
+gives $r$ in both cases. Matching the reference generally remains
+a finite check, even with additional inputs.
+
+\section{Practical scope}
+
+The easiest place to try this intervention is a test runner already
+executing two related examples against the same revision. Retain the
+events for one selected module, pass the public failure summary to
+the ranker and attach only authorized source lines. Confirm the file
+version before use. Discard the view on mismatch. A single application
+can have expensive tests, confidential source, different threads,
+many modules or no comparable passing case. A lexical report is a
+credible alternative in those settings. Our study gives little basis
+for paying for a second expensive test solely to prepare an excerpt.
+
+We studied named functions in a familiar library, with narrow tickets
+and a single source file. An agent may already know either the API or
+the fix. The agent could request a large amount of text in one operation
+and could not run tests interactively. The observed cost of finding
+code could differ in a repository with symbol lookup or a very small
+display limit. Task reuse, shared model infrastructure and one attempt
+per condition leave sampling and serving variability unresolved.
+The stronger result concerns fewer explicit lookups in this exercise.
+The primary comparison of immediate repairs is inconclusive, the
+byte penalty is real in the totals, and transfer to routine production
+coding remains open.
+
+\subsection{Reproduction}
+
+The accompanying \texttt{research-slices} directory contains
+the single-file ranker, an optional \texttt{unittest} adapter, source
+archive, original and additional checks, issue schedule, application
+receipts, proposed edits, outcomes and independent recount. Its default
+verifier checks stored observations without executing submissions.
+With CPython 3.15.3, the optional \texttt{--retest} mode reruns both
+sets of checks on the included edits. A fresh generation of repairs
+would be a new experiment.
+
+\begin{thebibliography}{9}
+\bibitem{python-fl} M. Rezaalipour and C. A. Furia.
+\href{https://doi.org/10.1007/s10664-024-10475-3}{An empirical study of
+fault localization in Python programs}. \emph{Empirical Software
+Engineering}, 29, article 92, 2024.
+\bibitem{ceiling} C. Daxerer, J. Glock, C. Macho, R. Ramler,
+M. Pinzger and J. Pichler.
+\href{https://arxiv.org/abs/2610.36015}{Do coding agents still need a
+debugger? Frontier-model-based fault localization at the accuracy
+ceiling}. arXiv:2610.36015, 2026.
+\bibitem{adi} J. Xiang, X. Xu, X. Chu, H. Tian and Y. Zhang.
+\href{https://arxiv.org/abs/2604.24212}{Empowering autonomous debugging
+agents with efficient dynamic analysis}. arXiv:2604.24212, 2026.
+\bibitem{trace} J. Wu, T. Wu, M. Zhang, Y. Dong and B. Shen.
+\href{https://arxiv.org/abs/2604.02647}{From guessing to seeing:
+Enhancing LLM-based program repair via trace-guided multi-strategy
+debate}. arXiv:2604.02647, 2026.
+\bibitem{trace-api} Python Software Foundation.
+\href{https://docs.python.org/3.15/library/sys.html\#sys.settrace}{Tracing
+with \texttt{sys.settrace}}. Python 3.15 documentation.
+\bibitem{cpython} Python Software Foundation.
+\href{https://github.com/python/cpython/tree/v3.15.3/Lib}{CPython
+standard library, release 3.15.3}. 2026.
+\end{thebibliography}
+\end{document}

@@ -158,7 +158,7 @@
       "original": [
         "RuntimeError: not comparable",
         "'(arg, /, extra=42)'",
-        "ValueError: no signature found for builtin <cases.example.<locals>.Call object at 0x10a140e10>",
+        "ValueError: no signature found for builtin <cases.example.<locals>.Call object at <address>>",
         "ValueError: no signature found for builtin <class 'type'>",
         "'(arg, /, extra=42)'",
         "'()'",
@@ -338,7 +338,7 @@
         "'f'",
         "'f'",
         "'w'",
-        "ValueError: wrapper loop when unwrapping <function example.<locals>.w at 0x10641d7a0>",
+        "ValueError: wrapper loop when unwrapping <function example.<locals>.w at <address>>",
         "'f'"
       ],
       "reference": [

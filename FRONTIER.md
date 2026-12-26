@@ -27,6 +27,33 @@ no external submission or review status implied.
 * [36 · Claude Code accounting](preprints/36-cache-accounting.pdf) includes
   an [offline meter](supplement/research-usage/README.md) for recorded
   Opus 5.5 usage. A client estimate is distinct from an invoice.
+* [37 · Failure reports](preprints/37-failing-paths.pdf) compares three
+  reports in fresh repair trials. The [unittest adapter](supplement/research-slices/README.md)
+  prints a local source excerpt for a failing example.
+* [38 · Batch reads](preprints/38-batched-reads.pdf) addresses file service
+  work and measures the latency penalty of serial handling.
+* [39 · Changing configurations](preprints/39-switch-or-repeat.pdf) tests
+  whether switching a Claude Code setting after failure beats repeating.
+* [40 · Two reruns](preprints/40-two-reruns.pdf) measures how often the
+  choice of a baseline run changes a configuration decision.
+
+## Evidence and overlap
+
+| Source | Claude observations | Astra observations | Main analyses |
+|---|---:|---:|---|
+| Terminal-Bench 4.1.0 | 510 | 255 | 30, 31, 33–35, 38 |
+| Zero2Repo | 300 | 150 | 30, 31, 34 |
+| TestSuiteBench | 990 | 1,320 | 32, 36 |
+| HalfToken issue pairs | 758 | 0 | 39 |
+| HalfToken pilot panels | 188 | 0 | 40 |
+| Total archived | 2,746 | 1,725 | 4,471 records |
+
+Each source row counts once even when a later study reuses it. The two
+HalfToken subsets are disjoint. Public labels, task selection, effort,
+telemetry and grading rules vary. Records from the same issue can be
+dependent. These counts give coverage, with no pooled performance claim.
+Paper 37 has its own 54 fresh agent sessions and no serving-model
+attribution. None of the archived programs is executed by the analyses.
 
 ## Verify offline
 
@@ -36,6 +63,10 @@ From the directory containing this guide, run with Python 3.13 or 3.15.
 python3 -B supplement/verify_frontier.py
 python3 -B supplement/verify_frontier.py 30 36 --verbose
 ```
+
+To repeat the behavioral checks on the reviewed edits with CPython 3.15.3,
+use `python3 -B supplement/research-slices/verify.py --retest`. The
+default checks do not execute submitted repairs.
 
 The first command uses bundled observations, digests, frozen estimates and
 unit tests. The second selects two studies. Neither command calls a model

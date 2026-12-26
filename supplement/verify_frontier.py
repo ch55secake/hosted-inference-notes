@@ -16,9 +16,13 @@ STUDIES = {
     34: ("judge",),
     35: ("sleep",),
     36: ("usage",),
+    37: ("slices",),
+    38: ("inline",),
+    39: ("expansion",),
+    40: ("early",),
 }
 INTERNAL_TESTS = {"frontier", "poll"}
-CHECK_PAPER = {"frontier", "poll", "parallel", "sleep"}
+CHECK_PAPER = {"frontier", "poll", "parallel", "sleep", "slices", "inline"}
 
 
 def source(n):
@@ -79,6 +83,8 @@ def verify(selection, verbose=False):
             if study == "claude-bench":
                 scripts.append(["loader.py", "--split", "all"])
             else:
+                if study == "early":
+                    scripts.append(["analyze.py"])
                 extra = ["--paper", paper] if study in CHECK_PAPER else []
                 scripts.append(["verify.py", *extra])
             for args in scripts:

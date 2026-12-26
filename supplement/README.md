@@ -3,7 +3,7 @@
 ## Frontier coding studies
 
 Run `python3 -B supplement/verify_frontier.py` from the repository root
-to check the bundled measurements for papers 30–36. Append paper numbers
+to check the bundled measurements for papers 30–40. Append paper numbers
 to select a subset. The [guide](../FRONTIER.md) covers data scope, the
 offline archive and independent builds.
 
@@ -24,6 +24,9 @@ offline archive and independent builds.
   contribution to the timing gap and checks the most favorable pairing.
 * [36 · Claude Code cost estimates](research-usage/README.md) includes
   a standalone offline cache meter and a controlled missing-record test.
+* [37 · Failure reports](research-slices/README.md) includes a Python
+  adapter, the explicit action receipts, reviewed edits and a second,
+  independently authored set of regression checks.
 * [38 · Batch file reads](research-inline/README.md) compares single-path
   grouping, full files and batches of ranges.
 * [39 · Switch or repeat](research-expansion/README.md) gives the
