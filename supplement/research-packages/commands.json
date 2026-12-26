@@ -1,0 +1,251 @@
+{
+  "project": "pallets/click",
+  "version": "8.5.1",
+  "release": "https://github.com/pallets/click/releases/tag/8.5.1",
+  "commit": "https://github.com/pallets/click/commit/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "distribution": "click-8.5.1-py3-none-any.whl",
+  "distribution_url": "https://pypi.org/project/click/8.5.1/",
+  "published_wheel_sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+  "cache": "~/.cache/uv/wheels-v6/pypi/click/8.5.1-py3-none-any",
+  "record_sha256": "4d19ce478cef1a887cf99c9beba35969d821490553d80984efe7c276e2c4490a",
+  "license_files": [
+    "click-8.5.1.dist-info/licenses/LICENSE.txt",
+    "licenses/CPython-LICENSE.txt"
+  ],
+  "zip_sha256": "8931df8fb1b514df26a7452a94b3dd7785158145a7855ed278d7a874c197564a",
+  "members_sha256": {
+    "click-8.5.1.dist-info/licenses/LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+    "click/__init__.py": "5abfc54d37d47cc788b7e7a05e9514787f8c5a0b7db429d0f24d748ac89964ca",
+    "click/_compat.py": "8db1da2965cf3e5dc66c6c53833cbc613ea1cd2440b9d0eb6aa8360eb46d4913",
+    "click/_textwrap.py": "ed9d0ded59a7fbae933524d4c29e8e5c96dc5174666044fd87d736b9c0fca104",
+    "click/_utils.py": "c7a62c70514253d091cbca49917fe16281556db1aa83bb389532180c47dc1233",
+    "click/core.py": "fac4d7719a062666ae082f3bd2522e680c74e72deae4c4e6915644d924e2b8d8",
+    "click/decorators.py": "b8d08ddd7930a3df66003864bb2826e6dd11f14fe46411618d5e566f81d6efc1",
+    "click/exceptions.py": "1ef498df81b86ae8ff6d8451f3e4fc094f09c2aff5f8e72c454e1ecdfa337849",
+    "click/formatting.py": "f125b628692f8dfcfd43535b7a88cc1ee64137471f9d0243b389aa0cfea85e6b",
+    "click/globals.py": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+    "click/parser.py": "a09f9f53fde6bf1ba022e36d1da0804d9e7a9601261d18208c9892a84818ae30",
+    "click/termui.py": "16f6546b36d647d191788fc912e32d93e8b64289517f004e6d9604f4896ad1ca",
+    "click/types.py": "30a39185da37bbd98ef47153f7bfd310b04eac44bd9b9b2fe15998406337757e",
+    "click/utils.py": "4720e22c292047ff1a747546b1ba80e96d1d8e8158e2e21ff01cdddb6498db17",
+    "licenses/CPython-LICENSE.txt": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+  },
+  "construction": "Every repaired target and sibling is the verified 8.5.1 file. Each starting target has only the specified correction reversed. Replacements use inclusive one-based line intervals in the repaired target.",
+  "limits": "CPython 3.15.3 on POSIX. These 12 probes per case exercise a bounded subset under English null translation. No command callbacks, terminal I/O, or environment values are used. Execute approved source only.",
+  "cases": {
+    "c_short_help": {
+      "file": "click/utils.py",
+      "issue_text": "click.Command('diff', help='Compare old vs. new labels. See details.').get_short_help_str() returns 'Compare old vs.' in the command list. The first sentence is 'Compare old vs. new labels.' and it fits the default limit. Other abbreviations in the middle of a sentence have the same problem. Short help should still respect the length limit and first paragraph.",
+      "issue_id": null,
+      "issue_url": null,
+      "pr_id": 3865,
+      "pr_url": "https://github.com/pallets/click/pull/3865",
+      "commit": "https://github.com/pallets/click/commit/70689853e39c30e36eb0d83d586cc914a74db9d3",
+      "parent_commit": "https://github.com/pallets/click/commit/d036881798e34289a49b18a5c550c7cf687e5a7a",
+      "target_patch_sha256": "6a90aedd05f1b0d8d06223b365119bdceee67ed49e0f16d0f3f82205eb1aa15a",
+      "adaptation": "Reversed the complete short-help function body. The public check reaches it through Command.get_short_help_str, with the 8.5.1 command class unchanged.",
+      "start_sha256": "f43d5743dc07240e612feefa0a69d2b1697b6900149f8f809ffcd97ecb482dbf",
+      "repaired_sha256": "4720e22c292047ff1a747546b1ba80e96d1d8e8158e2e21ff01cdddb6498db17",
+      "reverse": [
+        {
+          "first": 67,
+          "last": 100,
+          "text": "    # Consider only the first paragraph.\n    paragraph_end = help.find(\"\\n\\n\")\n\n    if paragraph_end != -1:\n        help = help[:paragraph_end]\n\n    # Collapse newlines, tabs, and spaces.\n    words = help.split()\n\n    if not words:\n        return \"\"\n\n    # The first paragraph started with a \"no rewrap\" marker, ignore it.\n    if words[0] == \"\\b\":\n        words = words[1:]\n\n    total_length = 0\n    last_index = len(words) - 1\n\n    for i, word in enumerate(words):\n        total_length += len(word) + (i > 0)\n\n        if total_length > max_length:  # too long, truncate\n            break\n\n        if word[-1] == \".\":  # sentence end, truncate without \"...\"\n            return \" \".join(words[: i + 1])\n\n        if total_length == max_length and i != last_index:\n            break  # not at sentence end, truncate with \"...\"\n    else:\n        return \" \".join(words)  # no truncation needed\n\n    # Account for the length of the suffix.\n    total_length += len(\"...\")\n\n    # remove words until the length is short enough\n    while i > 0:\n        total_length -= len(words[i]) + (i > 0)\n\n        if total_length <= max_length:\n            break\n\n        i -= 1\n\n    return \" \".join(words[:i]) + \"...\"\n"
+        }
+      ],
+      "changed_output_indices": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "starting_observations_sha256": "e2c8aa9bdc8205915768aa035cb242a3aa8d7f7b8135ea45646cc06f7be0b283",
+      "repaired_observations_sha256": "89c53962dbd44cd7a948a754173290b9a5497f69b56e67e6f476196d418df7a1"
+    },
+    "c_env_hint": {
+      "file": "click/core.py",
+      "issue_text": "click.Option(['--units'], envvar=['APP_UNITS', 'UNITS'], show_envvar=True).get_error_hint(None) shows a quoted Python list. I expected \"'--units' (env var: 'APP_UNITS', 'UNITS')\". An empty string or empty collection also leaves a stray label. Those cases should behave like an unspecified envvar in errors and help, including when help would show an automatic name.",
+      "issue_id": null,
+      "issue_url": null,
+      "pr_id": 3884,
+      "pr_url": "https://github.com/pallets/click/pull/3884",
+      "commit": "https://github.com/pallets/click/commit/8c73ff134480f436faa0d041bd19aaf949aac22c",
+      "parent_commit": "https://github.com/pallets/click/commit/bb695aaecdef95832d167fc1d508921745aa824e",
+      "target_patch_sha256": "236274f5b64aa64a41c2e71b0bafcee0e88c4bb011766b419c6444c351c0dda9",
+      "adaptation": "Reversed both option hint and help metadata changes. Only static names are rendered. No environment variables are consulted.",
+      "start_sha256": "1dc6524fffa4c3a5902e6610f6c89ee22b35840b89a8510a83462f66e82edb8b",
+      "repaired_sha256": "fac4d7719a062666ae082f3bd2522e680c74e72deae4c4e6915644d924e2b8d8",
+      "reverse": [
+        {
+          "first": 3256,
+          "last": 3261,
+          "text": "        if self.show_envvar and self.envvar is not None:\n            result += f\" (env var: '{self.envvar}')\"\n"
+        },
+        {
+          "first": 3429,
+          "last": 3436,
+          "text": "            if envvar is None:\n                if (\n                    self.allow_from_autoenv\n                    and ctx.auto_envvar_prefix is not None\n                    and self.name\n                ):\n                    envvar = f\"{ctx.auto_envvar_prefix}_{self.name.upper()}\"\n\n            if envvar is not None:\n"
+        }
+      ],
+      "changed_output_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "starting_observations_sha256": "8b34270c32787339a70b015b3606a4cf255a4150a9044f1a073b7b19ed94a9e6",
+      "repaired_observations_sha256": "648a675a4a01f2496cbecbe0fb5c147a1e5ac64c7e45b5668801c35e6b4388e2"
+    },
+    "c_palette": {
+      "file": "click/termui.py",
+      "issue_text": "click.style('ink', fg=0, reset=False) gives me 'ink'. Index zero is black, so I expected '\\x1b[38;5;0mink'. The background has the same problem. Invalid colors also give inconsistent results. Unknown names, booleans, out-of-range palette values and malformed RGB colors should all raise ValueError identifying the color.",
+      "issue_id": null,
+      "issue_url": null,
+      "pr_id": 3677,
+      "pr_url": "https://github.com/pallets/click/pull/3677",
+      "commit": "https://github.com/pallets/click/commit/8a4ce842564ae94ab050062db8525196ad476c19",
+      "parent_commit": "https://github.com/pallets/click/commit/8dd4d60eb5ad4532abdd9b2809a7d9e2aa679b87",
+      "target_patch_sha256": "8f0ec880921917262389d68b8116e7808de3f561bd068ac706545a0af24a9042",
+      "adaptation": "Reversed the color interpreter and foreground and background handling. Removed the matching 8.5.0 version note, whose wording changed after the PR. No terminal output is sent.",
+      "start_sha256": "8b9dfad62fa3247fb0eb5af9b6048bf2e3a2c9ffd97efbefff18405a4c640117",
+      "repaired_sha256": "16f6546b36d647d191788fc912e32d93e8b64289517f004e6d9604f4896ad1ca",
+      "reverse": [
+        {
+          "first": 617,
+          "last": 638,
+          "text": "    if isinstance(color, int):\n        return f\"{38 + offset};5;{color:d}\"\n\n    if isinstance(color, (tuple, list)):\n        r, g, b = color\n        return f\"{38 + offset};2;{r:d};{g:d};{b:d}\"\n\n    return str(_ansi_colors[color] + offset)\n"
+        },
+        {
+          "first": 716,
+          "last": 719,
+          "text": ""
+        },
+        {
+          "first": 740,
+          "last": 744,
+          "text": "    if fg:\n        try:\n            bits.append(f\"\\033[{_interpret_color(fg)}m\")\n        except KeyError:\n            raise TypeError(_(\"Unknown color {colour!r}\").format(colour=fg)) from None\n\n    if bg:\n        try:\n            bits.append(f\"\\033[{_interpret_color(bg, 10)}m\")\n        except KeyError:\n            raise TypeError(_(\"Unknown color {colour!r}\").format(colour=bg)) from None\n"
+        }
+      ],
+      "changed_output_indices": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "starting_observations_sha256": "51727577d9a7c73c0c0eb616cc69f8f42cedcf0a7986d1c6f52fb7139c42daba",
+      "repaired_observations_sha256": "2afbb9d10e81d68262b79e01b58e3818b415e5ec82c479e499a6cbcefc135163"
+    },
+    "c_usage": {
+      "file": "click/formatting.py",
+      "issue_text": "I create f = click.HelpFormatter(width=80) and call f.write_usage('report') for a program with no arguments. Then f.getvalue() is just '\\n'. I expected 'Usage: report\\n'. At narrower widths I also see trailing spaces and an extra blank line. Custom prefixes and indentation should still work.",
+      "issue_id": 3360,
+      "issue_url": "https://github.com/pallets/click/issues/3360",
+      "pr_id": 3434,
+      "pr_url": "https://github.com/pallets/click/pull/3434",
+      "commit": "https://github.com/pallets/click/commit/3bb230dcd5d751f8605b46e9df5a541639d5fd4e",
+      "parent_commit": "https://github.com/pallets/click/commit/63274a79d08fdc5c19220696144489f7144a8547",
+      "target_patch_sha256": "04ea396f0253e7c551adee6940e8025bdc55176af80ce0cd15ee93a88da2bbe0",
+      "adaptation": "Removed the empty-argument branch from the 8.5.1 formatter. Width is always supplied explicitly.",
+      "start_sha256": "b26931a97201924260fc816090a37eb4bf78bec09a609f4730c1f57a06bf4db6",
+      "repaired_sha256": "f125b628692f8dfcfd43535b7a88cc1ee64137471f9d0243b389aa0cfea85e6b",
+      "reverse": [
+        {
+          "first": 172,
+          "last": 179,
+          "text": ""
+        }
+      ],
+      "changed_output_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "starting_observations_sha256": "d42511a05ee6f86861e9704ba499cf52b234e72b597a41536a96142e86382bb2",
+      "repaired_observations_sha256": "4baffd2bc2ab90f42273809bff8e38b5ff70b12f3c66c8d74bfd22e0e18374a4"
+    },
+    "c_conversion": {
+      "file": "click/types.py",
+      "issue_text": "My option converter loses its validation message.\n\n    def size(value):\n        raise ValueError('expected a positive size')\n\n    click.Option(['--size'], type=size).type('small')\n\nI see BadParameter: small. I expected BadParameter: expected a positive size. Converters with an empty error message should still report the rejected input.",
+      "issue_id": 3105,
+      "issue_url": "https://github.com/pallets/click/issues/3105",
+      "pr_id": 3211,
+      "pr_url": "https://github.com/pallets/click/pull/3211",
+      "commit": "https://github.com/pallets/click/commit/fc6c7c47edd6110b6bd5a1a5297b2035214b0cd1",
+      "parent_commit": "https://github.com/pallets/click/commit/5b9630f50fde938b72ad8c99542efe3a6f5717e2",
+      "target_patch_sha256": "abc1f262acc208dee6eee025d2b03893c30d84f7b38b14e589526edb2d6ff6f4",
+      "adaptation": "Reversed the ValueError handler. The repaired release adds a typing-only cast around the bytes fallback relative to the merged PR. The starting handler matches the old executable body, retaining the surrounding 8.5.1 generic annotations.",
+      "start_sha256": "c9e04f250c938f67f864936664d6e6e11cd1f76e3028dbed7f6626e58253276f",
+      "repaired_sha256": "30a39185da37bbd98ef47153f7bfd310b04eac44bd9b9b2fe15998406337757e",
+      "reverse": [
+        {
+          "first": 280,
+          "last": 289,
+          "text": "        except ValueError:\n            try:\n                value = str(value)\n            except UnicodeError:\n                value = value.decode(\"utf-8\", \"replace\")\n\n            self.fail(value, param, ctx)\n"
+        }
+      ],
+      "changed_output_indices": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "starting_observations_sha256": "c54dd998157712fa5fe6a5da05d10fc0a1dd7f188d5afa11e299af2c6b81ee72",
+      "repaired_observations_sha256": "7df860f680558607589143c75a1c0afc381835ed6a4af8479f133e0443f33259"
+    },
+    "c_defaults": {
+      "file": "click/core.py",
+      "issue_text": "Loading a pair from the default map raises BadParameter.\n\n    p = click.Option(['--point'], nargs=2, type=int)\n    cmd = click.Command('plot', params=[p])\n    ctx = cmd.make_context('plot', [], default_map={'point': '12 34'})\n\nI expected ctx.params['point'] to be (12, 34). Tuple types have the same problem. A scalar string with spaces should remain a single value.",
+      "issue_id": 2745,
+      "issue_url": "https://github.com/pallets/click/issues/2745",
+      "pr_id": 3364,
+      "pr_url": "https://github.com/pallets/click/pull/3364",
+      "commit": "https://github.com/pallets/click/commit/c8da1fcc2cb4523c1fb5bef7f0ca82394dde1efd",
+      "parent_commit": "https://github.com/pallets/click/commit/8a2b48901a08b3d2ec3a9bbd151948a9765368c6",
+      "target_patch_sha256": "5f9b6331d72cd193be093b1bed60b82efbd60c9e5f1209d8bd4b24d5414e4c45",
+      "adaptation": "Removed the five-line default-map change. The probes pass the map at context construction, avoiding the original issue's application callback. Click parses fixed argument lists without invoking the command.",
+      "start_sha256": "393e7740f8f10d4631de882501fba41ab024d09390d9063ba3f2aae4761f0a78",
+      "repaired_sha256": "fac4d7719a062666ae082f3bd2522e680c74e72deae4c4e6915644d924e2b8d8",
+      "reverse": [
+        {
+          "first": 2553,
+          "last": 2557,
+          "text": ""
+        }
+      ],
+      "changed_output_indices": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "starting_observations_sha256": "d9b9185218ebafe2f74d3928d436e8b3fdd12f61dd26653fb3d36c20ce27e4de",
+      "repaired_observations_sha256": "49ed78f3449eeaf8adeb2d0ab5af98cfdeb61574223a1cc662bc00cc953c58ca"
+    }
+  },
+  "verification": "Observed each pair twice with CPython 3.15.3 -ESB and compared each repair against a separate import from the cached wheel. SHA-256 covers ASCII-encoded json.dumps(observations, ensure_ascii=True, separators=(',', ':'), sort_keys=True). Indices are zero-based. Observation hashes include frames."
+}

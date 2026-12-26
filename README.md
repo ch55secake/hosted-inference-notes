@@ -145,6 +145,11 @@ A [Claude Code component study](supplement/research-components/protocol.md)
 will compare individual settings in 649 Sonnet 5.6 sessions. These include
 339 records beyond the previous studies.
 
+A [balanced replication](supplement/research-packages/protocol.md)
+will compare ordinary and static location reports twice per issue on
+Click, more-itertools and packaging. The 18 cases have 216 behavioral
+checks.
+
 ## Earlier studies and paused experiments
 
 The notes below document the preceding research round. Plans recorded

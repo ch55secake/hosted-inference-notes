@@ -1,0 +1,2265 @@
+{
+  "c_conversion": {
+    "file": "click/types.py",
+    "issue_text": "My option converter loses its validation message.\n\n    def size(value):\n        raise ValueError('expected a positive size')\n\n    click.Option(['--size'], type=size).type('small')\n\nI see BadParameter: small. I expected BadParameter: expected a positive size. Converters with an empty error message should still report the rejected input.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nParamType.fail 215-222 222\nFuncParamType.convert 275-286 286\nParamType.__call__ 159-167 166\nChoice.get_invalid_choice_message 475-487 476\nParamType.convert 179-203 197\nFile 912-1040 927\nChoice 339-512 354\nTuple 1255-1305 1256\n",
+    "original": [
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: small"
+      },
+      {
+        "frames": [],
+        "output": "1"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: unused"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: p�"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: old"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: fifo"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: zero"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: zone"
+      },
+      {
+        "frames": [
+          166,
+          279
+        ],
+        "output": "TypeError: configuration error"
+      },
+      {
+        "frames": [
+          166,
+          279
+        ],
+        "output": "BadParameter: already converted"
+      },
+      {
+        "frames": [
+          166,
+          286,
+          222
+        ],
+        "output": "BadParameter: large"
+      },
+      {
+        "frames": [],
+        "output": "None"
+      }
+    ],
+    "project": "commands",
+    "reference": [
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: expected a positive size"
+      },
+      {
+        "frames": [],
+        "output": "1"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: unused"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: p�"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: legacy\nformat"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: débit inconnu"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: 0"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: ('unsupported', 'zone')"
+      },
+      {
+        "frames": [
+          166,
+          279
+        ],
+        "output": "TypeError: configuration error"
+      },
+      {
+        "frames": [
+          166,
+          279
+        ],
+        "output": "BadParameter: already converted"
+      },
+      {
+        "frames": [
+          166,
+          289,
+          222
+        ],
+        "output": "BadParameter: unknown packet 'large'"
+      },
+      {
+        "frames": [],
+        "output": "None"
+      }
+    ],
+    "reference_sha256": "30a39185da37bbd98ef47153f7bfd310b04eac44bd9b9b2fe15998406337757e",
+    "source_sha256": "c9e04f250c938f67f864936664d6e6e11cd1f76e3028dbed7f6626e58253276f"
+  },
+  "c_defaults": {
+    "file": "click/core.py",
+    "issue_text": "Loading a pair from the default map raises BadParameter.\n\n    p = click.Option(['--point'], nargs=2, type=int)\n    cmd = click.Command('plot', params=[p])\n    ctx = cmd.make_context('plot', [], default_map={'point': '12 34'})\n\nI expected ctx.params['point'] to be (12, 34). Tuple types have the same problem. A scalar string with spaces should remain a single value.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nParameter.type_cast_value.check_iter 2571-2580 2578\nParameter.type_cast_value.convert 2596-2610 2597\nParameter.process_value 2635-2695 2657\nParameter.type_cast_value 2561-2615 2615\nParameter.handle_parse_result 2758-2844 2806\nOption.process_value 3678-3690 3690\nCommand.parse_args 1367-1398 1375\n<module> 23-23 23\n",
+    "original": [
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2597,
+          2578
+        ],
+        "output": "BadParameter: Value must be an iterable."
+      },
+      {
+        "frames": [],
+        "output": "(12, 34)"
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2587
+        ],
+        "output": "BadParameter: 2 values are required, but 7 were given."
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2597,
+          2578
+        ],
+        "output": "BadParameter: Value must be an iterable."
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2597,
+          2578
+        ],
+        "output": "BadParameter: Value must be an iterable."
+      },
+      {
+        "frames": [],
+        "output": "'north east'"
+      },
+      {
+        "frames": [],
+        "output": "('town', 7)"
+      },
+      {
+        "frames": [],
+        "output": "(8, 9)"
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2597,
+          2578
+        ],
+        "output": "BadParameter: Value must be an iterable."
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2597,
+          2578
+        ],
+        "output": "BadParameter: Value must be an iterable."
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2806,
+          3690,
+          2657,
+          2615,
+          2597,
+          2578
+        ],
+        "output": "BadParameter: Value must be an iterable."
+      },
+      {
+        "frames": [],
+        "output": "None"
+      }
+    ],
+    "project": "commands",
+    "reference": [
+      {
+        "frames": [],
+        "output": "(12, 34)"
+      },
+      {
+        "frames": [],
+        "output": "(12, 34)"
+      },
+      {
+        "frames": [],
+        "output": "('tile', 17)"
+      },
+      {
+        "frames": [],
+        "output": "(1, 2, 3)"
+      },
+      {
+        "frames": [],
+        "output": "('red chair', 'tea')"
+      },
+      {
+        "frames": [],
+        "output": "'north east'"
+      },
+      {
+        "frames": [],
+        "output": "('town', 7)"
+      },
+      {
+        "frames": [],
+        "output": "(8, 9)"
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2811,
+          3695,
+          2662,
+          2620,
+          2605
+        ],
+        "output": "BadParameter: Takes 2 values but 1 was given."
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2811,
+          3695,
+          2662,
+          2620,
+          2615,
+          2615
+        ],
+        "output": "BadParameter: 'two' is not a valid integer."
+      },
+      {
+        "frames": [
+          1364,
+          1375,
+          2811,
+          3695,
+          2662,
+          2620,
+          2605
+        ],
+        "output": "BadParameter: Takes 2 values but 0 were given."
+      },
+      {
+        "frames": [],
+        "output": "None"
+      }
+    ],
+    "reference_sha256": "fac4d7719a062666ae082f3bd2522e680c74e72deae4c4e6915644d924e2b8d8",
+    "source_sha256": "393e7740f8f10d4631de882501fba41ab024d09390d9063ba3f2aae4761f0a78"
+  },
+  "c_env_hint": {
+    "file": "click/core.py",
+    "issue_text": "click.Option(['--units'], envvar=['APP_UNITS', 'UNITS'], show_envvar=True).get_error_hint(None) shows a quoted Python list. I expected \"'--units' (env var: 'APP_UNITS', 'UNITS')\". An empty string or empty collection also leaves a stray label. Those cases should behave like an unspecified envvar in errors and help, including when help would show an automatic name.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nOption.get_error_hint 3254-3258 3255\nParameter.get_error_hint 2857-2865 2857\nArgument.get_error_hint 3792-3795 3792\nOption 2891-3692 2904\n<module> 60-60 60\nOption.__init__ 2983-3058 3000\nArgument.make_metavar 3738-3755 3743\nOption.get_help_extra 3419-3501 3422\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "\"'--units' (env var: '['APP_UNITS', 'UNITS']')\""
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: 'UNITS')\", ('--units TEXT', '[env var: UNITS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'-u' / '--units' (env var: '('DAYS',)')\", ('-u, --units TEXT', '[env var: DAYS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: '['A B', 'C,D', 'E']')\", ('--units TEXT', '[env var: A B, C,D, E]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: '[]')\", ('--units TEXT', '[env var: ]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: '')\", ('--units TEXT', '[env var: ]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: '()')\", ('--units TEXT', '[env var: ]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'-u' / '--units' (env var: '')\", ('-u, --units TEXT', '[env var: ]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', '[env var: APP_UNITS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', ''))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: '('A', 'A', 'B')')\", ('--units TEXT', '[env var: A, A, B]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'-u' / '--units' (env var: 'A,B')\", ('-u, --units TEXT', '[env var: A,B]'))"
+      }
+    ],
+    "project": "commands",
+    "reference": [
+      {
+        "frames": [],
+        "output": "\"'--units' (env var: 'APP_UNITS', 'UNITS')\""
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: 'UNITS')\", ('--units TEXT', '[env var: UNITS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'-u' / '--units' (env var: 'DAYS')\", ('-u, --units TEXT', '[env var: DAYS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: 'A B', 'C,D', 'E')\", ('--units TEXT', '[env var: A B, C,D, E]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', ''))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', ''))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', '[env var: APP_UNITS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'-u' / '--units'\", ('-u, --units TEXT', ''))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', '[env var: APP_UNITS]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units'\", ('--units TEXT', ''))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'--units' (env var: 'A', 'A', 'B')\", ('--units TEXT', '[env var: A, A, B]'))"
+      },
+      {
+        "frames": [],
+        "output": "(\"'-u' / '--units' (env var: 'A,B')\", ('-u, --units TEXT', '[env var: A,B]'))"
+      }
+    ],
+    "reference_sha256": "fac4d7719a062666ae082f3bd2522e680c74e72deae4c4e6915644d924e2b8d8",
+    "source_sha256": "1dc6524fffa4c3a5902e6610f6c89ee22b35840b89a8510a83462f66e82edb8b"
+  },
+  "c_palette": {
+    "file": "click/termui.py",
+    "issue_text": "click.style('ink', fg=0, reset=False) gives me 'ink'. Index zero is black, so I expected '\\x1b[38;5;0mink'. The background has the same problem. Invalid colors also give inconsistent results. Unknown names, booleans, out-of-range palette values and malformed RGB colors should all raise ValueError identifying the color.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nstyle 627-753 651\nedit 836-908 866\n_readline_prompt 85-105 90\nprogressbar 443-599 525\nsecho 768-799 780\n<module> 55-55 55\n<module> 36-54 37\necho_via_pager 367-399 379\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "'ink'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[38;5;1mink'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[1mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[38;5;255m\\x1b[48;2;0;17;255mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[94m\\x1b[47m\\x1b[24mink\\x1b[0m'"
+      },
+      {
+        "frames": [
+          726
+        ],
+        "output": "TypeError: Unknown color 'peach'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[48;5;-1mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[38;5;256mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'ink\\x1b[0m'"
+      },
+      {
+        "frames": [
+          724,
+          621
+        ],
+        "output": "ValueError: not enough values to unpack (expected 3, got 2)"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[48;2;0;256;2mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[38;2;1;1;3mink\\x1b[0m'"
+      }
+    ],
+    "project": "commands",
+    "reference": [
+      {
+        "frames": [],
+        "output": "'\\x1b[38;5;0mink'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[38;5;1mink'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[48;5;0m\\x1b[1mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[38;5;255m\\x1b[48;2;0;17;255mink\\x1b[0m'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[94m\\x1b[47m\\x1b[24mink\\x1b[0m'"
+      },
+      {
+        "frames": [
+          741,
+          638
+        ],
+        "output": "ValueError: Unknown color 'peach'"
+      },
+      {
+        "frames": [
+          744,
+          638
+        ],
+        "output": "ValueError: Unknown color -1"
+      },
+      {
+        "frames": [
+          741,
+          638
+        ],
+        "output": "ValueError: Unknown color 256"
+      },
+      {
+        "frames": [
+          744,
+          638
+        ],
+        "output": "ValueError: Unknown color False"
+      },
+      {
+        "frames": [
+          741,
+          638
+        ],
+        "output": "ValueError: Unknown color (1, 2)"
+      },
+      {
+        "frames": [
+          744,
+          638
+        ],
+        "output": "ValueError: Unknown color (0, 256, 2)"
+      },
+      {
+        "frames": [
+          741,
+          638
+        ],
+        "output": "ValueError: Unknown color (1, True, 3)"
+      }
+    ],
+    "reference_sha256": "16f6546b36d647d191788fc912e32d93e8b64289517f004e6d9604f4896ad1ca",
+    "source_sha256": "8b9dfad62fa3247fb0eb5af9b6048bf2e3a2c9ffd97efbefff18405a4c640117"
+  },
+  "c_short_help": {
+    "file": "click/utils.py",
+    "issue_text": "click.Command('diff', help='Compare old vs. new labels. See details.').get_short_help_str() returns 'Compare old vs.' in the command list. The first sentence is 'Compare old vs. new labels.' and it fits the default limit. Other abbreviations in the middle of a sentence have the same problem. Short help should still respect the length limit and first paragraph.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\n_make_default_short_help 62-112 62\n__getattr__ 669-688 675\n_PacifyFlushWrapper 533-559 538\necho 252-346 279\n_detect_program_name 562-614 565\nget_app_dir 484-530 485\n_get_text_stream 366-390 383\n_expand_args 617-666 623\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "'Compare old vs.'"
+      },
+      {
+        "frames": [],
+        "output": "'Compare old labels.'"
+      },
+      {
+        "frames": [],
+        "output": "'Show e.g.'"
+      },
+      {
+        "frames": [],
+        "output": "'Accept approx.'"
+      },
+      {
+        "frames": [],
+        "output": "'Find i.e.'"
+      },
+      {
+        "frames": [],
+        "output": "'Check etc.'"
+      },
+      {
+        "frames": [],
+        "output": "'Review z.B.'"
+      },
+      {
+        "frames": [],
+        "output": "'Show e.g.'"
+      },
+      {
+        "frames": [],
+        "output": "'Count rows vs.'"
+      },
+      {
+        "frames": [],
+        "output": "'Pick e.g.'"
+      },
+      {
+        "frames": [],
+        "output": "'...'"
+      },
+      {
+        "frames": [],
+        "output": "'Now vs.'"
+      }
+    ],
+    "project": "commands",
+    "reference": [
+      {
+        "frames": [],
+        "output": "'Compare old vs. new labels.'"
+      },
+      {
+        "frames": [],
+        "output": "'Compare old labels.'"
+      },
+      {
+        "frames": [],
+        "output": "'Show e.g. missing rows.'"
+      },
+      {
+        "frames": [],
+        "output": "'Accept approx. four packets.'"
+      },
+      {
+        "frames": [],
+        "output": "'Find i.e. words vs. phrases.'"
+      },
+      {
+        "frames": [],
+        "output": "'Check etc.'"
+      },
+      {
+        "frames": [],
+        "output": "'Review z.B. überlange Namen.'"
+      },
+      {
+        "frames": [],
+        "output": "'Show e.g. totals.'"
+      },
+      {
+        "frames": [],
+        "output": "'Count rows vs. columns'"
+      },
+      {
+        "frames": [],
+        "output": "'Pick e.g. tiny...'"
+      },
+      {
+        "frames": [],
+        "output": "'...'"
+      },
+      {
+        "frames": [],
+        "output": "'Now vs. later.'"
+      }
+    ],
+    "reference_sha256": "4720e22c292047ff1a747546b1ba80e96d1d8e8158e2e21ff01cdddb6498db17",
+    "source_sha256": "f43d5743dc07240e612feefa0a69d2b1697b6900149f8f809ffcd97ecb482dbf"
+  },
+  "c_usage": {
+    "file": "click/formatting.py",
+    "issue_text": "I create f = click.HelpFormatter(width=80) and call f.write_usage('report') for a program with no arguments. Then f.getvalue() is just '\\n'. I expected 'Usage: report\\n'. At narrower widths I also see trailing spaces and an extra blank line. Custom prefixes and indentation should still work.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nHelpFormatter 110-291 112\nHelpFormatter.write_usage 158-194 159\nHelpFormatter.write_dl 221-263 238\nwrap_text 31-107 101\nmeasure_table 14-21 19\nHelpFormatter.__init__ 127-144 140\njoin_options 294-312 298\nHelpFormatter.indentation 280-287 281\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "'\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report ITEM\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report \\n\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report \\n\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'    > peek \\n\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Mode résumé \\n\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: tiny \\n           [OPTIONS]\\n           INPUT EXTRA\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Call show \\n         ITEM [FILTER]\\n         LONGER-TEXT\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'\\n'"
+      }
+    ],
+    "project": "commands",
+    "reference": [
+      {
+        "frames": [],
+        "output": "'Usage: report\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report ITEM\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: report\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Run check\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'    tools count\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'    > peek\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Mode résumé\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Usage: tiny \\n           [OPTIONS]\\n           INPUT EXTRA\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'Call show \\n         ITEM [FILTER]\\n         LONGER-TEXT\\n'"
+      },
+      {
+        "frames": [],
+        "output": "'\\x1b[1mUse\\x1b[0m done\\n'"
+      }
+    ],
+    "reference_sha256": "f125b628692f8dfcfd43535b7a88cc1ee64137471f9d0243b389aa0cfea85e6b",
+    "source_sha256": "b26931a97201924260fc816090a37eb4bf78bec09a609f4730c1f57a06bf4db6"
+  },
+  "i_bucket": {
+    "file": "more_itertools/more.py",
+    "issue_text": "After `from more_itertools import bucket` and `b = bucket(['plum', 'pear', 'apple'], key=lambda fruit: fruit[0])`, `('x' in b, sorted(b))` gives `(False, ['a', 'p', 'x'])`. I expect `(False, ['a', 'p'])`. Reading an absent bucket also adds a key. Iteration should report the keys present in the source, including keys whose items have already been read.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nlocate 2550-2600 2579\nside_effect 1469-1527 1502\nis_sorted 4048-4077 4050\n<module> 9-9 9\nmake_decorator 3255-3318 3266\n<module> 30-30 30\n<module> 10-10 10\n<module> 8-8 8\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "(False, ['a', 'p', 'x'])"
+      },
+      {
+        "frames": [],
+        "output": "(True, ['a', 'p'])"
+      },
+      {
+        "frames": [],
+        "output": "([], ['a', 'p', 'x'], ['apple'], ['plum', 'pear'])"
+      },
+      {
+        "frames": [],
+        "output": "(['plum', 'pear'], ['a', 'p'], ['apple'], [])"
+      },
+      {
+        "frames": [],
+        "output": "(False, [], ['a', 'b'])"
+      },
+      {
+        "frames": [],
+        "output": "(False, [], False, ['a', 'p', 'x', 'y'])"
+      },
+      {
+        "frames": [],
+        "output": "(['a', 'p'], False, ['a', 'p', 'x'], ['plum', 'pear'])"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['a'], ['a', 'a', 'a'], ['a'])"
+      },
+      {
+        "frames": [],
+        "output": "(False, [], ['a', 'c'])"
+      },
+      {
+        "frames": [],
+        "output": "([], [0, 1, 3], [0, 2, 4], [1, 3])"
+      },
+      {
+        "frames": [],
+        "output": "(True, True, ['apple'], ['plum', 'pear'], ['a', 'p'])"
+      },
+      {
+        "frames": [],
+        "output": "('plum', False, ['pear'], ['apple'], ['a', 'p', 'z'])"
+      }
+    ],
+    "project": "iterables",
+    "reference": [
+      {
+        "frames": [],
+        "output": "(False, ['a', 'p'])"
+      },
+      {
+        "frames": [],
+        "output": "(True, ['a', 'p'])"
+      },
+      {
+        "frames": [],
+        "output": "([], ['a', 'p'], ['apple'], ['plum', 'pear'])"
+      },
+      {
+        "frames": [],
+        "output": "(['plum', 'pear'], ['a', 'p'], ['apple'], [])"
+      },
+      {
+        "frames": [],
+        "output": "(False, [], [])"
+      },
+      {
+        "frames": [],
+        "output": "(False, [], False, ['a', 'p'])"
+      },
+      {
+        "frames": [],
+        "output": "(['a', 'p'], False, ['a', 'p'], ['plum', 'pear'])"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['a'], ['a', 'a', 'a'], ['a'])"
+      },
+      {
+        "frames": [],
+        "output": "(False, [], ['a', 'c'])"
+      },
+      {
+        "frames": [],
+        "output": "([], [0, 1], [0, 2, 4], [1, 3])"
+      },
+      {
+        "frames": [],
+        "output": "(True, True, ['apple'], ['plum', 'pear'], ['a', 'p'])"
+      },
+      {
+        "frames": [],
+        "output": "('plum', False, ['pear'], ['apple'], ['a', 'p'])"
+      }
+    ],
+    "reference_sha256": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+    "source_sha256": "b590ff4302238c2bdfd115d79ce2e5c47487a8a07a58916800d43556cf2ecefe"
+  },
+  "i_ichunked": {
+    "file": "more_itertools/more.py",
+    "issue_text": "With `from more_itertools import ichunked`, `list(map(list, ichunked('abc', 0)))` raises a ValueError from islice. I expect `[]`, just as for chunked. A negative size should raise `ValueError('n must be at least 0')` even on empty input. Neither case should open the input stream. Positive sizes should still give lazy chunks.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nichunked 3703-3729 3726\nmake_decorator 3257-3320 3268\n<module> 42-42 42\nlocate 2552-2602 2581\n<module> 30-30 30\nside_effect 1471-1529 1504\n<module> 43-43 43\n<module> 9-9 9\n",
+    "original": [
+      {
+        "frames": [
+          3726
+        ],
+        "output": "ValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+      },
+      {
+        "frames": [],
+        "output": "[['a', 'b'], ['c']]"
+      },
+      {
+        "frames": [
+          3726
+        ],
+        "output": "ValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [
+          3724
+        ],
+        "output": "AssertionError: input was opened"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [
+          3726
+        ],
+        "output": "ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+      },
+      {
+        "frames": [
+          3724
+        ],
+        "output": "AssertionError: input was opened"
+      },
+      {
+        "frames": [],
+        "output": "[[None], [False], [0]]"
+      },
+      {
+        "frames": [],
+        "output": "[[6], [3, 4, 5], [0, 1, 2]]"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['d', 'e', 'f'], ['b', 'c'], [['g']])"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['b', 'c', 'd', 'e'])"
+      }
+    ],
+    "project": "iterables",
+    "reference": [
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[['a', 'b'], ['c']]"
+      },
+      {
+        "frames": [],
+        "output": "([], ['a', 'b', 'c'])"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [
+          3725
+        ],
+        "output": "ValueError: n must be at least 0"
+      },
+      {
+        "frames": [
+          3725
+        ],
+        "output": "ValueError: n must be at least 0"
+      },
+      {
+        "frames": [
+          3725
+        ],
+        "output": "ValueError: n must be at least 0"
+      },
+      {
+        "frames": [],
+        "output": "[[None], [False], [0]]"
+      },
+      {
+        "frames": [],
+        "output": "[[6], [3, 4, 5], [0, 1, 2]]"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['d', 'e', 'f'], ['b', 'c'], [['g']])"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['b', 'c', 'd', 'e'])"
+      }
+    ],
+    "reference_sha256": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+    "source_sha256": "381e550036f02797bede1e7879bfcc7bed5d4b45da6f7630110b97e6fb28dd48"
+  },
+  "i_seekable": {
+    "file": "more_itertools/more.py",
+    "issue_text": "I used `from more_itertools import seekable` and `it = seekable('ab', maxlen=0)` to read a stream without keeping history. But `(it.peek(), list(it))` gives `('a', ['b'])` instead of `('a', ['a', 'b'])`. Testing `bool(it)` also loses an item. Repeated lookahead should leave the next item available while `elements()` stays empty at this cache size.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nlocate 2552-2602 2581\n<module> 30-30 30\nside_effect 1471-1529 1504\n<module> 9-9 9\nmake_decorator 3252-3315 3263\nseekable 2988-3159 3085\nichunked 3698-3729 3705\n<module> 31-31 31\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "('a', ['b'])"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['a', 'b'])"
+      },
+      {
+        "frames": [],
+        "output": "(1, 2, 3, [])"
+      },
+      {
+        "frames": [],
+        "output": "(True, True, ['z'], False)"
+      },
+      {
+        "frames": [],
+        "output": "(True, False, [], False)"
+      },
+      {
+        "frames": [],
+        "output": "(False, False, [], False)"
+      },
+      {
+        "frames": [],
+        "output": "(None, [], [2], [])"
+      },
+      {
+        "frames": [],
+        "output": "('x', 'y', True, [])"
+      },
+      {
+        "frames": [],
+        "output": "('a', 'b', ['a', 'b'], ['b', 'c', 'd'], ['c', 'd'])"
+      },
+      {
+        "frames": [],
+        "output": "(False, 'missing', 'missing')"
+      },
+      {
+        "frames": [],
+        "output": "('a', 'b', ['c', 'd'])"
+      },
+      {
+        "frames": [
+          3133,
+          3120
+        ],
+        "output": "StopIteration: "
+      }
+    ],
+    "project": "iterables",
+    "reference": [
+      {
+        "frames": [],
+        "output": "('a', ['a', 'b'])"
+      },
+      {
+        "frames": [],
+        "output": "('a', ['a', 'b'])"
+      },
+      {
+        "frames": [],
+        "output": "(1, 1, 1, [2, 3])"
+      },
+      {
+        "frames": [],
+        "output": "(True, True, ['x', 'y', 'z'], False)"
+      },
+      {
+        "frames": [],
+        "output": "(True, True, [0], False)"
+      },
+      {
+        "frames": [],
+        "output": "(False, False, [], False)"
+      },
+      {
+        "frames": [],
+        "output": "(None, [], [None, 2], [])"
+      },
+      {
+        "frames": [],
+        "output": "('x', 'y', True, ['y', 'z'])"
+      },
+      {
+        "frames": [],
+        "output": "('a', 'b', ['a', 'b'], ['b', 'c', 'd'], ['c', 'd'])"
+      },
+      {
+        "frames": [],
+        "output": "(False, False, 'missing')"
+      },
+      {
+        "frames": [],
+        "output": "('a', 'a', ['b', 'c', 'd'])"
+      },
+      {
+        "frames": [
+          3136,
+          404
+        ],
+        "output": "StopIteration: "
+      }
+    ],
+    "reference_sha256": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+    "source_sha256": "f069086a6ac7647d1dc933ee5119a09e658e7007fd6574aa535190a932a8feee"
+  },
+  "i_split": {
+    "file": "more_itertools/more.py",
+    "issue_text": "With `from more_itertools import split_before`, `list(split_before([], bool, maxsplit=0))` gives `[[]]`. I expect `[]`, as with the default split limit. The same inconsistency affects split_after and split_when. Disabling splits on nonempty input should still give one group containing every item, without calling the predicate. Please keep split_at's existing empty-input behavior.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\n<module> 61-182 160\nlocate 2546-2596 2575\n<module> 30-30 30\nside_effect 1471-1529 1504\nsplit_when 1686-1728 1686\nsplit_after 1648-1683 1648\nsplit_before 1613-1645 1613\nadjacent 2171-2207 2173\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "[[]]"
+      },
+      {
+        "frames": [],
+        "output": "[[0, 1, 2]]"
+      },
+      {
+        "frames": [],
+        "output": "[[]]"
+      },
+      {
+        "frames": [],
+        "output": "[[]]"
+      },
+      {
+        "frames": [],
+        "output": "[[]]"
+      },
+      {
+        "frames": [],
+        "output": "[[]]"
+      },
+      {
+        "frames": [],
+        "output": "[[None]]"
+      },
+      {
+        "frames": [],
+        "output": "[['a', 'b', 'C']]"
+      },
+      {
+        "frames": [],
+        "output": "[['a'], ['B', 'C', 'd']]"
+      },
+      {
+        "frames": [],
+        "output": "[['a', 'B'], ['c', 'D']]"
+      },
+      {
+        "frames": [],
+        "output": "[[2], [1, 2], [0]]"
+      },
+      {
+        "frames": [],
+        "output": "[[]]"
+      }
+    ],
+    "project": "iterables",
+    "reference": [
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[[0, 1, 2]]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[[None]]"
+      },
+      {
+        "frames": [],
+        "output": "[['a', 'b', 'C']]"
+      },
+      {
+        "frames": [],
+        "output": "[['a'], ['B', 'C', 'd']]"
+      },
+      {
+        "frames": [],
+        "output": "[['a', 'B'], ['c', 'D']]"
+      },
+      {
+        "frames": [],
+        "output": "[[2], [1, 2], [0]]"
+      },
+      {
+        "frames": [],
+        "output": "[[]]"
+      }
+    ],
+    "reference_sha256": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+    "source_sha256": "ddc186e3b041b55c4f9e71fee0f3ac91460d52a63f5a4edbdb787e960e6548e6"
+  },
+  "i_value_chain": {
+    "file": "more_itertools/more.py",
+    "issue_text": "A bad row gets counted as data. With `from more_itertools import value_chain`, `len(list(value_chain(map(len, ['ok', 7]))))` gives 2. I expect the TypeError from len(7) to reach me, even after an earlier row succeeded. Non-iterable values and text passed directly to value_chain should still come through as single items.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nlocate 2552-2602 2581\nside_effect 1471-1529 1504\nstrictly_n 677-749 680\nvalue_chain 4409-4441 4425\n<module> 11-27 11\n<module> 10-10 10\nwindowed_complete 4219-4256 4225\n<module> 9-9 9\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "2"
+      },
+      {
+        "frames": [],
+        "output": "[2, 3]"
+      },
+      {
+        "frames": [],
+        "output": "['<input>', 9]"
+      },
+      {
+        "frames": [],
+        "output": "[1, 2, '<input>', 9]"
+      },
+      {
+        "frames": [],
+        "output": "['first', '<input>', 9]"
+      },
+      {
+        "frames": [],
+        "output": "['<input>', 9]"
+      },
+      {
+        "frames": [
+          4439
+        ],
+        "output": "ValueError: invalid"
+      },
+      {
+        "frames": [],
+        "output": "[3, None, False, 2.5]"
+      },
+      {
+        "frames": [],
+        "output": "['text', b'bytes', 'end']"
+      },
+      {
+        "frames": [],
+        "output": "[[1, 2], [], 3, 4, 5]"
+      },
+      {
+        "frames": [],
+        "output": "['<input>', 9]"
+      },
+      {
+        "frames": [],
+        "output": "'ready'"
+      }
+    ],
+    "project": "iterables",
+    "reference": [
+      {
+        "frames": [
+          4443
+        ],
+        "output": "TypeError: object of type 'int' has no len()"
+      },
+      {
+        "frames": [],
+        "output": "[2, 3]"
+      },
+      {
+        "frames": [
+          4443
+        ],
+        "output": "TypeError: before first"
+      },
+      {
+        "frames": [
+          4443
+        ],
+        "output": "TypeError: after first"
+      },
+      {
+        "frames": [
+          4443
+        ],
+        "output": "TypeError: invalid row"
+      },
+      {
+        "frames": [
+          4443
+        ],
+        "output": "TypeError: object of type 'NoneType' has no len()"
+      },
+      {
+        "frames": [
+          4443
+        ],
+        "output": "ValueError: invalid"
+      },
+      {
+        "frames": [],
+        "output": "[3, None, False, 2.5]"
+      },
+      {
+        "frames": [],
+        "output": "['text', b'bytes', 'end']"
+      },
+      {
+        "frames": [],
+        "output": "[[1, 2], [], 3, 4, 5]"
+      },
+      {
+        "frames": [],
+        "output": "['<input>', 9]"
+      },
+      {
+        "frames": [],
+        "output": "'ready'"
+      }
+    ],
+    "reference_sha256": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+    "source_sha256": "acd3417df2e08afbc2dc1642c7aa1090c52bbc3b06877aa703d4433f11707360"
+  },
+  "i_zip_broadcast": {
+    "file": "more_itertools/more.py",
+    "issue_text": "An input that can be opened once works with zip, but this call raises RuntimeError('already opened'). I expect `[(2, 'row'), (5, 'row')]`, including with strict=True. Each input should be opened just once.\n\n```python\nfrom more_itertools import zip_broadcast\n\nclass Batch:\n    opened = False\n    def __iter__(self):\n        if self.opened:\n            raise RuntimeError('already opened')\n        self.opened = True\n        return iter([2, 5])\n\nlist(zip_broadcast(Batch(), 'row'))\n```",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nzip_broadcast 4667-4719 4709\nlocate 2552-2602 2581\n<module> 61-182 180\nside_effect 1471-1529 1504\ntime_limited.__iter__ 3650-3651 3650\n<module> 9-9 9\nmake_decorator 3257-3320 3268\nsized_iterator.__iter__ 607-608 607\n",
+    "original": [
+      {
+        "frames": [
+          4709
+        ],
+        "output": "RuntimeError: already opened"
+      },
+      {
+        "frames": [],
+        "output": "[(2, 'row'), (5, 'row')]"
+      },
+      {
+        "frames": [
+          4709
+        ],
+        "output": "RuntimeError: already opened"
+      },
+      {
+        "frames": [
+          4709
+        ],
+        "output": "RuntimeError: already opened"
+      },
+      {
+        "frames": [
+          4709
+        ],
+        "output": "RuntimeError: already opened"
+      },
+      {
+        "frames": [
+          4709
+        ],
+        "output": "RuntimeError: already opened"
+      },
+      {
+        "frames": [],
+        "output": "([(7, 2)], ['open', 'open'])"
+      },
+      {
+        "frames": [],
+        "output": "([(True, 1), (True, 2)], False)"
+      },
+      {
+        "frames": [],
+        "output": "[('a', 5, 98), ('z', 5, 99)]"
+      },
+      {
+        "frames": [],
+        "output": "[(2, None, 'row', b'ab')]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [
+          4716
+        ],
+        "output": "ValueError: zip() argument 2 is longer than argument 1"
+      }
+    ],
+    "project": "iterables",
+    "reference": [
+      {
+        "frames": [],
+        "output": "[(2, 'row'), (5, 'row')]"
+      },
+      {
+        "frames": [],
+        "output": "[(2, 'row'), (5, 'row')]"
+      },
+      {
+        "frames": [],
+        "output": "[(2, 'row'), (5, 'row')]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [],
+        "output": "[(3, 1, 4)]"
+      },
+      {
+        "frames": [
+          4715
+        ],
+        "output": "ValueError: zip() argument 2 is longer than argument 1"
+      },
+      {
+        "frames": [],
+        "output": "([(7, 1)], ['open'])"
+      },
+      {
+        "frames": [],
+        "output": "([(True, 1), (True, 2)], False)"
+      },
+      {
+        "frames": [],
+        "output": "[('a', 5, 98), ('z', 5, 99)]"
+      },
+      {
+        "frames": [],
+        "output": "[(2, None, 'row', b'ab')]"
+      },
+      {
+        "frames": [],
+        "output": "[]"
+      },
+      {
+        "frames": [
+          4715
+        ],
+        "output": "ValueError: zip() argument 2 is longer than argument 1"
+      }
+    ],
+    "reference_sha256": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+    "source_sha256": "d88f713250a542fe348e868a54d4f8feb78ce58e46fb0b61cced25834302e3ad"
+  },
+  "v_input_types": {
+    "file": "packaging/version.py",
+    "issue_text": "Our version parser catches InvalidVersion, but a missing value aborts the whole batch.\n\nfrom packaging.version import Version\nVersion(None)\n\nI get TypeError saying that NoneType is not iterable. I expect InvalidVersion with the offending value, just as I get for malformed text. Other non-string inputs should follow the same convention.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nVersion.__init__ 423-470 433\nparse 107-118 116\n<module> 18-18 18\n<module> 17-17 17\n<module> 249-268 252\n<module> 19-24 19\nVersion 355-1128 388\n<module> 16-16 16\n",
+    "original": [
+      {
+        "frames": [
+          433
+        ],
+        "output": "TypeError: 'NoneType' object is not iterable"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.2')>"
+      },
+      {
+        "frames": [
+          118,
+          433
+        ],
+        "output": "TypeError: 'int' object is not iterable"
+      },
+      {
+        "frames": [
+          454
+        ],
+        "output": "TypeError: cannot use a string pattern on a bytes-like object"
+      },
+      {
+        "frames": [
+          435
+        ],
+        "output": "AttributeError: 'list' object has no attribute 'split'"
+      },
+      {
+        "frames": [
+          118,
+          435
+        ],
+        "output": "AttributeError: 'tuple' object has no attribute 'split'"
+      },
+      {
+        "frames": [
+          454
+        ],
+        "output": "TypeError: expected string or bytes-like object, got 'list'"
+      },
+      {
+        "frames": [
+          433
+        ],
+        "output": "TypeError: 'NoneType' object is not iterable"
+      },
+      {
+        "frames": [
+          433
+        ],
+        "output": "TypeError: 'NoneType' object is not iterable"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.2rc1+foo')>"
+      },
+      {
+        "frames": [
+          441
+        ],
+        "output": "InvalidVersion: Invalid version: ''"
+      },
+      {
+        "frames": [
+          118,
+          441
+        ],
+        "output": "InvalidVersion: Invalid version: '1..2'"
+      }
+    ],
+    "project": "versions",
+    "reference": [
+      {
+        "frames": [
+          436
+        ],
+        "output": "InvalidVersion: Invalid version: None"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.2')>"
+      },
+      {
+        "frames": [
+          118,
+          436
+        ],
+        "output": "InvalidVersion: Invalid version: 412"
+      },
+      {
+        "frames": [
+          464
+        ],
+        "output": "InvalidVersion: Invalid version: b'1.4'"
+      },
+      {
+        "frames": [
+          442
+        ],
+        "output": "InvalidVersion: Invalid version: ['1', '.', '0']"
+      },
+      {
+        "frames": [
+          118,
+          442
+        ],
+        "output": "InvalidVersion: Invalid version: ()"
+      },
+      {
+        "frames": [
+          464
+        ],
+        "output": "InvalidVersion: Invalid version: ['test']"
+      },
+      {
+        "frames": [],
+        "output": "[('beta', '1.2')]"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.2rc1+foo')>"
+      },
+      {
+        "frames": [
+          448
+        ],
+        "output": "InvalidVersion: Invalid version: ''"
+      },
+      {
+        "frames": [
+          118,
+          448
+        ],
+        "output": "InvalidVersion: Invalid version: '1..2'"
+      }
+    ],
+    "reference_sha256": "d3cd6d9d4b20aa3e85e6a768a3fdc4c799862055d3e16ad3c544e9495e54f859",
+    "source_sha256": "b84038bc83b1b2a32b0f8bd0bd5dd686dbe2cbff0ad53c97711dd6ce612af435"
+  },
+  "v_literal_equality": {
+    "file": "packaging/specifiers.py",
+    "issue_text": "An exact version that I explicitly allow fails a membership check.\n\nfrom packaging.specifiers import SpecifierSet\nSpecifierSet(\"===1.a1\", prereleases=True).contains(\"1.a1\")\n\nThis returns False even though the spelling matches exactly. I expect True. With ===, different spellings like \"1.01\" and \"1.1\" should remain distinct, while the usual case-insensitive comparison still applies.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nSpecifierSet._check_arbitrary_unsatisfiable 1208-1245 1211\n<module> 4-9 8\nSpecifierSet.contains 1347-1421 1383\nSpecifier.contains 696-750 724\nSpecifierSet.__repr__ 1047-1066 1056\nSpecifierSet.__init__ 873-921 888\nSpecifier.filter 768-820 785\nSpecifierSet.filter 1439-1522 1456\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "['1.01']"
+      }
+    ],
+    "project": "versions",
+    "reference": [
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "False"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "['1.01']"
+      }
+    ],
+    "reference_sha256": "b47ebf492252df10f90527bb77561c97cedc0a087415a5bccd02c0347a206a2d",
+    "source_sha256": "884ffa11308a59aa62c5f9bdfe526b612f9a2586836bd1296777b7bbdf35f31e"
+  },
+  "v_literal_prerelease": {
+    "file": "packaging/ranges.py",
+    "issue_text": "An explicitly requested prerelease disappears when I combine two version ranges.\n\nfrom packaging.specifiers import SpecifierSet\nordinary = SpecifierSet(\">=1,<2\").to_range()\nnamed = SpecifierSet(\"===1.5a1\").to_range()\nlist((ordinary | named).filter([\"1.5a1\", \"1.6\"]))\n\nI get only [\"1.6\"]. I expect [\"1.5a1\", \"1.6\"] in this order. Naming one prerelease should leave the usual policy for unrelated prereleases intact.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\n<module> 4-18 16\nVersionRange.contains 2270-2337 2286\n<module> 57-61 60\nVersionRange 1094-2431 1098\nVersionRange.to_specifier_set 2090-2235 2123\nVersionRange._from_specifier_set 2039-2088 2043\nVersionRange.is_empty 2237-2268 2241\nVersionRange.intersection 1476-1515 1483\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.7']"
+      },
+      {
+        "frames": [],
+        "output": "['2.1a1', '1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.5a1', '1.5b1', '1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      }
+    ],
+    "project": "versions",
+    "reference": [
+      {
+        "frames": [],
+        "output": "['1.5a1', '1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6', '1.5a1']"
+      },
+      {
+        "frames": [],
+        "output": "['1.5a1', '1.6', '1.5a1']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6.DEV2', '1.7']"
+      },
+      {
+        "frames": [],
+        "output": "['2.1a1', '1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.5a1', '1.5b1', '1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.5a1', '1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.6']"
+      },
+      {
+        "frames": [],
+        "output": "['1.7rc1', '1.6', '1.5a1']"
+      }
+    ],
+    "reference_sha256": "9877e225c8fb5a5f0abd28a2d9c49145ec4afe0d3fb86e47c4b9abb57ea6e76e",
+    "source_sha256": "90e7ae69ed9c5504451c726cdff50ceca29452db40a96fbe40eaad361ed1ad8c"
+  },
+  "v_replace_arguments": {
+    "file": "packaging/version.py",
+    "issue_text": "A typo in a version update is silently ignored.\n\nfrom packaging.version import Version\nVersion(\"2.3\").__replace__(prerelease=(\"a\", 1))\n\nI get the unchanged version back. I expect a TypeError naming the unrecognized keyword, including when other updates are valid. The documented fields should still accept normal changes and allow optional parts to be cleared.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\nVersion.from_parts 486-531 502\n<module> 17-17 17\n<module> 16-16 16\n<module> 18-24 18\nparse 111-122 120\n_cmpkey 1188-1263 1203\n<module> 15-15 15\nVersion.__replace__ 533-589 535\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "<Version('2.3')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('2.3a1')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('3.1+rc')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('2!1.2')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('3.0')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.1')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.0')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('2!1.4.post0')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('0rc2+build.5')>"
+      },
+      {
+        "frames": [
+          566,
+          337
+        ],
+        "output": "InvalidVersion: dev must be non-negative integer, got -1"
+      },
+      {
+        "frames": [
+          560,
+          301
+        ],
+        "output": "InvalidVersion: release must be a non-empty tuple of non-negative integers, got ()"
+      },
+      {
+        "frames": [],
+        "output": "(True, True)"
+      }
+    ],
+    "project": "versions",
+    "reference": [
+      {
+        "frames": [],
+        "output": "TypeError: Version.__replace__() got an unexpected keyword argument 'prerelease'. Did you mean 'release'?"
+      },
+      {
+        "frames": [],
+        "output": "<Version('2.3a1')>"
+      },
+      {
+        "frames": [],
+        "output": "TypeError: Version.__replace__() got an unexpected keyword argument 'build'"
+      },
+      {
+        "frames": [],
+        "output": "TypeError: Version.__replace__() got an unexpected keyword argument 'Epoch'. Did you mean 'epoch'?"
+      },
+      {
+        "frames": [],
+        "output": "TypeError: Version.__replace__() got an unexpected keyword argument 'revision'"
+      },
+      {
+        "frames": [],
+        "output": "TypeError: Version.__replace__() got an unexpected keyword argument 'local-name'"
+      },
+      {
+        "frames": [],
+        "output": "<Version('1.0')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('2!1.4.post0')>"
+      },
+      {
+        "frames": [],
+        "output": "<Version('0rc2+build.5')>"
+      },
+      {
+        "frames": [
+          572,
+          333
+        ],
+        "output": "InvalidVersion: dev must be non-negative integer, got -1"
+      },
+      {
+        "frames": [
+          569,
+          297
+        ],
+        "output": "InvalidVersion: release must be a non-empty tuple of non-negative integers, got ()"
+      },
+      {
+        "frames": [],
+        "output": "(True, True)"
+      }
+    ],
+    "reference_sha256": "d3cd6d9d4b20aa3e85e6a768a3fdc4c799862055d3e16ad3c544e9495e54f859",
+    "source_sha256": "405a08574810af5c2d6740751e01a31eda7e9c8dc9a963b807ca68398721613d"
+  },
+  "v_specifier_inputs": {
+    "file": "packaging/specifiers.py",
+    "issue_text": "My list of constraints prints normally, but checking a version raises AttributeError.\n\nfrom packaging.specifiers import SpecifierSet\nSpecifierSet([\">=1\", \"<3\"]).contains(\"2.4\")\n\nI expect True, just as for the comma-separated form. A sequence can include both strings and existing Specifier objects. Invalid elements should fail when constructing the set.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\n_fast_match 86-135 98\nSpecifierSet.contains 1341-1420 1408\n<module> 4-9 7\nSpecifierSet 845-1521 848\nSpecifierSet.__init__ 873-915 881\nSpecifier 236-820 243\n_validate_spec 63-69 67\n<module> 20-25 20\n",
+    "original": [
+      {
+        "frames": [
+          1408,
+          98
+        ],
+        "output": "AttributeError: 'str' object has no attribute '_spec'"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [
+          1498,
+          968,
+          968
+        ],
+        "output": "AttributeError: 'str' object has no attribute 'prereleases'"
+      },
+      {
+        "frames": [],
+        "output": "AttributeError: 'str' object has no attribute 'operator'"
+      },
+      {
+        "frames": [
+          1420,
+          1498,
+          968,
+          968
+        ],
+        "output": "AttributeError: 'str' object has no attribute 'prereleases'"
+      },
+      {
+        "frames": [
+          968,
+          968
+        ],
+        "output": "AttributeError: 'str' object has no attribute 'prereleases'"
+      },
+      {
+        "frames": [],
+        "output": "' == 3.0 '"
+      },
+      {
+        "frames": [],
+        "output": "'>=1,not-a-constraint'"
+      },
+      {
+        "frames": [],
+        "output": "'None'"
+      },
+      {
+        "frames": [],
+        "output": "'<4,>2'"
+      },
+      {
+        "frames": [],
+        "output": "(True, False)"
+      },
+      {
+        "frames": [],
+        "output": "['1.2']"
+      }
+    ],
+    "project": "versions",
+    "reference": [
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "['1', '3']"
+      },
+      {
+        "frames": [],
+        "output": "(('==', '2.1'),)"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "'==3.0'"
+      },
+      {
+        "frames": [
+          911,
+          388
+        ],
+        "output": "InvalidSpecifier: Invalid specifier: 'not-a-constraint'"
+      },
+      {
+        "frames": [
+          911,
+          387
+        ],
+        "output": "TypeError: expected string or bytes-like object, got 'NoneType'"
+      },
+      {
+        "frames": [
+          911,
+          388
+        ],
+        "output": "InvalidSpecifier: Invalid specifier: '<4,>2'"
+      },
+      {
+        "frames": [],
+        "output": "(True, False)"
+      },
+      {
+        "frames": [],
+        "output": "['1.2']"
+      }
+    ],
+    "reference_sha256": "b47ebf492252df10f90527bb77561c97cedc0a087415a5bccd02c0347a206a2d",
+    "source_sha256": "518a218781ec602f2833fac5174dbbaff52de51b04bde8fb9a373f743b47781a"
+  },
+  "v_subclass_repr": {
+    "file": "packaging/version.py",
+    "issue_text": "In a list of versions, I can't tell my subclass from ordinary Version objects.\n\nfrom packaging.version import Version\nclass Preview(Version):\n    pass\nrepr(Preview(\"1.0-rc1\"))\n\nI see <Version('1.0rc1')> where I expect <Preview('1.0rc1')>. When a subclass customizes its text, quotes and line breaks in that text should be escaped as in a Python string representation.",
+    "locations": "\nRanked source locations (name, inclusive lines, candidate line)\n<module> 18-18 18\n<module> 17-17 17\nVersion.__str__ 886-914 887\nVersion 355-1138 358\n<module> 19-24 19\n<module> 16-16 16\nVersion.__repr__ 878-884 879\nInvalidVersion 121-128 122\n",
+    "original": [
+      {
+        "frames": [],
+        "output": "\"<Version('1.0rc1')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('1.0rc1')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('2!1.0a2.dev0+tag.1')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('editor's 2.0.post3')>\""
+      },
+      {
+        "frames": [],
+        "output": "'<Version(\\'build \"test\"\\n1.2.3\\\\end\\')>'"
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('format-only')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('3.0b2')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('1.2')>\""
+      },
+      {
+        "frames": [],
+        "output": "'1.1.post2+rc.1'"
+      },
+      {
+        "frames": [],
+        "output": "[<Version('2.1')>, <Version('2.1')>]"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('1!1.0.dev3+build.2')>\""
+      }
+    ],
+    "project": "versions",
+    "reference": [
+      {
+        "frames": [],
+        "output": "\"<Preview('1.0rc1')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('1.0rc1')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Nightly('2!1.0a2.dev0+tag.1')>\""
+      },
+      {
+        "frames": [],
+        "output": "'<Label(\"editor\\'s 2.0.post3\")>'"
+      },
+      {
+        "frames": [],
+        "output": "'<Multiline(\\'build \"test\"\\\\n1.2.3\\\\\\\\end\\')>'"
+      },
+      {
+        "frames": [],
+        "output": "\"<Formatted('2.0')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Preview('3.0b2')>\""
+      },
+      {
+        "frames": [],
+        "output": "\"<Preview('1.2')>\""
+      },
+      {
+        "frames": [],
+        "output": "'1.1.post2+rc.1'"
+      },
+      {
+        "frames": [],
+        "output": "[<Version('2.1')>, <Preview('2.1')>]"
+      },
+      {
+        "frames": [],
+        "output": "True"
+      },
+      {
+        "frames": [],
+        "output": "\"<Version('1!1.0.dev3+build.2')>\""
+      }
+    ],
+    "reference_sha256": "d3cd6d9d4b20aa3e85e6a768a3fdc4c799862055d3e16ad3c544e9495e54f859",
+    "source_sha256": "9cc719396b145c755ea6b457f3d96a72eea24c774483d126b8b11853eca82a37"
+  }
+}
