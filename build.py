@@ -107,21 +107,22 @@ def bookmark_specs(doc):
     return entries
 
 
-def bind(paths):
+def bind(paths, *, title="Hosted Inference Notes · Boxing Day edition",
+         subject=None, destination=None):
     book = pymupdf.open()
     toc = []
     offset = 0
     for path in paths:
         src = pymupdf.open(path)
         try:
-            title = (src.metadata or {}).get("title", "").strip()
-            if not title:
+            paper_title = (src.metadata or {}).get("title", "").strip()
+            if not paper_title:
                 raise SystemExit(f"{path.name}: missing PDF title metadata")
             links = link_specs(src, path.name)
             marks = bookmark_specs(src)
-            toc.append([1, f"{path.name[:2]}  {title}", offset + 1, goto((72, 36))])
-            for level, heading, page, destination in marks:
-                toc.append([level + 1, heading, offset + page, destination])
+            toc.append([1, f"{path.name[:2]}  {paper_title}", offset + 1, goto((72, 36))])
+            for level, heading, page, target in marks:
+                toc.append([level + 1, heading, offset + page, target])
             book.insert_pdf(src, links=False)
         finally:
             src.close()
@@ -136,12 +137,12 @@ def bind(paths):
         raise SystemExit("combined page count mismatch")
     book.set_toc(toc, collapse=1)
     book.set_metadata({
-        "title": "Hosted Inference Notes · Boxing Day edition",
-        "subject": f"{len(paths)} working papers on the economics of reasoning with code",
+        "title": title,
+        "subject": subject or f"{len(paths)} working papers on the economics of reasoning with code",
         "creationDate": "D:20261226000000Z",
         "modDate": "D:20261226000000Z",
     })
-    destination = OUT / "hosted-inference-notes.pdf"
+    destination = destination or OUT / "hosted-inference-notes.pdf"
     book.save(destination, garbage=4, deflate=True, no_new_id=True)
     pages = len(book)
     book.close()

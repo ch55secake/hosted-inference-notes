@@ -49,7 +49,7 @@ def unpack(blob, source):
     return content
 
 
-def rebuild(source, content):
+def rebuild(source, content, *, expected=None):
     with tempfile.TemporaryDirectory(prefix="paper-standalone-") as path:
         folder = Path(path)
         (folder / source.name).write_bytes(content)
@@ -98,8 +98,9 @@ def rebuild(source, content):
                 f"Unresolved warnings in {source.name}\n" + "\n".join(problems)
             )
         pdf = source.stem + ".pdf"
-        if (folder / pdf).read_bytes() != (ROOT / "pdf" / pdf).read_bytes():
-            raise ValueError(f"Isolated build differs from pdf/{pdf}")
+        expected = expected or ROOT / "pdf" / pdf
+        if (folder / pdf).read_bytes() != expected.read_bytes():
+            raise ValueError(f"Isolated build differs from {expected}")
 
 
 def main(check):

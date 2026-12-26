@@ -54,11 +54,20 @@ def verify():
     else:
         print("No local ZIP. Run the complete build to check the archive too.")
 
+    verify_binding(papers, COMBINED)
+
+
+def verify_binding(papers, combined, title=None):
+    if not __debug__:
+        raise SystemExit("Run with assertions enabled")
     external = internal = cursor = offset = 0
-    with pdf.open(COMBINED) as book:
+    with pdf.open(combined) as book:
+        if title:
+            assert book.metadata["title"] == title
         assert not book.metadata["author"]
         toc = book.get_toc(simple=False)
-        for n, path in enumerate(papers, 1):
+        for path in papers:
+            n = int(path.name[:2])
             with pdf.open(path) as src:
                 title = src.metadata["title"]
                 assert title and not src.metadata["author"]

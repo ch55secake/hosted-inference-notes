@@ -17,8 +17,13 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-These studies use recent Claude and GPT-6.3 Astra coding runs.
-They distinguish archived comparisons from measured local changes.
+**Papers 30–36** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
+
+The first seven studies draw on 3,525 distinct archived trials,
+including 1,800 Claude-labelled runs and 1,725 GPT-6.3 Astra runs.
+The counts represent the same trials when papers reuse them. They
+distinguish estimated cost, reported inferences, tool requests and
+measured local work.
 
 [30 · How much can retry order save in coding agents?](preprints/30-verified-retries.pdf)
 With a reliable check and two clean attempts, trying Sonnet before Opus

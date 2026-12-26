@@ -2,6 +2,11 @@
 
 ## Frontier coding studies
 
+Run `python3 -B supplement/verify_frontier.py` from the repository root
+to check the bundled measurements for papers 30–36. Append paper numbers
+to select a subset. The [guide](../FRONTIER.md) covers data scope, the
+offline archive and independent builds.
+
 * The [trial audit](research-claude-bench/README.md) joins the three
   Terminal-Bench submissions to 765 matching trials. The
   [30 · Two-attempt comparison and offline CSV audit](research-frontier/README.md) and
