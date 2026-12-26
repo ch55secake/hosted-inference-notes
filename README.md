@@ -73,6 +73,12 @@ On development, reusing lines after other tools ran produced six stale
 answers among 2,812 predictions. We will bound how many exact reads
 a version-aware cache could avoid on the fixed evaluation traces.
 
+[Can several passing edits justify skipping a request?](supplement/research-guard/protocol.md)
+On [development data](supplement/research-guard/development.json), allowing
+two passing spellings or requiring agreement after removing each visible
+example selected 27 additional edits. All 27 passed their reserved checks.
+We will test this rule on the 384 new problems before drawing a conclusion.
+
 ## Contents
 
 | PDF | Question |
