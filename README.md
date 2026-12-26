@@ -68,6 +68,11 @@ time](supplement/research-retry/prior.json). The [next comparison](supplement/re
 checks whole answers in a single pass. It also tests whether a second
 choice at a token can repair an otherwise repeated failure.
 
+[Where should local search go in a two-request repair loop?](supplement/research-order/protocol.md)
+This planned analysis uses the same first answers and feedback replies
+as the two repair experiments above. It asks when moving a search to
+the front can displace a successful answer. No extra inference is needed.
+
 ## Contents
 
 | PDF | Question |
