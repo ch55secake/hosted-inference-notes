@@ -1,0 +1,4586 @@
+{
+  "blocks": 223,
+  "duplicate_token_turn_fingerprints": 0,
+  "exploratory_swe_concise_rotations": {
+    "noconcise->slimskills": [
+      {
+        "defined": 97372480,
+        "fewer": 95871386,
+        "fewer_no_loss": 66574676,
+        "fewer_no_loss_defined": 65401295,
+        "mutual_pass": {
+          "alternative_calls": 108,
+          "blocks": 12,
+          "reference_calls": 104
+        },
+        "offset": 0,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 94152711,
+        "fewer_no_loss": 67682063,
+        "fewer_no_loss_defined": 66554735,
+        "mutual_pass": {
+          "alternative_calls": 124,
+          "blocks": 15,
+          "reference_calls": 123
+        },
+        "offset": 1,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 96086436,
+        "fewer_no_loss": 68546172,
+        "fewer_no_loss_defined": 67386162,
+        "mutual_pass": {
+          "alternative_calls": 116,
+          "blocks": 14,
+          "reference_calls": 120
+        },
+        "offset": 2,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 96706669,
+        "fewer_no_loss": 66945657,
+        "fewer_no_loss_defined": 65797222,
+        "mutual_pass": {
+          "alternative_calls": 99,
+          "blocks": 12,
+          "reference_calls": 107
+        },
+        "offset": 3,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 96069272,
+        "fewer_no_loss": 70317650,
+        "fewer_no_loss_defined": 69176152,
+        "mutual_pass": {
+          "alternative_calls": 123,
+          "blocks": 16,
+          "reference_calls": 119
+        },
+        "offset": 4,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 95534763,
+        "fewer_no_loss": 67254070,
+        "fewer_no_loss_defined": 66114766,
+        "mutual_pass": {
+          "alternative_calls": 106,
+          "blocks": 13,
+          "reference_calls": 110
+        },
+        "offset": 5,
+        "selections": 100000000
+      },
+      {
+        "defined": 97560640,
+        "fewer": 97707968,
+        "fewer_no_loss": 72195992,
+        "fewer_no_loss_defined": 71020439,
+        "mutual_pass": {
+          "alternative_calls": 129,
+          "blocks": 16,
+          "reference_calls": 131
+        },
+        "offset": 6,
+        "selections": 100000000
+      },
+      {
+        "defined": 97490080,
+        "fewer": 97343487,
+        "fewer_no_loss": 71432453,
+        "fewer_no_loss_defined": 70259375,
+        "mutual_pass": {
+          "alternative_calls": 126,
+          "blocks": 16,
+          "reference_calls": 131
+        },
+        "offset": 7,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 96428305,
+        "fewer_no_loss": 68278316,
+        "fewer_no_loss_defined": 67107257,
+        "mutual_pass": {
+          "alternative_calls": 118,
+          "blocks": 14,
+          "reference_calls": 120
+        },
+        "offset": 8,
+        "selections": 100000000
+      },
+      {
+        "defined": 97372480,
+        "fewer": 94522457,
+        "fewer_no_loss": 66315168,
+        "fewer_no_loss_defined": 65249326,
+        "mutual_pass": {
+          "alternative_calls": 104,
+          "blocks": 13,
+          "reference_calls": 107
+        },
+        "offset": 9,
+        "selections": 100000000
+      }
+    ],
+    "stock->noconcise": [
+      {
+        "defined": 98017600,
+        "fewer": 22167984,
+        "fewer_no_loss": 12119583,
+        "fewer_no_loss_defined": 12055065,
+        "mutual_pass": {
+          "alternative_calls": 123,
+          "blocks": 15,
+          "reference_calls": 152
+        },
+        "offset": 0,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 20570878,
+        "fewer_no_loss": 8910882,
+        "fewer_no_loss_defined": 8867002,
+        "mutual_pass": {
+          "alternative_calls": 125,
+          "blocks": 16,
+          "reference_calls": 149
+        },
+        "offset": 1,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 21803642,
+        "fewer_no_loss": 10914070,
+        "fewer_no_loss_defined": 10834660,
+        "mutual_pass": {
+          "alternative_calls": 128,
+          "blocks": 16,
+          "reference_calls": 148
+        },
+        "offset": 2,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 26111720,
+        "fewer_no_loss": 11374365,
+        "fewer_no_loss_defined": 11296593,
+        "mutual_pass": {
+          "alternative_calls": 105,
+          "blocks": 13,
+          "reference_calls": 115
+        },
+        "offset": 3,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 23720187,
+        "fewer_no_loss": 9719521,
+        "fewer_no_loss_defined": 9636854,
+        "mutual_pass": {
+          "alternative_calls": 122,
+          "blocks": 15,
+          "reference_calls": 138
+        },
+        "offset": 4,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 25283748,
+        "fewer_no_loss": 11290814,
+        "fewer_no_loss_defined": 11175809,
+        "mutual_pass": {
+          "alternative_calls": 143,
+          "blocks": 17,
+          "reference_calls": 162
+        },
+        "offset": 5,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 24428865,
+        "fewer_no_loss": 10812852,
+        "fewer_no_loss_defined": 10775223,
+        "mutual_pass": {
+          "alternative_calls": 127,
+          "blocks": 16,
+          "reference_calls": 160
+        },
+        "offset": 6,
+        "selections": 100000000
+      },
+      {
+        "defined": 98049600,
+        "fewer": 24346154,
+        "fewer_no_loss": 10130814,
+        "fewer_no_loss_defined": 10103300,
+        "mutual_pass": {
+          "alternative_calls": 119,
+          "blocks": 15,
+          "reference_calls": 159
+        },
+        "offset": 7,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 24953545,
+        "fewer_no_loss": 8394363,
+        "fewer_no_loss_defined": 8375976,
+        "mutual_pass": {
+          "alternative_calls": 113,
+          "blocks": 15,
+          "reference_calls": 143
+        },
+        "offset": 8,
+        "selections": 100000000
+      },
+      {
+        "defined": 98017600,
+        "fewer": 25690596,
+        "fewer_no_loss": 11319821,
+        "fewer_no_loss_defined": 11246540,
+        "mutual_pass": {
+          "alternative_calls": 133,
+          "blocks": 17,
+          "reference_calls": 158
+        },
+        "offset": 9,
+        "selections": 100000000
+      }
+    ],
+    "stock->slimskills": [
+      {
+        "defined": 97742080,
+        "fewer": 79727780,
+        "fewer_no_loss": 40576033,
+        "fewer_no_loss_defined": 40139361,
+        "mutual_pass": {
+          "alternative_calls": 114,
+          "blocks": 16,
+          "reference_calls": 128
+        },
+        "offset": 0,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 81537038,
+        "fewer_no_loss": 43397215,
+        "fewer_no_loss_defined": 42836464,
+        "mutual_pass": {
+          "alternative_calls": 101,
+          "blocks": 13,
+          "reference_calls": 136
+        },
+        "offset": 1,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 84565449,
+        "fewer_no_loss": 45013874,
+        "fewer_no_loss_defined": 44442112,
+        "mutual_pass": {
+          "alternative_calls": 118,
+          "blocks": 16,
+          "reference_calls": 148
+        },
+        "offset": 2,
+        "selections": 100000000
+      },
+      {
+        "defined": 97854080,
+        "fewer": 82814863,
+        "fewer_no_loss": 47000180,
+        "fewer_no_loss_defined": 46500947,
+        "mutual_pass": {
+          "alternative_calls": 148,
+          "blocks": 19,
+          "reference_calls": 188
+        },
+        "offset": 3,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 85580356,
+        "fewer_no_loss": 45261978,
+        "fewer_no_loss_defined": 44763660,
+        "mutual_pass": {
+          "alternative_calls": 107,
+          "blocks": 14,
+          "reference_calls": 136
+        },
+        "offset": 4,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 83043256,
+        "fewer_no_loss": 42938093,
+        "fewer_no_loss_defined": 42530927,
+        "mutual_pass": {
+          "alternative_calls": 116,
+          "blocks": 16,
+          "reference_calls": 140
+        },
+        "offset": 5,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 84868412,
+        "fewer_no_loss": 45981290,
+        "fewer_no_loss_defined": 45438454,
+        "mutual_pass": {
+          "alternative_calls": 105,
+          "blocks": 14,
+          "reference_calls": 140
+        },
+        "offset": 6,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 84790483,
+        "fewer_no_loss": 46181034,
+        "fewer_no_loss_defined": 45600984,
+        "mutual_pass": {
+          "alternative_calls": 129,
+          "blocks": 17,
+          "reference_calls": 145
+        },
+        "offset": 7,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 83204148,
+        "fewer_no_loss": 44051046,
+        "fewer_no_loss_defined": 43563162,
+        "mutual_pass": {
+          "alternative_calls": 114,
+          "blocks": 16,
+          "reference_calls": 149
+        },
+        "offset": 8,
+        "selections": 100000000
+      },
+      {
+        "defined": 97742080,
+        "fewer": 82674099,
+        "fewer_no_loss": 41130305,
+        "fewer_no_loss_defined": 40639124,
+        "mutual_pass": {
+          "alternative_calls": 98,
+          "blocks": 12,
+          "reference_calls": 101
+        },
+        "offset": 9,
+        "selections": 100000000
+      }
+    ]
+  },
+  "panels": {
+    "screen-tools": {
+      "arms": {
+        "max": {
+          "Bash": 82,
+          "Edit": 0,
+          "Grep": 1,
+          "Read": 0,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 1413559,
+          "cacheWrite": 251697,
+          "calls": 83,
+          "input": 196,
+          "menu": {
+            "6": 16
+          },
+          "output": 62869,
+          "pass": 14,
+          "price": 1777225899999999990,
+          "runs": 16,
+          "tokens": 1728321,
+          "turns": 99,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "slim": {
+          "Bash": 89,
+          "Edit": 6,
+          "Grep": 13,
+          "Read": 14,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 3147004,
+          "cacheWrite": 452690,
+          "calls": 122,
+          "input": 238,
+          "menu": {
+            "10": 16
+          },
+          "output": 97906,
+          "pass": 14,
+          "price": 3104996400000000010,
+          "runs": 16,
+          "tokens": 3697838,
+          "turns": 138,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "slimconcise": {
+          "Bash": 75,
+          "Edit": 3,
+          "Grep": 12,
+          "Read": 11,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 2318412,
+          "cacheWrite": 387346,
+          "calls": 101,
+          "input": 202,
+          "menu": {
+            "10": 16
+          },
+          "output": 66826,
+          "pass": 14,
+          "price": 2449889199999999990,
+          "runs": 16,
+          "tokens": 2772786,
+          "turns": 117,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "slimskills": {
+          "Bash": 73,
+          "Edit": 8,
+          "Grep": 13,
+          "Read": 10,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 2248784,
+          "cacheWrite": 366990,
+          "calls": 104,
+          "input": 204,
+          "menu": {
+            "10": 16
+          },
+          "output": 66120,
+          "pass": 14,
+          "price": 2354446400000000060,
+          "runs": 16,
+          "tokens": 2682098,
+          "turns": 120,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "stock": {
+          "Bash": 107,
+          "Edit": 2,
+          "Grep": 7,
+          "Read": 9,
+          "TaskStop": 1,
+          "ToolSearch": 1,
+          "cacheRead": 5832631,
+          "cacheWrite": 501732,
+          "calls": 127,
+          "input": 260,
+          "menu": {
+            "30": 16
+          },
+          "output": 105625,
+          "pass": 14,
+          "price": 3646961099999999970,
+          "runs": 16,
+          "tokens": 6440248,
+          "turns": 143,
+          "turns_unequal_calls_plus_one": 0
+        }
+      },
+      "blocks": 16,
+      "comparisons": {
+        "slim->slimconcise": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -3.200000000000001,
+                -0.4375
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -2.125,
+                -0.4375
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.26363636363636367,
+                -0.060869565217391286
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 14,
+              "blocks": 2,
+              "reference_calls": 20
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 87,
+              "blocks": 14,
+              "reference_calls": 102
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 48,
+                  "blocks": 7,
+                  "reference_calls": 53
+                }
+              },
+              "delta": {
+                "calls_per_pass": -0.7142857142857144,
+                "calls_per_run": -0.625,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.0847457627118644
+              },
+              "mutual_pass_call_share": 0.8938053097345132
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 8,
+                  "blocks": 1,
+                  "reference_calls": 14
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 39,
+                  "blocks": 7,
+                  "reference_calls": 49
+                }
+              },
+              "delta": {
+                "calls_per_pass": -2.2857142857142856,
+                "calls_per_run": -2.0,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.25396825396825395
+              },
+              "mutual_pass_call_share": 0.8
+            }
+          },
+          "delta": {
+            "calls_per_pass": -1.4999999999999991,
+            "calls_per_run": -1.3125,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": -0.17213114754098358
+          },
+          "issue_sign": {
+            "fewer": 6,
+            "more": 2,
+            "ties": 0,
+            "two_sided": 0.2890625
+          },
+          "mutual_pass_call_share": 0.8475336322869955,
+          "no_pass_draws": {
+            "slim": 0,
+            "slimconcise": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -1.833333333333334,
+                -1.0714285714285712
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -1.5714285714285714,
+                -1.0714285714285714
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.2075471698113207,
+                -0.1470588235294118
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -14,
+            "Edit": -3,
+            "Grep": -1,
+            "Read": -3,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -828592,
+            "cacheWrite": -65344,
+            "calls": -21,
+            "input": -36,
+            "output": -31080,
+            "pass": 0,
+            "price": -655107200000000020,
+            "tokens": -925052,
+            "turns": -21
+          }
+        },
+        "slimconcise->slimskills": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -1.333333333333334,
+                1.875
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -1.125,
+                1.6875
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.16161616161616166,
+                0.28712871287128716
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 13,
+              "blocks": 2,
+              "reference_calls": 14
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 91,
+              "blocks": 14,
+              "reference_calls": 87
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 55,
+                  "blocks": 7,
+                  "reference_calls": 48
+                }
+              },
+              "delta": {
+                "calls_per_pass": 0.8571428571428568,
+                "calls_per_run": 0.75,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": 0.11111111111111116
+              },
+              "mutual_pass_call_share": 0.9035087719298246
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 8,
+                  "blocks": 1,
+                  "reference_calls": 8
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 36,
+                  "blocks": 7,
+                  "reference_calls": 39
+                }
+              },
+              "delta": {
+                "calls_per_pass": -0.4285714285714288,
+                "calls_per_run": -0.375,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.06382978723404253
+              },
+              "mutual_pass_call_share": 0.8241758241758241
+            }
+          },
+          "delta": {
+            "calls_per_pass": 0.2142857142857144,
+            "calls_per_run": 0.1875,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": 0.02970297029702973
+          },
+          "issue_sign": {
+            "fewer": 5,
+            "more": 3,
+            "ties": 0,
+            "two_sided": 0.7265625
+          },
+          "mutual_pass_call_share": 0.8682926829268293,
+          "no_pass_draws": {
+            "slimconcise": 0,
+            "slimskills": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.5,
+                0.666666666666667
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -0.42857142857142855,
+                0.5714285714285714
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.06666666666666665,
+                0.09523809523809534
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -2,
+            "Edit": 5,
+            "Grep": 1,
+            "Read": -1,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -69628,
+            "cacheWrite": -20356,
+            "calls": 3,
+            "input": 2,
+            "output": -706,
+            "pass": 0,
+            "price": -95442799999999930,
+            "tokens": -90688,
+            "turns": 3
+          }
+        },
+        "slimskills->max": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -3.0,
+                0.0015625
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -2.5625,
+                0.0015625
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.3486291871132921,
+                0.0002500000000000002
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 12,
+              "blocks": 2,
+              "reference_calls": 13
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 71,
+              "blocks": 14,
+              "reference_calls": 91
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 5
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 37,
+                  "blocks": 7,
+                  "reference_calls": 55
+                }
+              },
+              "delta": {
+                "calls_per_pass": -2.428571428571428,
+                "calls_per_run": -2.125,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.2833333333333333
+              },
+              "mutual_pass_call_share": 0.8932038834951457
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 8
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 34,
+                  "blocks": 7,
+                  "reference_calls": 36
+                }
+              },
+              "delta": {
+                "calls_per_pass": -0.5714285714285712,
+                "calls_per_run": -0.5,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.09090909090909094
+              },
+              "mutual_pass_call_share": 0.8333333333333334
+            }
+          },
+          "delta": {
+            "calls_per_pass": -1.5,
+            "calls_per_run": -1.3125,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": -0.20192307692307687
+          },
+          "issue_sign": {
+            "fewer": 6,
+            "more": 2,
+            "ties": 0,
+            "two_sided": 0.2890625
+          },
+          "mutual_pass_call_share": 0.8663101604278075,
+          "no_pass_draws": {
+            "max": 0,
+            "slimskills": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -2.083333333333333,
+                -1.166666666666666
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -1.7857142857142858,
+                -1.0
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.26595744680851063,
+                -0.15909090909090906
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": 9,
+            "Edit": -8,
+            "Grep": -12,
+            "Read": -10,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -835225,
+            "cacheWrite": -115293,
+            "calls": -21,
+            "input": -8,
+            "output": -3251,
+            "pass": 0,
+            "price": -577220500000000070,
+            "tokens": -953777,
+            "turns": -21
+          }
+        },
+        "stock->max": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -4.9,
+                -1.6875
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -4.0,
+                -1.5
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.46616541353383456,
+                -0.21259842519685035
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 12,
+              "blocks": 2,
+              "reference_calls": 16
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 71,
+              "blocks": 14,
+              "reference_calls": 111
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 37,
+                  "blocks": 7,
+                  "reference_calls": 58
+                }
+              },
+              "delta": {
+                "calls_per_pass": -2.999999999999999,
+                "calls_per_run": -2.625,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.328125
+              },
+              "mutual_pass_call_share": 0.8878504672897196
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 10
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 34,
+                  "blocks": 7,
+                  "reference_calls": 53
+                }
+              },
+              "delta": {
+                "calls_per_pass": -3.2857142857142856,
+                "calls_per_run": -2.875,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.3650793650793651
+              },
+              "mutual_pass_call_share": 0.8446601941747572
+            }
+          },
+          "delta": {
+            "calls_per_pass": -3.1428571428571423,
+            "calls_per_run": -2.75,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": -0.3464566929133859
+          },
+          "issue_sign": {
+            "fewer": 7,
+            "more": 0,
+            "ties": 1,
+            "two_sided": 0.015625
+          },
+          "mutual_pass_call_share": 0.8666666666666667,
+          "no_pass_draws": {
+            "max": 0,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -3.666666666666667,
+                -2.75
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -3.142857142857143,
+                -2.357142857142857
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.38596491228070173,
+                -0.3055555555555556
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -25,
+            "Edit": -2,
+            "Grep": -6,
+            "Read": -9,
+            "TaskStop": -1,
+            "ToolSearch": -1,
+            "cacheRead": -4419072,
+            "cacheWrite": -250035,
+            "calls": -44,
+            "input": -64,
+            "output": -42756,
+            "pass": 0,
+            "price": -1869735199999999980,
+            "tokens": -4711927,
+            "turns": -44
+          }
+        },
+        "stock->slim": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -1.3125,
+                1.0
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -1.25,
+                0.625
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.14925373134328357,
+                0.08661417322834652
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 20,
+              "blocks": 2,
+              "reference_calls": 16
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 102,
+              "blocks": 14,
+              "reference_calls": 111
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 53,
+                  "blocks": 7,
+                  "reference_calls": 58
+                }
+              },
+              "delta": {
+                "calls_per_pass": -0.7142857142857135,
+                "calls_per_run": -0.625,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.078125
+              },
+              "mutual_pass_call_share": 0.9024390243902439
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 14,
+                  "blocks": 1,
+                  "reference_calls": 10
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 49,
+                  "blocks": 7,
+                  "reference_calls": 53
+                }
+              },
+              "delta": {
+                "calls_per_pass": 0.0,
+                "calls_per_run": 0.0,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": 0.0
+              },
+              "mutual_pass_call_share": 0.8095238095238095
+            }
+          },
+          "delta": {
+            "calls_per_pass": -0.35714285714285765,
+            "calls_per_run": -0.3125,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": -0.03937007874015752
+          },
+          "issue_sign": {
+            "fewer": 4,
+            "more": 3,
+            "ties": 1,
+            "two_sided": 1.0
+          },
+          "mutual_pass_call_share": 0.8554216867469879,
+          "no_pass_draws": {
+            "slim": 0,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.6428571428571432,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -0.6428571428571429,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.08108108108108103,
+                0.0
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -18,
+            "Edit": 4,
+            "Grep": 6,
+            "Read": 5,
+            "TaskStop": -1,
+            "ToolSearch": -1,
+            "cacheRead": -2685627,
+            "cacheWrite": -49042,
+            "calls": -5,
+            "input": -22,
+            "output": -7719,
+            "pass": 0,
+            "price": -541964699999999960,
+            "tokens": -2742410,
+            "turns": -5
+          }
+        },
+        "stock->slimskills": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -3.25,
+                0.14285714285714413
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -2.5625,
+                0.125
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.31355932203389836,
+                0.017699115044247815
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 13,
+              "blocks": 2,
+              "reference_calls": 16
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 91,
+              "blocks": 14,
+              "reference_calls": 111
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 55,
+                  "blocks": 7,
+                  "reference_calls": 58
+                }
+              },
+              "delta": {
+                "calls_per_pass": -0.5714285714285712,
+                "calls_per_run": -0.5,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.0625
+              },
+              "mutual_pass_call_share": 0.9112903225806451
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 8,
+                  "blocks": 1,
+                  "reference_calls": 10
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 36,
+                  "blocks": 7,
+                  "reference_calls": 53
+                }
+              },
+              "delta": {
+                "calls_per_pass": -2.7142857142857144,
+                "calls_per_run": -2.375,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.3015873015873016
+              },
+              "mutual_pass_call_share": 0.8317757009345794
+            }
+          },
+          "delta": {
+            "calls_per_pass": -1.6428571428571423,
+            "calls_per_run": -1.4375,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": -0.18110236220472442
+          },
+          "issue_sign": {
+            "fewer": 7,
+            "more": 1,
+            "ties": 0,
+            "two_sided": 0.0703125
+          },
+          "mutual_pass_call_share": 0.8744588744588745,
+          "no_pass_draws": {
+            "slimskills": 0,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -2.5,
+                -1.333333333333333
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -2.142857142857143,
+                -1.1428571428571428
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.26315789473684215,
+                -0.1454545454545455
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -34,
+            "Edit": 6,
+            "Grep": 6,
+            "Read": 1,
+            "TaskStop": -1,
+            "ToolSearch": -1,
+            "cacheRead": -3583847,
+            "cacheWrite": -134742,
+            "calls": -23,
+            "input": -56,
+            "output": -39505,
+            "pass": 0,
+            "price": -1292514699999999910,
+            "tokens": -3758150,
+            "turns": -23
+          }
+        }
+      },
+      "issues": 8,
+      "repo_shard_cells": null,
+      "shard_labels": []
+    },
+    "swe-concise": {
+      "arms": {
+        "noconcise": {
+          "Bash": 487,
+          "Edit": 22,
+          "Grep": 57,
+          "Read": 96,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 17350366,
+          "cacheWrite": 2928351,
+          "calls": 662,
+          "input": 1246,
+          "menu": {
+            "9": 80
+          },
+          "output": 798786,
+          "pass": 24,
+          "price": 21438792600000000160,
+          "runs": 80,
+          "tokens": 21078749,
+          "turns": 742,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "slimskills": {
+          "Bash": 445,
+          "Edit": 1,
+          "Grep": 28,
+          "Read": 44,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 13397164,
+          "cacheWrite": 2367277,
+          "calls": 518,
+          "input": 1114,
+          "menu": {
+            "9": 80
+          },
+          "output": 555125,
+          "pass": 27,
+          "price": 16362302399999999870,
+          "runs": 80,
+          "tokens": 16320680,
+          "turns": 598,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "stock": {
+          "Bash": 498,
+          "Edit": 12,
+          "Grep": 35,
+          "Read": 57,
+          "TaskStop": 0,
+          "ToolSearch": 1,
+          "cacheRead": 29407884,
+          "cacheWrite": 2974091,
+          "calls": 603,
+          "input": 1236,
+          "menu": {
+            "29": 80
+          },
+          "output": 721863,
+          "pass": 30,
+          "price": 22058254399999999980,
+          "runs": 80,
+          "tokens": 33105074,
+          "turns": 660,
+          "turns_unequal_calls_plus_one": 2
+        }
+      },
+      "blocks": 80,
+      "comparisons": {
+        "noconcise->slimskills": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 19992,
+              "interval": [
+                -51.873046251993614,
+                -0.6863226863226863
+              ],
+              "undefined": 8
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -2.6253125,
+                -1.0496875
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                -0.05,
+                0.1375
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 19992,
+              "interval": [
+                -0.6611842105263157,
+                -0.035711653642786945
+              ],
+              "undefined": 8
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 248,
+              "blocks": 41,
+              "reference_calls": 364
+            },
+            "01": {
+              "alternative_calls": 82,
+              "blocks": 15,
+              "reference_calls": 110
+            },
+            "10": {
+              "alternative_calls": 80,
+              "blocks": 12,
+              "reference_calls": 84
+            },
+            "11": {
+              "alternative_calls": 108,
+              "blocks": 12,
+              "reference_calls": 104
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 11,
+                  "blocks": 2,
+                  "reference_calls": 17
+                },
+                "01": {
+                  "alternative_calls": 28,
+                  "blocks": 4,
+                  "reference_calls": 33
+                },
+                "10": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 4
+                },
+                "11": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 5
+                }
+              },
+              "delta": {
+                "calls_per_pass": -19.3,
+                "calls_per_run": -1.0,
+                "pass_fraction": 0.375,
+                "relative_calls_per_pass": -0.6542372881355932
+              },
+              "mutual_pass_call_share": 0.10909090909090909
+            },
+            "10": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 35,
+                  "blocks": 5,
+                  "reference_calls": 45
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 9
+                },
+                "11": {
+                  "alternative_calls": 23,
+                  "blocks": 2,
+                  "reference_calls": 16
+                }
+              },
+              "delta": {
+                "calls_per_pass": 9.166666666666668,
+                "calls_per_run": -0.625,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.3928571428571428
+              },
+              "mutual_pass_call_share": 0.28888888888888886
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 29,
+                  "blocks": 5,
+                  "reference_calls": 36
+                },
+                "01": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 4
+                },
+                "10": {
+                  "alternative_calls": 9,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "11": {
+                  "alternative_calls": 10,
+                  "blocks": 1,
+                  "reference_calls": 11
+                }
+              },
+              "delta": {
+                "calls_per_pass": -1.5,
+                "calls_per_run": -0.375,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.052631578947368474
+              },
+              "mutual_pass_call_share": 0.1891891891891892
+            },
+            "3": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 30,
+                  "blocks": 5,
+                  "reference_calls": 42
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 4,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "11": {
+                  "alternative_calls": 16,
+                  "blocks": 2,
+                  "reference_calls": 21
+                }
+              },
+              "delta": {
+                "calls_per_pass": 2.0,
+                "calls_per_run": -2.375,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.08695652173913038
+              },
+              "mutual_pass_call_share": 0.31092436974789917
+            },
+            "4": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 23,
+                  "blocks": 4,
+                  "reference_calls": 36
+                },
+                "01": {
+                  "alternative_calls": 4,
+                  "blocks": 1,
+                  "reference_calls": 4
+                },
+                "10": {
+                  "alternative_calls": 20,
+                  "blocks": 2,
+                  "reference_calls": 13
+                },
+                "11": {
+                  "alternative_calls": 10,
+                  "blocks": 1,
+                  "reference_calls": 12
+                }
+              },
+              "delta": {
+                "calls_per_pass": 6.833333333333332,
+                "calls_per_run": -1.0,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.3153846153846154
+              },
+              "mutual_pass_call_share": 0.18032786885245902
+            },
+            "5": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 25,
+                  "blocks": 3,
+                  "reference_calls": 29
+                },
+                "01": {
+                  "alternative_calls": 9,
+                  "blocks": 2,
+                  "reference_calls": 16
+                },
+                "10": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 5
+                },
+                "11": {
+                  "alternative_calls": 17,
+                  "blocks": 2,
+                  "reference_calls": 15
+                }
+              },
+              "delta": {
+                "calls_per_pass": -7.666666666666668,
+                "calls_per_run": -1.125,
+                "pass_fraction": 0.125,
+                "relative_calls_per_pass": -0.3538461538461538
+              },
+              "mutual_pass_call_share": 0.2644628099173554
+            },
+            "6": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 25,
+                  "blocks": 4,
+                  "reference_calls": 31
+                },
+                "01": {
+                  "alternative_calls": 14,
+                  "blocks": 3,
+                  "reference_calls": 30
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 12,
+                  "blocks": 1,
+                  "reference_calls": 8
+                }
+              },
+              "delta": {
+                "calls_per_pass": -56.25,
+                "calls_per_run": -2.25,
+                "pass_fraction": 0.375,
+                "relative_calls_per_pass": -0.8152173913043479
+              },
+              "mutual_pass_call_share": 0.16666666666666666
+            },
+            "7": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 35,
+                  "blocks": 6,
+                  "reference_calls": 61
+                },
+                "01": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 4
+                },
+                "10": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 12
+                },
+                "11": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                }
+              },
+              "delta": {
+                "calls_per_pass": -30.0,
+                "calls_per_run": -3.75,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.38961038961038963
+              },
+              "mutual_pass_call_share": 0.0
+            },
+            "8": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 20,
+                  "blocks": 4,
+                  "reference_calls": 34
+                },
+                "01": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "10": {
+                  "alternative_calls": 16,
+                  "blocks": 3,
+                  "reference_calls": 22
+                },
+                "11": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                }
+              },
+              "delta": {
+                "calls_per_pass": 21.333333333333332,
+                "calls_per_run": -2.5,
+                "pass_fraction": -0.25,
+                "relative_calls_per_pass": 1.032258064516129
+              },
+              "mutual_pass_call_share": 0.0
+            },
+            "9": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 15,
+                  "blocks": 3,
+                  "reference_calls": 33
+                },
+                "01": {
+                  "alternative_calls": 10,
+                  "blocks": 2,
+                  "reference_calls": 13
+                },
+                "10": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 7
+                },
+                "11": {
+                  "alternative_calls": 13,
+                  "blocks": 2,
+                  "reference_calls": 16
+                }
+              },
+              "delta": {
+                "calls_per_pass": -11.75,
+                "calls_per_run": -3.0,
+                "pass_fraction": 0.125,
+                "relative_calls_per_pass": -0.5108695652173914
+              },
+              "mutual_pass_call_share": 0.2543859649122807
+            }
+          },
+          "delta": {
+            "calls_per_pass": -8.398148148148145,
+            "calls_per_run": -1.8,
+            "pass_fraction": 0.0375,
+            "relative_calls_per_pass": -0.3044645854313528
+          },
+          "issue_sign": {
+            "fewer": 8,
+            "more": 0,
+            "ties": 0,
+            "two_sided": 0.0078125
+          },
+          "mutual_pass_call_share": 0.17966101694915254,
+          "no_pass_draws": {
+            "noconcise": 8,
+            "slimskills": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -15.378947368421048,
+                -4.875
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -2.0142857142857142,
+                -1.4857142857142858
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                0.0,
+                0.05714285714285714
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.40685045948203846,
+                -0.19897959183673475
+              ],
+              "undefined": 0
+            }
+          },
+          "omit_shard": {
+            "calls_per_pass": {
+              "defined": 7,
+              "interval": [
+                -15.378947368421048,
+                -5.288537549407113
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 7,
+              "interval": [
+                -2.0142857142857142,
+                -1.4857142857142858
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 7,
+              "interval": [
+                0.014285714285714285,
+                0.05714285714285714
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 7,
+              "interval": [
+                -0.40685045948203846,
+                -0.23232323232323238
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -42,
+            "Edit": -21,
+            "Grep": -29,
+            "Read": -52,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -3953202,
+            "cacheWrite": -561074,
+            "calls": -144,
+            "input": -132,
+            "output": -243661,
+            "pass": 3,
+            "price": -5076490200000000290,
+            "tokens": -4758069,
+            "turns": -144
+          }
+        },
+        "stock->noconcise": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 19992,
+              "interval": [
+                -0.6027667984189726,
+                48.17625
+              ],
+              "undefined": 8
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -0.1125,
+                1.7625
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                -0.1625,
+                0.025
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 19992,
+              "interval": [
+                -0.03033598643687519,
+                1.499119718309859
+              ],
+              "undefined": 8
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 352,
+              "blocks": 41,
+              "reference_calls": 271
+            },
+            "01": {
+              "alternative_calls": 65,
+              "blocks": 9,
+              "reference_calls": 72
+            },
+            "10": {
+              "alternative_calls": 122,
+              "blocks": 15,
+              "reference_calls": 108
+            },
+            "11": {
+              "alternative_calls": 123,
+              "blocks": 15,
+              "reference_calls": 152
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 33,
+                  "blocks": 4,
+                  "reference_calls": 23
+                },
+                "01": {
+                  "alternative_calls": 4,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "10": {
+                  "alternative_calls": 17,
+                  "blocks": 2,
+                  "reference_calls": 14
+                },
+                "11": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 5
+                }
+              },
+              "delta": {
+                "calls_per_pass": 13.5,
+                "calls_per_run": 1.375,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.84375
+              },
+              "mutual_pass_call_share": 0.09345794392523364
+            },
+            "10": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 35,
+                  "blocks": 4,
+                  "reference_calls": 21
+                },
+                "01": {
+                  "alternative_calls": 9,
+                  "blocks": 1,
+                  "reference_calls": 10
+                },
+                "10": {
+                  "alternative_calls": 10,
+                  "blocks": 1,
+                  "reference_calls": 7
+                },
+                "11": {
+                  "alternative_calls": 16,
+                  "blocks": 2,
+                  "reference_calls": 18
+                }
+              },
+              "delta": {
+                "calls_per_pass": 4.666666666666664,
+                "calls_per_run": 1.75,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": 0.25
+              },
+              "mutual_pass_call_share": 0.2698412698412698
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 36,
+                  "blocks": 5,
+                  "reference_calls": 37
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 4,
+                  "blocks": 1,
+                  "reference_calls": 3
+                },
+                "11": {
+                  "alternative_calls": 17,
+                  "blocks": 2,
+                  "reference_calls": 19
+                }
+              },
+              "delta": {
+                "calls_per_pass": 8.833333333333332,
+                "calls_per_run": -0.25,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.44915254237288127
+              },
+              "mutual_pass_call_share": 0.3103448275862069
+            },
+            "3": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 38,
+                  "blocks": 4,
+                  "reference_calls": 26
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 4,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "11": {
+                  "alternative_calls": 27,
+                  "blocks": 3,
+                  "reference_calls": 33
+                }
+              },
+              "delta": {
+                "calls_per_pass": 6.75,
+                "calls_per_run": 0.5,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.41538461538461546
+              },
+              "mutual_pass_call_share": 0.44776119402985076
+            },
+            "4": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 20,
+                  "blocks": 3,
+                  "reference_calls": 18
+                },
+                "01": {
+                  "alternative_calls": 12,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "10": {
+                  "alternative_calls": 20,
+                  "blocks": 2,
+                  "reference_calls": 15
+                },
+                "11": {
+                  "alternative_calls": 13,
+                  "blocks": 2,
+                  "reference_calls": 13
+                }
+              },
+              "delta": {
+                "calls_per_pass": 8.666666666666668,
+                "calls_per_run": 1.625,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.6666666666666667
+              },
+              "mutual_pass_call_share": 0.2222222222222222
+            },
+            "5": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 36,
+                  "blocks": 4,
+                  "reference_calls": 27
+                },
+                "01": {
+                  "alternative_calls": 12,
+                  "blocks": 2,
+                  "reference_calls": 17
+                },
+                "10": {
+                  "alternative_calls": 9,
+                  "blocks": 1,
+                  "reference_calls": 11
+                },
+                "11": {
+                  "alternative_calls": 8,
+                  "blocks": 1,
+                  "reference_calls": 7
+                }
+              },
+              "delta": {
+                "calls_per_pass": -9.333333333333332,
+                "calls_per_run": 0.375,
+                "pass_fraction": 0.125,
+                "relative_calls_per_pass": -0.30107526881720426
+              },
+              "mutual_pass_call_share": 0.11811023622047244
+            },
+            "6": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 38,
+                  "blocks": 5,
+                  "reference_calls": 28
+                },
+                "01": {
+                  "alternative_calls": 8,
+                  "blocks": 1,
+                  "reference_calls": 9
+                },
+                "10": {
+                  "alternative_calls": 23,
+                  "blocks": 2,
+                  "reference_calls": 16
+                },
+                "11": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                }
+              },
+              "delta": {
+                "calls_per_pass": 42.5,
+                "calls_per_run": 2.0,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 1.6037735849056602
+              },
+              "mutual_pass_call_share": 0.0
+            },
+            "7": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 65,
+                  "blocks": 7,
+                  "reference_calls": 56
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 12,
+                  "blocks": 1,
+                  "reference_calls": 12
+                }
+              },
+              "delta": {
+                "calls_per_pass": 9.0,
+                "calls_per_run": 1.125,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": 0.13235294117647056
+              },
+              "mutual_pass_call_share": 0.16551724137931034
+            },
+            "8": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 25,
+                  "blocks": 3,
+                  "reference_calls": 19
+                },
+                "01": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 8
+                },
+                "10": {
+                  "alternative_calls": 15,
+                  "blocks": 2,
+                  "reference_calls": 18
+                },
+                "11": {
+                  "alternative_calls": 16,
+                  "blocks": 2,
+                  "reference_calls": 33
+                }
+              },
+              "delta": {
+                "calls_per_pass": 1.1666666666666679,
+                "calls_per_run": -2.0,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.05982905982905984
+              },
+              "mutual_pass_call_share": 0.35
+            },
+            "9": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 26,
+                  "blocks": 2,
+                  "reference_calls": 16
+                },
+                "01": {
+                  "alternative_calls": 14,
+                  "blocks": 2,
+                  "reference_calls": 16
+                },
+                "10": {
+                  "alternative_calls": 20,
+                  "blocks": 3,
+                  "reference_calls": 18
+                },
+                "11": {
+                  "alternative_calls": 9,
+                  "blocks": 1,
+                  "reference_calls": 12
+                }
+              },
+              "delta": {
+                "calls_per_pass": 7.5,
+                "calls_per_run": 0.875,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.4838709677419355
+              },
+              "mutual_pass_call_share": 0.16030534351145037
+            }
+          },
+          "delta": {
+            "calls_per_pass": 7.483333333333331,
+            "calls_per_run": 0.7375,
+            "pass_fraction": -0.075,
+            "relative_calls_per_pass": 0.3723051409618574
+          },
+          "issue_sign": {
+            "fewer": 2,
+            "more": 6,
+            "ties": 0,
+            "two_sided": 0.2890625
+          },
+          "mutual_pass_call_share": 0.21739130434782608,
+          "no_pass_draws": {
+            "noconcise": 8,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                4.928571428571427,
+                16.191304347826083
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                0.3142857142857143,
+                1.0
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                -0.11428571428571428,
+                -0.04285714285714286
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                0.25182481751824826,
+                0.7492957746478872
+              ],
+              "undefined": 0
+            }
+          },
+          "omit_shard": {
+            "calls_per_pass": {
+              "defined": 7,
+              "interval": [
+                4.196363636363635,
+                16.191304347826083
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 7,
+              "interval": [
+                0.3142857142857143,
+                1.0
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 7,
+              "interval": [
+                -0.11428571428571428,
+                -0.04285714285714286
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 7,
+              "interval": [
+                0.22756852691776763,
+                0.7492957746478872
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -11,
+            "Edit": 10,
+            "Grep": 22,
+            "Read": 39,
+            "TaskStop": 0,
+            "ToolSearch": -1,
+            "cacheRead": -12057518,
+            "cacheWrite": -45740,
+            "calls": 59,
+            "input": 10,
+            "output": 76923,
+            "pass": -6,
+            "price": -619461799999999820,
+            "tokens": -12026325,
+            "turns": 82
+          }
+        },
+        "stock->slimskills": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -10.941002747252748,
+                7.760304659498209
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -1.4625,
+                -0.6875
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                -0.1375,
+                0.0625
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.34523809523809523,
+                0.34139879901095016
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 235,
+              "blocks": 39,
+              "reference_calls": 273
+            },
+            "01": {
+              "alternative_calls": 76,
+              "blocks": 11,
+              "reference_calls": 70
+            },
+            "10": {
+              "alternative_calls": 93,
+              "blocks": 14,
+              "reference_calls": 132
+            },
+            "11": {
+              "alternative_calls": 114,
+              "blocks": 16,
+              "reference_calls": 128
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 16,
+                  "blocks": 3,
+                  "reference_calls": 20
+                },
+                "01": {
+                  "alternative_calls": 15,
+                  "blocks": 2,
+                  "reference_calls": 9
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 20,
+                  "blocks": 3,
+                  "reference_calls": 19
+                }
+              },
+              "delta": {
+                "calls_per_pass": -5.800000000000001,
+                "calls_per_run": 0.375,
+                "pass_fraction": 0.25,
+                "relative_calls_per_pass": -0.36250000000000004
+              },
+              "mutual_pass_call_share": 0.3939393939393939
+            },
+            "10": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 33,
+                  "blocks": 5,
+                  "reference_calls": 31
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 9,
+                  "blocks": 1,
+                  "reference_calls": 7
+                },
+                "11": {
+                  "alternative_calls": 23,
+                  "blocks": 2,
+                  "reference_calls": 18
+                }
+              },
+              "delta": {
+                "calls_per_pass": 13.833333333333332,
+                "calls_per_run": 1.125,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.7410714285714286
+              },
+              "mutual_pass_call_share": 0.33884297520661155
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 29,
+                  "blocks": 5,
+                  "reference_calls": 37
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 9,
+                  "blocks": 1,
+                  "reference_calls": 9
+                },
+                "11": {
+                  "alternative_calls": 16,
+                  "blocks": 2,
+                  "reference_calls": 13
+                }
+              },
+              "delta": {
+                "calls_per_pass": 7.333333333333332,
+                "calls_per_run": -0.625,
+                "pass_fraction": -0.125,
+                "relative_calls_per_pass": 0.3728813559322033
+              },
+              "mutual_pass_call_share": 0.25663716814159293
+            },
+            "3": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 25,
+                  "blocks": 4,
+                  "reference_calls": 26
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 9,
+                  "blocks": 2,
+                  "reference_calls": 15
+                },
+                "11": {
+                  "alternative_calls": 16,
+                  "blocks": 2,
+                  "reference_calls": 24
+                }
+              },
+              "delta": {
+                "calls_per_pass": 8.75,
+                "calls_per_run": -1.875,
+                "pass_fraction": -0.25,
+                "relative_calls_per_pass": 0.5384615384615385
+              },
+              "mutual_pass_call_share": 0.34782608695652173
+            },
+            "4": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 11,
+                  "blocks": 2,
+                  "reference_calls": 12
+                },
+                "01": {
+                  "alternative_calls": 14,
+                  "blocks": 2,
+                  "reference_calls": 12
+                },
+                "10": {
+                  "alternative_calls": 32,
+                  "blocks": 4,
+                  "reference_calls": 28
+                },
+                "11": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                }
+              },
+              "delta": {
+                "calls_per_pass": 15.5,
+                "calls_per_run": 0.625,
+                "pass_fraction": -0.25,
+                "relative_calls_per_pass": 1.1923076923076925
+              },
+              "mutual_pass_call_share": 0.0
+            },
+            "5": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 23,
+                  "blocks": 3,
+                  "reference_calls": 24
+                },
+                "01": {
+                  "alternative_calls": 18,
+                  "blocks": 3,
+                  "reference_calls": 20
+                },
+                "10": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 11
+                },
+                "11": {
+                  "alternative_calls": 8,
+                  "blocks": 1,
+                  "reference_calls": 7
+                }
+              },
+              "delta": {
+                "calls_per_pass": -17.0,
+                "calls_per_run": -0.75,
+                "pass_fraction": 0.25,
+                "relative_calls_per_pass": -0.5483870967741935
+              },
+              "mutual_pass_call_share": 0.1271186440677966
+            },
+            "6": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 25,
+                  "blocks": 4,
+                  "reference_calls": 23
+                },
+                "01": {
+                  "alternative_calls": 17,
+                  "blocks": 2,
+                  "reference_calls": 14
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 9,
+                  "blocks": 2,
+                  "reference_calls": 16
+                }
+              },
+              "delta": {
+                "calls_per_pass": -13.75,
+                "calls_per_run": -0.25,
+                "pass_fraction": 0.25,
+                "relative_calls_per_pass": -0.5188679245283019
+              },
+              "mutual_pass_call_share": 0.2403846153846154
+            },
+            "7": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 35,
+                  "blocks": 6,
+                  "reference_calls": 50
+                },
+                "01": {
+                  "alternative_calls": 5,
+                  "blocks": 1,
+                  "reference_calls": 6
+                },
+                "10": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 12
+                },
+                "11": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                }
+              },
+              "delta": {
+                "calls_per_pass": -21.0,
+                "calls_per_run": -2.625,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.3088235294117647
+              },
+              "mutual_pass_call_share": 0.0
+            },
+            "8": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 20,
+                  "blocks": 4,
+                  "reference_calls": 27
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 16,
+                  "blocks": 3,
+                  "reference_calls": 42
+                },
+                "11": {
+                  "alternative_calls": 6,
+                  "blocks": 1,
+                  "reference_calls": 9
+                }
+              },
+              "delta": {
+                "calls_per_pass": 22.5,
+                "calls_per_run": -4.5,
+                "pass_fraction": -0.375,
+                "relative_calls_per_pass": 1.1538461538461537
+              },
+              "mutual_pass_call_share": 0.125
+            },
+            "9": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 18,
+                  "blocks": 3,
+                  "reference_calls": 23
+                },
+                "01": {
+                  "alternative_calls": 7,
+                  "blocks": 1,
+                  "reference_calls": 9
+                },
+                "10": {
+                  "alternative_calls": 4,
+                  "blocks": 1,
+                  "reference_calls": 8
+                },
+                "11": {
+                  "alternative_calls": 16,
+                  "blocks": 3,
+                  "reference_calls": 22
+                }
+              },
+              "delta": {
+                "calls_per_pass": -4.25,
+                "calls_per_run": -2.125,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": -0.27419354838709675
+              },
+              "mutual_pass_call_share": 0.35514018691588783
+            }
+          },
+          "delta": {
+            "calls_per_pass": -0.9148148148148145,
+            "calls_per_run": -1.0625,
+            "pass_fraction": -0.0375,
+            "relative_calls_per_pass": -0.04551317486640871
+          },
+          "issue_sign": {
+            "fewer": 8,
+            "more": 0,
+            "ties": 0,
+            "two_sided": 0.0078125
+          },
+          "mutual_pass_call_share": 0.215878679750223,
+          "no_pass_draws": {
+            "slimskills": 0,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -2.2934782608695663,
+                1.033333333333335
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 8,
+              "interval": [
+                -1.1714285714285715,
+                -0.9142857142857143
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 8,
+              "interval": [
+                -0.07142857142857142,
+                -0.014285714285714285
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 8,
+              "interval": [
+                -0.10471243042671619,
+                0.0575139146567718
+              ],
+              "undefined": 0
+            }
+          },
+          "omit_shard": {
+            "calls_per_pass": {
+              "defined": 7,
+              "interval": [
+                -2.2934782608695663,
+                1.033333333333335
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 7,
+              "interval": [
+                -1.1714285714285715,
+                -0.9142857142857143
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 7,
+              "interval": [
+                -0.07142857142857142,
+                -0.014285714285714285
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 7,
+              "interval": [
+                -0.10471243042671619,
+                0.0575139146567718
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -53,
+            "Edit": -11,
+            "Grep": -7,
+            "Read": -13,
+            "TaskStop": 0,
+            "ToolSearch": -1,
+            "cacheRead": -16010720,
+            "cacheWrite": -606814,
+            "calls": -85,
+            "input": -122,
+            "output": -166738,
+            "pass": -3,
+            "price": -5695952000000000110,
+            "tokens": -16784394,
+            "turns": -62
+          }
+        }
+      },
+      "issues": 8,
+      "repo_shard_cells": 8,
+      "shard_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "swe-skills": {
+      "arms": {
+        "slimconcise": {
+          "Bash": 122,
+          "Edit": 14,
+          "Grep": 31,
+          "Read": 27,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 3987038,
+          "cacheWrite": 767910,
+          "calls": 194,
+          "input": 432,
+          "menu": {
+            "9": 52
+          },
+          "output": 134302,
+          "pass": 45,
+          "price": 4814227800000000113,
+          "runs": 52,
+          "tokens": 4889682,
+          "turns": 246,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "slimskills": {
+          "Bash": 108,
+          "Edit": 13,
+          "Grep": 45,
+          "Read": 46,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 3774223,
+          "cacheWrite": 659591,
+          "calls": 212,
+          "input": 450,
+          "menu": {
+            "9": 52
+          },
+          "output": 140306,
+          "pass": 45,
+          "price": 4419746300000000097,
+          "runs": 52,
+          "tokens": 4574570,
+          "turns": 248,
+          "turns_unequal_calls_plus_one": 2
+        }
+      },
+      "blocks": 52,
+      "comparisons": {
+        "slimconcise->slimskills": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.2200000000000002,
+                1.1143131868131873
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -0.19230769230769232,
+                0.9230769230769231
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.04910897248243565,
+                0.2542372881355932
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 29,
+              "blocks": 7,
+              "reference_calls": 25
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 183,
+              "blocks": 45,
+              "reference_calls": 169
+            }
+          },
+          "by_round": {
+            "1": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 12,
+                  "blocks": 3,
+                  "reference_calls": 12
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 90,
+                  "blocks": 23,
+                  "reference_calls": 88
+                }
+              },
+              "delta": {
+                "calls_per_pass": 0.08695652173913082,
+                "calls_per_run": 0.07692307692307693,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": 0.020000000000000018
+              },
+              "mutual_pass_call_share": 0.8811881188118812
+            },
+            "2": {
+              "by_pass": {
+                "00": {
+                  "alternative_calls": 17,
+                  "blocks": 4,
+                  "reference_calls": 13
+                },
+                "01": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "10": {
+                  "alternative_calls": 0,
+                  "blocks": 0,
+                  "reference_calls": 0
+                },
+                "11": {
+                  "alternative_calls": 93,
+                  "blocks": 22,
+                  "reference_calls": 81
+                }
+              },
+              "delta": {
+                "calls_per_pass": 0.7272727272727275,
+                "calls_per_run": 0.6153846153846154,
+                "pass_fraction": 0.0,
+                "relative_calls_per_pass": 0.17021276595744683
+              },
+              "mutual_pass_call_share": 0.8529411764705882
+            }
+          },
+          "delta": {
+            "calls_per_pass": 0.40000000000000036,
+            "calls_per_run": 0.34615384615384615,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": 0.09278350515463907
+          },
+          "issue_sign": {
+            "fewer": 7,
+            "more": 11,
+            "ties": 8,
+            "two_sided": 0.480682373046875
+          },
+          "mutual_pass_call_share": 0.8669950738916257,
+          "no_pass_draws": {
+            "slimconcise": 0,
+            "slimskills": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                0.1860465116279073,
+                0.5116279069767442
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 26,
+              "interval": [
+                0.16,
+                0.44
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 26,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                0.04347826086956519,
+                0.12222222222222223
+              ],
+              "undefined": 0
+            }
+          },
+          "omit_shard": {
+            "calls_per_pass": {
+              "defined": 4,
+              "interval": [
+                0.2142857142857144,
+                0.6551724137931032
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 4,
+              "interval": [
+                0.17647058823529413,
+                0.5277777777777778
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 4,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 4,
+              "interval": [
+                0.048387096774193505,
+                0.1484375
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -14,
+            "Edit": -1,
+            "Grep": 14,
+            "Read": 19,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -212815,
+            "cacheWrite": -108319,
+            "calls": 18,
+            "input": 18,
+            "output": 6004,
+            "pass": 0,
+            "price": -394481500000000016,
+            "tokens": -315112,
+            "turns": 2
+          }
+        }
+      },
+      "issues": 26,
+      "repo_shard_cells": 4,
+      "shard_labels": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "swe-streams": {
+      "arms": {
+        "max": {
+          "Bash": 335,
+          "Edit": 1,
+          "Grep": 11,
+          "Read": 14,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 7533536,
+          "cacheWrite": 1353052,
+          "calls": 361,
+          "input": 842,
+          "menu": {
+            "6": 75
+          },
+          "output": 285861,
+          "pass": 55,
+          "price": 9025855599999999983,
+          "runs": 75,
+          "tokens": 9173291,
+          "turns": 383,
+          "turns_unequal_calls_plus_one": 5
+        },
+        "slimskills": {
+          "Bash": 238,
+          "Edit": 10,
+          "Grep": 52,
+          "Read": 52,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 8182188,
+          "cacheWrite": 1355059,
+          "calls": 352,
+          "input": 756,
+          "menu": {
+            "9": 75
+          },
+          "output": 261786,
+          "pass": 53,
+          "price": 8857826800000000010,
+          "runs": 75,
+          "tokens": 9799789,
+          "turns": 412,
+          "turns_unequal_calls_plus_one": 2
+        },
+        "stock": {
+          "Bash": 373,
+          "Edit": 21,
+          "Grep": 53,
+          "Read": 52,
+          "TaskStop": 3,
+          "ToolSearch": 2,
+          "cacheRead": 23492559,
+          "cacheWrite": 1983423,
+          "calls": 504,
+          "input": 1006,
+          "menu": {
+            "24": 4,
+            "29": 71
+          },
+          "output": 432013,
+          "pass": 57,
+          "price": 14605089900000000010,
+          "runs": 75,
+          "tokens": 25909001,
+          "turns": 552,
+          "turns_unequal_calls_plus_one": 2
+        }
+      },
+      "blocks": 75,
+      "comparisons": {
+        "slimskills->max": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.9258988046565825,
+                0.7254901960784315
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -0.3466666666666667,
+                0.6
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                -0.02666666666666667,
+                0.08
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.12493144061158971,
+                0.1155023302861912
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 117,
+              "blocks": 19,
+              "reference_calls": 113
+            },
+            "01": {
+              "alternative_calls": 24,
+              "blocks": 3,
+              "reference_calls": 24
+            },
+            "10": {
+              "alternative_calls": 6,
+              "blocks": 1,
+              "reference_calls": 7
+            },
+            "11": {
+              "alternative_calls": 214,
+              "blocks": 52,
+              "reference_calls": 208
+            }
+          },
+          "delta": {
+            "calls_per_pass": -0.07787307032590096,
+            "calls_per_run": 0.12,
+            "pass_fraction": 0.02666666666666667,
+            "relative_calls_per_pass": -0.011725206611570282
+          },
+          "issue_sign": {
+            "fewer": 30,
+            "more": 26,
+            "ties": 19,
+            "two_sided": 0.6888797607233396
+          },
+          "mutual_pass_call_share": 0.5918653576437588,
+          "no_pass_draws": {
+            "max": 0,
+            "slimskills": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 75,
+              "interval": [
+                -0.20171526586620914,
+                0.08315863032844195
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 75,
+              "interval": [
+                0.02702702702702703,
+                0.17567567567567569
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 75,
+              "interval": [
+                0.013513513513513514,
+                0.04054054054054054
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 75,
+              "interval": [
+                -0.030809536285040573,
+                0.012775093934514148
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": 97,
+            "Edit": -9,
+            "Grep": -41,
+            "Read": -38,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -648652,
+            "cacheWrite": -2007,
+            "calls": 9,
+            "input": 86,
+            "output": 24075,
+            "pass": 2,
+            "price": 168028799999999973,
+            "tokens": -626498,
+            "turns": -29
+          }
+        },
+        "stock->max": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -3.4423076923076916,
+                -1.2230747460771676
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -2.6,
+                -1.24
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                -0.08,
+                0.02666666666666667
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.3526959146411366,
+                -0.1457134420834377
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 104,
+              "blocks": 17,
+              "reference_calls": 131
+            },
+            "01": {
+              "alternative_calls": 4,
+              "blocks": 1,
+              "reference_calls": 8
+            },
+            "10": {
+              "alternative_calls": 19,
+              "blocks": 3,
+              "reference_calls": 23
+            },
+            "11": {
+              "alternative_calls": 234,
+              "blocks": 54,
+              "reference_calls": 342
+            }
+          },
+          "delta": {
+            "calls_per_pass": -2.278468899521532,
+            "calls_per_run": -1.9066666666666667,
+            "pass_fraction": -0.02666666666666667,
+            "relative_calls_per_pass": -0.25768398268398274
+          },
+          "issue_sign": {
+            "fewer": 53,
+            "more": 12,
+            "ties": 10,
+            "two_sided": 2.786234342464335e-07
+          },
+          "mutual_pass_call_share": 0.6658959537572254,
+          "no_pass_draws": {
+            "max": 0,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 75,
+              "interval": [
+                -2.439285714285713,
+                -2.020414673046252
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 75,
+              "interval": [
+                -2.027027027027027,
+                -1.7297297297297298
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 75,
+              "interval": [
+                -0.04054054054054054,
+                -0.013513513513513514
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 75,
+              "interval": [
+                -0.27595959595959596,
+                -0.23942543942543948
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -38,
+            "Edit": -20,
+            "Grep": -42,
+            "Read": -38,
+            "TaskStop": -3,
+            "ToolSearch": -2,
+            "cacheRead": -15959023,
+            "cacheWrite": -630371,
+            "calls": -143,
+            "input": -164,
+            "output": -146152,
+            "pass": -2,
+            "price": -5579234300000000027,
+            "tokens": -16735710,
+            "turns": -169
+          }
+        },
+        "stock->slimskills": {
+          "bootstrap": {
+            "calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -3.4309863339275095,
+                -1.0344340012603574
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 20000,
+              "interval": [
+                -2.72,
+                -1.3866666666666667
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 20000,
+              "interval": [
+                -0.12,
+                0.013333333333333334
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 20000,
+              "interval": [
+                -0.35422014561125953,
+                -0.12134905525744952
+              ],
+              "undefined": 0
+            }
+          },
+          "by_pass": {
+            "00": {
+              "alternative_calls": 94,
+              "blocks": 16,
+              "reference_calls": 124
+            },
+            "01": {
+              "alternative_calls": 11,
+              "blocks": 2,
+              "reference_calls": 15
+            },
+            "10": {
+              "alternative_calls": 43,
+              "blocks": 6,
+              "reference_calls": 57
+            },
+            "11": {
+              "alternative_calls": 204,
+              "blocks": 51,
+              "reference_calls": 308
+            }
+          },
+          "delta": {
+            "calls_per_pass": -2.200595829195631,
+            "calls_per_run": -2.026666666666667,
+            "pass_fraction": -0.05333333333333334,
+            "relative_calls_per_pass": -0.24887690925426775
+          },
+          "issue_sign": {
+            "fewer": 49,
+            "more": 10,
+            "ties": 16,
+            "two_sided": 2.706279703008907e-07
+          },
+          "mutual_pass_call_share": 0.5981308411214953,
+          "no_pass_draws": {
+            "slimskills": 0,
+            "stock": 0
+          },
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 75,
+              "interval": [
+                -2.3834231805929917,
+                -1.9291625289639196
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 75,
+              "interval": [
+                -2.108108108108108,
+                -1.837837837837838
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 75,
+              "interval": [
+                -0.06756756756756757,
+                -0.04054054054054054
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 75,
+              "interval": [
+                -0.2680154580586497,
+                -0.2286117757815871
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -135,
+            "Edit": -11,
+            "Grep": -1,
+            "Read": 0,
+            "TaskStop": -3,
+            "ToolSearch": -2,
+            "cacheRead": -15310371,
+            "cacheWrite": -628364,
+            "calls": -152,
+            "input": -250,
+            "output": -170227,
+            "pass": -4,
+            "price": -5747263100000000000,
+            "tokens": -16109212,
+            "turns": -140
+          }
+        }
+      },
+      "issues": 75,
+      "repo_shard_cells": 2,
+      "shard_labels": []
+    }
+  },
+  "rows": 649,
+  "stream_repositories": {
+    "django": {
+      "arms": {
+        "max": {
+          "Bash": 77,
+          "Edit": 1,
+          "Grep": 5,
+          "Read": 7,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 1380002,
+          "cacheWrite": 298655,
+          "calls": 90,
+          "input": 214,
+          "menu": {
+            "6": 26
+          },
+          "output": 67542,
+          "pass": 22,
+          "price": 2008468199999999933,
+          "runs": 26,
+          "tokens": 1746413,
+          "turns": 116,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "slimskills": {
+          "Bash": 54,
+          "Edit": 5,
+          "Grep": 20,
+          "Read": 17,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 1849504,
+          "cacheWrite": 329522,
+          "calls": 96,
+          "input": 222,
+          "menu": {
+            "9": 26
+          },
+          "output": 62780,
+          "pass": 23,
+          "price": 2131282400000000066,
+          "runs": 26,
+          "tokens": 2242028,
+          "turns": 122,
+          "turns_unequal_calls_plus_one": 0
+        },
+        "stock": {
+          "Bash": 85,
+          "Edit": 14,
+          "Grep": 21,
+          "Read": 18,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 5427217,
+          "cacheWrite": 463773,
+          "calls": 138,
+          "input": 270,
+          "menu": {
+            "29": 26
+          },
+          "output": 108280,
+          "pass": 22,
+          "price": 3481153700000000060,
+          "runs": 26,
+          "tokens": 5999540,
+          "turns": 152,
+          "turns_unequal_calls_plus_one": 1
+        }
+      },
+      "blocks": 26,
+      "comparisons": {
+        "slimskills->max": {
+          "by_pass": {
+            "00": {
+              "alternative_calls": 8,
+              "blocks": 3,
+              "reference_calls": 8
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 6,
+              "blocks": 1,
+              "reference_calls": 7
+            },
+            "11": {
+              "alternative_calls": 76,
+              "blocks": 22,
+              "reference_calls": 81
+            }
+          },
+          "delta": {
+            "calls_per_pass": -0.08300395256916993,
+            "calls_per_run": -0.23076923076923078,
+            "pass_fraction": -0.038461538461538464,
+            "relative_calls_per_pass": -0.019886363636363646
+          },
+          "issue_sign": {
+            "fewer": 13,
+            "more": 4,
+            "ties": 9,
+            "two_sided": 0.049041748046875
+          },
+          "mutual_pass_call_share": 0.8440860215053764,
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                -0.2857142857142856,
+                0.008658008658009031
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 26,
+              "interval": [
+                -0.4,
+                -0.16
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 26,
+              "interval": [
+                -0.04,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                -0.0714285714285714,
+                0.0020703933747412417
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": 23,
+            "Edit": -4,
+            "Grep": -15,
+            "Read": -10,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -469502,
+            "cacheWrite": -30867,
+            "calls": -6,
+            "input": -8,
+            "output": 4762,
+            "pass": -1,
+            "price": -122814200000000133,
+            "tokens": -495615,
+            "turns": -6
+          }
+        },
+        "stock->max": {
+          "by_pass": {
+            "00": {
+              "alternative_calls": 14,
+              "blocks": 4,
+              "reference_calls": 18
+            },
+            "01": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 76,
+              "blocks": 22,
+              "reference_calls": 120
+            }
+          },
+          "delta": {
+            "calls_per_pass": -2.1818181818181817,
+            "calls_per_run": -1.8461538461538463,
+            "pass_fraction": 0.0,
+            "relative_calls_per_pass": -0.34782608695652173
+          },
+          "issue_sign": {
+            "fewer": 22,
+            "more": 3,
+            "ties": 1,
+            "two_sided": 0.00015652179718017578
+          },
+          "mutual_pass_call_share": 0.8596491228070176,
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                -2.333333333333334,
+                -2.0476190476190474
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 26,
+              "interval": [
+                -1.96,
+                -1.72
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 26,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                -0.368421052631579,
+                -0.3282442748091603
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -8,
+            "Edit": -13,
+            "Grep": -16,
+            "Read": -11,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -4047215,
+            "cacheWrite": -165118,
+            "calls": -48,
+            "input": -56,
+            "output": -40738,
+            "pass": 0,
+            "price": -1472685500000000127,
+            "tokens": -4253127,
+            "turns": -36
+          }
+        },
+        "stock->slimskills": {
+          "by_pass": {
+            "00": {
+              "alternative_calls": 8,
+              "blocks": 3,
+              "reference_calls": 11
+            },
+            "01": {
+              "alternative_calls": 7,
+              "blocks": 1,
+              "reference_calls": 7
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 81,
+              "blocks": 22,
+              "reference_calls": 120
+            }
+          },
+          "delta": {
+            "calls_per_pass": -2.0988142292490117,
+            "calls_per_run": -1.6153846153846154,
+            "pass_fraction": 0.038461538461538464,
+            "relative_calls_per_pass": -0.33459357277882795
+          },
+          "issue_sign": {
+            "fewer": 18,
+            "more": 2,
+            "ties": 6,
+            "two_sided": 0.0004024505615234375
+          },
+          "mutual_pass_call_share": 0.8589743589743589,
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                -2.246753246753247,
+                -1.8571428571428568
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 26,
+              "interval": [
+                -1.72,
+                -1.4
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 26,
+              "interval": [
+                0.0,
+                0.04
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 26,
+              "interval": [
+                -0.354066985645933,
+                -0.3118393234672304
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -31,
+            "Edit": -9,
+            "Grep": -1,
+            "Read": -1,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -3577713,
+            "cacheWrite": -134251,
+            "calls": -42,
+            "input": -48,
+            "output": -45500,
+            "pass": 1,
+            "price": -1349871299999999994,
+            "tokens": -3757512,
+            "turns": -30
+          }
+        }
+      },
+      "issues": 26,
+      "repo_shard_cells": 1,
+      "shard_labels": []
+    },
+    "sympy": {
+      "arms": {
+        "max": {
+          "Bash": 258,
+          "Edit": 0,
+          "Grep": 6,
+          "Read": 7,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 6153534,
+          "cacheWrite": 1054397,
+          "calls": 271,
+          "input": 628,
+          "menu": {
+            "6": 49
+          },
+          "output": 218319,
+          "pass": 33,
+          "price": 7017387400000000050,
+          "runs": 49,
+          "tokens": 7426878,
+          "turns": 267,
+          "turns_unequal_calls_plus_one": 5
+        },
+        "slimskills": {
+          "Bash": 184,
+          "Edit": 5,
+          "Grep": 32,
+          "Read": 35,
+          "TaskStop": 0,
+          "ToolSearch": 0,
+          "cacheRead": 6332684,
+          "cacheWrite": 1025537,
+          "calls": 256,
+          "input": 534,
+          "menu": {
+            "9": 49
+          },
+          "output": 199006,
+          "pass": 30,
+          "price": 6726544399999999944,
+          "runs": 49,
+          "tokens": 7557761,
+          "turns": 290,
+          "turns_unequal_calls_plus_one": 2
+        },
+        "stock": {
+          "Bash": 288,
+          "Edit": 7,
+          "Grep": 32,
+          "Read": 34,
+          "TaskStop": 3,
+          "ToolSearch": 2,
+          "cacheRead": 18065342,
+          "cacheWrite": 1519650,
+          "calls": 366,
+          "input": 736,
+          "menu": {
+            "24": 4,
+            "29": 45
+          },
+          "output": 323733,
+          "pass": 35,
+          "price": 11123936199999999950,
+          "runs": 49,
+          "tokens": 19909461,
+          "turns": 400,
+          "turns_unequal_calls_plus_one": 1
+        }
+      },
+      "blocks": 49,
+      "comparisons": {
+        "slimskills->max": {
+          "by_pass": {
+            "00": {
+              "alternative_calls": 109,
+              "blocks": 16,
+              "reference_calls": 105
+            },
+            "01": {
+              "alternative_calls": 24,
+              "blocks": 3,
+              "reference_calls": 24
+            },
+            "10": {
+              "alternative_calls": 0,
+              "blocks": 0,
+              "reference_calls": 0
+            },
+            "11": {
+              "alternative_calls": 138,
+              "blocks": 30,
+              "reference_calls": 127
+            }
+          },
+          "delta": {
+            "calls_per_pass": -0.3212121212121204,
+            "calls_per_run": 0.30612244897959184,
+            "pass_fraction": 0.061224489795918366,
+            "relative_calls_per_pass": -0.037642045454545414
+          },
+          "issue_sign": {
+            "fewer": 17,
+            "more": 22,
+            "ties": 10,
+            "two_sided": 0.5223973804968409
+          },
+          "mutual_pass_call_share": 0.5028462998102466,
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 49,
+              "interval": [
+                -0.5269396551724146,
+                0.01249999999999929
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 49,
+              "interval": [
+                0.16666666666666666,
+                0.3958333333333333
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 49,
+              "interval": [
+                0.041666666666666664,
+                0.0625
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 49,
+              "interval": [
+                -0.061934081854400524,
+                0.001506024096385561
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": 74,
+            "Edit": -5,
+            "Grep": -26,
+            "Read": -28,
+            "TaskStop": 0,
+            "ToolSearch": 0,
+            "cacheRead": -179150,
+            "cacheWrite": 28860,
+            "calls": 15,
+            "input": 94,
+            "output": 19313,
+            "pass": 3,
+            "price": 290843000000000106,
+            "tokens": -130883,
+            "turns": -23
+          }
+        },
+        "stock->max": {
+          "by_pass": {
+            "00": {
+              "alternative_calls": 90,
+              "blocks": 13,
+              "reference_calls": 113
+            },
+            "01": {
+              "alternative_calls": 4,
+              "blocks": 1,
+              "reference_calls": 8
+            },
+            "10": {
+              "alternative_calls": 19,
+              "blocks": 3,
+              "reference_calls": 23
+            },
+            "11": {
+              "alternative_calls": 158,
+              "blocks": 32,
+              "reference_calls": 222
+            }
+          },
+          "delta": {
+            "calls_per_pass": -2.2450216450216445,
+            "calls_per_run": -1.9387755102040816,
+            "pass_fraction": -0.04081632653061224,
+            "relative_calls_per_pass": -0.21468786222884584
+          },
+          "issue_sign": {
+            "fewer": 31,
+            "more": 9,
+            "ties": 9,
+            "two_sided": 0.0006795482549932785
+          },
+          "mutual_pass_call_share": 0.5965463108320251,
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 49,
+              "interval": [
+                -2.5606060606060606,
+                -1.830303030303031
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 49,
+              "interval": [
+                -2.125,
+                -1.6666666666666667
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 49,
+              "interval": [
+                -0.0625,
+                -0.020833333333333332
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 49,
+              "interval": [
+                -0.2438672438672439,
+                -0.1842702513966481
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -30,
+            "Edit": -7,
+            "Grep": -26,
+            "Read": -27,
+            "TaskStop": -3,
+            "ToolSearch": -2,
+            "cacheRead": -11911808,
+            "cacheWrite": -465253,
+            "calls": -95,
+            "input": -108,
+            "output": -105414,
+            "pass": -2,
+            "price": -4106548799999999900,
+            "tokens": -12482583,
+            "turns": -133
+          }
+        },
+        "stock->slimskills": {
+          "by_pass": {
+            "00": {
+              "alternative_calls": 86,
+              "blocks": 13,
+              "reference_calls": 113
+            },
+            "01": {
+              "alternative_calls": 4,
+              "blocks": 1,
+              "reference_calls": 8
+            },
+            "10": {
+              "alternative_calls": 43,
+              "blocks": 6,
+              "reference_calls": 57
+            },
+            "11": {
+              "alternative_calls": 123,
+              "blocks": 29,
+              "reference_calls": 188
+            }
+          },
+          "delta": {
+            "calls_per_pass": -1.923809523809524,
+            "calls_per_run": -2.2448979591836733,
+            "pass_fraction": -0.10204081632653061,
+            "relative_calls_per_pass": -0.1839708561020036
+          },
+          "issue_sign": {
+            "fewer": 31,
+            "more": 8,
+            "ties": 10,
+            "two_sided": 0.0002940768754342571
+          },
+          "mutual_pass_call_share": 0.5,
+          "omit_issue": {
+            "calls_per_pass": {
+              "defined": 49,
+              "interval": [
+                -2.288235294117646,
+                -1.5
+              ],
+              "undefined": 0
+            },
+            "calls_per_run": {
+              "defined": 49,
+              "interval": [
+                -2.375,
+                -1.9583333333333333
+              ],
+              "undefined": 0
+            },
+            "pass_fraction": {
+              "defined": 49,
+              "interval": [
+                -0.125,
+                -0.08333333333333333
+              ],
+              "undefined": 0
+            },
+            "relative_calls_per_pass": {
+              "defined": 49,
+              "interval": [
+                -0.21611111111111114,
+                -0.15045270660759003
+              ],
+              "undefined": 0
+            }
+          },
+          "raw_delta": {
+            "Bash": -104,
+            "Edit": -2,
+            "Grep": 0,
+            "Read": 1,
+            "TaskStop": -3,
+            "ToolSearch": -2,
+            "cacheRead": -11732658,
+            "cacheWrite": -494113,
+            "calls": -110,
+            "input": -202,
+            "output": -124727,
+            "pass": -5,
+            "price": -4397391800000000006,
+            "tokens": -12351700,
+            "turns": -110
+          }
+        }
+      },
+      "issues": 49,
+      "repo_shard_cells": 1,
+      "shard_labels": []
+    }
+  }
+}

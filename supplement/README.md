@@ -3,7 +3,7 @@
 ## Frontier coding studies
 
 Run `python3 -B supplement/verify_frontier.py` from the repository root
-to check the bundled measurements for papers 30–41. Append paper numbers
+to check the bundled measurements for papers 30–42. Append paper numbers
 to select a subset. The [guide](../FRONTIER.md) covers data scope, the
 offline archive and independent builds.
 
@@ -35,6 +35,9 @@ offline archive and independent builds.
   using interchangeable baseline runs and reserved tests.
 * [41 · Source locations](research-map/README.md) provides the location
   generator, 84 repair sessions and a behavioral replay.
+* [42 · Claude Code settings](research-components/README.md) compares
+  changes in single settings and gives exact bounds for alternative
+  pairings of repeated trials.
 
 ## Earlier studies
 

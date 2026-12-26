@@ -39,6 +39,9 @@ no external submission or review status implied.
 * [41 · Source locations](preprints/41-source-locations.pdf) tests short
   lists of names and ranges. The [local tool](supplement/research-map/README.md)
   can produce them without executing the selected file.
+* [42 · Claude Code settings](preprints/42-claude-settings.pdf) isolates
+  two configuration switches. The [offline tool](supplement/research-components/README.md)
+  calculates paired changes in requests and grades.
 
 ## Evidence and overlap
 
@@ -47,12 +50,13 @@ no external submission or review status implied.
 | Terminal-Bench 4.1.0 | 510 | 255 | 30, 31, 33–35, 38 |
 | Zero2Repo | 300 | 150 | 30, 31, 34 |
 | TestSuiteBench | 990 | 1,320 | 32, 36 |
-| HalfToken issue pairs | 758 | 0 | 39 |
+| HalfToken issue pairs | 758 | 0 | 39, 42 |
 | HalfToken pilot panels | 188 | 0 | 40 |
-| Total archived | 2,746 | 1,725 | 4,471 records |
+| Additional HalfToken configuration records | 339 | 0 | 42 |
+| Total archived | 3,085 | 1,725 | 4,810 records |
 
-Each source row counts once even when a later study reuses it. The two
-HalfToken subsets are disjoint. Public labels, task selection, effort,
+Each source row counts once even when a later study reuses it. Paper 42
+reuses 310 of the 758 issue-pair records and adds 339 others. Public labels, task selection, effort,
 telemetry and grading rules vary. Records from the same issue can be
 dependent. These counts give coverage, with no pooled performance claim.
 Papers 37 and 41 add 54 and 84 live repair sessions respectively, with

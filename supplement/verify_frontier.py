@@ -21,9 +21,10 @@ STUDIES = {
     39: ("expansion",),
     40: ("early",),
     41: ("map",),
+    42: ("components",),
 }
 INTERNAL_TESTS = {"frontier", "poll"}
-CHECK_PAPER = {"frontier", "poll", "parallel", "sleep", "slices", "inline", "map"}
+CHECK_PAPER = {"frontier", "poll", "parallel", "sleep", "slices", "inline", "map", "components"}
 
 
 def source(n):

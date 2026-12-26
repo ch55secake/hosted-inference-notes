@@ -1,0 +1,537 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Which Claude Code Settings Change Tool Use?},
+  pdfauthor={},
+  pdfsubject={Working paper 42},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Which Claude Code Settings Change Tool Use?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A coding agent can use more tools and still cost less. We examine
+649 published Claude Code sessions labelled Sonnet 5.6, aligned in
+223 blocks. In the primary comparison, disabling bundled skills while
+holding the tool menu and output style fixed raises recorded tool
+requests from 194 to 212. Both conditions pass the same 45 of 52
+attempts. The aggregate client estimate falls 8.2\%, largely through
+cache writes. On a separate panel of eight deliberately variable
+issues, selecting Concise output reduces requests from 662 to 518.
+Of the 144 requests saved, 116 occur on pairs where both attempts
+fail. A more restrictive configuration uses 90 instead of 138
+requests on 26 Django issues, with the same 22 accepted. On 49 SymPy
+issues its pass count falls from 35 to 33. We distinguish components
+of the settings, the set of issues solved, and the accounting for
+attempts that never pass. The data establish conditional differences
+in tool use. They do not measure provider request counts.
+\end{abstract}
+
+\section{The decision}
+
+Consider a team contemplating a smaller set of tools and shorter
+assistant responses. If the new configuration is cheaper, can the
+team expect fewer interactions? If a study observes fewer interactions,
+can it also expect a successful repair to require fewer actions?
+Neither implication follows from the totals alone. Changing how
+a system builds a prompt can alter cache creation before the first
+tool runs. Ending a failed attempt earlier can save many requests
+without changing the workflow of a successful repair.
+
+We study these questions with the HalfToken archive \cite{dataset,bench}.
+The publisher compares configurations on several benchmarks and
+documents the difficulty of selecting one on a small test panel.
+Earlier studies in this collection measured a change of settings on
+retry and the stability of two-run pilot decisions \cite{previous}.
+We use additional cells from the same archive to isolate a pair of
+individual switches, compare a more restricted configuration and
+measure where a difference in requests occurs.
+
+\section{Source and design}
+
+\subsection{Four panels}
+
+We select records for Claude Code 2.1.358 published on 24--26 December
+2026. We require one model key, \texttt{claude-sonnet-5-6}, in the
+original project file and the corresponding label in the published
+dataset. We match every analyzed counter against both sources. The
+result contains 339 additional records and 310 rows already used in
+the retry study. No token-and-turn fingerprint repeats among the
+649 sessions. These checks establish consistency between releases,
+without independently identifying the serving checkpoint or verifying
+the patch that was actually tested.
+
+The SWE-bench workloads \cite{swe} use the same 75 eligible issues as
+the retry study, drawn from 26 Django and 49 SymPy pull requests.
+The pull requests predate the runs by several years. Recent runs do
+not imply unseen tasks. We retain a separate set of eight Django
+maintenance cases from the publisher's screen. The eligibility lists,
+configuration contrasts and analysis plan were recorded before
+computing the additional effects. Source selection, previously
+published findings and earlier measurements of overlapping cells
+were already known.
+
+\begin{itemize}
+\item \textbf{Skills} includes two attempts per setting on the 26
+Django issues. Each of the resulting 52 task--round pairs differs
+in one setting.
+\item \textbf{Style} has ten rounds for each of eight issues and three
+settings. These issues come from a subset the publisher chose for
+unstable results. Seven concern SymPy and one concerns Django.
+\item \textbf{Tools} uses five settings on the eight separate Django
+cases in two rounds. The publisher used screening to select settings.
+The results are descriptive.
+\item \textbf{Streams} uses three settings in the first, unsharded round
+of the 75-issue panel. All three settings are observed for every task.
+\end{itemize}
+
+The first, second and fourth panels can share tasks. We compare
+arms only within the same file, issue and round. We do not pool
+estimates across panels. In the SWE files we also check agreement on
+repository, position and shard. Each block contributes one observation
+for each selected setting.
+
+
+\subsection{Settings}
+
+We use short labels for the settings reconstructed from the pinned
+configuration code \cite{arms}. \emph{Stock} uses the runner's
+common configuration. \emph{Menu} adds a list of twenty denied tools,
+including artifact, scheduling and worktree tools. The letter C adds
+the built-in Concise output style. The letter D disables bundled
+skills using an environment setting. We call Menu with both C and D
+the \emph{Bundle}. In this notation the contrast of Menu+C with Bundle
+changes D alone. The contrast of Menu+D with Bundle changes C alone.
+We can identify the configured switches but cannot observe which
+descriptions or instructions were actually loaded.
+
+\emph{Max} is the name of a different bundle. Starting from Menu+C,
+it restricts six more tool names, disables automatic memory and drops
+the standard Git instructions. It omits the explicit D setting. The
+extra list includes the Skill tool, which is distinct from the switch
+for bundled skills. The name carries no implication about reasoning
+effort. The supplement records the settings as data.
+
+\subsection{Session accounting}
+
+The SWE runner \cite{runner} requests high effort and a limit of
+80 turns. It disables web tools for all selected arms. Each issue
+starts a new process. Positions in a stream share a working directory
+within a repository, arm, round and shard. The reset retains Git and
+agent configuration directories. Skills has eight matched stream
+groups, Style has eighty and Streams has two. The original runner
+warns that splitting a stream across directories changes the number
+of cold starts and advises comparing only pass rates across such
+runs. We report the recorded requests conditional on matching the
+same split. Cost and cache totals in the two sharded files are
+descriptive accounting only.
+
+
+Tools uses a separate temporary directory for every session. The
+screen runner rotates the arm order across rounds and has no explicit
+effort setting or turn limit \cite{screen}. Both runners can schedule
+workers concurrently. Round numbers identify blocks, with no evidence
+of a common sampling seed. A process can fail to yield a usable record.
+We keep every recorded failure in the selected blocks. The record
+counts do not include every possible launch.
+
+We count assistant tool-use blocks by name. The runner does not
+deduplicate these by identifier or establish that the host carried out
+each request. The menu size counts advertised entries. The CLI turn
+counter, total requested tools and number of provider requests are
+different quantities. A single shell request can also perform several
+operations. We have no measure of their number. Reported cost is a
+client estimate at list prices, in US dollars. No invoice or reliable
+speed comparison is available.
+
+The SWE judge applies the tracked changes and a reference test patch
+in a clean checkout, then checks a list of expected test names and
+outcomes. Its accepted Django statuses include skips and expected
+failures. The screen judge instead tests the candidate Django code with
+patched base tests and checks the process result. We define a pass as
+acceptance by the corresponding runner. All selected rows have a
+single binary grade. These are local benchmark outcomes and need not
+agree with other harnesses.
+
+
+\section{Analysis plan}
+
+For a given setting, let $T$ be the sum of tool requests over all
+assigned sessions and $S$ the number accepted. The rate $T/S$
+charges failures to the same budget. Our primary comparison is
+the change in this rate from Menu+C to Bundle in Skills. We report
+the absolute change and the ratio of the two rates minus one.
+Our descriptive criterion for a reduction without observed pass loss
+requires fewer requests, fewer requests per pass and at least as
+many accepted sessions. Comparisons with a zero denominator do
+not qualify.
+
+We resample complete issues with replacement 20,000 times within
+each panel, preserving rounds and arms. In Streams we stratify by
+repository. We use seed 2026122642 and linearly interpolated
+percentiles at 2.5 and 97.5. We exclude undefined ratios and count
+them explicitly. We omit one issue and, where applicable, one shard
+number at a time as sensitivity checks. A two-sided sign calculation
+uses issue-level request differences and drops ties. Repeated
+sessions can share execution conditions, particularly within a
+stream. Intervals describe variation over the retained issues.
+We have one primary contrast. We treat the other comparisons as
+descriptive and make no family-wide significance claim.
+
+\begin{table}[ht]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+Panel & Setting & Passes & Tools & Turns & $T/S$ & Output & USD \\
+\midrule
+Skills & Menu+C & 45/52 & 194 & 246 & 4.31 & 134,302 & 4.81 \\
+Skills & Bundle & 45/52 & 212 & 248 & 4.71 & 140,306 & 4.42 \\
+\midrule
+Style & Stock & 30/80 & 603 & 660 & 20.10 & 721,863 & 22.06 \\
+Style & Menu+D & 24/80 & 662 & 742 & 27.58 & 798,786 & 21.44 \\
+Style & Bundle & 27/80 & 518 & 598 & 19.19 & 555,125 & 16.36 \\
+\midrule
+Tools & Stock & 14/16 & 127 & 143 & 9.07 & 105,625 & 3.65 \\
+Tools & Menu & 14/16 & 122 & 138 & 8.71 & 97,906 & 3.10 \\
+Tools & Menu+C & 14/16 & 101 & 117 & 7.21 & 66,826 & 2.45 \\
+Tools & Bundle & 14/16 & 104 & 120 & 7.43 & 66,120 & 2.35 \\
+Tools & Max & 14/16 & 83 & 99 & 5.93 & 62,869 & 1.78 \\
+\midrule
+Streams & Stock & 57/75 & 504 & 552 & 8.84 & 432,013 & 14.61 \\
+Streams & Bundle & 53/75 & 352 & 412 & 6.64 & 261,786 & 8.86 \\
+Streams & Max & 55/75 & 361 & 383 & 6.56 & 285,861 & 9.03 \\
+\bottomrule
+\end{tabular}
+\caption{Totals by setting. Output is in tokens. Tools counts requests
+and $T/S$ is requests per acceptance. USD records the published cost
+estimate, including cache operations. The sharded Skills and Style
+costs describe their particular cache conditions.}
+\label{tab:costs}
+\end{table}
+
+
+\section{When the estimate falls and requests rise}
+
+Table~\ref{tab:costs} gives the main counts. In Skills both settings
+obtain 45 passes, with no disagreement on any of the 52 grades.
+Disabling bundled skills adds 18 requests. The rate rises by 0.40
+requests per pass, with interval $[-0.22,1.11]$. The change per
+assigned attempt is $+0.35$ with interval $[-0.19,0.92]$.
+Table~\ref{tab:contrasts} gives the relative change. There are eleven
+issues with more requests, seven with fewer and eight ties
+($p=0.481$). Fourteen additional requests occur on common passes
+and four on common failures. Common passes account for 86.7\% of
+the requests in the two arms combined.
+
+The first round moves from 100 to 102 requests for 23 passes. The
+second moves from 94 to 110 for 22 passes. Removing one issue at a
+time leaves increases of 4.3--12.2\% per pass. Omitting any one of
+four shard numbers leaves increases of 4.8--14.8\%. These sensitivities
+do not narrow the sampling interval. Perfect grade agreement within
+the retained pairs also forces a zero pass-difference interval on
+resampling. Equal performance on fresh issues is untested.
+
+The extra requests include 19 more Reads and 14 more Greps, offset
+by 14 fewer Bash requests and one fewer Edit. The number of advertised
+tools stays at nine. CLI turns rise by two. On one issue the two
+Bundle sessions report eleven and nine requests, with three turns
+each. Neither that example nor the aggregate permits converting a
+difference in tool counts into a difference in inference requests.
+
+
+\begin{table}[ht]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Panel & Comparison & Change & Interval & Both & $\Delta T_{\rm both}$\\
+\midrule
+Skills & Menu+C $\to$ Bundle & 9.3 & [-4.9, 25.4] & 45 & 14 \\
+\midrule
+Style & Stock $\to$ Menu+D & 37.2 & [-3.0, 149.9] & 15 & -29 \\
+Style & Menu+D $\to$ Bundle & -30.4 & [-66.1, -3.6] & 12 & 4 \\
+Style & Stock $\to$ Bundle & -4.6 & [-34.5, 34.1] & 16 & -14 \\
+\midrule
+Tools & Stock $\to$ Menu & -3.9 & [-14.9, 8.7] & 14 & -9 \\
+Tools & Menu $\to$ Menu+C & -17.2 & [-26.4, -6.1] & 14 & -15 \\
+Tools & Menu+C $\to$ Bundle & 3.0 & [-16.2, 28.7] & 14 & 4 \\
+Tools & Stock $\to$ Bundle & -18.1 & [-31.4, 1.8] & 14 & -20 \\
+Tools & Bundle $\to$ Max & -20.2 & [-34.9, 0.0] & 14 & -20 \\
+Tools & Stock $\to$ Max & -34.6 & [-46.6, -21.3] & 14 & -40 \\
+\midrule
+Streams & Stock $\to$ Bundle & -24.9 & [-35.4, -12.1] & 51 & -104 \\
+Streams & Bundle $\to$ Max & -1.2 & [-12.5, 11.6] & 52 & 6 \\
+Streams & Stock $\to$ Max & -25.8 & [-35.3, -14.6] & 54 & -108 \\
+\bottomrule
+\end{tabular}
+\caption{Percentage change in requests per pass and 95\% matched
+issue intervals. Both counts joint passes under recorded round
+pairing. The last column is the change in raw requests on these
+joint passes. Eight of 20,000 Style draws have no Menu+D passes and
+are omitted where that rate is needed. All other draws are defined.}
+\label{tab:contrasts}
+\end{table}
+
+\paragraph{Accounting check.}
+The aggregate client estimate falls from \$4.81 to \$4.42. In an
+exploratory check, let $I,O,R,W$ denote fresh input, output, cache
+reads and cache creation in millions of tokens. An empirical linear
+identity, in dollars, is
+\[
+             2I+10O+0.1R+4W .
+\]
+These coefficients reproduce the recorded price of every selected
+session within $3\cdot10^{-16}$ dollars. We infer no external tariff
+from that fit. Across the Skills panel, 108,319 fewer cache-write tokens
+account for a drop of \$0.433276 and 212,815 fewer cache-read tokens
+for \$0.021282. Output increases by 6,004 tokens and fresh input by
+18, adding \$0.060076 in total. Cache creation falls on 23 of 26
+issues. The lower client estimate can thus coexist with a higher
+number of requests. The counters cannot tell us which instructions
+entered the cache or which action changed its state.
+
+
+\section{Which attempts use fewer requests?}
+
+\subsection{Changing output style}
+
+Under the reduced menu with bundled skills already disabled, the
+Concise arm makes 518 requests against 662. It also uses 144 fewer
+CLI turns. All eight issues have lower request totals ($p=0.008$)
+and all ten round totals fall. The mean change is $-1.80$ per
+run with matched interval $[-2.63,-1.05]$. Pass counts move from
+24 to 27 of 80. The difference of 3.75 percentage points has interval
+$[-5.00,13.75]$. The rate falls from 27.58 to 19.19 requests per
+pass. Leaving out one issue gives reductions of 19.9--40.7\%.
+Leaving out one shard number gives 23.2--40.7\%. There are eight
+repository--shard combinations but only seven distinct shard numbers.
+
+The sign of the comparison depends on the baseline. Moving from
+Stock to Menu+D adds 59 requests and loses six passes. The addition
+of C removes 144 requests and restores three of the six in the
+aggregate. Compared directly with Stock the complete Bundle saves
+85 requests and loses three passes. Each step holds a different
+set of settings constant. These observations cannot separate all
+interactions among the components.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Accepted & Pairs & Default style & Concise & Difference\\
+\midrule
+Neither & 41 & 364 & 248 & -116 \\
+Concise only & 15 & 110 & 82 & -28 \\
+Default style only & 12 & 84 & 80 & -4 \\
+Both & 12 & 104 & 108 & 4 \\
+\midrule
+Total & 80 & 662 & 518 & -144\\
+\bottomrule
+\end{tabular}
+\caption{Tool requests on Style, matching the reported rounds.
+Both arms use the reduced menu and disable bundled skills.}
+\label{tab:decomposition}
+\end{table}
+
+
+A finer breakdown changes the interpretation. Table~\ref{tab:decomposition}
+shows that 116 of the 144 fewer requests, or 80.6\%, arise on 41
+pairs where neither attempt passes. The twelve joint passes account
+for only 18.0\% of the two arms' combined requests. They cost four
+more requests with Concise under the reported pairing. A selection
+on joint success cannot identify what the unsuccessful trajectories
+would have cost had they succeeded.
+
+\subsection{Sensitivity to round pairing}
+
+In an exploratory calculation we ask how far the last number can
+move if round indices have little meaning across settings. Changing
+the pairing cannot alter an aggregate arm total, but it can alter the
+set of common passes.
+
+Consider a single issue with $m$ repetitions, $a$ reference passes
+and $b$ alternative passes. The number $k$ of common passes satisfies
+\[
+          \max(0,a+b-m)\ \leq\ k\ \leq\ \min(a,b).
+\]
+Both bounds follow from the size of the union. For any feasible $k$
+choose any $k$ accepted runs on each side and match them. There are
+enough failures on each side for every remaining pass on the other,
+so any such selection can be completed to a bijection. To minimize
+the change in common-pass requests at fixed $k$, take the $k$ least
+expensive alternative successes and the $k$ most expensive reference
+successes. Reverse these selections for the maximum.
+
+Over issues, keep the smallest and largest cumulative difference at
+each attainable total $k$. For each new issue, add its feasible counts
+and their two extrema to the corresponding earlier states and retain
+the new extrema. Induction gives sharp bounds because within-issue
+pairings can be chosen separately. The Style comparison permits 11--21
+joint passes and changes of $-24$ to $+22$ requests. Even requiring
+exactly twelve common passes gives $[-19,+20]$. A simpler check rotates
+all ten alternative rounds by a common offset. Seven offsets give a
+negative difference on joint passes. The four-request increase in
+the recorded matching is therefore fragile.
+
+
+\section{A second Django panel and a repository difference}
+
+All five settings in Tools pass the same fourteen of sixteen blocks.
+The step from Stock to Menu saves five requests. Adding Concise to
+Menu saves 21, including 15 on joint passes. That step reduces
+requests in both rounds, from 59 to 54 and from 63 to 47.
+Disabling bundled skills adds back three, with opposite signs across
+rounds. These directions in the aggregate agree with the two individual
+switch comparisons in Skills and Style despite a different runner.
+The small screen and its role in configuration selection limit this
+agreement as replication evidence.
+
+Max uses 83 requests against 127 for Stock on Tools, 34.6\% fewer.
+Seven issues use fewer requests and one ties. On the fourteen joint
+passes the comparison is 71 against 111. In Streams, Max uses 361
+requests against 504 for Stock but also loses two passes overall.
+The number of accepted issues changes differently in the two
+repositories (Table~\ref{tab:repo}).
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Project & Setting & Passes & Tools & Turns & Bash & Other tools\\
+\midrule
+Django & Stock & 22/26 & 138 & 152 & 85 & 53 \\
+Django & Bundle & 23/26 & 96 & 122 & 54 & 42 \\
+Django & Max & 22/26 & 90 & 116 & 77 & 13 \\
+\midrule
+SymPy & Stock & 35/49 & 366 & 400 & 288 & 78 \\
+SymPy & Bundle & 30/49 & 256 & 290 & 184 & 72 \\
+SymPy & Max & 33/49 & 271 & 267 & 258 & 13 \\
+\bottomrule
+\end{tabular}
+\caption{Unsharded Streams, one independent process for each setting
+and issue. Stock advertised 29 tools except for four SymPy records
+with 24. Bundle advertised nine and Max six.}
+\label{tab:repo}
+\end{table}
+
+
+On Django, Max reduces requests by 34.8\%, with 22 issues lower,
+three higher and one tie. It preserves the identity of the 22
+accepted issues and uses 76 requests on them versus 120 for Stock.
+The other four cases account for just four of the 48 requests saved.
+Bundle makes six more requests than Max but accepts one additional
+issue. On SymPy, Max gains one pass relative to Stock and loses
+three. The pass fraction therefore falls by 4.1 percentage points
+even with substantially fewer requests. Bundle loses six and gains
+one relative to Stock.
+
+The comparison between two restricted settings is also instructive.
+Moving from Bundle to Max in Streams adds 97 Bash requests and removes
+88 other requests. Total requests rise by nine while turns fall by
+29. We cannot tell how many individual searches and edits each shell
+call contains. A measure of requests alone cannot establish a reduction
+in underlying work.
+
+\section{Implications and limits}
+
+On these data the most consistent direction for an individual switch
+is the decrease in requests under Concise. It appears both with and
+without the explicit switch for disabling bundled skills. The two
+contrasts come from different task sets. Nothing here identifies the
+response to changing that switch at every point in a full factorial
+experiment. The strongest reductions in Django involve different
+permissions and several other settings together. Those settings
+remove capabilities a general coding workflow may depend on.
+
+A deployment trial should measure acceptance and its cost together.
+The archive gives no evidence for the number of actual provider calls,
+the effect on a developer's review time or the acceptability of losing
+a particular regression. In particular, a large reduction on failures
+can be useful for limiting wasted work, yet tells us little about
+the amount of work needed for a correct answer. If two configurations
+trade places on different issues, reporting the disagreement table
+is as important as comparing their means.
+
+
+\section{Reproduction}
+
+The \texttt{research-components} supplement includes a 649-row
+numeric projection, source digests, settings, methods links, estimates
+and an offline paired comparison tool. The full verifier recomputes
+each contrast and checks all four manuscript tables. A separate
+implementation uses a direct paired representation to reproduce all
+planned intervals. Tests check the pairing bounds against exhaustive
+permutations on small synthetic examples. The optional source audit
+compares the projection to two pinned releases without executing any
+archived action. Neither verification step reproduces the underlying
+model sessions.
+
+\begin{thebibliography}{9}
+
+\bibitem{dataset}
+M.~Durukan.
+\href{https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251}{HalfToken runs}.
+Hugging Face, revision \texttt{bb24d88}, 2026.
+
+\bibitem{bench}
+M.~Durukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/docs/BENCHMARKS.md}{HalfToken benchmark report}.
+Revision \texttt{9b9516f}, 2026.
+
+\bibitem{previous}
+Hosted Inference Notes. Working papers 39 and 40 on configuration
+changes and repeated attempts, 2026.
+
+\bibitem{swe}
+C.~E. Jimenez, J.~Yang, A.~Wettig, S.~Yao, K.~Pei, O.~Press and
+K.~Narasimhan.
+\href{https://arxiv.org/abs/2310.06770}{SWE-bench: Can Language
+Models Resolve Real-World GitHub Issues?} ICLR, 2024.
+
+\bibitem{arms}
+M.~Durukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/arms.mjs}{HalfToken configuration definitions}
+and
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/halftoken.mjs}{tool lists}.
+Revision \texttt{9b9516f}, 2026.
+
+\bibitem{runner}
+M.~Durukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/swe/stream.mjs}{SWE stream and grader}.
+Revision \texttt{9b9516f}, 2026.
+
+\bibitem{screen}
+M.~Durukan.
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/run.mjs}{Screen runner}
+and
+\href{https://github.com/mertdurukan/halftoken/blob/9b9516f0b1ec82e9113b07f38d37b9c4e9e5612e/bench/django/judge.mjs}{Django judge}.
+Revision \texttt{9b9516f}, 2026.
+
+\end{thebibliography}
+\end{document}

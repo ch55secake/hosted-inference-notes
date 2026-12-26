@@ -17,10 +17,10 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-**Papers 30–41** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
+**Papers 30–42** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
 
-These twelve studies draw on **4,471 archived observations** from
-2,746 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
+These thirteen studies draw on **4,810 archived observations** from
+3,085 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
 The total counts each record once across studies. Two live experiments
 assigned 138 fresh repair sessions to different reports. The host
 could not independently verify the serving model.
@@ -141,9 +141,16 @@ used 63 operations for 12 passes. On the 18 repeat issues, one lost pass
 outweighed three saved reads. The whole-file interval for the primary
 change extends to zero.
 
-A [Claude Code component study](supplement/research-components/protocol.md)
-will compare individual settings in 649 Sonnet 5.6 sessions. These include
-339 records beyond the previous studies.
+[42 · Which Claude Code settings change tool use?](preprints/42-claude-settings.pdf)
+In 649 Sonnet 5.6 sessions, disabling bundled skills increased requests
+from 194 to 212 on 52 matched attempts, with the same 45 accepted.
+The client estimate fell 8.2%. A separate Concise comparison saved
+144 requests, 116 on pairs where both failed. In an unsharded run the
+more restrictive Max configuration used 90 tool requests versus 138
+for stock on Django, passing the same 22 of 26 issues. It lost two
+passes on SymPy. The [settings and offline comparison tool](supplement/research-components/README.md)
+include a check of how alternate pairings change the result on
+joint successes.
 
 A [balanced replication](supplement/research-packages/protocol.md)
 will compare ordinary and static location reports twice per issue on
