@@ -1,0 +1,4656 @@
+{
+  "environment": {
+    "clock": 4.166666666666666e-08,
+    "cpu_count": 15,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.15.3",
+    "release": "27.2.0"
+  },
+  "rows": [
+    {
+      "block": 0,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          208295583,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1781959,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          209775458,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2908959,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82099958,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          121453542,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1602916,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          20949458,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1708458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          18023500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1511125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          19243625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1408166,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          211021291,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1291291,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 0,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80226500,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          149506500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3702917,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 0,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82065166,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          148242959,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3874542,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 0,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          225930125,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4507042,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          223517833,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 3923459,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82057541,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          138905041,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 3866458,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          230028250,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 3641125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 0,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          224071042,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4071375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 0,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82045708,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          148761375,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4181625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 0,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322062333,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          174170583,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3621125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82125208,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242044917,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          179912833,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4866125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 0,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321105500,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          179594625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4557667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          234824959,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4372708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 1,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82050875,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          147251000,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4222791,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 1,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          231667166,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4373625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 1,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          80146791,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242053458,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          181009250,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4871750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321423333,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          178960250,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4574459,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321768375,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          160747541,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1496459,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          81585792,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          145100708,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4280750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 1,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82055917,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          142952916,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4182917,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 1,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          232564875,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4768833,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 1,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          80427125,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          140453000,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4218334,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          221816667,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4321459,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          219962375,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4267500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          37266458,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4576750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          28066542,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 2834917,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          23676542,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2309250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          206454666,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 1670583,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          216508417,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4007792,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 1,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82073208,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          125085459,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 2205167,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82050375,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          133898916,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 2593042,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          218282542,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4391625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          225505042,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4121167,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          38648333,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4317875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          28066292,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 2987708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          23603666,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2382959,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82037250,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          128700625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1464917,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 2,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82038000,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          147844209,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3897166,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 2,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          222043083,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4169667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 2,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82046458,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          130506042,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4037750,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          224756375,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4334500,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          220659208,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4168542,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          205099917,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1630750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 2,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          210930166,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1534125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 2,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82021167,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          133503083,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1576583,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 2,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          320902708,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          157342500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1595250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321252333,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          173865417,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4379291,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 2,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82059292,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242058250,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          173014334,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4464000,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          226197542,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4349208,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82075000,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144253958,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4596416,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          225829250,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4292000,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          36596417,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4513375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          28178709,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 2880083,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          22975833,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 2240459,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82054750,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          138919750,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1496083,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 3,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          230530583,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4082750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 3,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          224210708,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4047042,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 3,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80084000,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          149448000,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4587375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 3,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82030667,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          141775584,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4353333,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 3,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          231445083,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4446750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 3,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82080458,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          137935417,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4442875,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          218374250,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4031583,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          218822750,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4567667,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82049667,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242054250,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          171443917,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4371958,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322080625,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          172883083,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4576625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 3,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322063042,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          177352083,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4499417,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          231744500,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4717917,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 4,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          227952875,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4010875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 4,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82050458,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144767166,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4520042,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 4,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          37604250,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4512625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          28371208,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2647208,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          22945583,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 2206625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          211129625,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 1898000,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          216926125,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 3913083,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82068625,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144750750,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4525125,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80892041,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          149004709,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4103625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 4,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80156084,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          148974500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4402084,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 4,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          230952708,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 3967083,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 4,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82059417,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          241208917,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          176385291,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3946667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321930500,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          174511042,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4604458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321686292,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          176021042,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4301834,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82075667,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          134551667,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4650667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          220840834,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3945833,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 4,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          226958167,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4651125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          81287000,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144764333,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4160875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 5,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82046416,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          146009208,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4232500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 5,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          222395750,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 5706625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 5,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          235671708,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4268667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 5,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82060375,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          152780375,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4366708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 5,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          231580833,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4360000,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 5,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321703958,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          176124167,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4471958,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322068292,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          159251542,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1612833,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          80177125,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          241889500,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          167428792,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4432292,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          215725125,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 2829959,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          217632583,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3635417,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82056833,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          140477625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4504708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          225857834,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4531583,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82073792,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          135921500,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4385542,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          205824917,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 1599375,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          17518500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1586166,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          18572541,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1454958,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 5,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          17631625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 940750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          205966542,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 1294958,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82068417,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          136271083,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 3236042,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          226203208,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4526166,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          227079750,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4656041,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 6,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82066833,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144846042,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4341583,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 6,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82063458,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          140257875,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4605084,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 6,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          219780667,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4411500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          220065209,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4262750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82166917,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          136592375,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4347208,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          36686541,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4584292,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          23951125,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1941167,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          20616750,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1646292,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82062542,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          241970167,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          153798667,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1687958,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          320924334,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          178340542,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4108166,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321454584,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          181119000,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4494792,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 6,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82055500,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          146552291,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4488333,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 6,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          230240875,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4355041,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 6,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          229552250,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3495458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          223100875,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3630792,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82049833,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          143835667,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3585500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          230849000,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4237834,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          81492250,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          240520500,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          177177500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4257750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322059375,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          176114291,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4740250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322111208,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          176632209,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4310542,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          220425708,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4449000,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          226661750,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4402583,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82048667,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          138678167,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4382583,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          34547667,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4167458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          27005166,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2680667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          23026375,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1818083,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82035625,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          131025209,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1512708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          223220167,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4506250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82041417,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          145589917,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4607500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 7,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          224390875,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4148458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          222661083,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4240083,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 7,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          80980958,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          139808584,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3609084,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82063583,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          142452375,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4616250,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          224372000,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4290125,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          221742583,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4457916,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80117167,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          151160083,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3984375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 8,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          224398459,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4503292,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 8,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82034834,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144409500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4283250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 8,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          321799875,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          175034167,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4674042,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322072583,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          177423084,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4424625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82051167,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242051625,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          170007208,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4452375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          37943458,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4630666,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          27527500,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 2787250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          21863917,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1974250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          218295792,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1167708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 8,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          228832125,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4182875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 8,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82052333,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          150835292,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4184458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 8,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          211578000,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3308667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          226244542,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4413458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 8,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82056583,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144323625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4631208,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322056875,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          170838292,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3884500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          320875375,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          176478333,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4575917,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          80676875,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242053541,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          173289916,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4621500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          28291625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 3287667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          22649209,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1866541,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          21020958,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1580334,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          208485042,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1463958,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          218630209,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 3311500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82060125,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          134745084,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4517250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          80361333,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          143660625,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3758333,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 9,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          216137042,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1714625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 9,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          207296958,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1611542,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 9,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          198862958,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 1612667,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82046125,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          118860709,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 1526500,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          206866209,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 1710875,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 9,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82030166,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          129719042,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1858875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 9,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82035167,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          133648625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2179375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 9,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          232072417,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4414208,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          226839708,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4442125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          231513750,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4088166,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          81607375,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          153565417,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4102167,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          37530042,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4767250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          29018709,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 2857125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          24062333,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 2312875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          211178500,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1538500,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          223087000,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4002666,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82046667,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          139793292,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3775042,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80894166,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          147900167,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4001875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          229020000,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4011875,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          80287625,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          150932041,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4021959,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 10,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          82077500,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242065250,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          168999208,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4505292,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          320107833,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          179473083,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4566708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322103916,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          167722166,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 3549417,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          221678375,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 4890167,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          215479666,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 4099667,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 10,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          80277083,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          144545833,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 4001916,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          225825542,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4225459,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 11,
+      "case": "middle",
+      "events": [
+        [
+          "exit",
+          231479375,
+          17,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 3882375,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 11,
+      "case": "middle",
+      "events": [
+        [
+          "timeout",
+          82047917,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          149021916,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4591667,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 11,
+      "case": "early",
+      "events": [
+        [
+          "exit",
+          223016750,
+          17,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4181750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 11,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82038959,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          147432584,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 4054750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 11,
+      "case": "early",
+      "events": [
+        [
+          "timeout",
+          82033458,
+          9,
+          0,
+          0
+        ],
+        [
+          "exit",
+          149729583,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 4709959,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "1560fe6d2da6b88ec4572efa33c376791303e468cc830b140cadc48fb27979e9"
+    },
+    {
+      "block": 11,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          219725291,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 4493750,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "quiet",
+      "events": [
+        [
+          "timeout",
+          82034458,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          126949875,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 3740292,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "quiet",
+      "events": [
+        [
+          "exit",
+          202863875,
+          8,
+          0,
+          1
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1351542,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "failed",
+      "events": [
+        [
+          "timeout",
+          82041417,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          120277042,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "short",
+      "startup_ns": 1379833,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          199726042,
+          8,
+          8,
+          0
+        ]
+      ],
+      "exit": 3,
+      "policy": "long",
+      "startup_ns": 1573333,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "failed",
+      "events": [
+        [
+          "exit",
+          204489250,
+          8,
+          8,
+          1
+        ]
+      ],
+      "exit": 3,
+      "policy": "grace",
+      "startup_ns": 1983167,
+      "stderr": "ec7f201fd20e7bf6820ff7f59ceef35ad1a49f7998e93c2977dd71972aeba06b",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          19144375,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1624125,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          18772209,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1552625,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "fast",
+      "events": [
+        [
+          "exit",
+          18974750,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1370708,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322035667,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          158066959,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "long",
+      "startup_ns": 1357458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          80279666,
+          0,
+          0,
+          0
+        ],
+        [
+          "timeout",
+          242038875,
+          0,
+          0,
+          0
+        ],
+        [
+          "exit",
+          155594625,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "short",
+      "startup_ns": 1611458,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    },
+    {
+      "block": 11,
+      "case": "long_job",
+      "events": [
+        [
+          "timeout",
+          322029667,
+          0,
+          0,
+          1
+        ],
+        [
+          "exit",
+          159421459,
+          8,
+          0,
+          0
+        ]
+      ],
+      "exit": 0,
+      "policy": "grace",
+      "startup_ns": 1461250,
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "e4b440d432d1238f3608ac532efee8d27811845f5f01edec283fdbbc68e5f949"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "all": {
+    "grace": {
+      "empty_returns": 12,
+      "extended": 48,
+      "max_overrun_ms": 2.0682919999999854,
+      "median_data_ms": 216.717271,
+      "median_end_ms": 222.880979,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 24,
+      "receipts": 96,
+      "runs": 72
+    },
+    "long": {
+      "empty_returns": 12,
+      "extended": 0,
+      "max_overrun_ms": 2.1112079999999764,
+      "median_data_ms": 224.291354,
+      "median_end_ms": 224.291354,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 84,
+      "runs": 72
+    },
+    "short": {
+      "empty_returns": 60,
+      "extended": 0,
+      "max_overrun_ms": 2.166916999999998,
+      "median_data_ms": 218.549396,
+      "median_end_ms": 223.278208,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 72,
+      "receipts": 144,
+      "runs": 72
+    }
+  },
+  "early": {
+    "grace": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 2.0668330000000026,
+      "median_data_ms": 82.0362085,
+      "median_end_ms": 227.2721045,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    },
+    "long": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 225.7391045,
+      "median_end_ms": 225.7391045,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "short": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 2.063457999999997,
+      "median_data_ms": 81.436396,
+      "median_end_ms": 229.50177150000002,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    }
+  },
+  "failed": {
+    "grace": {
+      "empty_returns": 0,
+      "extended": 12,
+      "max_overrun_ms": 0,
+      "median_data_ms": 217.65018750000002,
+      "median_end_ms": 217.65018750000002,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "long": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 219.624229,
+      "median_end_ms": 219.624229,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "short": {
+      "empty_returns": 12,
+      "extended": 0,
+      "max_overrun_ms": 2.080457999999993,
+      "median_data_ms": 219.1776875,
+      "median_end_ms": 219.1776875,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    }
+  },
+  "fast": {
+    "grace": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 22.733791500000002,
+      "median_end_ms": 22.733791500000002,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "long": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 24.006729,
+      "median_end_ms": 24.006729,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "short": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 28.066417,
+      "median_end_ms": 28.066417,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    }
+  },
+  "long_job": {
+    "grace": {
+      "empty_returns": 12,
+      "extended": 12,
+      "max_overrun_ms": 2.0682919999999854,
+      "median_data_ms": 497.270688,
+      "median_end_ms": 497.270688,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    },
+    "long": {
+      "empty_returns": 12,
+      "extended": 0,
+      "max_overrun_ms": 2.1112079999999764,
+      "median_data_ms": 496.897625,
+      "median_end_ms": 496.897625,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    },
+    "short": {
+      "empty_returns": 24,
+      "extended": 0,
+      "max_overrun_ms": 2.1252080000000007,
+      "median_data_ms": 495.784083,
+      "median_end_ms": 495.784083,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 24,
+      "receipts": 36,
+      "runs": 12
+    }
+  },
+  "middle": {
+    "grace": {
+      "empty_returns": 0,
+      "extended": 12,
+      "max_overrun_ms": 0,
+      "median_data_ms": 228.7525625,
+      "median_end_ms": 228.7525625,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "long": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 229.4301875,
+      "median_end_ms": 229.4301875,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "short": {
+      "empty_returns": 12,
+      "extended": 0,
+      "max_overrun_ms": 2.0603749999999934,
+      "median_data_ms": 228.954833,
+      "median_end_ms": 228.954833,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    }
+  },
+  "quiet": {
+    "grace": {
+      "empty_returns": 0,
+      "extended": 12,
+      "max_overrun_ms": 0,
+      "median_data_ms": 217.9575625,
+      "median_end_ms": 217.9575625,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "long": {
+      "empty_returns": 0,
+      "extended": 0,
+      "max_overrun_ms": 0,
+      "median_data_ms": 222.4518335,
+      "median_end_ms": 222.4518335,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 0,
+      "receipts": 12,
+      "runs": 12
+    },
+    "short": {
+      "empty_returns": 12,
+      "extended": 0,
+      "max_overrun_ms": 2.166916999999998,
+      "median_data_ms": 219.774417,
+      "median_end_ms": 219.774417,
+      "over_10ms": 0,
+      "over_50ms": 0,
+      "over_deadline": 12,
+      "receipts": 24,
+      "runs": 12
+    }
+  }
+}
