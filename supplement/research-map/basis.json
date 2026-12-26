@@ -1,0 +1,482 @@
+{
+  "a_iso": {
+    "original": [
+      "'2024-03-07'",
+      "'2024-03-07'",
+      "'2024-03-07'",
+      "'2024-02-27'",
+      "'0224-01-20'",
+      "'09:15:00'",
+      "'12:45:08'",
+      "'2025-04-30T13:15:00'",
+      "'2024-03-07T11:05:00'",
+      "'2024-03-07T11:15:00+02:05'",
+      "'2024-03-07T11:15:00.520000+02:15'",
+      "'2024-02-27'"
+    ],
+    "reference": [
+      "ValueError: Invalid isoformat string: '2024- 3-07'",
+      "'2024-03-07'",
+      "ValueError: Invalid isoformat string: '2024-03-+7'",
+      "ValueError: Invalid isoformat string: '2024-W 9-2'",
+      "ValueError: Invalid isoformat string: '2_24-01-20'",
+      "ValueError: Invalid isoformat string: ' 9:15:00'",
+      "ValueError: Invalid isoformat string: '12:４５:08'",
+      "ValueError: Invalid isoformat string: '２０２５-04-30T13:15'",
+      "ValueError: Invalid isoformat string: '2024-03-07T11: 5:00'",
+      "ValueError: Invalid isoformat string: '2024-03-07 11:15:00+02: 5'",
+      "'2024-03-07T11:15:00.520000+02:15'",
+      "'2024-02-27'"
+    ]
+  },
+  "a_month": {
+    "original": [
+      "ValueError: time data '08 İyun 2025' does not match format '%d %B %Y'",
+      "(2025, 3, 8)",
+      "ValueError: time data '2026-İyul-12' does not match format '%Y-%B-%d'",
+      "ValueError: time data 'İYUN 2024' does not match format '%B %Y'",
+      "ValueError: time data '2022/İyn/14' does not match format '%Y/%b/%d'",
+      "ValueError: time data '12.İyl.2026' does not match format '%d.%b.%Y'",
+      "ValueError: time data 'İYL 2020' does not match format '%b %Y'",
+      "(2025, 6, 8)",
+      "(2026, 7, 7)",
+      "(2024, 2, 29)",
+      "(2025, 12, 1)",
+      "ValueError: time data '31 İyun 2024' does not match format '%d %B %Y'"
+    ],
+    "reference": [
+      "(2025, 6, 8)",
+      "(2025, 3, 8)",
+      "(2026, 7, 12)",
+      "(2024, 6, 1)",
+      "(2022, 6, 14)",
+      "(2026, 7, 12)",
+      "(2020, 7, 1)",
+      "(2025, 6, 8)",
+      "(2026, 7, 7)",
+      "(2024, 2, 29)",
+      "(2025, 12, 1)",
+      "ValueError: day 31 must be in range 1..30 for month 6 in year 2024"
+    ]
+  },
+  "a_padding": {
+    "original": [
+      "'00000001.75'",
+      "'0,000,001.75'",
+      "'-0000005.125'",
+      "'+000000014.5'",
+      "' 000001.25E-01'",
+      "'00000000006.25'",
+      "'000000019%'",
+      "'00000000004.'",
+      "'00000001.156_250'",
+      "'000000-4.50'",
+      "'xxxxxxx2.75'",
+      "'1,234.50'"
+    ],
+    "reference": [
+      "'0,000,001.75'",
+      "'0,000,001.75'",
+      "'-000_005.125'",
+      "'+0,000,014.5'",
+      "' 00,001.25E-01'",
+      "'000_000_006.25'",
+      "'0,000,019%'",
+      "'000,000,004.'",
+      "'0,000,001.156_250'",
+      "'000000-4.50'",
+      "'xxxxxxx2.75'",
+      "'1,234.50'"
+    ]
+  },
+  "a_year": {
+    "original": [
+      "AttributeError: 'time' object has no attribute 'year'",
+      "'00-01-01 14:36'",
+      "AttributeError: 'time' object has no attribute 'year'",
+      "AttributeError: 'time' object has no attribute 'year'",
+      "AttributeError: 'time' object has no attribute 'year'",
+      "AttributeError: 'time' object has no attribute 'year'",
+      "AttributeError: 'time' object has no attribute 'year'",
+      "AttributeError: 'time' object has no attribute 'year'",
+      "'%Y %F 01:02'",
+      "'2022/2023'",
+      "'2024-02-29 20'",
+      "'1999-12-31 22:05'"
+    ],
+    "reference": [
+      "'1900-01-01 14:36'",
+      "'00-01-01 14:36'",
+      "'19'",
+      "'1900-W01-1'",
+      "'1900-01-01 at 07:10'",
+      "'09:08:07.654321 [1900]'",
+      "'%F 1900-01-01 %Y 1900'",
+      "'1900 1900/1900'",
+      "'%Y %F 01:02'",
+      "'2022/2023'",
+      "'2024-02-29 20'",
+      "'1999-12-31 22:05'"
+    ]
+  },
+  "b_aliases": {
+    "original": [
+      "False",
+      "True",
+      "('LEFT', 'RIGHT')",
+      "()",
+      "('FIRST',)",
+      "()",
+      "('LIGHT',)",
+      "('A', 'B')",
+      "('UP',)",
+      "('DOWN',)",
+      "('blue', 'red')",
+      "(('X', 'Y'), ('X', 'Y'), True)"
+    ],
+    "reference": [
+      "True",
+      "True",
+      "('BOTH', 'LEFT', 'RIGHT')",
+      "('EMPTY',)",
+      "('EMPTY', 'FIRST')",
+      "('PAIR', 'TRIPLE')",
+      "('LAMP', 'LIGHT')",
+      "('A', 'AB', 'B', 'C', 'ZERO')",
+      "('UP',)",
+      "('DOWN',)",
+      "('blue', 'purple', 'red')",
+      "(('X', 'XY', 'Y'), ('X', 'Y'), True)"
+    ]
+  },
+  "b_braces": {
+    "original": [
+      "\"f'{7:{{>3}'\"",
+      "\"f'{7:*>3}'\"",
+      "\"f'{7:}}<4}'\"",
+      "\"f'{7:{{^9}'\"",
+      "\"t'{7:}}>2}'\"",
+      "\"t'{7:{{>5}'\"",
+      "\"f'{7:{{>{width}}'\"",
+      "\"f'{7:}}<{width}}'\"",
+      "\"f'{7!r:{{>4}'\"",
+      "\"t'{7:^5}'\"",
+      "\"f'{{n={7:>6}}}'\"",
+      "\"f'{{n={7:}}<6}}}'\""
+    ],
+    "reference": [
+      "\"f'{7:\\\\x7b>3}'\"",
+      "\"f'{7:*>3}'\"",
+      "\"f'{7:\\\\x7d<4}'\"",
+      "\"f'{7:\\\\x7b^9}'\"",
+      "\"t'{7:\\\\x7d>2}'\"",
+      "\"t'{7:\\\\x7b>5}'\"",
+      "\"f'{7:\\\\x7b>{width}}'\"",
+      "\"f'{7:\\\\x7d<{width}}'\"",
+      "\"f'{7!r:\\\\x7b>4}'\"",
+      "\"t'{7:^5}'\"",
+      "\"f'{{n={7:>6}}}'\"",
+      "\"f'{{n={7:\\\\x7d<6}}}'\""
+    ]
+  },
+  "b_cached": {
+    "original": [
+      "None",
+      "'Display title.'",
+      "None",
+      "'Edition title.'",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "'Report owner.'",
+      "None",
+      "None"
+    ],
+    "reference": [
+      "'Display title.'",
+      "'Display title.'",
+      "'Display title.'",
+      "'Edition title.'",
+      "'Edition title.'",
+      "'Edition title.'",
+      "'Summary.\\n\\nA second line.'",
+      "'Report owner.'",
+      "None",
+      "'Report owner.'",
+      "'Display title.'",
+      "'Display title.'"
+    ]
+  },
+  "b_missing": {
+    "original": [
+      "True",
+      "True",
+      "True",
+      "True",
+      "True",
+      "True",
+      "(True, 'red')",
+      "(True, ('yellow',))",
+      "True",
+      "True",
+      "True",
+      "(True, False)"
+    ],
+    "reference": [
+      "False",
+      "True",
+      "True",
+      "True",
+      "False",
+      "False",
+      "(False, 'red')",
+      "(False, ())",
+      "True",
+      "True",
+      "False",
+      "(True, False)"
+    ]
+  },
+  "b_typename": {
+    "original": [
+      "'None.list.append'",
+      "'len'",
+      "'None.dict.fromkeys'",
+      "'None.str.upper'",
+      "'None.deque.append'",
+      "'None.OrderedDict.fromkeys'",
+      "'math.sqrt'",
+      "'int'",
+      "'None.Rows.count'",
+      "'None.Record'",
+      "{'value': 'None.list.extend', 'return': 'None.dict.fromkeys'}",
+      "{'left': 'None.deque.pop', 'right': 'int', 'return': 'None'}"
+    ],
+    "reference": [
+      "'list.append'",
+      "'len'",
+      "'dict.fromkeys'",
+      "'str.upper'",
+      "'collections.deque.append'",
+      "'collections.OrderedDict.fromkeys'",
+      "'math.sqrt'",
+      "'int'",
+      "'chart.Rows.count'",
+      "'Record'",
+      "{'value': 'list.extend', 'return': 'dict.fromkeys'}",
+      "{'left': 'collections.deque.pop', 'right': 'int', 'return': 'None'}"
+    ]
+  },
+  "b_weak": {
+    "original": [
+      "(1, ())",
+      "(1, ('a',))",
+      "(1, ())",
+      "(0, ())",
+      "(1, ())",
+      "(2, ('a',))",
+      "(2, ('a',))",
+      "(4, ('a',))",
+      "(2, ('a', 'b'))",
+      "(0, ())",
+      "(2, ('a',))",
+      "(0, ())"
+    ],
+    "reference": [
+      "(0, ())",
+      "(1, ('a',))",
+      "(1, ('a',))",
+      "(0, ())",
+      "(0, ())",
+      "(1, ('a',))",
+      "(1, ('a',))",
+      "(0, ())",
+      "(2, ('a', 'b'))",
+      "(0, ())",
+      "(1, ('a',))",
+      "(0, ())"
+    ]
+  },
+  "c_alias": {
+    "original": [
+      "'d'",
+      "'dry_run'",
+      "'output'",
+      "'a'",
+      "'expanded_name'",
+      "'n'",
+      "'scale'",
+      "'a'",
+      "'cols'",
+      "'b'",
+      "'verbose'",
+      "'v'"
+    ],
+    "reference": [
+      "'dry_run'",
+      "'dry_run'",
+      "'output'",
+      "'batch_size'",
+      "'expanded_name'",
+      "'name'",
+      "'scale'",
+      "'a'",
+      "'cols'",
+      "'background'",
+      "'verbose'",
+      "'verbose'"
+    ]
+  },
+  "c_cached": {
+    "original": [
+      "None",
+      "7",
+      "None",
+      "None",
+      "9",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "10",
+      "None"
+    ],
+    "reference": [
+      "7",
+      "7",
+      "8",
+      "10",
+      "9",
+      "8",
+      "11",
+      "7",
+      "7",
+      "12",
+      "10",
+      "9"
+    ]
+  },
+  "c_counts": {
+    "original": [
+      "[]",
+      "[Mismatch(actual=1, expected=0, value=7)]",
+      "[Mismatch(actual=0, expected=0, value=nan), Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=0, expected=0, value=nan), Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=0, expected=0, value=nan), Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=0, expected=0, value=nan), Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=2, expected=1, value=8), Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=2, expected=1, value=[1])]",
+      "[Mismatch(actual=0, expected=0, value=nan)]",
+      "[Mismatch(actual=0, expected=0, value=nan), Mismatch(actual=0, expected=0, value=nan), Mismatch(actual=0, expected=0, value=nan)]"
+    ],
+    "reference": [
+      "[Mismatch(actual=1, expected=0, value=nan)]",
+      "[Mismatch(actual=1, expected=0, value=7)]",
+      "[Mismatch(actual=0, expected=2, value=nan)]",
+      "[]",
+      "[Mismatch(actual=1, expected=0, value=nan), Mismatch(actual=0, expected=1, value=nan)]",
+      "[Mismatch(actual=3, expected=1, value=nan)]",
+      "[Mismatch(actual=1, expected=2, value=nan)]",
+      "[Mismatch(actual=2, expected=1, value=nan)]",
+      "[Mismatch(actual=1, expected=0, value=nan), Mismatch(actual=2, expected=1, value=8), Mismatch(actual=0, expected=1, value=nan)]",
+      "[Mismatch(actual=2, expected=1, value=[1])]",
+      "[]",
+      "[Mismatch(actual=0, expected=2, value=nan)]"
+    ]
+  },
+  "c_strings": {
+    "original": [
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None",
+      "None"
+    ],
+    "reference": [
+      "2",
+      "None",
+      "4",
+      "1",
+      "0",
+      "6",
+      "8",
+      "8",
+      "None",
+      "None",
+      "6",
+      "7"
+    ]
+  },
+  "c_tail": {
+    "original": [
+      "([], [8, 8])",
+      "([], [8])",
+      "([2, 2, 3, 3, 5], [])",
+      "([], ['a', 'a', 'b', 'c', 'c'])",
+      "([], [])",
+      "([2, 2, 3, 3], [])",
+      "([], [2, 4, 4, 9, 9])",
+      "([], [])",
+      "([-4, -1], [0, 0, 7, 7])",
+      "(['a', 'c'], ['d'])",
+      "([[2], [2], [3], [3]], [])",
+      "([1, 3, 5, 6, 6], [2, 4])"
+    ],
+    "reference": [
+      "([], [8])",
+      "([], [8])",
+      "([2, 3, 5], [])",
+      "([], ['a', 'b', 'c'])",
+      "([], [])",
+      "([2, 3], [])",
+      "([], [2, 4, 9])",
+      "([], [])",
+      "([-4, -1], [0, 7])",
+      "(['a', 'c'], ['d'])",
+      "([[2], [3]], [])",
+      "([1, 3, 5, 6], [2, 4])"
+    ]
+  },
+  "c_wrap": {
+    "original": [
+      "['set', '\\x1b[32mgreen\\x1b[0m', 'flag']",
+      "['set \\x1b[32mgreen\\x1b[0m flag']",
+      "['set \\x1b[32m', 'green\\x1b[0m', 'flag']",
+      "['\\x1b[1mmode\\x1b[', '0m is \\x1b[32', 'mbright\\x1b[0', 'm green']",
+      "['one two', 'three', 'four']",
+      "['\\x1b[32mspr', 'ing', 'rain\\x1b[0m', 'today']",
+      "['run \\x1b[3', '2m\\x1b[0m', 'now']",
+      "['\\x1b[32m\\x1b', '[0m']",
+      "['\\x1b[32ma', 'lphabe', 'tical\\x1b', '[0m', 'order']",
+      "['move', '\\x1b[1mblue-', 'green\\x1b[0m', 'up']",
+      "['\\x1b[32mo', 'n\\x1b[0m', 'and \\x1b[', '1moff\\x1b', '[0m']",
+      "['one', '\\x1b[1mtwo\\x1b[0m', 'three four', 'five']"
+    ],
+    "reference": [
+      "['set \\x1b[32mgreen\\x1b[0m flag']",
+      "['set \\x1b[32mgreen\\x1b[0m flag']",
+      "['set \\x1b[32mgreen\\x1b[0m', 'flag']",
+      "['\\x1b[1mmode\\x1b[0m is', '\\x1b[32mbright\\x1b[0m', 'green']",
+      "['one two', 'three', 'four']",
+      "['\\x1b[32mspring', 'rain\\x1b[0m', 'today']",
+      "['run now']",
+      "['\\x1b[32m\\x1b[0m']",
+      "['alphab', 'etical', 'order']",
+      "['move blue-', 'green up']",
+      "['\\x1b[32mon\\x1b[0m and', '\\x1b[1moff\\x1b[0m']",
+      "['one \\x1b[1mtwo\\x1b[0m', 'three four', 'five']"
+    ]
+  }
+}

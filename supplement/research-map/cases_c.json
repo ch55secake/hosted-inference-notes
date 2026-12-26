@@ -1,0 +1,269 @@
+{
+  "c_alias": {
+    "file": "argparse.py",
+    "issue": "138697",
+    "commit": "77cb39e0c7ef606ef68a0e09fd7c8c9c360f97f1",
+    "mode": "reverse",
+    "note": "Reverses all changed lines of the argparse implementation. A later spelling change to prefix validation outside the edits is retained.",
+    "issue_text": "With argparse.ArgumentParser, add_argument('-d', '-dry-run').dest gives 'd'. I expected 'dry_run' from the long spelling. Long option aliases with a single prefix should work alongside short names, while a conventional double-prefix alias still takes priority. Explicit dest values should stay as supplied.",
+    "count": 12,
+    "changes": [
+      [
+        1797,
+        [
+          "        option_strings = []"
+        ],
+        [
+          "        option_strings = []",
+          "        long_option_strings = []"
+        ]
+      ],
+      [
+        1804,
+        [
+          "            option_strings.append(option_string)"
+        ],
+        [
+          "",
+          "            # strings starting with two prefix characters are long options",
+          "            option_strings.append(option_string)",
+          "            if len(option_string) > 1 and option_string[1] in self.prefix_chars:",
+          "                long_option_strings.append(option_string)"
+        ]
+      ],
+      [
+        1809,
+        [
+          "            priority = 0",
+          "            for option_string in option_strings:",
+          "                if len(option_string) <= 2:",
+          "                    # short option: '-x' -> 'x'",
+          "                    if priority < 1:",
+          "                        dest = option_string.lstrip(self.prefix_chars)",
+          "                        priority = 1",
+          "                elif option_string[1] not in self.prefix_chars:",
+          "                    # single-dash long option: '-foo' -> 'foo'",
+          "                    if priority < 2:",
+          "                        dest = option_string.lstrip(self.prefix_chars)",
+          "                        priority = 2",
+          "                else:",
+          "                    # two-dash long option: '--foo' -> 'foo'",
+          "                    dest = option_string.lstrip(self.prefix_chars)",
+          "                    break"
+        ],
+        [
+          "            if long_option_strings:",
+          "                dest_option_string = long_option_strings[0]",
+          "            else:",
+          "                dest_option_string = option_strings[0]",
+          "            dest = dest_option_string.lstrip(self.prefix_chars)"
+        ]
+      ],
+      [
+        1826,
+        [
+          "                msg = f'dest= is required for options like {repr(option_strings)[1:-1]}'"
+        ],
+        [
+          "                msg = f'dest= is required for options like {option_string!r}'"
+        ]
+      ]
+    ]
+  },
+  "c_wrap": {
+    "file": "argparse.py",
+    "issue": "142035",
+    "commit": "998fc4a973b2b5ac925d13e01693360c24803330",
+    "mode": "reverse",
+    "note": "Reverses the full help wrapping fix. The fixture gives the formatter a deterministic color remover and fixed width without consulting a terminal.",
+    "issue_text": "In argparse.HelpFormatter, the help text 'set green flag' fits a 14-column text area. If 'green' is colored with ANSI SGR 32 and reset, the same words break across lines. The visible text should wrap as it does in plain help, preserving the styling of intact words and avoiding broken escape sequences.",
+    "count": 12,
+    "changes": [
+      [
+        779,
+        [
+          "        decolored = self._decolor(text)",
+          "        if decolored == text:",
+          "            return textwrap.wrap(text, width)",
+          "",
+          "        # gh-142035: colors inflate textwrap's length counts, so wrap",
+          "        # the decolored text and re-apply colors per word; if textwrap",
+          "        # split a word, keep the plain lines (colors can't be mapped).",
+          "        plain = self._whitespace_matcher.sub(' ', decolored).strip()",
+          "        if not plain:",
+          "            # nothing visible to wrap (e.g. an empty interpolated value)",
+          "            return [text]",
+          "        plain_lines = textwrap.wrap(plain, width)",
+          "        plain_words = plain.split()",
+          "        colored_words = text.split()",
+          "        # Drop escape-only tokens (e.g. an empty interpolated value).",
+          "        if len(colored_words) != len(plain_words):",
+          "            colored_words = [",
+          "                word for word in colored_words if self._decolor(word)",
+          "            ]",
+          "        colored_lines = []",
+          "        start = 0",
+          "        for plain_line in plain_lines:",
+          "            plain_line_words = plain_line.split()",
+          "            end = start + len(plain_line_words)",
+          "            if plain_words[start:end] != plain_line_words:",
+          "                return plain_lines",
+          "            colored_lines.append(' '.join(colored_words[start:end]))",
+          "            start = end",
+          "        return colored_lines"
+        ],
+        [
+          "        return textwrap.wrap(text, width)"
+        ]
+      ]
+    ]
+  },
+  "c_tail": {
+    "file": "unittest/util.py",
+    "issue": "145546",
+    "commit": "ece712197d2d23bcc80937d122e7b9f07338350e",
+    "mode": "reverse",
+    "note": "Reverses both implementation hunks, including removal of the new helper.",
+    "issue_text": "unittest.util.sorted_list_difference([1, 4], [1, 4, 8, 8]) says two 8s are unexpected. The input lists are sorted and repeated values should be ignored. I expect ([], [8]), with each missing or unexpected value listed once in sorted order.",
+    "count": 12,
+    "changes": [
+      [
+        66,
+        [
+          "def _dedupe_sorted(lst):",
+          "    \"\"\"Remove consecutive duplicate elements from a sorted list.\"\"\"",
+          "    result = []",
+          "    for item in lst:",
+          "        if not result or result[-1] != item:",
+          "            result.append(item)",
+          "    return result",
+          ""
+        ],
+        []
+      ],
+      [
+        109,
+        [
+          "            missing.extend(_dedupe_sorted(expected[i:]))",
+          "            unexpected.extend(_dedupe_sorted(actual[j:]))"
+        ],
+        [
+          "            missing.extend(expected[i:])",
+          "            unexpected.extend(actual[j:])"
+        ]
+      ]
+    ]
+  },
+  "c_counts": {
+    "file": "unittest/util.py",
+    "issue": "163819",
+    "commit": "42aeb73bf1c337f483bb0c2d3a92e66c2df1cdef",
+    "mode": "forward",
+    "note": "The Dec 22, 2026 upstream fix postdates the installed 3.15.3 build. Applies all three comparison changes. The fixture exercises the count differences used by assertCountEqual directly.",
+    "issue_text": "unittest.TestCase.assertCountEqual can miss an extra float('nan') when the sequences also contain lists. For n = float('nan'), comparing [[], n] with [[]] should report that the first sequence has one extra n. Repeated occurrences of that same object must count correctly, while separately created NaNs remain distinct.",
+    "count": 12,
+    "changes": [
+      [
+        150,
+        [
+          "            if s[j] == elem:"
+        ],
+        [
+          "            other_elem = s[j]",
+          "            if other_elem is elem or other_elem == elem:"
+        ]
+      ],
+      [
+        154,
+        [
+          "            if other_elem == elem:"
+        ],
+        [
+          "            if other_elem is elem or other_elem == elem:"
+        ]
+      ],
+      [
+        166,
+        [
+          "            if t[j] == elem:"
+        ],
+        [
+          "            other_elem = t[j]",
+          "            if other_elem is elem or other_elem == elem:"
+        ]
+      ]
+    ]
+  },
+  "c_strings": {
+    "file": "doctest.py",
+    "issue": "69113",
+    "commit": "100e316e53abfff45f2a94987ee7a8622fcd3589",
+    "mode": "reverse",
+    "note": "Reverses the string lookup block. The fixture supplies source lines in memory to the finder and inspects DocTest.lineno without running examples.",
+    "issue_text": "doctest.DocTestFinder gives me a DocTest with lineno=None for a triple-quoted string in a module's __test__ dictionary. My example opens the string on the third source line, followed by lines '>>> 4 + 5' and '9'. I'd expect the zero-based starting line 2 when the source is available, including when another example begins the same way.",
+    "count": 12,
+    "changes": [
+      [
+        1171,
+        [
+          "        # Handle __test__ string doctests formatted as triple-quoted",
+          "        # strings. Find a non-blank line in the test string and match it",
+          "        # in the source, verifying subsequent lines also match to handle",
+          "        # duplicate lines.",
+          "        if isinstance(obj, str) and source_lines is not None:",
+          "            obj_lines = obj.splitlines(keepends=True)",
+          "            # Skip the first line (may be on same line as opening quotes)",
+          "            # and any blank lines to find a meaningful line to match.",
+          "            start_index = 1",
+          "            while (start_index < len(obj_lines)",
+          "                   and not obj_lines[start_index].strip()):",
+          "                start_index += 1",
+          "            if start_index < len(obj_lines):",
+          "                target_line = obj_lines[start_index]",
+          "                for lineno, source_line in enumerate(source_lines):",
+          "                    if source_line == target_line:",
+          "                        # Verify subsequent lines also match",
+          "                        for i in range(start_index + 1, len(obj_lines) - 1):",
+          "                            source_idx = lineno + i - start_index",
+          "                            if source_idx >= len(source_lines):",
+          "                                break",
+          "                            if obj_lines[i] != source_lines[source_idx]:",
+          "                                break",
+          "                        else:",
+          "                            return lineno - start_index",
+          ""
+        ],
+        []
+      ]
+    ]
+  },
+  "c_cached": {
+    "file": "doctest.py",
+    "issue": "136914",
+    "commit": "fece15d29f28e89f1231afa80508c80ed28dc37d",
+    "mode": "reverse",
+    "note": "Reverses both implementation hunks. The fixture uses local functions and descriptors with in-memory source lines or no source. No examples are executed.",
+    "issue_text": "doctest.DocTestFinder reports lineno=None for my function's example after I wrap the function with functools.cache. The original function has a valid docstring line number. I expect the finder to keep reporting that location for cached functions, methods and cached properties, including functools.lru_cache.",
+    "count": 12,
+    "changes": [
+      [
+        97,
+        [
+          "import functools"
+        ],
+        []
+      ],
+      [
+        1141,
+        [
+          "        if isinstance(obj, functools.cached_property):",
+          "            obj = obj.func",
+          "        if inspect.isroutine(obj) and getattr(obj, '__doc__', None):"
+        ],
+        [
+          "        if inspect.isfunction(obj) and getattr(obj, '__doc__', None):"
+        ]
+      ]
+    ]
+  }
+}

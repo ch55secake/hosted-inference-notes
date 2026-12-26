@@ -131,6 +131,11 @@ It saved 13.1% in the reserved rounds. Using concise on every task saved
 15.4% with the same 21 of 24 full passes. In the [repeatability check](supplement/research-early/README.md),
 substituting an identical baseline run could flip two decisions.
 
+A [follow-up experiment](supplement/research-map/protocol.md) tests
+whether sending names and line locations alone can reduce both the number
+of interactions and the bytes returned. The primary panel covers sixteen
+additional issues.
+
 ## Earlier studies and paused experiments
 
 The notes below document the preceding research round. Plans recorded
