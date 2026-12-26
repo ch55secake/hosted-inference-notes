@@ -50,7 +50,10 @@ On 4,701 held-out trajectories a fixed draft matched the entire next
 assistant reply in [23,607 of 25,144 eligible cases](supplement/research-draft/archive-test.json),
 including its stop token. That covers 7.88% of model turns and 1.59% of
 generated tokens. An [independent count](supplement/research-draft/independent.py)
-confirmed every match. We are [testing verification speed](supplement/research-draft/design.md)
+confirmed every match. The [external check](supplement/research-draft/README.md)
+found 21,919 matching actions on SWE-smith, including 16,285 with
+extra prose. A match on arguments alone can overstate how much of
+a reply is predictable. We are [testing verification speed](supplement/research-draft/design.md)
 using two local models. Predictions authorize no action.
 
 ## Contents

@@ -1,16 +1,15 @@
 """Score the local timing pairs without loading weights or archived programs."""
 
 import argparse
-from collections import Counter
 import json
+import random
+from collections import Counter
 from math import isfinite
 from pathlib import Path
-import random
 from statistics import median
 
 from archive_score import verify
 from benchmark import validate
-from block import permitted
 from dialog import CAP, HERE, NAMES, sequence, token_digest
 
 SEED = 261219
@@ -26,7 +25,9 @@ PAIRS = (
 
 
 def check_id(s):
-    return isinstance(s, str) and len(s) == 64 and int(s, 16) >= 0
+    return (
+        isinstance(s, str) and len(s) == 64 and all(c in "0123456789abcdef" for c in s)
+    )
 
 
 def public(meta, row):
@@ -40,6 +41,8 @@ def public(meta, row):
 
 
 def validate_public(meta, row, margin):
+    assert isfinite(margin) and margin > 0 and row["method"] in NAMES
+    assert type(row["stopped"]) is bool and type(row["output"]) is int
     assert row["key"] == meta["key"] and row["threshold"] == margin
     assert row["input"] == meta["input"] and row["prompt_sha"] == meta["prompt_sha"]
     assert 0 < row["output"] <= CAP and (row["output"] == CAP or row["stopped"])
@@ -52,12 +55,15 @@ def validate_public(meta, row, margin):
         prefix = "draft" if method == "complete" else "syntax"
         assert info["length"] == meta[prefix]
         assert row["proposal_sha"] == meta[prefix + "_sha"]
-        assert 0 <= info["prefix"] <= info["length"]
+        assert type(info["match"]) is bool and type(info["accepted"]) is bool
+        assert type(info["prefix"]) is int and 0 <= info["prefix"] <= info["length"]
         assert info["match"] == (info["length"] == info["prefix"])
         assert isfinite(info["gap"]) and info["gap"] >= 0
-        accepted = permitted([True], [info["match"]], info["gap"], margin)
+        # Reconstruct independently of the online verifier.
+        accepted = info["prefix"] == info["length"] and info["gap"] >= margin
         assert info["accepted"] == accepted
         if accepted:
+            assert row["output"] > meta["syntax"]
             assert row["syntax_output"] == meta["syntax_sha"]
             if method == "complete":
                 assert row["token_sha"] == meta["draft_sha"]
@@ -95,24 +101,26 @@ def equal(a, b):
 
 def arm(cases, method):
     rows = [case[method] for case in cases]
-    out = dict(
-        n=len(rows),
-        tokens=sum(r["output"] for r in rows),
-        input=sum(r["input"] for r in rows),
-        stopped=sum(r["stopped"] for r in rows),
-        vs_serial=sum(equal(r, c["serial"]) for r, c in zip(rows, cases, strict=True)),
-        vs_stock=sum(equal(r, c["stock"]) for r, c in zip(rows, cases, strict=True)),
-        totals_ms={k: sum(r[k] for r in rows) / 1e6 for k in TIMES},
-        medians_ms={k: median(r[k] for r in rows) / 1e6 for k in TIMES},
-        terminals=sum(
+    out = {
+        "n": len(rows),
+        "tokens": sum(r["output"] for r in rows),
+        "input": sum(r["input"] for r in rows),
+        "stopped": sum(r["stopped"] for r in rows),
+        "vs_serial": sum(
+            equal(r, c["serial"]) for r, c in zip(rows, cases, strict=True)
+        ),
+        "vs_stock": sum(equal(r, c["stock"]) for r, c in zip(rows, cases, strict=True)),
+        "totals_ms": {k: sum(r[k] for r in rows) / 1e6 for k in TIMES},
+        "medians_ms": {k: median(r[k] for r in rows) / 1e6 for k in TIMES},
+        "terminals": sum(
             r["token_sha"] == c["complete"]["proposal_sha"]
             for r, c in zip(rows, cases, strict=True)
         ),
-        prefixes=sum(
+        "prefixes": sum(
             r["syntax_output"] == c["syntax"]["proposal_sha"]
             for r, c in zip(rows, cases, strict=True)
         ),
-    )
+    }
     if method in ("syntax", "complete"):
         report = Counter()
         for r, c in zip(rows, cases, strict=True):
@@ -130,11 +138,11 @@ def arm(cases, method):
             subset = [c for c in cases if c[method]["block"]["accepted"] == state]
             if not subset:
                 continue
-            conditional["accepted" if state else "fallback"] = dict(
-                n=len(subset),
-                total_ms=sum(c[method]["total_ns"] for c in subset) / 1e6,
-                serial_ms=sum(c["serial"]["total_ns"] for c in subset) / 1e6,
-            )
+            conditional["accepted" if state else "fallback"] = {
+                "n": len(subset),
+                "total_ms": sum(c[method]["total_ns"] for c in subset) / 1e6,
+                "serial_ms": sum(c["serial"]["total_ns"] for c in subset) / 1e6,
+            }
         out["conditional"] = conditional
     return out
 
@@ -159,15 +167,15 @@ def time_pairs(cases):
             a = [c[p][k] for c in cases]
             b = [c[q][k] for c in cases]
             vals = sorted(draws[p, q][k])
-            scores[k] = dict(
-                saved_pct=100 * (1 - sum(a) / sum(b)),
-                speedup=sum(b) / sum(a),
-                faster=sum(x < y for x, y in zip(a, b, strict=True)),
-                ci95_pct=[vals[249], vals[9749]],
-                median_change_ms=median(
+            scores[k] = {
+                "saved_pct": 100 * (1 - sum(a) / sum(b)),
+                "speedup": sum(b) / sum(a),
+                "faster": sum(x < y for x, y in zip(a, b, strict=True)),
+                "ci95_pct": [vals[249], vals[9749]],
+                "median_change_ms": median(
                     (y - x) / 1e6 for x, y in zip(a, b, strict=True)
                 ),
-            )
+            }
         scores["equal"] = sum(equal(c[p], c[q]) for c in cases)
         paired[p + "-vs-" + q] = scores
     return paired
@@ -176,17 +184,17 @@ def time_pairs(cases):
 def score(cases, margin):
     total = time_pairs(cases)
     ref = total["complete-vs-serial"]
-    return dict(
-        contexts=len(cases),
-        threshold=margin,
-        arms={k: arm(cases, k) for k in NAMES},
-        paired=total,
-        token_disagreements={
+    return {
+        "contexts": len(cases),
+        "threshold": margin,
+        "arms": {k: arm(cases, k) for k in NAMES},
+        "paired": total,
+        "token_disagreements": {
             k: [v[k]["key"] for v in cases if not equal(v[k], v["serial"])]
             for k in NAMES
         },
-        favorable=ref["total_ns"]["ci95_pct"][0] > 0 and ref["equal"] == len(cases),
-    )
+        "favorable": ref["total_ns"]["ci95_pct"][0] > 0 and ref["equal"] == len(cases),
+    }
 
 
 if __name__ == "__main__":

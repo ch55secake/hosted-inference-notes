@@ -14,9 +14,9 @@ is selecting lines in files that agents actually requested.
 We compare this with asking the same reader to write out five labels.
 The full view has a median of 373 complete nonblank rows. A second view
 has a median of 54 after shortlisting by issue terms, while retaining
-the same labels for each row still displayed. Neither the displayed
-labels nor the model probabilities identify the true patch location.
-Only the subsequent evaluation has access to the reference changes.
+the same labels for each row still displayed. The patch determines
+eligibility and supplies the outcome labels. Retrieval and prompt
+construction use only the issue, path and source.
 
 The [earlier 144 files](../research-handles/membership.json) and
 [additional 57](transfer.json) have no shared repository, issue,

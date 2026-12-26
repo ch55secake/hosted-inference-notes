@@ -68,11 +68,12 @@ PY
 done
 ```
 
-The [numeric verification](verify_ranks.py) compares the candidate
-scores with the first twenty vocabulary entries, checks tie order,
-recovers addresses and verifies that truncated access gives a prefix of
-the unrestricted ranking. It retains numeric scores, response digests
-and selected labels for every request. Only strings containing labels
+The [numeric verification](verify_ranks.py) orders the candidate
+scores, checks tie order, recovers addresses and verifies that valid
+labels among the recorded twenty leading vocabulary identifiers give
+a prefix of the unrestricted ranking. It retains candidate scores,
+response digests and selected labels for every request. It cannot
+recompute the vocabulary cutoff from the retained scores alone. Only strings containing labels
 and limited punctuation pass the text filter. The raw and filtered
 records must lead to identical decisions. Without the original local
 logs, an excluded text string cannot be re-parsed independently.
