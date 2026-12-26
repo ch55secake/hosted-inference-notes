@@ -1,0 +1,1651 @@
+{
+  "django": {
+    "0": {
+      "pilot": {
+        "additional_pilot_usd": 2.6970113000000002,
+        "adopted_task_indices": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "confusion": {
+          "keep": 0,
+          "new": 2,
+          "persist": 6,
+          "reversed": 0
+        },
+        "cost_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dominates_target": 12,
+        "favorable": true,
+        "flips": {
+          "changed_cost": 2,
+          "same_neither": 6
+        },
+        "future_break_even_rounds": 14,
+        "future_savings_per_round_usd": 0.20032066666666667,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 6,
+          "joint": 6,
+          "n": 8,
+          "quality": 8
+        },
+        "precision": 1.0,
+        "reserved_components": {
+          "cost": 8,
+          "joint": 8,
+          "n": 8,
+          "quality": 8
+        },
+        "reserved_qualifying_task_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "reserved_rounds": [
+          3,
+          4,
+          5
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.8788676,
+            "full_passes": 21.0,
+            "mean_turns": 6.708333333333333,
+            "mean_usd": 0.16161948333333334,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.15366292309188767,
+            "total_turns": 161.0,
+            "usd_per_success": 0.18470798095238095
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.9821618,
+            "full_passes": 21.0,
+            "mean_turns": 7.375,
+            "mean_usd": 0.16592340833333333,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.1311249763752836,
+            "total_turns": 177.0,
+            "usd_per_success": 0.1896267523809524
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.5831238,
+            "full_passes": 21.0,
+            "mean_turns": 8.375,
+            "mean_usd": 0.19096349166666668,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 201.0,
+            "usd_per_success": 0.21824399047619047
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.05493165,
+            "full_passes": 21.0,
+            "mean_turns": 7.125,
+            "mean_usd": 0.16895548541666666,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.11524719231891575,
+            "total_turns": 171.0,
+            "usd_per_success": 0.19309198333333333
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 28
+      },
+      "rotations": {
+        "adoption_count_range": [
+          5,
+          8
+        ],
+        "adoption_frequency": [
+          8,
+          7,
+          10,
+          8,
+          7,
+          9,
+          10,
+          10
+        ],
+        "favorable_count": 5,
+        "partitions": 10,
+        "target_cost_range_usd": [
+          3.8364541,
+          4.2066378
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          0.1124882453113951,
+          0.16478067539953906
+        ]
+      }
+    },
+    "10": {
+      "pilot": {
+        "additional_pilot_usd": 2.6970113000000002,
+        "adopted_task_indices": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "confusion": {
+          "keep": 0,
+          "new": 2,
+          "persist": 3,
+          "reversed": 3
+        },
+        "cost_qualifications": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dominates_target": 12,
+        "favorable": true,
+        "flips": {
+          "changed_cost": 5,
+          "same_neither": 3
+        },
+        "future_break_even_rounds": 14,
+        "future_savings_per_round_usd": 0.20032066666666667,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 6,
+          "joint": 6,
+          "n": 8,
+          "quality": 8
+        },
+        "precision": 0.5,
+        "reserved_components": {
+          "cost": 5,
+          "joint": 5,
+          "n": 8,
+          "quality": 8
+        },
+        "reserved_qualifying_task_indices": [
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "reserved_rounds": [
+          3,
+          4,
+          5
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.8788676,
+            "full_passes": 21.0,
+            "mean_turns": 6.708333333333333,
+            "mean_usd": 0.16161948333333334,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.15366292309188767,
+            "total_turns": 161.0,
+            "usd_per_success": 0.18470798095238095
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.9821618,
+            "full_passes": 21.0,
+            "mean_turns": 7.375,
+            "mean_usd": 0.16592340833333333,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.1311249763752836,
+            "total_turns": 177.0,
+            "usd_per_success": 0.1896267523809524
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.5831238,
+            "full_passes": 21.0,
+            "mean_turns": 8.375,
+            "mean_usd": 0.19096349166666668,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 201.0,
+            "usd_per_success": 0.21824399047619047
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.05493165,
+            "full_passes": 21.0,
+            "mean_turns": 7.125,
+            "mean_usd": 0.16895548541666666,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.11524719231891575,
+            "total_turns": 171.0,
+            "usd_per_success": 0.19309198333333333
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 28
+      },
+      "rotations": {
+        "adoption_count_range": [
+          3,
+          7
+        ],
+        "adoption_frequency": [
+          4,
+          3,
+          9,
+          5,
+          4,
+          6,
+          7,
+          10
+        ],
+        "favorable_count": 9,
+        "partitions": 10,
+        "target_cost_range_usd": [
+          3.9149769,
+          4.3873409
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          0.05087641712170881,
+          0.14768578562052748
+        ]
+      }
+    },
+    "20": {
+      "pilot": {
+        "additional_pilot_usd": 2.6970113000000002,
+        "adopted_task_indices": [
+          3,
+          7,
+          8
+        ],
+        "confusion": {
+          "keep": 5,
+          "new": 0,
+          "persist": 2,
+          "reversed": 1
+        },
+        "cost_qualifications": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dominates_target": 3,
+        "favorable": true,
+        "flips": {
+          "changed_cost": 1,
+          "same_neither": 7
+        },
+        "future_break_even_rounds": 17,
+        "future_savings_per_round_usd": 0.16834136666666663,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 3,
+          "joint": 3,
+          "n": 8,
+          "quality": 8
+        },
+        "precision": 0.6666666666666666,
+        "reserved_components": {
+          "cost": 2,
+          "joint": 2,
+          "n": 8,
+          "quality": 8
+        },
+        "reserved_qualifying_task_indices": [
+          3,
+          8
+        ],
+        "reserved_rounds": [
+          3,
+          4,
+          5
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.8788676,
+            "full_passes": 21.0,
+            "mean_turns": 6.708333333333333,
+            "mean_usd": 0.16161948333333334,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.15366292309188767,
+            "total_turns": 161.0,
+            "usd_per_success": 0.18470798095238095
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.0780997,
+            "full_passes": 21.0,
+            "mean_turns": 7.458333333333333,
+            "mean_usd": 0.16992082083333335,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.11019211394638738,
+            "total_turns": 179.0,
+            "usd_per_success": 0.1941952238095238
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.5831238,
+            "full_passes": 21.0,
+            "mean_turns": 8.375,
+            "mean_usd": 0.19096349166666668,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 201.0,
+            "usd_per_success": 0.21824399047619047
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.319027725,
+            "full_passes": 21.0,
+            "mean_turns": 7.75,
+            "mean_usd": 0.17995948854166666,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.05762359615945788,
+            "total_turns": 186.0,
+            "usd_per_success": 0.2056679869047619
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 56
+      },
+      "rotations": {
+        "adoption_count_range": [
+          1,
+          4
+        ],
+        "adoption_frequency": [
+          1,
+          0,
+          8,
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "favorable_count": 8,
+        "partitions": 10,
+        "target_cost_range_usd": [
+          4.0780997,
+          4.5216942
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          0.026156228207550244,
+          0.11019211394638738
+        ]
+      }
+    },
+    "5": {
+      "pilot": {
+        "additional_pilot_usd": 2.6970113000000002,
+        "adopted_task_indices": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "confusion": {
+          "keep": 0,
+          "new": 2,
+          "persist": 4,
+          "reversed": 2
+        },
+        "cost_qualifications": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dominates_target": 12,
+        "favorable": true,
+        "flips": {
+          "changed_cost": 4,
+          "same_neither": 4
+        },
+        "future_break_even_rounds": 14,
+        "future_savings_per_round_usd": 0.20032066666666667,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 6,
+          "joint": 6,
+          "n": 8,
+          "quality": 8
+        },
+        "precision": 0.6666666666666666,
+        "reserved_components": {
+          "cost": 6,
+          "joint": 6,
+          "n": 8,
+          "quality": 8
+        },
+        "reserved_qualifying_task_indices": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "reserved_rounds": [
+          3,
+          4,
+          5
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.8788676,
+            "full_passes": 21.0,
+            "mean_turns": 6.708333333333333,
+            "mean_usd": 0.16161948333333334,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.15366292309188767,
+            "total_turns": 161.0,
+            "usd_per_success": 0.18470798095238095
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.9821618,
+            "full_passes": 21.0,
+            "mean_turns": 7.375,
+            "mean_usd": 0.16592340833333333,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.1311249763752836,
+            "total_turns": 177.0,
+            "usd_per_success": 0.1896267523809524
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.5831238,
+            "full_passes": 21.0,
+            "mean_turns": 8.375,
+            "mean_usd": 0.19096349166666668,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 201.0,
+            "usd_per_success": 0.21824399047619047
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 4.05493165,
+            "full_passes": 21.0,
+            "mean_turns": 7.125,
+            "mean_usd": 0.16895548541666666,
+            "pass_fraction": 0.875,
+            "saving_fraction_vs_stock": 0.11524719231891575,
+            "total_turns": 171.0,
+            "usd_per_success": 0.19309198333333333
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 28
+      },
+      "rotations": {
+        "adoption_count_range": [
+          4,
+          7
+        ],
+        "adoption_frequency": [
+          6,
+          4,
+          9,
+          6,
+          5,
+          9,
+          10,
+          10
+        ],
+        "favorable_count": 8,
+        "partitions": 10,
+        "target_cost_range_usd": [
+          3.8741131,
+          4.3282619
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          0.05217467092271716,
+          0.15658208270814503
+        ]
+      }
+    }
+  },
+  "screen": {
+    "0": {
+      "adoption_histogram": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 5
+      },
+      "all_history_comparisons": {
+        "changed_cost": 10,
+        "same_neither": 38
+      },
+      "fixed_stock2_adoptions": 6,
+      "fixed_stock_adoptions": 7,
+      "n_adopting_histories": [
+        4,
+        4,
+        2,
+        3,
+        4,
+        4,
+        4,
+        1
+      ],
+      "null_histories": {
+        "cost": 16,
+        "joint": 16,
+        "n": 32,
+        "quality": 32
+      },
+      "null_suite": {
+        "cost": 32768,
+        "joint": 32768,
+        "n": 65536,
+        "quality": 65536
+      },
+      "reference_histories": {
+        "cost": 26,
+        "joint": 26,
+        "n": 32,
+        "quality": 32
+      },
+      "reference_suite": {
+        "cost": 65536,
+        "joint": 65536,
+        "n": 65536,
+        "quality": 65536
+      },
+      "stock_vs_stock2": {
+        "changed_cost": 3,
+        "same_neither": 5
+      },
+      "unstable": 3
+    },
+    "10": {
+      "adoption_histogram": {
+        "0": 3,
+        "1": 1,
+        "3": 1,
+        "4": 3
+      },
+      "all_history_comparisons": {
+        "changed_cost": 6,
+        "same_neither": 42
+      },
+      "fixed_stock2_adoptions": 4,
+      "fixed_stock_adoptions": 4,
+      "n_adopting_histories": [
+        3,
+        4,
+        0,
+        0,
+        1,
+        4,
+        4,
+        0
+      ],
+      "null_histories": {
+        "cost": 4,
+        "joint": 4,
+        "n": 32,
+        "quality": 32
+      },
+      "null_suite": {
+        "cost": 7,
+        "joint": 7,
+        "n": 65536,
+        "quality": 65536
+      },
+      "reference_histories": {
+        "cost": 16,
+        "joint": 16,
+        "n": 32,
+        "quality": 32
+      },
+      "reference_suite": {
+        "cost": 15183,
+        "joint": 15183,
+        "n": 65536,
+        "quality": 65536
+      },
+      "stock_vs_stock2": {
+        "same_neither": 8
+      },
+      "unstable": 2
+    },
+    "20": {
+      "adoption_histogram": {
+        "0": 5,
+        "2": 2,
+        "4": 1
+      },
+      "all_history_comparisons": {
+        "changed_cost": 8,
+        "same_neither": 40
+      },
+      "fixed_stock2_adoptions": 2,
+      "fixed_stock_adoptions": 2,
+      "n_adopting_histories": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "null_histories": {
+        "cost": 0,
+        "joint": 0,
+        "n": 32,
+        "quality": 32
+      },
+      "null_suite": {
+        "cost": 0,
+        "joint": 0,
+        "n": 65536,
+        "quality": 65536
+      },
+      "reference_histories": {
+        "cost": 8,
+        "joint": 8,
+        "n": 32,
+        "quality": 32
+      },
+      "reference_suite": {
+        "cost": 0,
+        "joint": 0,
+        "n": 65536,
+        "quality": 65536
+      },
+      "stock_vs_stock2": {
+        "changed_cost": 2,
+        "same_neither": 6
+      },
+      "unstable": 2
+    },
+    "5": {
+      "adoption_histogram": {
+        "0": 2,
+        "2": 1,
+        "3": 1,
+        "4": 4
+      },
+      "all_history_comparisons": {
+        "changed_cost": 7,
+        "same_neither": 41
+      },
+      "fixed_stock2_adoptions": 5,
+      "fixed_stock_adoptions": 6,
+      "n_adopting_histories": [
+        4,
+        4,
+        2,
+        0,
+        3,
+        4,
+        4,
+        0
+      ],
+      "null_histories": {
+        "cost": 11,
+        "joint": 11,
+        "n": 32,
+        "quality": 32
+      },
+      "null_suite": {
+        "cost": 5419,
+        "joint": 5419,
+        "n": 65536,
+        "quality": 65536
+      },
+      "reference_histories": {
+        "cost": 21,
+        "joint": 21,
+        "n": 32,
+        "quality": 32
+      },
+      "reference_suite": {
+        "cost": 64849,
+        "joint": 64849,
+        "n": 65536,
+        "quality": 65536
+      },
+      "stock_vs_stock2": {
+        "changed_cost": 1,
+        "same_neither": 7
+      },
+      "unstable": 2
+    },
+    "at_least_ten_percent_cheaper": 6,
+    "full_pass_disagreements": 0,
+    "matched_pairs": 16,
+    "relative_spread": {
+      "maximum": 0.3256938600773779,
+      "median": 0.0852141959590132,
+      "minimum": 0.012484569571567522
+    }
+  },
+  "small": {
+    "0": {
+      "pilot": {
+        "additional_pilot_usd": 0.7134244,
+        "adopted_task_indices": [
+          1,
+          3
+        ],
+        "confusion": {
+          "keep": 0,
+          "new": 1,
+          "persist": 2,
+          "reversed": 0
+        },
+        "cost_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dominates_target": 2,
+        "favorable": false,
+        "flips": {
+          "changed_cost": 1,
+          "same_neither": 2
+        },
+        "future_break_even_rounds": 112,
+        "future_savings_per_round_usd": 0.0064063625,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 2,
+          "joint": 2,
+          "n": 3,
+          "quality": 3
+        },
+        "precision": 1.0,
+        "reserved_components": {
+          "cost": 3,
+          "joint": 3,
+          "n": 3,
+          "quality": 3
+        },
+        "reserved_qualifying_task_indices": [
+          1,
+          2,
+          3
+        ],
+        "reserved_rounds": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 2.8870223,
+            "full_passes": 24.0,
+            "mean_turns": 4.833333333333333,
+            "mean_usd": 0.12029259583333334,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.04873249444071307,
+            "total_turns": 116.0,
+            "usd_per_success": 0.12029259583333334
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 2.9836707000000002,
+            "full_passes": 24.0,
+            "mean_turns": 5.041666666666667,
+            "mean_usd": 0.1243196125,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0168870589606005,
+            "total_turns": 121.0,
+            "usd_per_success": 0.1243196125
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 2.9363220666666665,
+            "full_passes": 24.0,
+            "mean_turns": 4.944444444444445,
+            "mean_usd": 0.12234675277777778,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.03248832962714204,
+            "total_turns": 118.66666666666667,
+            "usd_per_success": 0.12234675277777778
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 3
+      },
+      "rotations": {
+        "adoption_count_range": [
+          1,
+          3
+        ],
+        "adoption_frequency": [
+          38,
+          30,
+          39
+        ],
+        "favorable_count": 7,
+        "partitions": 45,
+        "target_cost_range_usd": [
+          2.8436532,
+          3.0203083
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          0.005936276044761766,
+          0.048300274103518316
+        ]
+      }
+    },
+    "10": {
+      "pilot": {
+        "additional_pilot_usd": 0.7134244,
+        "adopted_task_indices": [],
+        "confusion": {
+          "keep": 3,
+          "new": 0,
+          "persist": 0,
+          "reversed": 0
+        },
+        "cost_qualifications": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "dominates_target": 0,
+        "favorable": false,
+        "flips": {
+          "same_neither": 3
+        },
+        "future_break_even_rounds": null,
+        "future_savings_per_round_usd": 0.0,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 0,
+          "joint": 0,
+          "n": 3,
+          "quality": 3
+        },
+        "precision": null,
+        "reserved_components": {
+          "cost": 0,
+          "joint": 0,
+          "n": 3,
+          "quality": 3
+        },
+        "reserved_qualifying_task_indices": [],
+        "reserved_rounds": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 2.8870223,
+            "full_passes": 24.0,
+            "mean_turns": 4.833333333333333,
+            "mean_usd": 0.12029259583333334,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.04873249444071307,
+            "total_turns": 116.0,
+            "usd_per_success": 0.12029259583333334
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 1
+      },
+      "rotations": {
+        "adoption_count_range": [
+          0,
+          2
+        ],
+        "adoption_frequency": [
+          5,
+          10,
+          0
+        ],
+        "favorable_count": 4,
+        "partitions": 45,
+        "target_cost_range_usd": [
+          2.9413558,
+          3.0698672
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          -0.0046160234973788685,
+          0.01532529552193852
+        ]
+      }
+    },
+    "20": {
+      "pilot": {
+        "additional_pilot_usd": 0.7134244,
+        "adopted_task_indices": [],
+        "confusion": {
+          "keep": 3,
+          "new": 0,
+          "persist": 0,
+          "reversed": 0
+        },
+        "cost_qualifications": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "dominates_target": 0,
+        "favorable": false,
+        "flips": {
+          "same_neither": 3
+        },
+        "future_break_even_rounds": null,
+        "future_savings_per_round_usd": 0.0,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 0,
+          "joint": 0,
+          "n": 3,
+          "quality": 3
+        },
+        "precision": null,
+        "reserved_components": {
+          "cost": 0,
+          "joint": 0,
+          "n": 3,
+          "quality": 3
+        },
+        "reserved_qualifying_task_indices": [],
+        "reserved_rounds": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 2.8870223,
+            "full_passes": 24.0,
+            "mean_turns": 4.833333333333333,
+            "mean_usd": 0.12029259583333334,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.04873249444071307,
+            "total_turns": 116.0,
+            "usd_per_success": 0.12029259583333334
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 1
+      },
+      "rotations": {
+        "adoption_count_range": [
+          0,
+          1
+        ],
+        "adoption_frequency": [
+          0,
+          4,
+          0
+        ],
+        "favorable_count": 0,
+        "partitions": 45,
+        "target_cost_range_usd": [
+          2.9714453,
+          3.0698672
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          -0.0046160234973788685,
+          0.001985318317461706
+        ]
+      }
+    },
+    "5": {
+      "pilot": {
+        "additional_pilot_usd": 0.7134244,
+        "adopted_task_indices": [],
+        "confusion": {
+          "keep": 2,
+          "new": 1,
+          "persist": 0,
+          "reversed": 0
+        },
+        "cost_qualifications": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "dominates_target": 0,
+        "favorable": false,
+        "flips": {
+          "changed_cost": 1,
+          "same_neither": 2
+        },
+        "future_break_even_rounds": null,
+        "future_savings_per_round_usd": 0.0,
+        "loses_passes": false,
+        "pass_qualifications": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "pilot": [
+          1,
+          2
+        ],
+        "pilot_components": {
+          "cost": 0,
+          "joint": 0,
+          "n": 3,
+          "quality": 3
+        },
+        "precision": null,
+        "reserved_components": {
+          "cost": 1,
+          "joint": 1,
+          "n": 3,
+          "quality": 3
+        },
+        "reserved_qualifying_task_indices": [
+          2
+        ],
+        "reserved_rounds": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "reserved_slots": 24,
+        "strategies": {
+          "concise": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 2.8870223,
+            "full_passes": 24.0,
+            "mean_turns": 4.833333333333333,
+            "mean_usd": 0.12029259583333334,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.04873249444071307,
+            "total_turns": 116.0,
+            "usd_per_success": 0.12029259583333334
+          },
+          "pilot": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "stock": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          },
+          "uniform": {
+            "additional_passes_vs_stock": 0.0,
+            "cost_usd": 3.0349216,
+            "full_passes": 24.0,
+            "mean_turns": 5.166666666666667,
+            "mean_usd": 0.12645506666666667,
+            "pass_fraction": 1.0,
+            "saving_fraction_vs_stock": 0.0,
+            "total_turns": 124.0,
+            "usd_per_success": 0.12645506666666667
+          }
+        },
+        "ties_including_target": 1,
+        "uniform_choices": 1
+      },
+      "rotations": {
+        "adoption_count_range": [
+          0,
+          3
+        ],
+        "adoption_frequency": [
+          9,
+          18,
+          15
+        ],
+        "favorable_count": 9,
+        "partitions": 45,
+        "target_cost_range_usd": [
+          2.8839691,
+          3.0698672
+        ],
+        "target_pass_difference_range": [
+          0.0,
+          0.0
+        ],
+        "target_saving_range": [
+          0.0,
+          0.03156587781511144
+        ]
+      }
+    }
+  }
+}

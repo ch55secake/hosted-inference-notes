@@ -91,19 +91,26 @@ by default. It accepted 106 intact logs, all exact, and refused all
 108 targeted deletions. The reference is a client estimate. We have
 no invoices.
 
-A [file service experiment](supplement/research-inline/protocol.md)
-will compare methods for grouping reads from one Claude step. It counts
-backend work separately from calls made by the agent.
-
-Two plans use the [24–26 December HalfToken release](https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251).
-One tests [changing configurations on a retry](supplement/research-expansion/protocol.md)
-across 75 public issues. The other measures how much [repeating the
-baseline](supplement/research-early/protocol.md) can change a deployment
-decision.
-
 A [live repair protocol](supplement/research-slices/protocol.md) tests
 whether attaching selected source lines to a failing check can save a
 lookup on 18 reconstructed Python bugs.
+
+[38 · Batching file reads from coding agents](preprints/38-batched-reads.pdf)
+A service accepting batches of file ranges could save 106 requests
+beyond batching whole files, out of 1,952 Sonnet reads. Grouping ranges
+by path accounts for 86 of those 106 requests and all eight on Opus.
+The [service example](supplement/research-inline/README.md) preserves
+every agent action. Actual dispatch inside the original host is unknown.
+
+A [retry study](supplement/research-expansion/protocol.md) compares
+configurations on 75 public issues from the
+[24–26 December HalfToken release](https://huggingface.co/datasets/mertdurukan/halftoken-runs/tree/bb24d8824d322d53b4e2de9e6297bc777a02b251).
+
+[40 · Can two reruns guide a coding agent configuration change?](preprints/40-two-reruns.pdf)
+A two-round pilot picked the concise setup on six of eight Django tasks.
+It saved 13.1% in the reserved rounds. Using concise on every task saved
+15.4% with the same 21 of 24 full passes. In the [repeatability check](supplement/research-early/README.md),
+substituting an identical baseline run could flip two decisions.
 
 ## Earlier studies and paused experiments
 

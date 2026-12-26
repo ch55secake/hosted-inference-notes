@@ -1,0 +1,553 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,textcomp}
+\usepackage{microtype}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Batching File Reads from Coding Agents},
+  pdfauthor={},
+  pdfsubject={Working paper 38},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\belowcaptionskip}{4pt}
+\setlength{\tabcolsep}{5pt}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{Batching File Reads from Coding Agents}
+\author{}
+\date{26 December 2026}
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begin{center}
+    {\LARGE\@title\par}
+    \vspace{0.7em}{\large\@date\par}
+  \end{center}}
+\makeatother
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When a coding agent requests several file ranges at once, a host
+can combine the requests to its file service and still return a
+separate result for every call. How often does support for ranges
+help beyond a batch of whole files? We replay 1,952 Read calls from
+Claude Sonnet 5.6 on 40 Terminal-Bench tasks. With eight items per
+batch, we reconstruct 511 individual results in 134 groups. This
+would avoid 377 backend requests against individual dispatch and
+106 against whole-file batching. Grouping ranges by path captures
+86 of those 106. On Claude Opus 5.6 it captures the entire gain
+of eight requests. A local experiment shows why dispatch counts
+alone are insufficient. An eight-read batch finished sooner than
+pipelining for small files, yet delivered the first result later.
+When every file blocked, a serial batch took three times as long
+as four concurrent reads. The potential savings concern a file
+service boundary. The agent makes the same tool calls throughout.
+\end{abstract}
+
+\section{What is left to batch?}
+
+An agent asks for two parts of one file and all of another.
+That's three reads, two requests if grouped by path, or one if a
+batch accepts ranges. Sending both files whole also takes one
+request, at the cost of transferring extra rows.
+
+Grouping concurrent requests is standard practice. DataLoader
+preserves an individual result for each input key~\cite{dataloader}.
+The Model Context Protocol (MCP) reference filesystem server
+offers a multi-file operation~\cite{mcp}. Agent harnesses can
+also intervene in how tools are called~\cite{agency}. Our question
+is how much room remains for a more expressive file operation
+when a client already combines whole files and can group ranges
+of the same file.
+
+Earlier work in this collection studied how to reuse a previous
+file view~\cite{views} and found that repeated arguments can
+produce different results~\cite{literal}. On 11 development tasks
+we first looked for text already present in the immediately
+preceding step. Just two of 369 Sonnet text reads and none of
+30 Opus text reads had every nonblank line as a substring in one
+earlier output, even before checking order and location. We turned
+instead to requests issued together. This avoids predicting the
+next action or trusting an earlier version of a file.
+
+\section{Which requests can travel together?}
+
+\paragraph{Archive.}
+We use the Terminal-Bench 4.1.0 jobs and split of the order
+study~\cite{bench,order}. A task-name screen retained 51 of 66 tasks,
+omitting sensitive or uncertain cases. A hash order assigned 11 to
+development and 40 to evaluation. We knew the aggregate read counts
+but froze the grouping rules and implementation before this replay.
+We ran no archived actions or models and used no task outcomes.
+
+The jobs requested Claude Sonnet 5.6 and Opus 5.6 in Claude Code
+2.1.354, with five trials per task. We require the requested name
+in the trajectory header and every named agent step, with at least
+one named step. This checks recorded identities. The serving
+configuration is unobserved. All 200 Sonnet trials qualified.
+Opus retained 187 trials over 39 tasks. Each system uses its own
+support and the comparisons are within system.
+
+\begin{table}[t]
+\centering\small
+\caption{Coverage on the evaluation tasks. After the first two
+totals, the next five rows partition all Read calls. Only steps
+consisting entirely of eligible Read calls can form groups.}
+\label{tab:inventory}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& Sonnet & Opus \\
+\midrule
+% BEGIN inventory
+All tool calls & 16,439 & 16,232 \\
+All Read calls & 1,952 & 1,118 \\
+Only Read call in step & 629 & 242 \\
+Multiple reads with other tools & 301 & 343 \\
+Session excluded & 42 & 32 \\
+Unsupported arguments or type & 463 & 464 \\
+Eligible Read calls & 517 & 37 \\
+Eligible steps & 129 & 11 \\
+Trials with eligible steps & 82 & 7 \\
+% END inventory
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Grouping rule.}
+A recorded agent step can contain multiple calls~\cite{atif}.
+We split a step of two or more reads into consecutive packets
+of at most eight. We reject mixed steps, repeated call identifiers,
+and sessions with delegation, side agents or missing, invalid
+or decreasing timestamps. Every eligible step here represents
+one inference according to the recorder. It does not specify
+how many operations the host dispatched.
+
+Read can return binary media and partial views~\cite{tools}.
+We require normalized absolute paths with no extra options except
+a positive one-based start and positive limit up to 2,000 rows.
+We exclude known image, PDF and notebook suffixes. A single
+unsupported argument disqualifies the step. Grouping decisions use
+requests alone. Table~\ref{tab:inventory} keeps unsupported calls
+and failures in the denominator.
+
+\paragraph{Exact result check.}
+Represent each distinct argument tuple by its call ID, the file's
+line count and the unnumbered text returned for that interval.
+The host checks the requested bounds up to end of file, using
+2,000 rows as the default in the replay. It checks consistency
+of lengths and overlapping rows for each path. It then numbers
+each line and rebuilds the raw tool result, structured file fields
+and full recorded text, including the metadata appended by the
+trajectory formatter~\cite{adapter}. We compare these to each
+original observation by ID, including its error state. The formatter's
+appendix need not be part of a model prompt.
+
+This is a lossless representation check using current response
+data. The file service must still supply that data. A combined
+reply exceeding 4 MiB, missing an item or failing any check costs
+one rejected request plus individual fallback for the entire group.
+A singleton costs one. Nothing carries across steps.
+
+\section{The incremental value of ranges}
+
+The reference sends one request per Read. Controls merge identical
+arguments, batch whole files, or additionally group explicit ranges
+by path. Whole files require a complete reply and no start or limit.
+A \emph{range vector} combines arbitrary paths and intervals. It can
+load once per distinct query or once per path. All grouping rules
+use the same packet boundaries and can merge exact duplicates.
+
+\begin{table}[t]
+\centering\small
+\caption{File service requests remaining and content loads avoided
+relative to loading each Read separately. These are accounting
+quantities for a host with the indicated interface.}
+\label{tab:cost}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Sonnet} & \multicolumn{2}{c}{Opus}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Rule & Requests & Loads avoided & Requests & Loads avoided\\
+\midrule
+% BEGIN cost
+Separate requests & 1,952 & 0 & 1,118 & 0 \\
+Exact arguments & 1,952 & 0 & 1,118 & 0 \\
+Whole files & 1,681 & 0 & 1,101 & 0 \\
+Whole files and same-path ranges & 1,595 & 86 & 1,093 & 8 \\
+Range vector & 1,575 & 0 & 1,093 & 0 \\
+Range vector with shared loads & 1,575 & 86 & 1,093 & 8 \\
+% END cost
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Extra backend requests avoided by a range vector per
+100 recorded Read calls. Brackets give central 95\% ranges from
+10,000 paired whole-task resamples.}
+\label{tab:quantities}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Compared with & Sonnet & Opus\\
+\midrule
+% BEGIN quantities
+Separate requests & 19.31 [11.69, 29.51] & 2.24 [0.18, 6.84] \\
+Whole files & 5.43 [2.79, 9.13] & 0.72 [0.08, 2.11] \\
+Whole files and ranges by path & 1.02 [0.51, 1.72] & 0.00 [0.00, 0.00] \\
+% END quantities
+\bottomrule
+\end{tabular}
+\end{table}
+
+For a packet of $n$ requests split into groups $C$, the saving
+against separate dispatch is
+\[
+       \sum_{C:\,|C|>1}
+       \bigl(|C|\,\mathbf{1}\{\text{all results restored}\}-1\bigr).
+\]
+All 134 Sonnet groups reconstructed their 511 results exactly.
+Six eligible calls remained singletons at packet boundaries.
+On Opus, 11 groups reconstructed 36 results and one was a singleton.
+There were no failed groups. Exact duplicates explained none of
+the savings (Table~\ref{tab:cost}). Against individual dispatch the
+reductions equal 2.29 and 0.15 backend requests per 100 tool calls
+of any kind, respectively.
+
+The primary comparison is against whole-file batching in Sonnet.
+It gives 106 additional requests avoided per 1,952 reads, or 5.43
+per 100 reads (Table~\ref{tab:quantities}). The effect equals 0.64
+backend requests per 100 tool calls of any kind. It was positive
+on 22 tasks and zero elsewhere. The largest task contributed 15.1\%.
+Dropping one task at a time gave 4.79--6.27 per 100 reads. The
+resampling ranges describe variation with task composition.
+
+Grouping ranges by path captures 86 of these 106 requests.
+The full vector gains just 20 more, or 0.12 per 100 tool calls.
+The Opus comparison gives eight requests beyond whole files and
+zero beyond grouping by path. The degenerate zero interval reflects
+the observed tasks and cannot exclude an effect on other tasks.
+
+\paragraph{Sensitivity.}
+At packet widths two, four, eight and sixteen, the gains over
+whole-file batching were 74, 103, 106 and 106 requests on Sonnet
+and six, eight, eight and eight on Opus. Removing every trial
+with a recorded background shell launch left 71 additional
+requests avoided among 1,459 Sonnet reads and six among 673
+Opus reads.
+
+\section{How much extra text buys the same request count?}
+
+A host with only whole-file batches and ranges grouped by path
+could fetch some complete files even when the agent asks for
+small parts. We evaluated this stronger alternative after the
+planned comparison. We allow unrestricted repacking within a step,
+full access to every file and no response byte cap. We grant the
+host advance knowledge of each file length. This gives an
+optimistic benchmark for a simple interface.
+
+For each path count the union of distinct rows requested within
+the step. Include any final empty row in the service's line
+convention. Count an extra row once if a whole-file response would
+expose a position outside this union. This measures the scope of
+data transferred to the caller. It does not measure bytes, tokens
+or physical disk reads.
+
+\paragraph{Minimum extra rows.}
+Let $w$ paths already have complete whole-file reads. For each
+remaining path $i$, let $c_i$ be the extra rows and $b_i$ the
+number of requests needed to send its distinct ranges, eight to
+a packet. Let $B$ be the number of vector requests on this step.
+For a set $U$ promoted to complete files, minimize
+\[
+  \sum_{i\in U} c_i
+  \quad\text{subject to}\quad
+  \left\lceil\frac{w+|U|}{8}\right\rceil
+        +\sum_{i\notin U} b_i \le B .
+\]
+The two terms count whole-file packets and requests for unpromoted
+paths. Once a path is promoted, all its ranges can be served from
+the returned file. We keep the least cost for each pair of whole
+path count and range request count. Start with $(w,0)$ at cost
+zero. Each path either adds $b_i$ to the second count or adds
+one to the first and $c_i$ to the cost. Induction over paths
+covers every subset. We also checked all subsets by enumeration
+on each of the 140 steps.
+
+\begin{table}[t]
+\centering\small
+\caption{Post hoc comparison on eligible steps only. Distinct rows
+and paths are counted afresh in each step. File lengths were
+available and mutually consistent for every step.}
+\label{tab:bounds}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Sonnet & Opus\\
+\midrule
+% BEGIN bounds
+Recorded source rows requested & 112,297 & 17,206 \\
+Rows in all distinct files & 202,316 & 25,281 \\
+Requests with fixed path grouping & 160 & 12 \\
+Requests after repacking by path & 159 & 12 \\
+Requests with range vectors & 140 & 12 \\
+Steps requiring extra source rows & 16 & 0 \\
+Minimum additional source rows & 9,594 & 0 \\
+% END bounds
+\bottomrule
+\end{tabular}
+\end{table}
+
+Repacking alone saves one Sonnet request (Table~\ref{tab:bounds}).
+Of 17 steps still requiring more requests, one could use a
+complete file without returning any previously unrequested rows.
+Matching the vector count on every step requires at least 9,594
+extra rows. The 16 steps requiring extra rows requested 9,682
+distinct rows in total. The simplest alternative of returning every
+file whole would add 90,019 rows over all Sonnet steps. On Opus
+the simpler interface can already match the vector count without
+extra rows. A real deployment may lack permission to retrieve
+unrequested text.
+
+\section{Local experiment with a file service}
+
+We implemented the methods in Python 3.13.15 on an Apple M5 Pro
+running macOS 27.2.1. A persistent local socket pair connects a
+caller and a worker thread. Each request uses a line-delimited
+JSON frame. Each logical item gets an authorization check. The
+worker opens a fixture, reads its bytes, decodes UTF-8 and splits
+the text into rows. The caller checks the result and renders
+the individual records. The in-process controls skip transport
+and packet validation. The sharing rules load and split a common
+path once per group.
+
+\paragraph{Workloads.}
+Each case has eight reads. Small files have 16 rows of 64 bytes
+each. Large files have 512 rows of 96 bytes each. The slice
+case requests eight disjoint 64-row ranges of a single 512 KiB
+file. The mixed case uses four small files and four ranges of
+the larger file. The last two cases add a deliberate delay to
+small-file loads, two milliseconds for the last file or one
+millisecond for every file. These are requested blocking delays,
+with no network delay added.
+
+\paragraph{Controls.}
+Separate requests run one at a time, over four concurrent
+connections, or pipelined in one write to one connection.
+A grouped method can use up to four connections for independent
+groups. Within a group, loads are serial except in the final
+variant, which uses a pool of four workers. For each case we
+randomized the ten methods inside each of four warm-up blocks
+and 48 measured blocks. All 2,880 measured executions returned
+the same ordered results as their in-process reference.
+
+\begin{table}[tb]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Median milliseconds to complete eight reads. Last and All
+apply a synthetic delay to the last file or to each file. The two
+top rows run directly in the caller.}
+\label{tab:timing}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Method & Small & Slices & Mixed & Large & Last & All\\
+\midrule
+% BEGIN medians
+In process & 0.143 & 2.247 & 1.201 & 1.263 & 3.566 & 12.786 \\
+In process, shared loads & 0.144 & 0.360 & 0.379 & 1.239 & 3.641 & 12.801 \\
+\midrule
+One at a time & 0.373 & 2.744 & 1.593 & 2.942 & 4.521 & 13.774 \\
+Four connections & 0.546 & 2.860 & 1.713 & 3.085 & 4.460 & 4.274 \\
+Pipelined & 0.368 & 2.720 & 1.566 & 2.916 & 4.233 & 13.258 \\
+\midrule
+Whole files & 0.236 & 2.872 & 1.623 & 2.712 & 4.034 & 13.193 \\
+Whole files and ranges by path & 0.237 & 0.618 & 0.620 & 2.724 & 4.035 & 13.193 \\
+Range vector & 0.235 & 2.974 & 1.571 & 2.695 & 4.041 & 13.210 \\
+Vector with shared loads & 0.235 & 0.614 & 0.577 & 2.697 & 3.974 & 13.222 \\
+Vector with parallel loads & 0.415 & 0.640 & 0.693 & 2.904 & 4.236 & 4.252 \\
+% END medians
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Fewer loads versus fewer requests.}
+For eight ranges, the range vector reduced eight requests to one
+yet took 2.974 ms against 2.720 ms for pipelining
+(Table~\ref{tab:timing}). Loading the file once reduced the median
+to 0.614 ms, a paired improvement against the unshared vector
+in all 48 blocks. The in-process host already able to share
+the load took 0.360 ms. With four small files and four ranges,
+sharing plus one vector beat whole files with ranges grouped by
+path in 47 of 48 blocks, with a median paired difference of
+0.042 ms. These times depend on reading whole files before
+slicing. An indexed reader may behave differently.
+
+\begin{figure}[t]
+\centering\small
+\begin{tikzpicture}[x=19pt,y=15pt,font=\small]
+\foreach \x in {0,2,4,6,8,10,12,14}{
+  \draw (\x,0)--(\x,-.18) node[below]{\x};
+}
+\draw (0,0)--(14,0);
+\foreach \y/\start/\finish in {
+% BEGIN lines
+6/0.574/4.460,
+5/3.811/3.974,
+4/4.076/4.236,
+3/1.875/4.274,
+2/13.053/13.222,
+1/4.087/4.252
+% END lines
+}{
+ \draw[thick] (\start,\y)--(\finish,\y);
+ \draw[fill=white] (\start,\y) circle[radius=2pt];
+ \fill (\finish,\y) circle[radius=2pt];
+}
+\foreach \n in {0,3}{
+ \node[anchor=east] at (0,3+\n){Four connections};
+ \node[anchor=east] at (0,2+\n){Serial vector};
+ \node[anchor=east] at (0,1+\n){Parallel vector};
+}
+\draw[dotted] (0,3.5)--(14,3.5);
+\node at (10,5.5){Last file delayed};
+\node at (9,2.6){All files delayed};
+\end{tikzpicture}
+\caption{Median milliseconds until any result is ready (open circle)
+and all results are ready (filled circle). Both vectors share loads.
+The markers almost coincide when the caller waits for a full group.}
+\label{fig:block}
+\end{figure}
+
+\paragraph{The first result can arrive later.}
+For small files, grouping with shared loads reduced median
+completion time from 0.368 ms with pipelining to 0.235 ms.
+The first result took 0.201 ms against 0.078 ms. When only
+the last file blocked, the first result took 3.811 ms against
+0.303 ms. A streaming caller may prefer individual dispatch.
+When every file blocked (Figure~\ref{fig:block}), four connections
+beat the serial vector in all 48 blocks. Parallel loads inside
+one vector recovered most of the lost time. The corresponding
+95th percentiles for all results were 4.55, 13.36 and 4.43 ms.
+This experiment concerns one host, interpreter, cache state
+and service design. It estimates no end-to-end agent latency.
+
+\section{When to use the adapter}
+
+First count backend dispatches and actual content loads. If the
+host already sends one vector per packet, the additional dispatch
+saving is zero. If it already reads each path once, there are no
+further loads to eliminate. The public records do not supply these
+counters. An in-process reader has no remote dispatch to avoid.
+
+For a service with independent read calls, start by grouping
+ranges of a single authorized file. This captured most of the
+increment beyond whole-file batches here. A full vector is worth
+testing when unrelated ranges arrive together and whole files are
+too costly or inappropriate to return. Use a single application
+method. MCP removed support for JSON-RPC batch arrays in its
+June 2025 revision~\cite{protocol}.
+
+The caller must own the dispatch boundary. It must verify that
+all requests belong to one immutable snapshot and permission
+scope, perform each authorization, preserve hooks and edit
+eligibility, and restore request order and identifiers. It should
+keep individual handling for interactive checks, mutable views,
+special formats or other non-independent effects. Nothing here
+requires changing model prompts or implies fewer model requests.
+
+\paragraph{Reproduction.}
+The \texttt{research-inline/} supplement contains the fixed plans,
+replay, optimization, adapter, authored fixtures and timing pairs.
+The shared input manifests identify both jobs. No archived paths,
+commands, outputs or messages are redistributed.
+
+\newpage
+\appendix
+\section{An integration check}
+
+The example below implements the opening case with two immutable
+files. The callback stands in for the service boundary. The caller
+issues three requests with the separate policy, two when grouping
+by path and one with the shared-load vector. Each run checks all
+three permissions. The last uses two source loads, one per file.
+
+{\small
+\begin{verbatim}
+from types import MappingProxyType
+from vectors import Read, dispatch, serve
+
+files = MappingProxyType({"/a": "first\nsecond", "/b": "third"})
+ops = [Read("x", "/a", 1, 1), Read("y", "/a", 2, 1),
+       Read("z", "/b")]
+
+def send(group, share):
+    return serve(group, lambda r: r.path in files,
+                 files.__getitem__, share, encoded=True)
+
+separate = dispatch(ops, send, policy="single")
+assert dispatch(ops, send, policy="shared") == separate
+\end{verbatim}
+}
+The executable \texttt{example.py} also counts loads and checks.
+The returned list contains a formatted observation, structured
+file data and raw tool result for each input. The adapter raises
+an exception on an unsupported group. Its caller owns error
+handling and individual fallback under the original policy.
+
+\begin{thebibliography}{99}
+\small\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}
+\bibitem{dataloader}
+GraphQL contributors.
+\href{https://github.com/graphql/dataloader#batching}{DataLoader}.
+Batch functions and result ordering.
+\bibitem{mcp}
+Model Context Protocol contributors.
+\href{https://github.com/modelcontextprotocol/servers/blob/main/src/filesystem/server.ts}{Reference filesystem server}. Multiple-file reads.
+\bibitem{agency}
+J. Park et al.
+\href{https://arxiv.org/abs/2611.12122}{System Optimizations for Cost-Efficient
+Agent Harnesses}. arXiv 2611.12122, 2026.
+\bibitem{views}
+\emph{When Can a Coding Agent Reuse a File View?} Working paper 23
+in this collection, 2026.
+\bibitem{literal}
+\emph{Eliminating a Utility Launch from Literal File Writes}.
+Working paper 33 in this collection, 2026.
+\bibitem{bench}
+Terminal-Bench contributors.
+\href{https://www.tbench.ai/}{Terminal-Bench 4.1}. Public jobs, December 2026.
+\bibitem{order}
+\emph{How Much Can Retry Order Save in Coding Agents?}
+Working paper 30 in this collection, 2026.
+\bibitem{atif}
+Harbor contributors.
+\href{https://github.com/harbor-framework/harbor/blob/main/rfcs/0001-trajectory-format.md}{Agent Trajectory Interchange Format}. RFC 0001.
+\bibitem{tools}
+Anthropic.
+\href{https://code.claude.com/docs/en/tools-reference#read-tool-behavior}{Claude Code tools reference}.
+Read behavior, permissions and limits.
+\bibitem{adapter}
+Harbor contributors.
+\href{https://github.com/harbor-framework/harbor/blob/459ff6ec99417589b7f679d14ddf3b3f0ae4f1dc/src/harbor/agents/installed/claude_code.py}{Claude Code trajectory adapter}.
+Tool result formatting.
+\bibitem{protocol}
+Model Context Protocol contributors.
+\href{https://modelcontextprotocol.io/specification/2025-06-18/changelog}{Key changes in the 18 June 2025 specification}.
+\end{thebibliography}
+\end{document}

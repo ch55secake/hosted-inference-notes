@@ -1,0 +1,1898 @@
+{
+  "all_slow": {
+    "methods": {
+      "direct": {
+        "all_ns": 12785625.0,
+        "all_p95_ns": 12895250,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 1609896.0,
+        "first_p95_ns": 1640583,
+        "in_order_ns": 1609896.0,
+        "in_order_p95_ns": 1640583,
+        "transport_requests": 0
+      },
+      "fanout": {
+        "all_ns": 4252229.5,
+        "all_p95_ns": 4433875,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 4087083.5,
+        "first_p95_ns": 4265375,
+        "in_order_ns": 4087083.5,
+        "in_order_p95_ns": 4265375,
+        "transport_requests": 1
+      },
+      "parallel": {
+        "all_ns": 4274271.0,
+        "all_p95_ns": 4547292,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 1875063.0,
+        "first_p95_ns": 2120041,
+        "in_order_ns": 1892104.5,
+        "in_order_p95_ns": 2420917,
+        "transport_requests": 8
+      },
+      "path": {
+        "all_ns": 13193083.5,
+        "all_p95_ns": 13441250,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 13060687.5,
+        "first_p95_ns": 13238792,
+        "in_order_ns": 13060687.5,
+        "in_order_p95_ns": 13238792,
+        "transport_requests": 1
+      },
+      "pipeline": {
+        "all_ns": 13258000.5,
+        "all_p95_ns": 13443000,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 1844125.0,
+        "first_p95_ns": 1927583,
+        "in_order_ns": 1844125.0,
+        "in_order_p95_ns": 1927583,
+        "transport_requests": 8
+      },
+      "resident": {
+        "all_ns": 12801396.0,
+        "all_p95_ns": 12911334,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 1608604.0,
+        "first_p95_ns": 1638625,
+        "in_order_ns": 1608604.0,
+        "in_order_p95_ns": 1638625,
+        "transport_requests": 0
+      },
+      "serial": {
+        "all_ns": 13774395.5,
+        "all_p95_ns": 13998417,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 1797437.5,
+        "first_p95_ns": 1853750,
+        "in_order_ns": 1797437.5,
+        "in_order_p95_ns": 1853750,
+        "transport_requests": 8
+      },
+      "shared": {
+        "all_ns": 13221937.5,
+        "all_p95_ns": 13357250,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 13052916.5,
+        "first_p95_ns": 13221084,
+        "in_order_ns": 13052916.5,
+        "in_order_p95_ns": 13221084,
+        "transport_requests": 1
+      },
+      "vector": {
+        "all_ns": 13210396.0,
+        "all_p95_ns": 13361166,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 13043624.5,
+        "first_p95_ns": 13193625,
+        "in_order_ns": 13043624.5,
+        "in_order_p95_ns": 13193625,
+        "transport_requests": 1
+      },
+      "whole": {
+        "all_ns": 13193208.5,
+        "all_p95_ns": 13370291,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 13025625.5,
+        "first_p95_ns": 13204750,
+        "in_order_ns": 13025625.5,
+        "in_order_p95_ns": 13204750,
+        "transport_requests": 1
+      }
+    },
+    "relative_to_shared": {
+      "direct": {
+        "all": {
+          "median_ns": -437917.0,
+          "p05_ns": -915667,
+          "p95_ns": 224417,
+          "shared_faster": 7
+        },
+        "first": {
+          "median_ns": -11441187.5,
+          "p05_ns": -11602542,
+          "p95_ns": -10779375,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -11441187.5,
+          "p05_ns": -11602542,
+          "p95_ns": -10779375,
+          "shared_faster": 0
+        }
+      },
+      "fanout": {
+        "all": {
+          "median_ns": -8943896.0,
+          "p05_ns": -9254750,
+          "p95_ns": -8401166,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -8937583.5,
+          "p05_ns": -9220250,
+          "p95_ns": -8399750,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -8937583.5,
+          "p05_ns": -9220250,
+          "p95_ns": -8399750,
+          "shared_faster": 0
+        }
+      },
+      "parallel": {
+        "all": {
+          "median_ns": -8913875.0,
+          "p05_ns": -9398166,
+          "p95_ns": -8326126,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -11166228.5,
+          "p05_ns": -11437459,
+          "p95_ns": -10539542,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -11050604.5,
+          "p05_ns": -11334584,
+          "p95_ns": -10494333,
+          "shared_faster": 0
+        }
+      },
+      "path": {
+        "all": {
+          "median_ns": -6208.0,
+          "p05_ns": -559917,
+          "p95_ns": 709333,
+          "shared_faster": 23
+        },
+        "first": {
+          "median_ns": -2312.0,
+          "p05_ns": -555667,
+          "p95_ns": 721292,
+          "shared_faster": 23
+        },
+        "in_order": {
+          "median_ns": -2312.0,
+          "p05_ns": -555667,
+          "p95_ns": 721292,
+          "shared_faster": 23
+        }
+      },
+      "pipeline": {
+        "all": {
+          "median_ns": 39270.5,
+          "p05_ns": -284000,
+          "p95_ns": 734542,
+          "shared_faster": 28
+        },
+        "first": {
+          "median_ns": -11208104.0,
+          "p05_ns": -11408000,
+          "p95_ns": -10538542,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -11208104.0,
+          "p05_ns": -11408000,
+          "p95_ns": -10538542,
+          "shared_faster": 0
+        }
+      },
+      "resident": {
+        "all": {
+          "median_ns": -394854.5,
+          "p05_ns": -885084,
+          "p95_ns": 195499,
+          "shared_faster": 6
+        },
+        "first": {
+          "median_ns": -11443104.5,
+          "p05_ns": -11615834,
+          "p95_ns": -10779333,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -11443104.5,
+          "p05_ns": -11615834,
+          "p95_ns": -10779333,
+          "shared_faster": 0
+        }
+      },
+      "serial": {
+        "all": {
+          "median_ns": 564083.0,
+          "p05_ns": 2625,
+          "p95_ns": 1048666,
+          "shared_faster": 47
+        },
+        "first": {
+          "median_ns": -11270312.5,
+          "p05_ns": -11397209,
+          "p95_ns": -10661542,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -11270312.5,
+          "p05_ns": -11397209,
+          "p95_ns": -10661542,
+          "shared_faster": 0
+        }
+      },
+      "shared": {
+        "all": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        }
+      },
+      "vector": {
+        "all": {
+          "median_ns": -32209.0,
+          "p05_ns": -480375,
+          "p95_ns": 618168,
+          "shared_faster": 17
+        },
+        "first": {
+          "median_ns": -27021.0,
+          "p05_ns": -464626,
+          "p95_ns": 617084,
+          "shared_faster": 19
+        },
+        "in_order": {
+          "median_ns": -27021.0,
+          "p05_ns": -464626,
+          "p95_ns": 617084,
+          "shared_faster": 19
+        }
+      },
+      "whole": {
+        "all": {
+          "median_ns": -9437.5,
+          "p05_ns": -362250,
+          "p95_ns": 545459,
+          "shared_faster": 21
+        },
+        "first": {
+          "median_ns": -19750.5,
+          "p05_ns": -330583,
+          "p95_ns": 547500,
+          "shared_faster": 20
+        },
+        "in_order": {
+          "median_ns": -19750.5,
+          "p05_ns": -330583,
+          "p95_ns": 547500,
+          "shared_faster": 20
+        }
+      }
+    }
+  },
+  "large": {
+    "methods": {
+      "direct": {
+        "all_ns": 1263146.0,
+        "all_p95_ns": 1303208,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 157833.0,
+        "first_p95_ns": 176125,
+        "in_order_ns": 157833.0,
+        "in_order_p95_ns": 176125,
+        "transport_requests": 0
+      },
+      "fanout": {
+        "all_ns": 2903562.5,
+        "all_p95_ns": 3086875,
+        "bytes": 397752,
+        "file_loads": 8,
+        "first_ns": 2097021.0,
+        "first_p95_ns": 2231625,
+        "in_order_ns": 2097021.0,
+        "in_order_p95_ns": 2231625,
+        "transport_requests": 1
+      },
+      "parallel": {
+        "all_ns": 3084750.0,
+        "all_p95_ns": 3229292,
+        "bytes": 397808,
+        "file_loads": 8,
+        "first_ns": 812604.5,
+        "first_p95_ns": 866708,
+        "in_order_ns": 867646.0,
+        "in_order_p95_ns": 1247542,
+        "transport_requests": 8
+      },
+      "path": {
+        "all_ns": 2724250.0,
+        "all_p95_ns": 2857125,
+        "bytes": 397752,
+        "file_loads": 8,
+        "first_ns": 1910083.5,
+        "first_p95_ns": 1996958,
+        "in_order_ns": 1910083.5,
+        "in_order_p95_ns": 1996958,
+        "transport_requests": 1
+      },
+      "pipeline": {
+        "all_ns": 2915833.0,
+        "all_p95_ns": 3055958,
+        "bytes": 397808,
+        "file_loads": 8,
+        "first_ns": 398395.5,
+        "first_p95_ns": 435084,
+        "in_order_ns": 398395.5,
+        "in_order_p95_ns": 435084,
+        "transport_requests": 8
+      },
+      "resident": {
+        "all_ns": 1238645.5,
+        "all_p95_ns": 1289209,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 155416.5,
+        "first_p95_ns": 168875,
+        "in_order_ns": 155416.5,
+        "in_order_p95_ns": 168875,
+        "transport_requests": 0
+      },
+      "serial": {
+        "all_ns": 2941979.0,
+        "all_p95_ns": 3067958,
+        "bytes": 397808,
+        "file_loads": 8,
+        "first_ns": 387354.0,
+        "first_p95_ns": 424709,
+        "in_order_ns": 387354.0,
+        "in_order_p95_ns": 424709,
+        "transport_requests": 8
+      },
+      "shared": {
+        "all_ns": 2696583.5,
+        "all_p95_ns": 2874083,
+        "bytes": 397752,
+        "file_loads": 8,
+        "first_ns": 1885229.5,
+        "first_p95_ns": 1999500,
+        "in_order_ns": 1885229.5,
+        "in_order_p95_ns": 1999500,
+        "transport_requests": 1
+      },
+      "vector": {
+        "all_ns": 2695416.5,
+        "all_p95_ns": 2857834,
+        "bytes": 397752,
+        "file_loads": 8,
+        "first_ns": 1865271.0,
+        "first_p95_ns": 1994041,
+        "in_order_ns": 1865271.0,
+        "in_order_p95_ns": 1994041,
+        "transport_requests": 1
+      },
+      "whole": {
+        "all_ns": 2712187.5,
+        "all_p95_ns": 2884334,
+        "bytes": 397752,
+        "file_loads": 8,
+        "first_ns": 1868875.0,
+        "first_p95_ns": 2013709,
+        "in_order_ns": 1868875.0,
+        "in_order_p95_ns": 2013709,
+        "transport_requests": 1
+      }
+    },
+    "relative_to_shared": {
+      "direct": {
+        "all": {
+          "median_ns": -1447771.5,
+          "p05_ns": -1692708,
+          "p95_ns": -1260584,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -1731520.5,
+          "p05_ns": -1822876,
+          "p95_ns": -1641584,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -1731520.5,
+          "p05_ns": -1822876,
+          "p95_ns": -1641584,
+          "shared_faster": 0
+        }
+      },
+      "fanout": {
+        "all": {
+          "median_ns": 184416.0,
+          "p05_ns": 2583,
+          "p95_ns": 504333,
+          "shared_faster": 46
+        },
+        "first": {
+          "median_ns": 220313.0,
+          "p05_ns": 32208,
+          "p95_ns": 405083,
+          "shared_faster": 47
+        },
+        "in_order": {
+          "median_ns": 220313.0,
+          "p05_ns": 32208,
+          "p95_ns": 405083,
+          "shared_faster": 47
+        }
+      },
+      "parallel": {
+        "all": {
+          "median_ns": 369437.5,
+          "p05_ns": 183583,
+          "p95_ns": 554583,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -1123958.0,
+          "p05_ns": -1411709,
+          "p95_ns": -962792,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -960395.5,
+          "p05_ns": -1339125,
+          "p95_ns": -561625,
+          "shared_faster": 0
+        }
+      },
+      "path": {
+        "all": {
+          "median_ns": 11374.5,
+          "p05_ns": -203583,
+          "p95_ns": 261625,
+          "shared_faster": 26
+        },
+        "first": {
+          "median_ns": 208.0,
+          "p05_ns": -132251,
+          "p95_ns": 163708,
+          "shared_faster": 24
+        },
+        "in_order": {
+          "median_ns": 208.0,
+          "p05_ns": -132251,
+          "p95_ns": 163708,
+          "shared_faster": 24
+        }
+      },
+      "pipeline": {
+        "all": {
+          "median_ns": 226771.0,
+          "p05_ns": 11958,
+          "p95_ns": 485166,
+          "shared_faster": 47
+        },
+        "first": {
+          "median_ns": -1490854.0,
+          "p05_ns": -1590542,
+          "p95_ns": -1400709,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -1490854.0,
+          "p05_ns": -1590542,
+          "p95_ns": -1400709,
+          "shared_faster": 0
+        }
+      },
+      "resident": {
+        "all": {
+          "median_ns": -1474313.0,
+          "p05_ns": -1721458,
+          "p95_ns": -1296542,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -1733791.5,
+          "p05_ns": -1824250,
+          "p95_ns": -1638000,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -1733791.5,
+          "p05_ns": -1824250,
+          "p95_ns": -1638000,
+          "shared_faster": 0
+        }
+      },
+      "serial": {
+        "all": {
+          "median_ns": 253479.0,
+          "p05_ns": 17875,
+          "p95_ns": 448542,
+          "shared_faster": 47
+        },
+        "first": {
+          "median_ns": -1508666.5,
+          "p05_ns": -1612167,
+          "p95_ns": -1396458,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -1508666.5,
+          "p05_ns": -1612167,
+          "p95_ns": -1396458,
+          "shared_faster": 0
+        }
+      },
+      "shared": {
+        "all": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        }
+      },
+      "vector": {
+        "all": {
+          "median_ns": 17291.0,
+          "p05_ns": -293208,
+          "p95_ns": 185416,
+          "shared_faster": 28
+        },
+        "first": {
+          "median_ns": 6104.5,
+          "p05_ns": -161917,
+          "p95_ns": 176000,
+          "shared_faster": 25
+        },
+        "in_order": {
+          "median_ns": 6104.5,
+          "p05_ns": -161917,
+          "p95_ns": 176000,
+          "shared_faster": 25
+        }
+      },
+      "whole": {
+        "all": {
+          "median_ns": 24145.5,
+          "p05_ns": -238375,
+          "p95_ns": 198917,
+          "shared_faster": 30
+        },
+        "first": {
+          "median_ns": 10354.5,
+          "p05_ns": -142417,
+          "p95_ns": 175292,
+          "shared_faster": 29
+        },
+        "in_order": {
+          "median_ns": 10354.5,
+          "p05_ns": -142417,
+          "p95_ns": 175292,
+          "shared_faster": 29
+        }
+      }
+    }
+  },
+  "last_slow": {
+    "methods": {
+      "direct": {
+        "all_ns": 3565646.5,
+        "all_p95_ns": 3719083,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 88333.5,
+        "first_p95_ns": 106375,
+        "in_order_ns": 88333.5,
+        "in_order_p95_ns": 106375,
+        "transport_requests": 0
+      },
+      "fanout": {
+        "all_ns": 4235812.5,
+        "all_p95_ns": 4402917,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 4075562.0,
+        "first_p95_ns": 4243042,
+        "in_order_ns": 4075562.0,
+        "in_order_p95_ns": 4243042,
+        "transport_requests": 1
+      },
+      "parallel": {
+        "all_ns": 4460417.0,
+        "all_p95_ns": 4775625,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 574375.0,
+        "first_p95_ns": 770083,
+        "in_order_ns": 629417.0,
+        "in_order_p95_ns": 1263333,
+        "transport_requests": 8
+      },
+      "path": {
+        "all_ns": 4034750.5,
+        "all_p95_ns": 4136917,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 3875812.5,
+        "first_p95_ns": 3972458,
+        "in_order_ns": 3875812.5,
+        "in_order_p95_ns": 3972458,
+        "transport_requests": 1
+      },
+      "pipeline": {
+        "all_ns": 4233000.0,
+        "all_p95_ns": 4466667,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 302979.5,
+        "first_p95_ns": 361084,
+        "in_order_ns": 302979.5,
+        "in_order_p95_ns": 361084,
+        "transport_requests": 8
+      },
+      "resident": {
+        "all_ns": 3640854.0,
+        "all_p95_ns": 3798709,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 85959.0,
+        "first_p95_ns": 107209,
+        "in_order_ns": 85959.0,
+        "in_order_p95_ns": 107209,
+        "transport_requests": 0
+      },
+      "serial": {
+        "all_ns": 4521396.0,
+        "all_p95_ns": 4689208,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 267458.0,
+        "first_p95_ns": 342667,
+        "in_order_ns": 267458.0,
+        "in_order_p95_ns": 342667,
+        "transport_requests": 8
+      },
+      "shared": {
+        "all_ns": 3973667.0,
+        "all_p95_ns": 4155292,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 3810875.5,
+        "first_p95_ns": 3990000,
+        "in_order_ns": 3810875.5,
+        "in_order_p95_ns": 3990000,
+        "transport_requests": 1
+      },
+      "vector": {
+        "all_ns": 4040896.0,
+        "all_p95_ns": 4246583,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 3880874.5,
+        "first_p95_ns": 4071333,
+        "in_order_ns": 3880874.5,
+        "in_order_p95_ns": 4071333,
+        "transport_requests": 1
+      },
+      "whole": {
+        "all_ns": 4034333.5,
+        "all_p95_ns": 4118417,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 3873104.5,
+        "first_p95_ns": 3953792,
+        "in_order_ns": 3873104.5,
+        "in_order_p95_ns": 3953792,
+        "transport_requests": 1
+      }
+    },
+    "relative_to_shared": {
+      "direct": {
+        "all": {
+          "median_ns": -408458.5,
+          "p05_ns": -1270834,
+          "p95_ns": 324751,
+          "shared_faster": 6
+        },
+        "first": {
+          "median_ns": -3732667.0,
+          "p05_ns": -3900375,
+          "p95_ns": -3067042,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -3732667.0,
+          "p05_ns": -3900375,
+          "p95_ns": -3067042,
+          "shared_faster": 0
+        }
+      },
+      "fanout": {
+        "all": {
+          "median_ns": 230958.0,
+          "p05_ns": -208083,
+          "p95_ns": 870749,
+          "shared_faster": 42
+        },
+        "first": {
+          "median_ns": 229270.5,
+          "p05_ns": -199125,
+          "p95_ns": 866083,
+          "shared_faster": 42
+        },
+        "in_order": {
+          "median_ns": 229270.5,
+          "p05_ns": -199125,
+          "p95_ns": 866083,
+          "shared_faster": 42
+        }
+      },
+      "parallel": {
+        "all": {
+          "median_ns": 445812.5,
+          "p05_ns": -430749,
+          "p95_ns": 1004124,
+          "shared_faster": 41
+        },
+        "first": {
+          "median_ns": -3251687.5,
+          "p05_ns": -3526417,
+          "p95_ns": -2518750,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -3015042.0,
+          "p05_ns": -3429083,
+          "p95_ns": -2418792,
+          "shared_faster": 0
+        }
+      },
+      "path": {
+        "all": {
+          "median_ns": -895.5,
+          "p05_ns": -824374,
+          "p95_ns": 609584,
+          "shared_faster": 24
+        },
+        "first": {
+          "median_ns": -7104.5,
+          "p05_ns": -830083,
+          "p95_ns": 573333,
+          "shared_faster": 22
+        },
+        "in_order": {
+          "median_ns": -7104.5,
+          "p05_ns": -830083,
+          "p95_ns": 573333,
+          "shared_faster": 22
+        }
+      },
+      "pipeline": {
+        "all": {
+          "median_ns": 255604.0,
+          "p05_ns": -417833,
+          "p95_ns": 851750,
+          "shared_faster": 42
+        },
+        "first": {
+          "median_ns": -3484479.5,
+          "p05_ns": -3688501,
+          "p95_ns": -2844833,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -3484479.5,
+          "p05_ns": -3688501,
+          "p95_ns": -2844833,
+          "shared_faster": 0
+        }
+      },
+      "resident": {
+        "all": {
+          "median_ns": -362979.0,
+          "p05_ns": -656626,
+          "p95_ns": 211250,
+          "shared_faster": 6
+        },
+        "first": {
+          "median_ns": -3721583.5,
+          "p05_ns": -3904625,
+          "p95_ns": -3064833,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -3721583.5,
+          "p05_ns": -3904625,
+          "p95_ns": -3064833,
+          "shared_faster": 0
+        }
+      },
+      "serial": {
+        "all": {
+          "median_ns": 485667.0,
+          "p05_ns": -448459,
+          "p95_ns": 1014458,
+          "shared_faster": 43
+        },
+        "first": {
+          "median_ns": -3557334.0,
+          "p05_ns": -3710208,
+          "p95_ns": -2800417,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -3557334.0,
+          "p05_ns": -3710208,
+          "p95_ns": -2800417,
+          "shared_faster": 0
+        }
+      },
+      "shared": {
+        "all": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        }
+      },
+      "vector": {
+        "all": {
+          "median_ns": 16749.5,
+          "p05_ns": -570417,
+          "p95_ns": 676500,
+          "shared_faster": 28
+        },
+        "first": {
+          "median_ns": 19854.5,
+          "p05_ns": -571750,
+          "p95_ns": 619458,
+          "shared_faster": 27
+        },
+        "in_order": {
+          "median_ns": 19854.5,
+          "p05_ns": -571750,
+          "p95_ns": 619458,
+          "shared_faster": 27
+        }
+      },
+      "whole": {
+        "all": {
+          "median_ns": -6771.0,
+          "p05_ns": -941291,
+          "p95_ns": 611250,
+          "shared_faster": 22
+        },
+        "first": {
+          "median_ns": -7166.5,
+          "p05_ns": -942875,
+          "p95_ns": 612374,
+          "shared_faster": 19
+        },
+        "in_order": {
+          "median_ns": -7166.5,
+          "p05_ns": -942875,
+          "p95_ns": 612374,
+          "shared_faster": 19
+        }
+      }
+    }
+  },
+  "mixed": {
+    "methods": {
+      "direct": {
+        "all_ns": 1200666.5,
+        "all_p95_ns": 1259791,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 22896.0,
+        "first_p95_ns": 30542,
+        "in_order_ns": 22896.0,
+        "in_order_p95_ns": 30542,
+        "transport_requests": 0
+      },
+      "fanout": {
+        "all_ns": 692978.5,
+        "all_p95_ns": 745000,
+        "bytes": 21228,
+        "file_loads": 5,
+        "first_ns": 621937.5,
+        "first_p95_ns": 678292,
+        "in_order_ns": 621937.5,
+        "in_order_p95_ns": 678292,
+        "transport_requests": 1
+      },
+      "parallel": {
+        "all_ns": 1713062.5,
+        "all_p95_ns": 1820375,
+        "bytes": 21284,
+        "file_loads": 8,
+        "first_ns": 197333.5,
+        "first_p95_ns": 240833,
+        "in_order_ns": 227250.0,
+        "in_order_p95_ns": 664916,
+        "transport_requests": 8
+      },
+      "path": {
+        "all_ns": 620375.0,
+        "all_p95_ns": 656000,
+        "bytes": 21236,
+        "file_loads": 5,
+        "first_ns": 502958.0,
+        "first_p95_ns": 534375,
+        "in_order_ns": 604771.0,
+        "in_order_p95_ns": 640459,
+        "transport_requests": 2
+      },
+      "pipeline": {
+        "all_ns": 1566229.0,
+        "all_p95_ns": 1650375,
+        "bytes": 21284,
+        "file_loads": 8,
+        "first_ns": 86146.0,
+        "first_p95_ns": 95041,
+        "in_order_ns": 86146.0,
+        "in_order_p95_ns": 95041,
+        "transport_requests": 8
+      },
+      "resident": {
+        "all_ns": 378833.5,
+        "all_p95_ns": 423041,
+        "bytes": 0,
+        "file_loads": 5,
+        "first_ns": 22645.5,
+        "first_p95_ns": 33291,
+        "in_order_ns": 22645.5,
+        "in_order_p95_ns": 33291,
+        "transport_requests": 0
+      },
+      "serial": {
+        "all_ns": 1592771.0,
+        "all_p95_ns": 1682125,
+        "bytes": 21284,
+        "file_loads": 8,
+        "first_ns": 72479.5,
+        "first_p95_ns": 78917,
+        "in_order_ns": 72479.5,
+        "in_order_p95_ns": 78917,
+        "transport_requests": 8
+      },
+      "shared": {
+        "all_ns": 576729.5,
+        "all_p95_ns": 603083,
+        "bytes": 21228,
+        "file_loads": 5,
+        "first_ns": 507709.0,
+        "first_p95_ns": 525625,
+        "in_order_ns": 507709.0,
+        "in_order_p95_ns": 525625,
+        "transport_requests": 1
+      },
+      "vector": {
+        "all_ns": 1570708.5,
+        "all_p95_ns": 1636291,
+        "bytes": 21228,
+        "file_loads": 8,
+        "first_ns": 1497916.5,
+        "first_p95_ns": 1559459,
+        "in_order_ns": 1497916.5,
+        "in_order_p95_ns": 1559459,
+        "transport_requests": 1
+      },
+      "whole": {
+        "all_ns": 1622916.5,
+        "all_p95_ns": 1709291,
+        "bytes": 21260,
+        "file_loads": 8,
+        "first_ns": 580146.0,
+        "first_p95_ns": 1071333,
+        "in_order_ns": 1583916.5,
+        "in_order_p95_ns": 1688333,
+        "transport_requests": 5
+      }
+    },
+    "relative_to_shared": {
+      "direct": {
+        "all": {
+          "median_ns": 620875.5,
+          "p05_ns": 587041,
+          "p95_ns": 668625,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -482980.0,
+          "p05_ns": -505458,
+          "p95_ns": -459667,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -482980.0,
+          "p05_ns": -505458,
+          "p95_ns": -459667,
+          "shared_faster": 0
+        }
+      },
+      "fanout": {
+        "all": {
+          "median_ns": 116250.5,
+          "p05_ns": 71208,
+          "p95_ns": 159958,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": 121416.5,
+          "p05_ns": 69916,
+          "p95_ns": 163001,
+          "shared_faster": 48
+        },
+        "in_order": {
+          "median_ns": 121416.5,
+          "p05_ns": 69916,
+          "p95_ns": 163001,
+          "shared_faster": 48
+        }
+      },
+      "parallel": {
+        "all": {
+          "median_ns": 1134312.0,
+          "p05_ns": 1078084,
+          "p95_ns": 1252375,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -302771.0,
+          "p05_ns": -363999,
+          "p95_ns": -252792,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -275667.0,
+          "p05_ns": -363999,
+          "p95_ns": 158957,
+          "shared_faster": 4
+        }
+      },
+      "path": {
+        "all": {
+          "median_ns": 42374.0,
+          "p05_ns": 2624,
+          "p95_ns": 86958,
+          "shared_faster": 47
+        },
+        "first": {
+          "median_ns": -2125.5,
+          "p05_ns": -31791,
+          "p95_ns": 27292,
+          "shared_faster": 20
+        },
+        "in_order": {
+          "median_ns": 96604.5,
+          "p05_ns": 66457,
+          "p95_ns": 134541,
+          "shared_faster": 48
+        }
+      },
+      "pipeline": {
+        "all": {
+          "median_ns": 989916.5,
+          "p05_ns": 956791,
+          "p95_ns": 1064124,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -420270.5,
+          "p05_ns": -439333,
+          "p95_ns": -394292,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -420270.5,
+          "p05_ns": -439333,
+          "p95_ns": -394292,
+          "shared_faster": 0
+        }
+      },
+      "resident": {
+        "all": {
+          "median_ns": -195250.0,
+          "p05_ns": -221708,
+          "p95_ns": -164250,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -481396.0,
+          "p05_ns": -503541,
+          "p95_ns": -462541,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -481396.0,
+          "p05_ns": -503541,
+          "p95_ns": -462541,
+          "shared_faster": 0
+        }
+      },
+      "serial": {
+        "all": {
+          "median_ns": 1022312.0,
+          "p05_ns": 978500,
+          "p95_ns": 1096833,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -433708.5,
+          "p05_ns": -455875,
+          "p95_ns": -412333,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -433708.5,
+          "p05_ns": -455875,
+          "p95_ns": -412333,
+          "shared_faster": 0
+        }
+      },
+      "shared": {
+        "all": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        }
+      },
+      "vector": {
+        "all": {
+          "median_ns": 995646.0,
+          "p05_ns": 932791,
+          "p95_ns": 1057249,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": 996208.5,
+          "p05_ns": 930000,
+          "p95_ns": 1052250,
+          "shared_faster": 48
+        },
+        "in_order": {
+          "median_ns": 996208.5,
+          "p05_ns": 930000,
+          "p95_ns": 1052250,
+          "shared_faster": 48
+        }
+      },
+      "whole": {
+        "all": {
+          "median_ns": 1044646.0,
+          "p05_ns": 988957,
+          "p95_ns": 1116250,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": 71000.0,
+          "p05_ns": -19000,
+          "p95_ns": 579708,
+          "shared_faster": 40
+        },
+        "in_order": {
+          "median_ns": 1079041.0,
+          "p05_ns": 495500,
+          "p95_ns": 1175875,
+          "shared_faster": 48
+        }
+      }
+    }
+  },
+  "slices": {
+    "methods": {
+      "direct": {
+        "all_ns": 2246771.0,
+        "all_p95_ns": 2317958,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 257895.5,
+        "first_p95_ns": 272708,
+        "in_order_ns": 257895.5,
+        "in_order_p95_ns": 272708,
+        "transport_requests": 0
+      },
+      "fanout": {
+        "all_ns": 639708.5,
+        "all_p95_ns": 679292,
+        "bytes": 33701,
+        "file_loads": 1,
+        "first_ns": 544541.5,
+        "first_p95_ns": 578250,
+        "in_order_ns": 544541.5,
+        "in_order_p95_ns": 578250,
+        "transport_requests": 1
+      },
+      "parallel": {
+        "all_ns": 2859562.5,
+        "all_p95_ns": 2970041,
+        "bytes": 33757,
+        "file_loads": 8,
+        "first_ns": 494416.5,
+        "first_p95_ns": 1050041,
+        "in_order_ns": 734104.0,
+        "in_order_p95_ns": 1517166,
+        "transport_requests": 8
+      },
+      "path": {
+        "all_ns": 618479.0,
+        "all_p95_ns": 648041,
+        "bytes": 33701,
+        "file_loads": 1,
+        "first_ns": 521249.5,
+        "first_p95_ns": 539875,
+        "in_order_ns": 521249.5,
+        "in_order_p95_ns": 539875,
+        "transport_requests": 1
+      },
+      "pipeline": {
+        "all_ns": 2719750.0,
+        "all_p95_ns": 2808416,
+        "bytes": 33757,
+        "file_loads": 8,
+        "first_ns": 375104.0,
+        "first_p95_ns": 397583,
+        "in_order_ns": 375104.0,
+        "in_order_p95_ns": 397583,
+        "transport_requests": 8
+      },
+      "resident": {
+        "all_ns": 360396.0,
+        "all_p95_ns": 378333,
+        "bytes": 0,
+        "file_loads": 1,
+        "first_ns": 256312.5,
+        "first_p95_ns": 271791,
+        "in_order_ns": 256312.5,
+        "in_order_p95_ns": 271791,
+        "transport_requests": 0
+      },
+      "serial": {
+        "all_ns": 2744166.5,
+        "all_p95_ns": 2884500,
+        "bytes": 33757,
+        "file_loads": 8,
+        "first_ns": 363645.5,
+        "first_p95_ns": 384458,
+        "in_order_ns": 363645.5,
+        "in_order_p95_ns": 384458,
+        "transport_requests": 8
+      },
+      "shared": {
+        "all_ns": 614000.0,
+        "all_p95_ns": 649458,
+        "bytes": 33701,
+        "file_loads": 1,
+        "first_ns": 515896.0,
+        "first_p95_ns": 546291,
+        "in_order_ns": 515896.0,
+        "in_order_p95_ns": 546291,
+        "transport_requests": 1
+      },
+      "vector": {
+        "all_ns": 2974020.5,
+        "all_p95_ns": 3112334,
+        "bytes": 33701,
+        "file_loads": 8,
+        "first_ns": 2879270.5,
+        "first_p95_ns": 3011625,
+        "in_order_ns": 2879270.5,
+        "in_order_p95_ns": 3011625,
+        "transport_requests": 1
+      },
+      "whole": {
+        "all_ns": 2872167.0,
+        "all_p95_ns": 2943125,
+        "bytes": 33757,
+        "file_loads": 8,
+        "first_ns": 741187.5,
+        "first_p95_ns": 1071917,
+        "in_order_ns": 910437.5,
+        "in_order_p95_ns": 1554959,
+        "transport_requests": 8
+      }
+    },
+    "relative_to_shared": {
+      "direct": {
+        "all": {
+          "median_ns": 1634208.5,
+          "p05_ns": 1596333,
+          "p95_ns": 1706708,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -256333.5,
+          "p05_ns": -285417,
+          "p95_ns": -233750,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -256333.5,
+          "p05_ns": -285417,
+          "p95_ns": -233750,
+          "shared_faster": 0
+        }
+      },
+      "fanout": {
+        "all": {
+          "median_ns": 28395.5,
+          "p05_ns": -4375,
+          "p95_ns": 62500,
+          "shared_faster": 44
+        },
+        "first": {
+          "median_ns": 30167.0,
+          "p05_ns": 2917,
+          "p95_ns": 68791,
+          "shared_faster": 46
+        },
+        "in_order": {
+          "median_ns": 30167.0,
+          "p05_ns": 2917,
+          "p95_ns": 68791,
+          "shared_faster": 46
+        }
+      },
+      "parallel": {
+        "all": {
+          "median_ns": 2248250.5,
+          "p05_ns": 2192167,
+          "p95_ns": 2329625,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -17729.5,
+          "p05_ns": -74000,
+          "p95_ns": 520376,
+          "shared_faster": 23
+        },
+        "in_order": {
+          "median_ns": 217646.5,
+          "p05_ns": -74000,
+          "p95_ns": 1027041,
+          "shared_faster": 31
+        }
+      },
+      "path": {
+        "all": {
+          "median_ns": -459.0,
+          "p05_ns": -24208,
+          "p95_ns": 44875,
+          "shared_faster": 23
+        },
+        "first": {
+          "median_ns": 417.0,
+          "p05_ns": -20834,
+          "p95_ns": 36250,
+          "shared_faster": 24
+        },
+        "in_order": {
+          "median_ns": 417.0,
+          "p05_ns": -20834,
+          "p95_ns": 36250,
+          "shared_faster": 24
+        }
+      },
+      "pipeline": {
+        "all": {
+          "median_ns": 2099999.5,
+          "p05_ns": 2072042,
+          "p95_ns": 2168124,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -143333.0,
+          "p05_ns": -166084,
+          "p95_ns": -111875,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -143333.0,
+          "p05_ns": -166084,
+          "p95_ns": -111875,
+          "shared_faster": 0
+        }
+      },
+      "resident": {
+        "all": {
+          "median_ns": -255666.5,
+          "p05_ns": -289917,
+          "p95_ns": -215334,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -261667.0,
+          "p05_ns": -288375,
+          "p95_ns": -234667,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -261667.0,
+          "p05_ns": -288375,
+          "p95_ns": -234667,
+          "shared_faster": 0
+        }
+      },
+      "serial": {
+        "all": {
+          "median_ns": 2129541.5,
+          "p05_ns": 2085584,
+          "p95_ns": 2265292,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -151000.5,
+          "p05_ns": -188084,
+          "p95_ns": -131417,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -151000.5,
+          "p05_ns": -188084,
+          "p95_ns": -131417,
+          "shared_faster": 0
+        }
+      },
+      "shared": {
+        "all": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        }
+      },
+      "vector": {
+        "all": {
+          "median_ns": 2355312.5,
+          "p05_ns": 2266250,
+          "p95_ns": 2500209,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": 2357187.5,
+          "p05_ns": 2259251,
+          "p95_ns": 2491459,
+          "shared_faster": 48
+        },
+        "in_order": {
+          "median_ns": 2357187.5,
+          "p05_ns": 2259251,
+          "p95_ns": 2491459,
+          "shared_faster": 48
+        }
+      },
+      "whole": {
+        "all": {
+          "median_ns": 2262187.5,
+          "p05_ns": 2166625,
+          "p95_ns": 2315167,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": 231520.5,
+          "p05_ns": -75958,
+          "p95_ns": 553958,
+          "shared_faster": 27
+        },
+        "in_order": {
+          "median_ns": 391583.5,
+          "p05_ns": -75958,
+          "p95_ns": 1042917,
+          "shared_faster": 38
+        }
+      }
+    }
+  },
+  "small": {
+    "methods": {
+      "direct": {
+        "all_ns": 142812.5,
+        "all_p95_ns": 161667,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 20063.0,
+        "first_p95_ns": 26875,
+        "in_order_ns": 20063.0,
+        "in_order_p95_ns": 26875,
+        "transport_requests": 0
+      },
+      "fanout": {
+        "all_ns": 414729.5,
+        "all_p95_ns": 460417,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 380896.0,
+        "first_p95_ns": 423958,
+        "in_order_ns": 380896.0,
+        "in_order_p95_ns": 423958,
+        "transport_requests": 1
+      },
+      "parallel": {
+        "all_ns": 545729.0,
+        "all_p95_ns": 580583,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 179479.5,
+        "first_p95_ns": 225584,
+        "in_order_ns": 214625.0,
+        "in_order_p95_ns": 427042,
+        "transport_requests": 8
+      },
+      "path": {
+        "all_ns": 237166.5,
+        "all_p95_ns": 266667,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 201604.0,
+        "first_p95_ns": 228917,
+        "in_order_ns": 201604.0,
+        "in_order_p95_ns": 228917,
+        "transport_requests": 1
+      },
+      "pipeline": {
+        "all_ns": 368146.0,
+        "all_p95_ns": 416458,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 77958.5,
+        "first_p95_ns": 89875,
+        "in_order_ns": 77958.5,
+        "in_order_p95_ns": 89875,
+        "transport_requests": 8
+      },
+      "resident": {
+        "all_ns": 143687.0,
+        "all_p95_ns": 161500,
+        "bytes": 0,
+        "file_loads": 8,
+        "first_ns": 20374.5,
+        "first_p95_ns": 27583,
+        "in_order_ns": 20374.5,
+        "in_order_p95_ns": 27583,
+        "transport_requests": 0
+      },
+      "serial": {
+        "all_ns": 373312.5,
+        "all_p95_ns": 412958,
+        "bytes": 8808,
+        "file_loads": 8,
+        "first_ns": 64542.0,
+        "first_p95_ns": 74791,
+        "in_order_ns": 64542.0,
+        "in_order_p95_ns": 74791,
+        "transport_requests": 8
+      },
+      "shared": {
+        "all_ns": 235021.0,
+        "all_p95_ns": 263667,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 201208.5,
+        "first_p95_ns": 227125,
+        "in_order_ns": 201208.5,
+        "in_order_p95_ns": 227125,
+        "transport_requests": 1
+      },
+      "vector": {
+        "all_ns": 235437.5,
+        "all_p95_ns": 259959,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 201479.0,
+        "first_p95_ns": 226125,
+        "in_order_ns": 201479.0,
+        "in_order_p95_ns": 226125,
+        "transport_requests": 1
+      },
+      "whole": {
+        "all_ns": 235750.0,
+        "all_p95_ns": 255125,
+        "bytes": 8752,
+        "file_loads": 8,
+        "first_ns": 200229.0,
+        "first_p95_ns": 219041,
+        "in_order_ns": 200229.0,
+        "in_order_p95_ns": 219041,
+        "transport_requests": 1
+      }
+    },
+    "relative_to_shared": {
+      "direct": {
+        "all": {
+          "median_ns": -91480.0,
+          "p05_ns": -118667,
+          "p95_ns": -72375,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -180667.0,
+          "p05_ns": -207250,
+          "p95_ns": -170083,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -180667.0,
+          "p05_ns": -207250,
+          "p95_ns": -170083,
+          "shared_faster": 0
+        }
+      },
+      "fanout": {
+        "all": {
+          "median_ns": 179000.0,
+          "p05_ns": 144833,
+          "p95_ns": 221625,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": 178750.0,
+          "p05_ns": 144126,
+          "p95_ns": 221459,
+          "shared_faster": 48
+        },
+        "in_order": {
+          "median_ns": 178750.0,
+          "p05_ns": 144126,
+          "p95_ns": 221459,
+          "shared_faster": 48
+        }
+      },
+      "parallel": {
+        "all": {
+          "median_ns": 304230.0,
+          "p05_ns": 261293,
+          "p95_ns": 343583,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -25666.0,
+          "p05_ns": -60126,
+          "p95_ns": 34167,
+          "shared_faster": 9
+        },
+        "in_order": {
+          "median_ns": 8041.5,
+          "p05_ns": -59917,
+          "p95_ns": 232959,
+          "shared_faster": 26
+        }
+      },
+      "path": {
+        "all": {
+          "median_ns": 854.5,
+          "p05_ns": -26333,
+          "p95_ns": 31667,
+          "shared_faster": 26
+        },
+        "first": {
+          "median_ns": 125.0,
+          "p05_ns": -25917,
+          "p95_ns": 28500,
+          "shared_faster": 24
+        },
+        "in_order": {
+          "median_ns": 125.0,
+          "p05_ns": -25917,
+          "p95_ns": 28500,
+          "shared_faster": 24
+        }
+      },
+      "pipeline": {
+        "all": {
+          "median_ns": 136520.5,
+          "p05_ns": 105542,
+          "p95_ns": 171458,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -123333.5,
+          "p05_ns": -147625,
+          "p95_ns": -106541,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -123333.5,
+          "p05_ns": -147625,
+          "p95_ns": -106541,
+          "shared_faster": 0
+        }
+      },
+      "resident": {
+        "all": {
+          "median_ns": -90791.5,
+          "p05_ns": -116083,
+          "p95_ns": -72417,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": -178604.5,
+          "p05_ns": -204375,
+          "p95_ns": -168375,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -178604.5,
+          "p05_ns": -204375,
+          "p95_ns": -168375,
+          "shared_faster": 0
+        }
+      },
+      "serial": {
+        "all": {
+          "median_ns": 135958.5,
+          "p05_ns": 107542,
+          "p95_ns": 178208,
+          "shared_faster": 48
+        },
+        "first": {
+          "median_ns": -134625.0,
+          "p05_ns": -161792,
+          "p95_ns": -124334,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": -134625.0,
+          "p05_ns": -161792,
+          "p95_ns": -124334,
+          "shared_faster": 0
+        }
+      },
+      "shared": {
+        "all": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "first": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        },
+        "in_order": {
+          "median_ns": 0.0,
+          "p05_ns": 0,
+          "p95_ns": 0,
+          "shared_faster": 0
+        }
+      },
+      "vector": {
+        "all": {
+          "median_ns": 4062.0,
+          "p05_ns": -29792,
+          "p95_ns": 23083,
+          "shared_faster": 29
+        },
+        "first": {
+          "median_ns": 4062.0,
+          "p05_ns": -27250,
+          "p95_ns": 21708,
+          "shared_faster": 29
+        },
+        "in_order": {
+          "median_ns": 4062.0,
+          "p05_ns": -27250,
+          "p95_ns": 21708,
+          "shared_faster": 29
+        }
+      },
+      "whole": {
+        "all": {
+          "median_ns": 562.5,
+          "p05_ns": -28167,
+          "p95_ns": 21793,
+          "shared_faster": 25
+        },
+        "first": {
+          "median_ns": 562.5,
+          "p05_ns": -26459,
+          "p95_ns": 20459,
+          "shared_faster": 25
+        },
+        "in_order": {
+          "median_ns": 562.5,
+          "p05_ns": -26459,
+          "p95_ns": 20459,
+          "shared_faster": 25
+        }
+      }
+    }
+  }
+}

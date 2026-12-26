@@ -24,6 +24,10 @@ offline archive and independent builds.
   contribution to the timing gap and checks the most favorable pairing.
 * [36 · Claude Code cost estimates](research-usage/README.md) includes
   a standalone offline cache meter and a controlled missing-record test.
+* [38 · Batch file reads](research-inline/README.md) compares single-path
+  grouping, full files and batches of ranges.
+* [40 · Two reruns](research-early/README.md) enumerates decision changes
+  using interchangeable baseline runs and reserved tests.
 
 ## Earlier studies
 
