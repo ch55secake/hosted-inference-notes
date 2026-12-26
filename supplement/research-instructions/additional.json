@@ -1,0 +1,182 @@
+{
+  "constant": 10,
+  "grades": {
+    "accept-header": [
+      0,
+      41
+    ],
+    "admin-deferred-fk": [
+      0,
+      41
+    ],
+    "billing-bug": [
+      0,
+      40
+    ],
+    "cloned-union": [
+      0,
+      41
+    ],
+    "config-spec": [
+      0,
+      40
+    ],
+    "date-overflow": [
+      1,
+      40
+    ],
+    "jsonl-separators": [
+      0,
+      41
+    ],
+    "ledger-feature": [
+      0,
+      40
+    ],
+    "negated-null": [
+      0,
+      41
+    ],
+    "sliced-formset": [
+      0,
+      41
+    ],
+    "xor-joins": [
+      41,
+      0
+    ]
+  },
+  "histogram": {
+    "always fail": 1,
+    "always pass": 9,
+    "variable": 1
+  },
+  "work": {
+    "default-small:stock:slimskills": {
+      "bash_break_even": [
+        "69/80",
+        "33/16"
+      ],
+      "bash_change": -16,
+      "cost_per_pass_tie_at_unit_reference": "69/80",
+      "other_change": 27
+    },
+    "final-django:stock:concise": {
+      "bash_break_even": [
+        "281/216",
+        "55/24"
+      ],
+      "bash_change": 2,
+      "cost_per_pass_tie_at_unit_reference": "281/216",
+      "other_change": -67
+    },
+    "final-small:stock:concise": {
+      "bash_break_even": [
+        "49/43",
+        "97/43"
+      ],
+      "bash_change": -10,
+      "cost_per_pass_tie_at_unit_reference": "49/43",
+      "other_change": -2
+    },
+    "language:stock:chinese": {
+      "bash_break_even": [
+        "137/140",
+        "261/140"
+      ],
+      "bash_change": 16,
+      "cost_per_pass_tie_at_unit_reference": "137/140",
+      "other_change": -13
+    },
+    "language:stock:turkish": {
+      "bash_break_even": [
+        "148/139",
+        "272/139"
+      ],
+      "bash_change": 15,
+      "cost_per_pass_tie_at_unit_reference": "148/139",
+      "other_change": -24
+    },
+    "language:stock:turkishIn": {
+      "bash_break_even": [
+        "163/161",
+        "41/23"
+      ],
+      "bash_change": 37,
+      "cost_per_pass_tie_at_unit_reference": "163/161",
+      "other_change": -39
+    },
+    "language:turkish:turkishIn": {
+      "bash_break_even": [
+        "22/23",
+        "293/161"
+      ],
+      "bash_change": 22,
+      "cost_per_pass_tie_at_unit_reference": "22/23",
+      "other_change": -15
+    },
+    "screen-django:stock2:concise": {
+      "bash_break_even": [
+        "54/43",
+        "103/43"
+      ],
+      "bash_change": -12,
+      "cost_per_pass_tie_at_unit_reference": "54/43",
+      "other_change": -10
+    },
+    "screen-django:stock:concise": {
+      "bash_break_even": [
+        "105/86",
+        "98/43"
+      ],
+      "bash_change": -5,
+      "cost_per_pass_tie_at_unit_reference": "105/86",
+      "other_change": -14
+    },
+    "screen-django:stock:stock2": {
+      "bash_break_even": [
+        "95/98",
+        "93/49"
+      ],
+      "bash_change": 7,
+      "cost_per_pass_tie_at_unit_reference": "95/98",
+      "other_change": -4
+    },
+    "screen-style:slimskills:style": {
+      "bash_break_even": [
+        "155/102",
+        "45/17"
+      ],
+      "bash_change": -13,
+      "cost_per_pass_tie_at_unit_reference": "1550/1071",
+      "other_change": -40
+    },
+    "screen-style:slimskills:stylebare": {
+      "bash_break_even": [
+        "155/108",
+        "5/2"
+      ],
+      "bash_change": -7,
+      "cost_per_pass_tie_at_unit_reference": "155/108",
+      "other_change": -40
+    },
+    "screen-style:style:stylebare": {
+      "bash_break_even": [
+        "17/18",
+        "17/9"
+      ],
+      "bash_change": 6,
+      "cost_per_pass_tie_at_unit_reference": "119/120",
+      "other_change": 0
+    },
+    "screen-tools:slim:slimconcise": {
+      "bash_break_even": [
+        "32/25",
+        "37/15"
+      ],
+      "bash_change": -14,
+      "cost_per_pass_tie_at_unit_reference": "32/25",
+      "other_change": -7
+    }
+  }
+}

@@ -12,7 +12,8 @@ no external submission or review status implied.
 | Workload | Measured change | Limit |
 |---|---|---|
 | One known Python module | [Add up to eight locations](supplement/research-packages/README.md) before the first search. Interactions per passing repair fell 14.44% in 72 assignments. | Reply bytes rose 3.25%. Two additional passes came from one issue. |
-| Short Claude Code repairs | [Compare configurations](supplement/research-components/README.md) on paired tasks. Stock to Max saved 48 of 138 tool requests and preserved the same 22 Django passes. | On SymPy it lost two passes. Max restricts tools including delegation and changes other settings. |
+| Claude Code with its original menu | [Compare default and Concise](supplement/research-instructions/README.md). Sonnet 5.6 made 230 tool requests against 295 on Django with 35 of 40 passes under both. | Eight issues repeated five times. Bash calls rose by two. Work inside each call is unknown. |
+| Claude Code with restricted tools | [Compare configurations](supplement/research-components/README.md) on paired tasks. Stock to Max saved 48 of 138 tool requests and preserved the same 22 Django passes. | On SymPy it lost two passes. Max restricts tools including delegation and changes other settings. |
 | Two clean attempts with a reliable check | [Compare orders](supplement/research-frontier/README.md). On 40 Terminal-Bench tasks, Astra before Sonnet used 25.29% fewer recorded inferences than the reverse order. | Either order succeeds if either attempt passes. Reordering cannot improve that success rate. Transfer to a different workload is uncertain. |
 
 Count failures and bill the whole attempt. The archive studies measure
@@ -59,6 +60,10 @@ do not recommend changing a global model setting.
   the same static list on three more projects. The [replication](supplement/research-packages/README.md)
   includes the 72 sets of edits, report inputs and exact randomization tests.
   [hint.py](supplement/research-packages/hint.py) works as a single file.
+* [44 · Batching instructions](preprints/44-batching-instructions.pdf) compares
+  explicit grouping instructions and Claude Code's built-in Concise style.
+  The [local counter](supplement/research-instructions/README.md) reads
+  existing single-prompt streams.
 
 ## Evidence and overlap
 
@@ -68,13 +73,16 @@ do not recommend changing a global model setting.
 | Zero2Repo | 300 | 150 | 30, 31, 34 |
 | TestSuiteBench | 990 | 1,320 | 32, 36 |
 | HalfToken issue pairs | 758 | 0 | 39, 42 |
-| HalfToken pilot panels | 188 | 0 | 40 |
-| Additional HalfToken configuration records | 339 | 0 | 42 |
-| Total archived | 3,085 | 1,725 | 4,810 records |
+| HalfToken pilot panels | 188 | 0 | 40, 44 |
+| Additional HalfToken configuration records | 339 | 0 | 42, 44 |
+| Additional HalfToken instruction records | 228 | 0 | 44 |
+| Total archived | 3,313 | 1,725 | 5,038 records |
 
 Each source row counts once even when a later study reuses it. Paper 42
 reuses 310 of the 758 issue-pair records and adds 339 others.
-Public labels, task selection, effort,
+Paper 44 reuses 188 records from paper 40 and 32 from paper 42.
+Its 228 further records bring the HalfToken total to 1,513 sessions
+labelled Sonnet or Opus 5.6. Public labels, task selection, effort,
 telemetry and grading rules vary. Records from the same issue can be
 dependent. These counts give coverage, with no pooled performance claim.
 The archive analyses do not execute any of the recorded programs.
@@ -105,9 +113,11 @@ python3 -B supplement/research-packages/verify.py --retest
 ```
 
 The general verifier uses bundled observations, digests, frozen estimates
-and unit tests. The numbered example selects two studies. No command
-above calls a model or downloads data. Some studies release aggregates only. The individual
-study guides distinguish arithmetic and fixture checks from regeneration
+and unit tests. Running all studies also reconciles the coverage table
+using the recorded trial IDs, matched slot counts and reused cohorts.
+The numbered example selects two studies. No command above calls a
+model or downloads data. Some studies release aggregates only. The
+individual study guides distinguish arithmetic and fixture checks from regeneration
 with separate pinned input archives. Full model traces are not distributed.
 
 ## Build the papers

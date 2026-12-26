@@ -1,8 +1,8 @@
 # Hosted Inference Notes
 
-**Latest research · 26 December 2026 · Frontier coding agents**
+**Latest research · 26 December 2026 · Frontier coding agents · 15 papers · 113 pages**
 
-[Read papers 30–43](pdf/frontier-coding-agents.pdf) · [Download the offline research bundle](downloads/frontier-coding-agents.zip) · [Reproduce the findings](FRONTIER.md)
+[Read papers 30–44](pdf/frontier-coding-agents.pdf) · [Download the offline research bundle](downloads/frontier-coding-agents.zip) · [Reproduce the findings](FRONTIER.md)
 
 On 72 fresh repairs, [adding source locations](preprints/43-location-transfer.pdf)
 reduced host interactions per passing edit by **14.4%** with 3.25%
@@ -10,10 +10,12 @@ more reply bytes. The [standalone Python script](supplement/research-packages/hi
 needs one known file and an issue description. The [usage guide](supplement/research-packages/README.md)
 includes the exact tradeoff and a second test suite.
 
-In separate Claude Code records, a [restricted configuration](preprints/42-claude-settings.pdf)
-reduced Sonnet 5.6 tool requests from 138 to 90 on 26 Django issues.
-Both settings passed the same 22. On SymPy the restriction cost two
-passes. The configuration changes several settings at once.
+For Claude Code, the [built-in Concise style](preprints/44-batching-instructions.pdf)
+kept the full tool menu and used **22.0% fewer tool requests** on eight
+Django issues repeated five times under Sonnet 5.6. Both settings
+passed the same 35 of 40 attempts. The test results varied little,
+so transfer to harder work remains uncertain. The [local counter](supplement/research-instructions/README.md)
+reads existing CLI events without sending data to a provider.
 
 **Boxing Day edition · 26 December 2026 · 16 working papers**
 
@@ -32,12 +34,14 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-**Papers 30–43** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
+**Papers 30–44** · [Collected PDF](pdf/frontier-coding-agents.pdf) · [Offline ZIP](downloads/frontier-coding-agents.zip) · [Source and verification guide](FRONTIER.md)
 
-These fourteen studies draw on **4,810 archived observations** from
-3,085 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
-The total counts each record once across studies. Three live experiments
-assigned 210 fresh repair sessions on 52 issues to different reports. The host
+These fifteen studies draw on **5,038 archived observations** from
+3,313 Claude-labelled sessions and 1,725 GPT-6.3 Astra sessions.
+The [coverage audit](FRONTIER.md#evidence-and-overlap) counts each
+record once across studies, including 1,513 Claude Code sessions labelled
+Sonnet or Opus 5.6 from 24–26 December. Three live experiments assigned
+210 fresh repair sessions on 52 issues to different reports. The host
 could not independently verify the serving model.
 
 For direct use, try the [retry-order audit](supplement/research-frontier/README.md),
@@ -176,6 +180,16 @@ a 14.44% drop in operations per pass (exact two-sided p = 0.00325).
 The two extra passes came from one issue. The test of total operations
 alone was inconclusive. Reply bytes rose 3.25%. With 432 additional
 checks both groups lost two passes and the reduction was 14.77%.
+
+[44 · Do instructions to batch work reduce coding agent interactions?](preprints/44-batching-instructions.pdf)
+The [448-session Claude Code study](supplement/research-instructions/README.md)
+found that explicit instructions to group work used 102 tool requests
+versus 155 for Concise with the same restricted menu, but lost one pass.
+With the full menu, Concise recorded 230 requests versus 295 for stock
+on Django. Bash requests rose from 214 to 216. Dedicated Read, Grep and
+Edit requests fell from 81 to 14. On three small projects, requests fell
+from 125 to 113 with all 30 passes retained. Only one of the eleven
+tasks changed grade anywhere in the selected records.
 
 ## Earlier studies and paused experiments
 
