@@ -1,0 +1,164 @@
+{
+  "counts": {
+    "absolute": {
+      "invalid_name": 79,
+      "invalid_present": 76,
+      "name": 79,
+      "number": 0,
+      "underscore": 58
+    },
+    "column": {
+      "invalid_name": 21,
+      "invalid_present": 18,
+      "name": 79,
+      "number": 0,
+      "underscore": 14
+    },
+    "dictionary": {
+      "invalid_name": 25,
+      "invalid_present": 24,
+      "name": 88,
+      "number": 0,
+      "underscore": 17
+    },
+    "relative": {
+      "invalid_name": 79,
+      "invalid_present": 77,
+      "name": 79,
+      "number": 0,
+      "underscore": 54
+    }
+  },
+  "policy": {
+    "default": {
+      "absolute": {
+        "gains_vs_lexical": 0,
+        "hits": 22,
+        "losses_vs_lexical": 0,
+        "returned": 144
+      },
+      "column": {
+        "gains_vs_lexical": 9,
+        "hits": 23,
+        "losses_vs_lexical": 8,
+        "returned": 144
+      },
+      "dictionary": {
+        "gains_vs_lexical": 11,
+        "hits": 27,
+        "losses_vs_lexical": 6,
+        "returned": 144
+      },
+      "relative": {
+        "gains_vs_lexical": 0,
+        "hits": 22,
+        "losses_vs_lexical": 0,
+        "returned": 144
+      }
+    },
+    "lexical": {
+      "absolute": {
+        "gains_vs_lexical": 0,
+        "hits": 22,
+        "losses_vs_lexical": 0,
+        "returned": 144
+      },
+      "column": {
+        "gains_vs_lexical": 0,
+        "hits": 22,
+        "losses_vs_lexical": 0,
+        "returned": 144
+      },
+      "dictionary": {
+        "gains_vs_lexical": 0,
+        "hits": 22,
+        "losses_vs_lexical": 0,
+        "returned": 144
+      },
+      "relative": {
+        "gains_vs_lexical": 0,
+        "hits": 22,
+        "losses_vs_lexical": 0,
+        "returned": 144
+      }
+    },
+    "ranked": {
+      "absolute": {
+        "gains_vs_lexical": 10,
+        "hits": 22,
+        "losses_vs_lexical": 10,
+        "returned": 144
+      },
+      "column": {
+        "gains_vs_lexical": 12,
+        "hits": 23,
+        "losses_vs_lexical": 11,
+        "returned": 144
+      },
+      "dictionary": {
+        "gains_vs_lexical": 15,
+        "hits": 23,
+        "losses_vs_lexical": 14,
+        "returned": 144
+      },
+      "relative": {
+        "gains_vs_lexical": 9,
+        "hits": 21,
+        "losses_vs_lexical": 10,
+        "returned": 144
+      }
+    },
+    "strict": {
+      "absolute": {
+        "gains_vs_lexical": 0,
+        "hits": 0,
+        "losses_vs_lexical": 22,
+        "returned": 0
+      },
+      "column": {
+        "gains_vs_lexical": 9,
+        "hits": 13,
+        "losses_vs_lexical": 18,
+        "returned": 58
+      },
+      "dictionary": {
+        "gains_vs_lexical": 11,
+        "hits": 14,
+        "losses_vs_lexical": 19,
+        "returned": 63
+      },
+      "relative": {
+        "gains_vs_lexical": 0,
+        "hits": 0,
+        "losses_vs_lexical": 22,
+        "returned": 0
+      }
+    },
+    "unique": {
+      "absolute": {
+        "gains_vs_lexical": 0,
+        "hits": 0,
+        "losses_vs_lexical": 22,
+        "returned": 17
+      },
+      "column": {
+        "gains_vs_lexical": 10,
+        "hits": 14,
+        "losses_vs_lexical": 18,
+        "returned": 64
+      },
+      "dictionary": {
+        "gains_vs_lexical": 12,
+        "hits": 15,
+        "losses_vs_lexical": 19,
+        "returned": 69
+      },
+      "relative": {
+        "gains_vs_lexical": 1,
+        "hits": 1,
+        "losses_vs_lexical": 22,
+        "returned": 17
+      }
+    }
+  }
+}

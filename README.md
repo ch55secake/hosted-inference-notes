@@ -24,6 +24,11 @@ The [four displays](supplement/research-handles/README.md) have identical
 source content. Changing the label alphabet reduces the two local
 models’ input totals from 771,386 to 654,511 tokens each. The experiment
 checks how much of this survives when we charge per correct selection.
+The [7B output](supplement/research-handles/results-7.json) had no valid
+numerical selections and 14 exact dictionary hits. Keeping valid dictionary
+answers and falling back to lexical retrieval gave [27 hits](supplement/research-handles/fallback-7.json)
+in an [exploratory comparison](supplement/research-handles/recovery.md).
+The second reader is running.
 In an [archive replay](supplement/research-handles/archive/README.md)
 a rule that charges for a short explanation saved 10.89% of Qwen view
 tokens and 0.21% on o200k_base against compact absolute line numbers.
