@@ -68,7 +68,10 @@ choice at a token can repair an otherwise repeated failure. On 201
 margin accepted 123 proposals, all matching historical reply text.
 The live comparison will check token equality and time on fresh problems.
 There are 218 failed first replies among the 384 new 7B answers.
-All 218 enter the paired comparison.
+All 218 enter the paired comparison. A [separate policy](supplement/research-recurrence/protocol.md)
+uses the length and stopping status of the first reply to decide
+whether to spend time on verification. Its choices are fixed before
+any comparison on the new retries.
 
 [Where should local search go in a two-request repair loop?](supplement/research-order/protocol.md)
 This planned analysis uses the same first answers and feedback replies
