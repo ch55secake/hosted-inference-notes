@@ -3,14 +3,17 @@
 import argparse
 import json
 from collections import Counter
+from hashlib import sha256
 from math import isclose
 from pathlib import Path
 
 import analysis
 import burden
+import deadline_audit
 import ordering
 import recheck
 import robustness
+import seal
 from experiment import rows
 
 HERE = Path(__file__).resolve().parent
@@ -114,6 +117,8 @@ def verify(name):
     audit = rows(HERE / (name + "-audit.jsonl"))
     report = recorded(name)
     assert (len(data), len({r["group"] for r in data})) == SIZES[name]
+    if name != "pilot":
+        close(seal.seal(name, data), recorded("choices")[name])
     independently_count(data, report, name != "pilot")
     close(analysis.measure("dev" if name == "pilot" else name, data), report)
     close(recheck.check(data, audit), recorded(name + "-audit"))
@@ -121,6 +126,8 @@ def verify(name):
     if name != "pilot":
         close(ordering.paired(data), recorded(name + "-order"))
         close(burden.analyze(data), recorded(name + "-burden"))
+        fast = rows(HERE / (name + "-fast.jsonl"))
+        close(deadline_audit.measure(name, data, fast), recorded(name + "-fast"))
     print(
         name,
         len(data),
@@ -140,6 +147,11 @@ if __name__ == "__main__":
     parser.add_argument("parts", nargs="*", metavar="COHORT")
     args = parser.parse_args()
     analysis.checks()
+    for line in (
+        (HERE / "recovery.sha256").read_text() + (HERE / "deadline.sha256").read_text()
+    ).splitlines():
+        expected, name = line.split()
+        assert sha256((HERE / name).read_bytes()).hexdigest() == expected
     for part in args.parts or SIZES:
         if part not in SIZES:
             parser.error("Use pilot, test, or he.")

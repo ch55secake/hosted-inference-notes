@@ -9,12 +9,11 @@ for the two retry policies. The tests exercise both rescued failures
 and good retries prevented by a bad local choice.
 
 ```sh
-python3 -B -m unittest test_policies test_edits.TestFormat test_controller test_burden
+python3 -B -m unittest test_policies test_edits.TestFormat test_controller test_burden test_recovery
 python3 -B verify.py pilot
 ```
 
-Use `verify.py` with no arguments once the `test` and `he` ledgers are
-present. This verifies stored grades and decisions arithmetically. It
+Use `verify.py` with no arguments to cover all three cohorts. This verifies stored grades and decisions arithmetically. It
 does not infer their validity from their digests. Recreating every
 selection and the separate language diagnostics requires the full data
 and the generated source texts, which are excluded from the repository.
@@ -39,7 +38,7 @@ work="$(mktemp -d)"
 uv venv "$work/venv" --python 3.13.15
 py="$work/venv/bin/python"
 uv pip install --python "$py" --only-binary :all: -r ../research-address/mlx-requirements.txt
-"$py" -m unittest test_policies test_edits test_example test_controller test_burden
+"$py" -m unittest test_policies test_edits test_example test_controller test_burden test_recovery
 "$py" ../research-address/fetch_model.py "$work/model"
 ```
 
@@ -86,6 +85,9 @@ fields for this study. No earlier model output enters generation or selection.
 
 ### Separate generation, decisions and grading
 
+[The main search recovery](recovery.md) details the original unhandled
+outer timeout and the reason for using the wrapper below.
+
 The local [model](../research-address/model.sha256) uses the
 [Qwen2.5-Coder-7B-Instruct MLX conversion](https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/tree/019cc73c45c770444708a6dd8690c66243cc5c80).
 Run only one generator at a time. The experimental design is within
@@ -102,7 +104,12 @@ do
     d="$work/$part"
     "$py" generate.py "$work/model" "$d/tasks.jsonl" "$d/answers.jsonl"
     "$py" experiment.py decide "$d"
-    "$py" local_run.py choose "$d"
+    if [ "$part" = test ]
+    then
+        "$py" recover_choices.py "$d"
+    else
+        "$py" local_run.py choose "$d"
+    fi
     if [ "$part" != dev ]
     then
         "$py" retry.py prompts "$d"
@@ -111,6 +118,24 @@ do
     fi
 done
 ```
+
+[The one-second sensitivity](deadline.md) repeats both nonpilot tree
+searches under the shorter outer deadline. Run separately before grading.
+
+```sh
+"$py" deadline.py "$work/test" "$work/he"
+"$py" deadline_audit.py seal --folder "$work" > "$work/deadlines.json"
+```
+
+The [pre-audit record](choices.json) binds the selected program digests,
+visible decisions, local survivors, call costs, prompts and reply digests
+before evaluating any main or transfer answer on reserved data. Use
+`"$py" seal.py --before "$work"` at this point to produce it on a new run.
+The digest includes timings, which will differ in a new run.
+`python3 -B seal.py | cmp - choices.json` reconstructs our record from
+the released numeric ledgers after projecting out every reserved result.
+This checks consistency with the private Git history. It cannot prove who
+saw what data, nor establish independent registration.
 
 Full model generations take time. The two generators accept `--resume`
 after interruption with unchanged inputs. Other files are intentionally
@@ -166,5 +191,13 @@ per task in a new audit process for that task. [Rescoring](robustness.py)
 preserves the original choice and charges every original request.
 The measured times, selected programs and resulting grades can change
 across runs. Take care to keep the original and new ledgers separate.
+The [deadline audit](deadline_audit.py) defaults to the published records.
+To grade a new sensitivity, copy `deadline_audit.py` and the other Python
+files in this directory together with your own `deadlines.json` and both
+of your nonpilot numeric ledgers to an empty directory. Run
+`"$py" deadline_audit.py test --folder "$work"` and repeat for `he`.
+Keep the relative link to the adjacent `research-mechanisms` directory so
+that the original restricted grader can check any newly selected programs.
+
 A digest mismatch on a model response denotes a different response,
 even when both programs pass.

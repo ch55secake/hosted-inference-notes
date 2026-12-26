@@ -39,7 +39,7 @@ def analyze(data):
     total = sum(x.generation for x in base)
     work = {}
     for name in ("rewrite-retry", "rewrite1-retry", "source-retry", *POLICIES):
-        timing = wall = runs = count = 0
+        timing = wall = runs = count = outer = aborted = 0
         selected = []
         source = name == "source-retry" or name.startswith("before-call")
         for row in data:
@@ -53,6 +53,8 @@ def analyze(data):
                 timing += details["ms"]
                 wall += details["wall_ms"]
                 runs += details.get("runs", 0)
+                outer += int(details.get("worker_timeout", False))
+                aborted += int(details.get("aborted", False))
             if name in POLICIES:
                 decision, cost = apply(row, name)
                 assert cost == (details["ms"] if required else 0)
@@ -70,6 +72,8 @@ def analyze(data):
         work[name] = {
             "searches": count,
             "visible_runs": runs,
+            "aborted": aborted,
+            "outer_timeouts": outer,
             "inner_seconds": round(timing / 1000, 4),
             "worker_seconds": round(wall / 1000, 4),
             "generation_seconds": round(generated / 1000, 4),

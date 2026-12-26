@@ -28,7 +28,10 @@ and a separate transfer check on the 164 HumanEvalFix functions. The
 samples and input digests before grading. The
 [independent counter](supplement/research-splice/verify.py) reproduces
 the pilot from the numeric records. The [controller](supplement/research-splice/controller.md)
-uses only the visible checks to decide whether to retry.
+uses only the visible checks to decide whether to retry. The
+[first decisions and retry choices](supplement/research-splice/choices.json)
+and the [shorter search](supplement/research-splice/deadline.md) are fixed
+for all 576 starts before scoring against the reserved tests.
 
 [Selecting a row on a real issue](supplement/research-handles/protocol.md).
 On 144 different repositories the next study asks which visible row
