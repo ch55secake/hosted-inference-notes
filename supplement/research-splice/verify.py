@@ -128,6 +128,25 @@ def verify(name):
     if name != "pilot":
         close(seal.seal(name, data), recorded("choices")[name])
     independently_count(data, report, name != "pilot")
+    if name == "test":
+        assert sum(r["search"]["n"] > 0 for r in data) == 306
+        assert sum(r["search"]["runs"] > 0 for r in data) == 305
+        # Exploratory sensitivity added after the main report. Keep the
+        # original worker and restore every retry displaced on incomplete
+        # evidence from a timed-out mutant check.
+        vetoes, trials = [], []
+        for row in data:
+            item = row["local"]["source"]
+            initial = analysis.path(row, "source1-retry")
+            veto = item.get("timeouts", 0) and not row["meta"]["rewrite"]["green"]
+            candidate = analysis.path(row, "retry") if veto else initial
+            if candidate.calls != initial.calls:
+                assert item["examined"] == 192 and initial.good and not candidate.good
+                vetoes.append(item["timeouts"])
+            trials.append(candidate)
+        assert sorted(vetoes) == [1, 2]
+        stats = analysis.summary(trials)
+        assert (stats["solved"], stats["calls"], stats["false_green"]) == (264, 565, 8)
     close(analysis.measure("dev" if name == "pilot" else name, data), report)
     close(recheck.check(data, audit), recorded(name + "-audit"))
     close(robustness.rescore(data, audit), recorded(name + "-robust"))

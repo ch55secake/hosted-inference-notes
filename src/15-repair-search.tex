@@ -364,8 +364,9 @@ Complete rewrite & 226 & 6 & 126 & 17\\
 \end{tabular}
 \end{table}
 
-The natural cohort required local placement on 369 starts.
-Of 6,568 parses, 6,421 led to extra executions. The search took
+Placement was triggered on 369 natural submissions. On 306 it
+found a parsable alternative. Of 6,568 such parses, 6,421 led
+to extra executions across 305 starts. The search took
 10.33 seconds in aggregate, alongside 699.93 seconds generating
 the range replies. The direct rewrite took 917.71 seconds. Even
 after placement, the range editor trails it by 90 solves. The
@@ -528,7 +529,16 @@ original requires at least 26,727 executions and 93.69 seconds.
 One of these 180 original searches hits the outer 60-second limit.
 Three other original searches time out on tasks already accepted
 by the first model request. Work within killed workers is missing
-from trial counts. We include their elapsed time.
+from trial counts. We include their elapsed time. Reported
+executions count mutation and portable spelling checks. Checking
+the unchanged original is additional work included in worker time.
+
+Two of the 29 unique source survivors had a competing trial time out,
+one with a single timeout and one with two. Both searches reached 192
+edits. Both displaced failed retries with correct answers. An exploratory
+veto on any local timeout would restore those two requests, yielding
+264 solves in 565 calls and leaving the eight false acceptances
+unchanged.
 
 Charging the sum of generation and worker seconds gives 15.52\%
 less time per solve for the first passing edit of a rejected answer
