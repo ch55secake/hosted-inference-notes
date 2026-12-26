@@ -17,3 +17,9 @@ one tail target. Asking the actual editor to insert after the number
 shown next to each target put 96 of 192 markers at the expected address.
 The patch put all 192 there. These are constructed operations on temporary
 copies. The follow-up tests a model reading the labels in these files.
+
+The optional [compact display adapter](codec.md) restores exact gutter
+spacing on demand. Its [tests](test_codec.py) also exercise the second
+clipping limit in the SDK message serializer. The [archive replay](../research-toolrounds/README.md)
+covers the larger set of 1,351 reconstructed issue views, with prior work
+and data provenance.

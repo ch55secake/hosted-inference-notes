@@ -21,6 +21,12 @@ file editor placed all 192 insertion markers at the intended address. The
 original placed 96 correctly. Each file supplied one probe on either side
 of a middle cut. The [follow-up protocol](supplement/research-address/protocol.md)
 tests how often a coding model selects the correct lines from those views.
+The [SDK patch](supplement/research-address/openhands-line-addresses.patch)
+and [compact display adapter](supplement/research-address/codec.md) are
+available for local evaluation. The [archive replay](supplement/research-toolrounds/README.md)
+finds that removing only the spaces before line numbers saved 8,115,492
+tokens across 62,632 recorded file responses, under each of two tokenizers.
+All 62,632 original responses can be reconstructed exactly.
 
 [Where should the next repair attempt start?](supplement/research-splice/protocol.md)
 The follow-up compares bounded changes to a rejected program with a second

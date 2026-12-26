@@ -1,0 +1,155 @@
+{
+  "dev": {
+    "files": 514,
+    "repositories": 160,
+    "variants": {
+      "compact_patch": {
+        "body_chars": 9067921,
+        "body_longer": 0,
+        "body_utf8_bytes": 9069665,
+        "cached_delta": -25608674,
+        "new_delta": -454690,
+        "o200k": 2254701,
+        "o200k_increases": 0,
+        "qwen": 2659315,
+        "qwen_increases": 0,
+        "qwen_max_change": -2,
+        "whole_cold10": 36615631880,
+        "whole_warm10": 5227552703
+      },
+      "compact_short": {
+        "body_chars": 8969039,
+        "body_longer": 0,
+        "body_utf8_bytes": 8970783,
+        "cached_delta": -26814559,
+        "new_delta": -475691,
+        "o200k": 2232827,
+        "o200k_increases": 0,
+        "qwen": 2638314,
+        "qwen_increases": 0,
+        "qwen_max_change": -44,
+        "whole_cold10": 36603363020,
+        "whole_warm10": 5226136808
+      },
+      "compact_wrong": {
+        "body_chars": 9053344,
+        "body_longer": 0,
+        "body_utf8_bytes": 9055088,
+        "cached_delta": -26412771,
+        "new_delta": -468239,
+        "o200k": 2240261,
+        "o200k_increases": 0,
+        "qwen": 2645766,
+        "qwen_increases": 0,
+        "qwen_max_change": -2,
+        "whole_cold10": 36607455420,
+        "whole_warm10": 5226613116
+      },
+      "patch": {
+        "body_chars": 9772121,
+        "body_longer": 0,
+        "body_utf8_bytes": 9773865,
+        "cached_delta": -151940,
+        "new_delta": -12886,
+        "o200k": 2696505,
+        "o200k_increases": 83,
+        "qwen": 3101119,
+        "qwen_increases": 89,
+        "qwen_max_change": 322,
+        "whole_cold10": 36874617260,
+        "whole_warm10": 5257427477
+      },
+      "sdk": {
+        "body_chars": 9772121,
+        "body_longer": 0,
+        "body_utf8_bytes": 9773865,
+        "cached_delta": -926521,
+        "new_delta": -25921,
+        "o200k": 2682579,
+        "o200k_increases": 0,
+        "qwen": 3088084,
+        "qwen_increases": 0,
+        "qwen_max_change": 0,
+        "whole_cold10": 36866741100,
+        "whole_warm10": 5256522546
+      }
+    }
+  },
+  "ledger_sha256": "4be93e28dcc2fdd9b7d0b898700e0818b1d7170628e7ffa22b00b7e9cab6fff4",
+  "test": {
+    "files": 1351,
+    "repositories": 632,
+    "variants": {
+      "compact_patch": {
+        "body_chars": 23857109,
+        "body_longer": 0,
+        "body_utf8_bytes": 23869772,
+        "cached_delta": -64621747,
+        "new_delta": -1232290,
+        "o200k": 5950687,
+        "o200k_increases": 0,
+        "qwen": 7037499,
+        "qwen_increases": 0,
+        "qwen_max_change": -2,
+        "whole_cold10": 101436283560,
+        "whole_warm10": 14712312225
+      },
+      "compact_short": {
+        "body_chars": 23597391,
+        "body_longer": 0,
+        "body_utf8_bytes": 23610054,
+        "cached_delta": -67538334,
+        "new_delta": -1287382,
+        "o200k": 5893155,
+        "o200k_increases": 0,
+        "qwen": 6982407,
+        "qwen_increases": 0,
+        "qwen_max_change": -44,
+        "whole_cold10": 101406566770,
+        "whole_warm10": 14708844718
+      },
+      "compact_wrong": {
+        "body_chars": 23809901,
+        "body_longer": 0,
+        "body_utf8_bytes": 23822564,
+        "cached_delta": -67041775,
+        "new_delta": -1276796,
+        "o200k": 5904372,
+        "o200k_increases": 0,
+        "qwen": 6992993,
+        "qwen_increases": 0,
+        "qwen_max_change": -2,
+        "whole_cold10": 101411638220,
+        "whole_warm10": 14709447137
+      },
+      "patch": {
+        "body_chars": 25709613,
+        "body_longer": 0,
+        "body_utf8_bytes": 25722276,
+        "cached_delta": -3138107,
+        "new_delta": -64383,
+        "o200k": 7118594,
+        "o200k_increases": 256,
+        "qwen": 8205406,
+        "qwen_increases": 271,
+        "qwen_max_change": 489,
+        "whole_cold10": 102062799030,
+        "whole_warm10": 14785474935
+      },
+      "sdk": {
+        "body_chars": 25709613,
+        "body_longer": 0,
+        "body_utf8_bytes": 25722276,
+        "cached_delta": -5472865,
+        "new_delta": -107196,
+        "o200k": 7073972,
+        "o200k_increases": 0,
+        "qwen": 8162593,
+        "qwen_increases": 0,
+        "qwen_max_change": 0,
+        "whole_cold10": 102039023320,
+        "whole_warm10": 14782712047
+      }
+    }
+  }
+}

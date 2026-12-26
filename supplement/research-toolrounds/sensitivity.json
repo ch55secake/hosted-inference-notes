@@ -1,0 +1,176 @@
+{
+  "dev": {
+    "address_checks": {
+      "issue_views": {
+        "complete": 220645,
+        "different_lookup": 103627,
+        "displaced": 512,
+        "prefix_rows": 220227,
+        "prefix_shortened": 0,
+        "tail": 512,
+        "views": 514,
+        "wrong": 108305
+      },
+      "unique_raw_files": {
+        "complete": 189340,
+        "different_lookup": 87976,
+        "displaced": 444,
+        "prefix_rows": 188998,
+        "prefix_shortened": 0,
+        "tail": 444,
+        "views": 446,
+        "wrong": 91719
+      },
+      "unique_urls": {
+        "complete": 217893,
+        "different_lookup": 102270,
+        "displaced": 506,
+        "prefix_rows": 217466,
+        "prefix_shortened": 0,
+        "tail": 506,
+        "views": 508,
+        "wrong": 106879
+      }
+    },
+    "coverage": {
+      "all": {
+        "count": 1243,
+        "gain_vs_prefix": 337,
+        "gain_vs_sdk": 410,
+        "loss_vs_prefix": 220,
+        "loss_vs_sdk": 0,
+        "patch": 705,
+        "prefix": 588,
+        "sdk": 295
+      },
+      "first_requested_if_verified": {
+        "count": 319,
+        "gain_vs_prefix": 110,
+        "gain_vs_sdk": 124,
+        "loss_vs_prefix": 54,
+        "loss_vs_sdk": 0,
+        "patch": 187,
+        "prefix": 131,
+        "sdk": 63
+      },
+      "first_verified": {
+        "count": 340,
+        "gain_vs_prefix": 130,
+        "gain_vs_sdk": 144,
+        "loss_vs_prefix": 54,
+        "loss_vs_sdk": 0,
+        "patch": 207,
+        "prefix": 131,
+        "sdk": 63
+      },
+      "unique_per_issue": {
+        "count": 1213,
+        "gain_vs_prefix": 330,
+        "gain_vs_sdk": 400,
+        "loss_vs_prefix": 215,
+        "loss_vs_sdk": 0,
+        "patch": 682,
+        "prefix": 567,
+        "sdk": 282
+      }
+    },
+    "subsequent": {
+      "complete_tail_rows": 108305,
+      "confirmed_tail_rows": 17520,
+      "issues_any_tail_confirmed": 219,
+      "issues_full_tail_confirmed": 17,
+      "issues_requested": 343,
+      "issues_verified": 340,
+      "ranges": 1782,
+      "verified": 1243
+    },
+    "unique_repo_paths": 309
+  },
+  "test": {
+    "address_checks": {
+      "issue_views": {
+        "complete": 583449,
+        "different_lookup": 277274,
+        "displaced": 1347,
+        "prefix_rows": 578638,
+        "prefix_shortened": 17,
+        "tail": 1347,
+        "views": 1351,
+        "wrong": 287486
+      },
+      "unique_raw_files": {
+        "complete": 564263,
+        "different_lookup": 268135,
+        "displaced": 1296,
+        "prefix_rows": 559589,
+        "prefix_shortened": 17,
+        "tail": 1296,
+        "views": 1300,
+        "wrong": 277887
+      },
+      "unique_urls": {
+        "complete": 579965,
+        "different_lookup": 275605,
+        "displaced": 1339,
+        "prefix_rows": 575130,
+        "prefix_shortened": 17,
+        "tail": 1339,
+        "views": 1343,
+        "wrong": 285777
+      }
+    },
+    "coverage": {
+      "all": {
+        "count": 3323,
+        "gain_vs_prefix": 937,
+        "gain_vs_sdk": 1120,
+        "loss_vs_prefix": 598,
+        "loss_vs_sdk": 0,
+        "patch": 1927,
+        "prefix": 1588,
+        "sdk": 807
+      },
+      "first_requested_if_verified": {
+        "count": 910,
+        "gain_vs_prefix": 268,
+        "gain_vs_sdk": 320,
+        "loss_vs_prefix": 161,
+        "loss_vs_sdk": 0,
+        "patch": 528,
+        "prefix": 421,
+        "sdk": 208
+      },
+      "first_verified": {
+        "count": 979,
+        "gain_vs_prefix": 334,
+        "gain_vs_sdk": 386,
+        "loss_vs_prefix": 161,
+        "loss_vs_sdk": 0,
+        "patch": 595,
+        "prefix": 422,
+        "sdk": 209
+      },
+      "unique_per_issue": {
+        "count": 3214,
+        "gain_vs_prefix": 913,
+        "gain_vs_sdk": 1085,
+        "loss_vs_prefix": 576,
+        "loss_vs_sdk": 0,
+        "patch": 1855,
+        "prefix": 1518,
+        "sdk": 770
+      }
+    },
+    "subsequent": {
+      "complete_tail_rows": 287486,
+      "confirmed_tail_rows": 47603,
+      "issues_any_tail_confirmed": 602,
+      "issues_full_tail_confirmed": 47,
+      "issues_requested": 987,
+      "issues_verified": 979,
+      "ranges": 4737,
+      "verified": 3323
+    },
+    "unique_repo_paths": 1038
+  }
+}
