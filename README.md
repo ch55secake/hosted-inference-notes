@@ -93,7 +93,11 @@ We will test this rule on the 384 new problems before drawing a conclusion.
 A decoder can sometimes reconstruct the entire old text from earlier
 file views after the model has written the new text. On 5,003 development
 triggers, matching both ends recovered 2,084 complete suffixes. Fixing
-the old text to the new text’s line count recovered 985.
+the old text to the new text’s line count recovered 985. On held-out
+traces the two methods predicted 5,273 and 2,615 complete suffixes
+respectively in 13,362 attempts or abstentions. Counting partial
+prefixes reversed the ranking. A [follow-up on different repositories](supplement/research-inverse/transfer.md)
+tests a fallback suggested by those results.
 
 ## Contents
 
