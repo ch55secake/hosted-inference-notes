@@ -1,0 +1,245 @@
+{
+  "counts": {
+    "calls": 3509,
+    "empty": 1103,
+    "executions": 2447,
+    "limit_changes": 10,
+    "non_direct": 137,
+    "relaxed_active": 50,
+    "relaxed_aligned": 129,
+    "relaxed_chain_exit_polls": 75,
+    "relaxed_chain_exits": 71,
+    "relaxed_chain_polls": 130,
+    "relaxed_compatible": 119,
+    "relaxed_eligible": 173,
+    "relaxed_exit": 69,
+    "relaxed_hit_sessions": 23,
+    "relaxed_same_yield": 22,
+    "relaxed_within_10": 24,
+    "relaxed_within_30": 39,
+    "relaxed_within_300": 63,
+    "relaxed_within_5": 7,
+    "relaxed_zero": 24,
+    "running_launch": 460,
+    "sessions": 55,
+    "silent_launch": 173,
+    "sole_active": 49,
+    "sole_aligned": 107,
+    "sole_chain_exit_polls": 57,
+    "sole_chain_exits": 53,
+    "sole_chain_polls": 111,
+    "sole_compatible": 100,
+    "sole_eligible": 131,
+    "sole_exit": 51,
+    "sole_hit_sessions": 19,
+    "sole_same_yield": 13,
+    "sole_within_10": 12,
+    "sole_within_30": 21,
+    "sole_within_300": 45,
+    "sole_within_5": 4,
+    "sole_zero": 15,
+    "solo_command": 1719,
+    "solo_poll": 1041,
+    "speaking_active": 68,
+    "speaking_aligned": 156,
+    "speaking_chain_exit_polls": 83,
+    "speaking_chain_exits": 74,
+    "speaking_chain_polls": 143,
+    "speaking_compatible": 133,
+    "speaking_eligible": 219,
+    "speaking_exit": 65,
+    "speaking_hit_sessions": 21,
+    "speaking_same_yield": 25,
+    "speaking_within_10": 21,
+    "speaking_within_30": 41,
+    "speaking_within_300": 59,
+    "speaking_within_5": 4,
+    "speaking_zero": 25,
+    "writes": 1409
+  },
+  "relaxed": {
+    "active": 50,
+    "aligned": 129,
+    "chain_exit_polls": 75,
+    "chain_exits": 71,
+    "chain_polls": 130,
+    "clock_missing": 0,
+    "compatible": 119,
+    "eligible": 173,
+    "exit": 69,
+    "exit_per_eligible": {
+      "ci95": [
+        26.666666666666668,
+        58.992805755395686
+      ],
+      "delete_one": [
+        36.30573248407644,
+        45.45454545454545
+      ],
+      "undefined": 0,
+      "value": 39.884393063583815
+    },
+    "hit_sessions": 23,
+    "hit_tasks": 7,
+    "horizons": {
+      "1": 0,
+      "10": 24,
+      "30": 39,
+      "300": 63,
+      "5": 7
+    },
+    "maximum_task": 29,
+    "per_call": {
+      "ci95": [
+        0.6871463217461601,
+        2.9153963414634148
+      ],
+      "delete_one": [
+        1.5220700152207,
+        2.2794846382556986
+      ],
+      "undefined": 0,
+      "value": 1.9663721858079224
+    },
+    "same_yield": 22,
+    "seconds_at_risk_10": 1490,
+    "ten_per_call": {
+      "ci95": [
+        0.06459948320413436,
+        1.6955684007707128
+      ],
+      "delete_one": [
+        0.2630713581058862,
+        0.91324200913242
+      ],
+      "undefined": 0,
+      "value": 0.6839555428897122
+    },
+    "unknown": 0,
+    "zero": 24
+  },
+  "sole": {
+    "active": 49,
+    "aligned": 107,
+    "chain_exit_polls": 57,
+    "chain_exits": 53,
+    "chain_polls": 111,
+    "clock_missing": 0,
+    "compatible": 100,
+    "eligible": 131,
+    "exit": 51,
+    "exit_per_eligible": {
+      "ci95": [
+        31.092436974789916,
+        61.53846153846154
+      ],
+      "delete_one": [
+        35.77981651376147,
+        47.82608695652174
+      ],
+      "undefined": 0,
+      "value": 38.93129770992366
+    },
+    "hit_sessions": 19,
+    "hit_tasks": 7,
+    "horizons": {
+      "1": 0,
+      "10": 12,
+      "30": 21,
+      "300": 45,
+      "5": 4
+    },
+    "maximum_task": 29,
+    "per_call": {
+      "ci95": [
+        0.3486750348675035,
+        2.4777636594663277
+      ],
+      "delete_one": [
+        0.837138508371385,
+        1.7695919104369808
+      ],
+      "undefined": 0,
+      "value": 1.4534055286406384
+    },
+    "same_yield": 13,
+    "seconds_at_risk_10": 1190,
+    "ten_per_call": {
+      "ci95": [
+        0.03996003996003996,
+        0.89086859688196
+      ],
+      "delete_one": [
+        0.1315356790529431,
+        0.45662100456621
+      ],
+      "undefined": 0,
+      "value": 0.3419777714448561
+    },
+    "unknown": 0,
+    "zero": 15
+  },
+  "speaking": {
+    "active": 68,
+    "aligned": 156,
+    "chain_exit_polls": 83,
+    "chain_exits": 74,
+    "chain_polls": 143,
+    "clock_missing": 0,
+    "compatible": 133,
+    "eligible": 219,
+    "exit": 65,
+    "exit_per_eligible": {
+      "ci95": [
+        18.26923076923077,
+        44.881889763779526
+      ],
+      "delete_one": [
+        25.53191489361702,
+        34.01360544217687
+      ],
+      "undefined": 0,
+      "value": 29.680365296803654
+    },
+    "hit_sessions": 21,
+    "hit_tasks": 7,
+    "horizons": {
+      "1": 0,
+      "10": 21,
+      "30": 41,
+      "300": 59,
+      "5": 4
+    },
+    "maximum_task": 29,
+    "per_call": {
+      "ci95": [
+        0.6077606358111267,
+        3.5373731159643187
+      ],
+      "delete_one": [
+        1.183821111476488,
+        2.239075478512098
+      ],
+      "undefined": 0,
+      "value": 1.8523795953263038
+    },
+    "same_yield": 25,
+    "seconds_at_risk_10": 1980,
+    "ten_per_call": {
+      "ci95": [
+        0.03827751196172249,
+        1.609442060085837
+      ],
+      "delete_one": [
+        0.19730351857941467,
+        0.7990867579908676
+      ],
+      "undefined": 0,
+      "value": 0.5984611000284982
+    },
+    "unknown": 0,
+    "zero": 25
+  },
+  "tasks": 11,
+  "valid_calls": true
+}
