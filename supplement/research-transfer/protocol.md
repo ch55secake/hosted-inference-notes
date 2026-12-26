@@ -1,0 +1,25 @@
+# Zero2Repo transfer of the two-attempt ordering rule
+
+26 December 2026. This is an external check of the direction found in the submitted-system comparison on Terminal-Bench. The benchmark, tasks and model generations change. Before this freeze, only release documentation, case labels, index schema, coverage and token-accounting identities were inspected. The Terminal-Bench analysis motivated this test. No individual Zero2Repo outcome or association with resource use was examined. There is no development split or parameter selection on this archive.
+
+## Fixed population
+
+Use the [public index](https://huggingface.co/datasets/Amorth710/Zero2repo_Trajectory/blob/df4217feaee3921e169986d3b462efe3d50c58d7/runs.jsonl), SHA-256 `79524fbd6eefe05d7b875d7124d03ed7faa6ad6939ef1d1a1de78a5aec5abf53`. Use only Claude Sonnet 5.5 and Opus 5.5 with Claude Code 2.1.280. Require each requested and resolved ID to equal `anthropic/claude-sonnet-5-5` or `anthropic/claude-opus-5-5` as appropriate. These are index labels. Do not infer per-step identity or serving weights.
+
+Public case headings and project or directory labels at [the benchmark revision](https://github.com/Gradient-Data/Zero2Repo/tree/683e9a17b14631b84085685d7bfd129d09dd8e9d/benchmark/cases) were screened for scope. Set aside credential, signing, protocol and binary-analysis subjects 002, 004, 007, 009, 018, 037 and 041. Also set aside 014, 017, 026, 028, 031, 034 and 062 for uncertain topics or potential navigation, control and infrastructure sensitivity. No finding of harmful content is implied. Use all [50 listed cases](cases.txt) in file order with all three attempts per model, 300 records. Do not access source archives or native sessions. The trajectory card specifies license “other”. Release only code, hashes and derived numerical summaries.
+
+## Endpoints
+
+Use the publisher's final binary `reward`, including reviewed failures, with no postselection on timeliness, completion or rejudging. No alternative flag substitutes for this grade. Stop and document a protocol deviation if IDs, slots, usage or binary rewards fail validation. Keep missing quantities unknown.
+
+The primary endpoint is the proportional reduction in **standardized token cost per success** for Sonnet then Opus against Opus then Sonnet. These runs carry no observed dollar charge in the index. Apply [standard USD prices per million tokens](https://platform.claude.com/docs/en/about-claude/pricing) checked on 26 December 2026. In the order fresh input, cache read, five-minute cache write and output, use (2, 0.10, 2.50, 10) for Sonnet and (4, 0.20, 5, 20) for Opus. Require `token_usage.complete` and total tokens equal to the sum of those four disjoint counters. Do not add reasoning separately. Repeat using one-hour writes at 4 and 8 respectively. Report `solve_seconds`, output tokens, attempts, success and first-only references separately. These are archive order counterfactuals. They cannot recover an invoice, routing or actual redeployment time.
+
+## Computation
+
+Evaluate every one of the nine cross-pairs on each case. Pay for the first slot and the second only on first failure. Require identical success indicators in reverse order for every pair. Average equally within case, then equally across cases. Verify by the independent product formula using each model's mean cost and pass fraction. Compute cost per success as the ratio of aggregate spending to aggregate successes. Interpret a ratio with zero denominator as undefined. Report the arbitrary same-attempt pairing separately.
+
+Use 10,000 paired case bootstrap draws of size 50 with Python `random.Random(261230).choices` in file order. Take the 250th and 9,750th sorted proportional reductions. Count undefined draws and withhold any affected interval. Report signs by case and leave-one-case-out range. Count a favorable transfer only with exact pairwise success agreement and a strictly positive primary lower endpoint. Also report whether the point and lower endpoint exceed 10%. A common union of successes does not guarantee improvement over either single model.
+
+## Stopping rules and clean starts
+
+Assume a fresh, independent copy of the original task for every second attempt. It receives no first result, state or feedback. No policy knows the second grade. The primary rule can observe a reliable first pass/fail decision after attempt one. For a contrasting rule stop on the first timely submission flag `submitted`, regardless of grade, and otherwise run the second attempt. Score the selected output by its final reward. If the flag is absent or malformed, report the flag comparison unavailable. For both rules report both cross-system orders, their costs and timing, their achieved success rates and missed successes relative to reliable checking. Include two-attempt same-model controls over the six ordered pairs of distinct slots. The reliable-flag pass-union identity need not hold under the submission flag. A new execution need not reproduce the archived outcomes.
