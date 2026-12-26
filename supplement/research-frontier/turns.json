@@ -1,0 +1,284 @@
+{
+  "dev": {
+    "A": {
+      "agent_id": 0,
+      "all_identifiers_distinct": 55,
+      "calls": 3509,
+      "delegation_markers": 0,
+      "distinct": 3509,
+      "either": 0,
+      "embedded": 0,
+      "nonbool": 0,
+      "sessions_with_either": 0,
+      "sessions_with_marker": 0,
+      "sidechain": 0,
+      "tagged": 3509
+    },
+    "O": {
+      "agent_id": 1056,
+      "calls": 5952,
+      "delegation_markers": 33,
+      "distinct": 0,
+      "either": 1056,
+      "embedded": 0,
+      "nonbool": 0,
+      "sessions_with_either": 3,
+      "sessions_with_marker": 3,
+      "sidechain": 1056,
+      "tagged": 0
+    },
+    "S": {
+      "agent_id": 61,
+      "calls": 5072,
+      "delegation_markers": 2,
+      "distinct": 0,
+      "either": 61,
+      "embedded": 0,
+      "nonbool": 0,
+      "sessions_with_either": 2,
+      "sessions_with_marker": 2,
+      "sidechain": 61,
+      "tagged": 0
+    },
+    "complete": {
+      "AS": 80.56363636363636,
+      "SA": 108.98545454545454,
+      "least_extra": 28.421818181818182,
+      "n": 11,
+      "pairing": {
+        "maximum": {
+          "exact": [
+            829,
+            3027
+          ],
+          "iterations": 2,
+          "pct": 27.386851668318467,
+          "wins_here": 0.7636363636363637
+        },
+        "minimum": {
+          "exact": [
+            164,
+            659
+          ],
+          "iterations": 2,
+          "pct": 24.88619119878604,
+          "wins_here": 0.7818181818181819
+        },
+        "wins": [
+          0.7636363636363637,
+          0.8
+        ]
+      },
+      "pct": 26.078542591171466,
+      "proportional_extra": 0.6042987474872429,
+      "uniform_extra": 42.24864864864865
+    },
+    "exclude_retries": {
+      "AS": 81.275,
+      "SA": 116.905,
+      "least_extra": 35.63,
+      "n": 10,
+      "pairing": {
+        "maximum": {
+          "exact": [
+            7394,
+            23509
+          ],
+          "iterations": 2,
+          "pct": 31.45178442298694,
+          "wins_here": 0.84
+        },
+        "minimum": {
+          "exact": [
+            6878,
+            23229
+          ],
+          "iterations": 2,
+          "pct": 29.609539799388696,
+          "wins_here": 0.86
+        },
+        "wins": [
+          0.84,
+          0.88
+        ]
+      },
+      "pct": 30.477738334545144,
+      "proportional_extra": 0.6863802735503757,
+      "uniform_extra": 48.476190476190474
+    },
+    "exclude_sonnet_side": {
+      "AS": 80.56363636363636,
+      "SA": 107.87636363636364,
+      "least_extra": 27.312727272727273,
+      "n": 11,
+      "pairing": {
+        "maximum": {
+          "exact": [
+            1597,
+            5993
+          ],
+          "iterations": 2,
+          "pct": 26.647755715000834,
+          "wins_here": 0.7636363636363637
+        },
+        "minimum": {
+          "exact": [
+            283,
+            1174
+          ],
+          "iterations": 2,
+          "pct": 24.105621805792165,
+          "wins_here": 0.7818181818181819
+        },
+        "wins": [
+          0.7636363636363637,
+          0.8
+        ]
+      },
+      "pct": 25.318546484190655,
+      "proportional_extra": 0.5807174887892377,
+      "uniform_extra": 40.6
+    }
+  },
+  "test": {
+    "A": {
+      "agent_id": 0,
+      "all_identifiers_distinct": 200,
+      "calls": 9612,
+      "delegation_markers": 0,
+      "distinct": 9612,
+      "either": 0,
+      "embedded": 0,
+      "nonbool": 0,
+      "sessions_with_either": 0,
+      "sessions_with_marker": 0,
+      "sidechain": 0,
+      "tagged": 9612
+    },
+    "O": {
+      "agent_id": 424,
+      "calls": 13059,
+      "delegation_markers": 42,
+      "distinct": 0,
+      "either": 424,
+      "embedded": 0,
+      "nonbool": 0,
+      "sessions_with_either": 13,
+      "sessions_with_marker": 13,
+      "sidechain": 424,
+      "tagged": 0
+    },
+    "S": {
+      "agent_id": 42,
+      "calls": 13083,
+      "delegation_markers": 2,
+      "distinct": 0,
+      "either": 42,
+      "embedded": 0,
+      "nonbool": 0,
+      "sessions_with_either": 2,
+      "sessions_with_marker": 2,
+      "sidechain": 42,
+      "tagged": 0
+    },
+    "complete": {
+      "AS": 57.261,
+      "SA": 76.643,
+      "least_extra": 19.382,
+      "n": 40,
+      "pairing": {
+        "maximum": {
+          "exact": [
+            4028,
+            15441
+          ],
+          "iterations": 2,
+          "pct": 26.08639336830516,
+          "wins_here": 0.845
+        },
+        "minimum": {
+          "exact": [
+            3724,
+            15227
+          ],
+          "iterations": 2,
+          "pct": 24.45655743087936,
+          "wins_here": 0.85
+        },
+        "wins": [
+          0.84,
+          0.865
+        ]
+      },
+      "pct": 25.288676069569302,
+      "proportional_extra": 0.5262271937445699,
+      "uniform_extra": 26.370068027210884
+    },
+    "exclude_retries": {
+      "AS": 57.84815789473684,
+      "SA": 77.15026315789474,
+      "least_extra": 19.302105263157895,
+      "n": 38,
+      "pairing": {
+        "maximum": {
+          "exact": [
+            5004,
+            19613
+          ],
+          "iterations": 2,
+          "pct": 25.513689899556418,
+          "wins_here": 0.8421052631578947
+        },
+        "minimum": {
+          "exact": [
+            14276,
+            58427
+          ],
+          "iterations": 2,
+          "pct": 24.433908980437128,
+          "wins_here": 0.8473684210526315
+        },
+        "wins": [
+          0.8421052631578947,
+          0.8578947368421053
+        ]
+      },
+      "pct": 25.018845656630432,
+      "proportional_extra": 0.5010656902393704,
+      "uniform_extra": 25.33609671848014
+    },
+    "exclude_sonnet_side": {
+      "AS": 57.153,
+      "SA": 76.433,
+      "least_extra": 19.28,
+      "n": 40,
+      "pairing": {
+        "maximum": {
+          "exact": [
+            4013,
+            15399
+          ],
+          "iterations": 2,
+          "pct": 26.06013377492045,
+          "wins_here": 0.845
+        },
+        "minimum": {
+          "exact": [
+            3697,
+            15185
+          ],
+          "iterations": 2,
+          "pct": 24.346394468225224,
+          "wins_here": 0.85
+        },
+        "wins": [
+          0.84,
+          0.865
+        ]
+      },
+      "pct": 25.22470660578546,
+      "proportional_extra": 0.5234578627280626,
+      "uniform_extra": 26.231292517006803
+    }
+  }
+}

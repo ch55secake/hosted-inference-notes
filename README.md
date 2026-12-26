@@ -17,29 +17,27 @@ creates a PDF-only ZIP.
 
 ## Frontier coding research · 26 December
 
-This series uses recorded runs of recent coding agents.
-[Which coding agent should try first?](supplement/research-frontier/protocol.md)
-compares both orders of two clean attempts when a reliable automatic
-check is available. The Terminal-Bench 4.1 study reserves 40 tasks
-for Claude Sonnet 5.6 and Opus 5.6 in Claude Code and GPT-6.3 Astra in
-Codex, with five trials per system on each task. Development logs
-include differences between the model requested by a job and the
-model named in the trace. The [identity audit](supplement/research-frontier/identity.md)
-defines which records can support a model-specific comparison.
+These studies use recent Claude and GPT-6.3 Astra coding runs.
+They distinguish archived comparisons from measured local changes.
 
-In the [40-task replay](supplement/research-frontier/results-test.json),
-trying Sonnet before Opus cut estimated spend per pass from $13.83 to
-$9.60 against the reverse order. Either order solves 84.4% by construction
-under a reliable verifier. The cheaper order took 25.9% more serial agent
-time. Restricting to consistent 5.6 names left 39 tasks and a 25.7% saving.
-See the [765-trial audit](supplement/research-claude-bench/README.md)
-and the [follow-up comparisons](supplement/research-frontier/robustness.md).
-All amounts are estimates from recorded runs.
+[30 · How much can retry order save in coding agents?](preprints/30-verified-retries.pdf)
+With a reliable check and two clean attempts, trying Sonnet before Opus
+cut estimated spend per pass from $13.83 to $9.60 on 40 Terminal-Bench
+tasks. Both orders pass 84.4% by construction. The cheaper order took
+25.9% more serial agent time. Requiring consistent 5.6 labels throughout
+left 39 tasks and a 25.7% saving. See the [765-trial audit](supplement/research-claude-bench/README.md).
 
-The [Zero2Repo transfer](supplement/research-transfer/protocol.md)
-checks the two orders with Claude 5.5 on 50 repository construction
-projects. A [separate comparison](supplement/research-transfer/astra.md)
-checks time with GPT-6.3 Astra.
+In a separate replay, Astra before Sonnet used 57.26 recorded inferences
+per task against 76.64 in reverse at the same 85% pass rate. The logs
+cannot verify the number of requests received by a provider.
+
+The [50-project transfer](supplement/research-transfer/README.md)
+found a 0.52% standardized cost saving on Claude 5.5. Pairs with
+two failures consumed 96.8% of the reference spend. Even an order chosen
+with perfect hindsight could save at most 1.31% across all empirical
+pairings. Two Astra tries were faster and passed more often than either
+mixed Astra and Sonnet order. The [offline audit](supplement/research-frontier/README.md)
+computes these bounds on a team's own trial records.
 
 [32 · Can specification length guide reasoning effort?](preprints/32-reasoning-effort.pdf)
 On 110 held-out TestSuiteBench applications, selecting low or medium

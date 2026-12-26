@@ -1,0 +1,4243 @@
+{
+  "consistent": {
+    "charge_per_attempt": 50.14292670651163,
+    "execution_hour_value": 8.13909431946755,
+    "matching": {
+      "maximum": {
+        "exact": [
+          2667841175,
+          9343330639
+        ],
+        "iterations": 2,
+        "pct": 28.55342787361247,
+        "wins_here": 0.8512820512820513
+      },
+      "minimum": {
+        "exact": [
+          6328395721,
+          27914651265
+        ],
+        "iterations": 2,
+        "pct": 22.6705168584165,
+        "wins_here": 0.8256410256410256
+      },
+      "wins": [
+        0.8205128205128205,
+        0.8564102564102564
+      ]
+    },
+    "rows": {
+      "O": {
+        "attempts": 1.0,
+        "calls": 59.30384615384615,
+        "calls_per_pass": 75.70703764320785,
+        "execution": 2762.5922190641027,
+        "execution_per_pass": 3526.713471145663,
+        "output": 261639.87307692308,
+        "spend": 10.02115133051282,
+        "spend_per_pass": 12.792959145335516,
+        "whole": 2969.437176897436,
+        "wins": 0.7833333333333333
+      },
+      "OS": {
+        "attempts": 1.2166666666666666,
+        "calls": 69.97051282051282,
+        "calls_per_pass": 83.29822954822954,
+        "execution": 3113.393097075128,
+        "execution_per_pass": 3706.420353660867,
+        "output": 299061.28615384613,
+        "spend": 10.754294568692307,
+        "spend_per_pass": 12.802731629395604,
+        "whole": 3364.181492184359,
+        "wins": 0.84
+      },
+      "S": {
+        "attempts": 1.0,
+        "calls": 65.23076923076923,
+        "calls_per_pass": 89.5774647887324,
+        "execution": 3484.7850032307692,
+        "execution_per_pass": 4785.444194577465,
+        "output": 190289.3230769231,
+        "spend": 4.716912712307693,
+        "spend_per_pass": 6.477450555633803,
+        "whole": 3697.5689800153846,
+        "wins": 0.7282051282051282
+      },
+      "SO": {
+        "attempts": 1.2717948717948717,
+        "calls": 81.63025641025641,
+        "calls_per_pass": 97.17887667887668,
+        "execution": 4336.065053749231,
+        "execution_per_pass": 5161.982206844323,
+        "output": 276699.23743589746,
+        "spend": 7.99000501948718,
+        "spend_per_pass": 9.511910737484737,
+        "whole": 4603.89330694,
+        "wins": 0.84
+      }
+    },
+    "saving_pct": 25.704052753515548,
+    "slots": {
+      "O": 187,
+      "S": 195
+    },
+    "tasks": 39,
+    "trial_hour_value": 8.027222342073093
+  },
+  "header": {
+    "charge_per_attempt": 59.42625776772727,
+    "execution_hour_value": 12.3011527585455,
+    "matching": {
+      "maximum": {
+        "exact": [
+          47661203431,
+          150391476659
+        ],
+        "iterations": 2,
+        "pct": 31.69142593038551,
+        "wins_here": 0.8512820512820513
+      },
+      "minimum": {
+        "exact": [
+          117859514213,
+          449447141177
+        ],
+        "iterations": 2,
+        "pct": 26.223220355646873,
+        "wins_here": 0.8256410256410256
+      },
+      "wins": [
+        0.8205128205128205,
+        0.8564102564102564
+      ]
+    },
+    "rows": {
+      "O": {
+        "attempts": 1.0,
+        "calls": 63.697435897435895,
+        "calls_per_pass": 81.18300653594771,
+        "execution": 3019.5225438051284,
+        "execution_per_pass": 3848.4110852418303,
+        "output": 279920.9948717949,
+        "spend": 10.811179971205128,
+        "spend_per_pass": 13.778954865261438,
+        "whole": 3231.006517671795,
+        "wins": 0.7846153846153846
+      },
+      "OS": {
+        "attempts": 1.2153846153846153,
+        "calls": 74.34051282051281,
+        "calls_per_pass": 88.5006105006105,
+        "execution": 3369.2826718276924,
+        "execution_per_pass": 4011.0507997948716,
+        "output": 317201.5364102564,
+        "spend": 11.542096324435898,
+        "spend_per_pass": 13.740590862423687,
+        "whole": 3624.4240893271794,
+        "wins": 0.84
+      },
+      "S": {
+        "attempts": 1.0,
+        "calls": 65.23076923076923,
+        "calls_per_pass": 89.5774647887324,
+        "execution": 3484.7850032307692,
+        "execution_per_pass": 4785.444194577465,
+        "output": 190289.3230769231,
+        "spend": 4.716912712307693,
+        "spend_per_pass": 6.477450555633803,
+        "whole": 3697.5689800153846,
+        "wins": 0.7282051282051282
+      },
+      "SO": {
+        "attempts": 1.2717948717948717,
+        "calls": 82.9302564102564,
+        "calls_per_pass": 98.72649572649573,
+        "execution": 4350.337196905641,
+        "execution_per_pass": 5178.972853459097,
+        "output": 282984.6194871795,
+        "spend": 8.18984588625641,
+        "spend_per_pass": 9.74981653125763,
+        "whole": 4617.0201476758975,
+        "wins": 0.84
+      }
+    },
+    "saving_pct": 29.043687939793063,
+    "slots": {
+      "O": 195,
+      "S": 195
+    },
+    "tasks": 39,
+    "trial_hour_value": 12.158119585446107
+  },
+  "no_retry": {
+    "charge_per_attempt": 140.5500505704762,
+    "execution_hour_value": 15.953321328689281,
+    "matching": {
+      "maximum": {
+        "exact": [
+          160040437273,
+          470781934657
+        ],
+        "iterations": 2,
+        "pct": 33.99460036409457,
+        "wins_here": 0.85
+      },
+      "minimum": {
+        "exact": [
+          134635794893,
+          469081496007
+        ],
+        "iterations": 2,
+        "pct": 28.70200509699723,
+        "wins_here": 0.83375
+      },
+      "wins": [
+        0.82875,
+        0.855
+      ]
+    },
+    "rows": {
+      "O": {
+        "attempts": 1.0,
+        "calls": 65.465,
+        "calls_per_pass": 85.57516339869281,
+        "execution": 3036.48777620125,
+        "execution_per_pass": 3969.2650669297386,
+        "output": 281501.90875,
+        "spend": 10.909663650675,
+        "spend_per_pass": 14.260998236176471,
+        "whole": 3248.3634520625,
+        "wins": 0.765
+      },
+      "OS": {
+        "attempts": 1.235,
+        "calls": 77.6505,
+        "calls_per_pass": 92.05749851807943,
+        "execution": 3423.88388719425,
+        "execution_per_pass": 4059.1391667981625,
+        "output": 323679.90625,
+        "spend": 11.744253459175,
+        "spend_per_pass": 13.92324061550089,
+        "whole": 3683.872915825,
+        "wins": 0.8435
+      },
+      "S": {
+        "attempts": 1.0,
+        "calls": 65.185,
+        "calls_per_pass": 88.23688663282572,
+        "execution": 3421.4065445925,
+        "execution_per_pass": 4631.345576436548,
+        "output": 190478.5925,
+        "spend": 4.6947795665,
+        "spend_per_pass": 6.355031562098139,
+        "whole": 3634.77891677125,
+        "wins": 0.73875
+      },
+      "SO": {
+        "attempts": 1.26125,
+        "calls": 82.27225,
+        "calls_per_pass": 97.53675163011263,
+        "execution": 4256.43652656375,
+        "execution_per_pass": 5046.16067168198,
+        "output": 280043.3065,
+        "spend": 8.0548146317,
+        "spend_per_pass": 9.549276386129224,
+        "whole": 4522.04753257375,
+        "wins": 0.8435
+      }
+    },
+    "saving_pct": 31.414843355519444,
+    "slots": {
+      "O": 196,
+      "S": 196
+    },
+    "tasks": 40,
+    "trial_hour_value": 15.846315926901168
+  },
+  "submitted": {
+    "alternatives": {
+      "O": [
+        "SO",
+        "SOO",
+        "SOS",
+        "SS",
+        "SSO",
+        "SSS",
+        "SSSS",
+        "SSSSS"
+      ],
+      "OO": [
+        "OS",
+        "OSS",
+        "SO",
+        "SOO",
+        "SOS",
+        "SSO",
+        "SSS",
+        "SSSS",
+        "SSSSS"
+      ],
+      "OOO": [
+        "OOS",
+        "OSO",
+        "OSS",
+        "SOO",
+        "SOS",
+        "SSO",
+        "SSSSS"
+      ],
+      "OOOO": [
+        "OOS",
+        "OSO",
+        "OSS",
+        "SOO",
+        "SOS",
+        "SSO"
+      ],
+      "OOOOO": [],
+      "OOS": [
+        "OSO",
+        "SOO"
+      ],
+      "OS": [
+        "SO",
+        "SOO",
+        "SOS",
+        "SSO",
+        "SSSS",
+        "SSSSS"
+      ],
+      "OSO": [
+        "SOO"
+      ],
+      "OSS": [
+        "SOO",
+        "SOS",
+        "SSO"
+      ],
+      "S": [],
+      "SO": [
+        "SSO",
+        "SSSS",
+        "SSSSS"
+      ],
+      "SOO": [],
+      "SOS": [
+        "SSO"
+      ],
+      "SS": [],
+      "SSO": [],
+      "SSS": [],
+      "SSSS": [],
+      "SSSSS": []
+    },
+    "astra_calls": {
+      "maximum": {
+        "exact": [
+          4028,
+          15441
+        ],
+        "iterations": 2,
+        "pct": 26.08639336830516,
+        "wins_here": 0.845
+      },
+      "minimum": {
+        "exact": [
+          3724,
+          15227
+        ],
+        "iterations": 2,
+        "pct": 24.45655743087936,
+        "wins_here": 0.85
+      },
+      "wins": [
+        0.84,
+        0.865
+      ]
+    },
+    "astra_timing": {
+      "maximum": {
+        "exact": [
+          237796825924,
+          374390427393
+        ],
+        "iterations": 3,
+        "pct": 63.51573344966515,
+        "wins_here": 0.845
+      },
+      "minimum": {
+        "exact": [
+          465605531929,
+          741679670322
+        ],
+        "iterations": 3,
+        "pct": 62.77717329461889,
+        "wins_here": 0.85
+      },
+      "wins": [
+        0.84,
+        0.865
+      ]
+    },
+    "charge_per_attempt": 102.00062361214286,
+    "claude_calls": {
+      "maximum": {
+        "exact": [
+          -679,
+          15506
+        ],
+        "iterations": 2,
+        "pct": -4.3789500838385145,
+        "wins_here": 0.85
+      },
+      "minimum": {
+        "exact": [
+          -766,
+          7667
+        ],
+        "iterations": 2,
+        "pct": -9.990869962175557,
+        "wins_here": 0.84
+      },
+      "wins": [
+        0.825,
+        0.86
+      ]
+    },
+    "execution_hour_value": 14.556411499774693,
+    "gated": [
+      {
+        "OS": {
+          "per_true_pass": 13.827074798015403,
+          "spend": 11.670051129525,
+          "true": 0.844,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 9.597191117417061,
+          "spend": 8.1000293031,
+          "true": 0.844,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.891334131940539,
+          "spend": 11.709144453154,
+          "true": 0.84291,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 9.694308807477231,
+          "spend": 8.17482284499325,
+          "true": 0.84326,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.150042034070717,
+          "spend": 11.86551774767,
+          "true": 0.83855,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 10.084490078027192,
+          "spend": 8.47399701256625,
+          "true": 0.8403,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.477234864740128,
+          "spend": 12.060984365815,
+          "true": 0.8331,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 10.576099356959718,
+          "spend": 8.8479647220325,
+          "true": 0.8366,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.485012819406183,
+          "spend": 12.64738422025,
+          "true": 0.81675,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 12.077368686167475,
+          "spend": 9.96986785043125,
+          "true": 0.8255,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.257400013901204,
+          "spend": 13.624717310975,
+          "true": 0.7895,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 14.67125947678129,
+          "spend": 11.8397063977625,
+          "true": 0.807,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 21.1964401257483,
+          "spend": 15.579383492425,
+          "true": 0.735,
+          "wrong_stop": 0.0
+        },
+        "SO": {
+          "per_true_pass": 20.23296557457792,
+          "spend": 15.579383492425,
+          "true": 0.77,
+          "wrong_stop": 0.0
+        },
+        "false_accept": 0.0,
+        "false_reject": 1.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.829667313247397,
+          "spend": 11.662005258569,
+          "true": 0.84326,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 9.569429956524422,
+          "spend": 8.066168204654,
+          "true": 0.84291,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.89398646615054,
+          "spend": 11.701098582198,
+          "true": 0.84217,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 9.666648950386799,
+          "spend": 8.14096174654725,
+          "true": 0.84217,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.15293667623208,
+          "spend": 11.857471876714,
+          "true": 0.83781,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 10.057239444382514,
+          "spend": 8.44013591412025,
+          "true": 0.83921,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.480439346988081,
+          "spend": 12.052938494859,
+          "true": 0.83236,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 10.549369395442904,
+          "spend": 8.8141036235865,
+          "true": 0.83551,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.489195413406698,
+          "spend": 12.639338349294,
+          "true": 0.81601,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 12.05226374253739,
+          "spend": 9.93600675198525,
+          "true": 0.82441,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.263389928519448,
+          "spend": 13.616671440019,
+          "true": 0.78876,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 14.649086497644278,
+          "spend": 11.8058452993165,
+          "true": 0.80591,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 21.206844471262222,
+          "spend": 15.571337621469,
+          "true": 0.73426,
+          "wrong_stop": 0.0023
+        },
+        "SO": {
+          "per_true_pass": 20.217609855482436,
+          "spend": 15.545522393979,
+          "true": 0.76891,
+          "wrong_stop": 0.00265
+        },
+        "false_accept": 0.01,
+        "false_reject": 1.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.840083035517077,
+          "spend": 11.629821774745,
+          "true": 0.8403,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 9.457663598914793,
+          "spend": 7.93072381087,
+          "true": 0.83855,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.904642578584621,
+          "spend": 11.668915098374,
+          "true": 0.83921,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 9.555289806475514,
+          "spend": 8.00551735276325,
+          "true": 0.83781,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.164566560328202,
+          "spend": 11.82528839289,
+          "true": 0.83485,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 9.947525328305984,
+          "spend": 8.30469152033625,
+          "true": 0.83485,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.493314457481311,
+          "spend": 12.020755011035,
+          "true": 0.8294,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 10.441748456719605,
+          "spend": 8.6786592298025,
+          "true": 0.83115,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.50600192542894,
+          "spend": 12.60715486547,
+          "true": 0.81305,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 11.951176584600024,
+          "spend": 9.80056235820125,
+          "true": 0.82005,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.287462402895137,
+          "spend": 13.584487956195,
+          "true": 0.7858,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 14.559791535814984,
+          "spend": 11.6704009055325,
+          "true": 0.80155,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 21.248672415759607,
+          "spend": 15.539154137645,
+          "true": 0.7313,
+          "wrong_stop": 0.0115
+        },
+        "SO": {
+          "per_true_pass": 20.15574913373226,
+          "spend": 15.410078000195,
+          "true": 0.76455,
+          "wrong_stop": 0.01325
+        },
+        "false_accept": 0.05,
+        "false_reject": 1.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.853206335124312,
+          "spend": 11.589592419965,
+          "true": 0.8366,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 9.31631054932181,
+          "spend": 7.76141831864,
+          "true": 0.8331,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.91806889635552,
+          "spend": 11.628685743594,
+          "true": 0.83551,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 9.414450310602684,
+          "spend": 7.83621186053325,
+          "true": 0.83236,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.179220403188353,
+          "spend": 11.78505903811,
+          "true": 0.83115,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 9.808760583682481,
+          "spend": 8.13538602810625,
+          "true": 0.8294,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.509538157024343,
+          "spend": 11.980525656255,
+          "true": 0.8257,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 10.30562400093557,
+          "spend": 8.5093537375725,
+          "true": 0.8257,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.527182937777228,
+          "spend": 12.56692551069,
+          "true": 0.80935,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 11.823295931710348,
+          "spend": 9.63125686597125,
+          "true": 0.8146,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.3178092333653,
+          "spend": 13.544258601415,
+          "true": 0.7821,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 14.446797403972491,
+          "spend": 11.5010954133025,
+          "true": 0.7961,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 21.301435930270753,
+          "spend": 15.498924782865,
+          "true": 0.7276,
+          "wrong_stop": 0.023
+        },
+        "SO": {
+          "per_true_pass": 20.07742393355948,
+          "spend": 15.240772507965,
+          "true": 0.7591,
+          "wrong_stop": 0.0265
+        },
+        "false_accept": 0.1,
+        "false_reject": 1.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.893282078285887,
+          "spend": 11.468904355625,
+          "true": 0.8255,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 8.88093277251301,
+          "spend": 7.25350184195,
+          "true": 0.81675,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.959070946803168,
+          "spend": 11.507997679254,
+          "true": 0.82441,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 8.980644089953861,
+          "spend": 7.32829538384325,
+          "true": 0.81601,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.223975335369795,
+          "spend": 11.66437097377,
+          "true": 0.82005,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 9.381304411064818,
+          "spend": 7.62746955141625,
+          "true": 0.81305,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.559093532917997,
+          "spend": 11.859837591915,
+          "true": 0.8146,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 9.886251017337987,
+          "spend": 8.0014372608825,
+          "true": 0.80935,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.591904098152208,
+          "spend": 12.44623744635,
+          "true": 0.79825,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 11.429176810875353,
+          "spend": 9.12334038928125,
+          "true": 0.79825,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.410597324351492,
+          "spend": 13.423570537075,
+          "true": 0.771,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 14.09833784753126,
+          "spend": 10.9931789366125,
+          "true": 0.77975,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 21.462996117969297,
+          "spend": 15.378236718525,
+          "true": 0.7165,
+          "wrong_stop": 0.0575
+        },
+        "SO": {
+          "per_true_pass": 19.835551708212723,
+          "spend": 14.732856031275,
+          "true": 0.74275,
+          "wrong_stop": 0.06625
+        },
+        "false_accept": 0.25,
+        "false_reject": 1.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 13.962524884417595,
+          "spend": 11.267757581725,
+          "true": 0.807,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 8.115230374667512,
+          "spend": 6.4069743808,
+          "true": 0.7895,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.029917615309401,
+          "spend": 11.306850905354,
+          "true": 0.80591,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 8.217668140744015,
+          "spend": 6.48176792269325,
+          "true": 0.78876,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.301321439548374,
+          "spend": 11.46322419987,
+          "true": 0.80155,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 8.629348549588,
+          "spend": 6.78094209026625,
+          "true": 0.7858,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.64475671148725,
+          "spend": 11.658690818015,
+          "true": 0.7961,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 9.14833115935622,
+          "spend": 7.1549097997325,
+          "true": 0.7821,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.703867486309715,
+          "spend": 12.24509067245,
+          "true": 0.77975,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 10.735165924943255,
+          "spend": 8.27681292813125,
+          "true": 0.771,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.57132726003322,
+          "spend": 13.222423763175,
+          "true": 0.7525,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 13.48392222652824,
+          "spend": 10.1466514754625,
+          "true": 0.7525,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 21.743681869090256,
+          "spend": 15.177089944625,
+          "true": 0.698,
+          "wrong_stop": 0.115
+        },
+        "SO": {
+          "per_true_pass": 19.40786662491265,
+          "spend": 13.886328570125,
+          "true": 0.7155,
+          "wrong_stop": 0.1325
+        },
+        "false_accept": 0.5,
+        "false_reject": 1.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.11099225185065,
+          "spend": 10.865464033925,
+          "true": 0.77,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 6.413495861904762,
+          "spend": 4.7139194585,
+          "true": 0.735,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 0.0
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.181838391429427,
+          "spend": 10.904557357554,
+          "true": 0.76891,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 6.521821970954771,
+          "spend": 4.78871300039325,
+          "true": 0.73426,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 0.01
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.467243021476685,
+          "spend": 11.06093065207,
+          "true": 0.76455,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 6.957318703632231,
+          "spend": 5.08788716796625,
+          "true": 0.7313,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 0.05
+      },
+      {
+        "OS": {
+          "per_true_pass": 14.828609234903174,
+          "spend": 11.256397270215,
+          "true": 0.7591,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 7.506672453865448,
+          "spend": 5.4618548774325,
+          "true": 0.7276,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 0.1
+      },
+      {
+        "OS": {
+          "per_true_pass": 15.94452658990239,
+          "spend": 11.84279712465,
+          "true": 0.74275,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 9.188776002555826,
+          "spend": 6.58375800583125,
+          "true": 0.7165,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 0.25
+      },
+      {
+        "OS": {
+          "per_true_pass": 17.91772217382949,
+          "spend": 12.820130215375,
+          "true": 0.7155,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 12.11116984693768,
+          "spend": 8.4535965531625,
+          "true": 0.698,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 0.5
+      },
+      {
+        "OS": {
+          "per_true_pass": 22.3521881948941,
+          "spend": 14.774796396825,
+          "true": 0.661,
+          "wrong_stop": 0.23
+        },
+        "SO": {
+          "per_true_pass": 18.446707485363085,
+          "spend": 12.193273647825,
+          "true": 0.661,
+          "wrong_stop": 0.265
+        },
+        "false_accept": 1.0,
+        "false_reject": 1.0
+      }
+    ],
+    "intervals": {
+      "AS_AA_wins": {
+        "ci95": [
+          -0.7000000000000028,
+          9.600000000000009
+        ],
+        "value": 3.4999999999999964
+      },
+      "AS_AO_wins": {
+        "ci95": [
+          -2.500000000000009,
+          4.0000000000000036
+        ],
+        "value": 0.7000000000000028
+      },
+      "AS_SA_calls": {
+        "ci95": [
+          12.061957299698845,
+          36.56890156283069
+        ],
+        "value": 25.288676069569295
+      },
+      "AS_SA_execution": {
+        "ci95": [
+          46.92272495050533,
+          73.17192541550953
+        ],
+        "value": 63.166327889344764
+      },
+      "AS_SA_output": {
+        "ci95": [
+          43.31947159493683,
+          67.62891534169013
+        ],
+        "value": 56.56477482450253
+      },
+      "AS_SA_whole": {
+        "ci95": [
+          42.34502877229628,
+          69.4776044734161
+        ],
+        "value": 58.844995534851265
+      },
+      "SO_OO_wins": {
+        "ci95": [
+          -2.3000000000000043,
+          6.999999999999993
+        ],
+        "value": 1.899999999999995
+      },
+      "SO_OS_calls": {
+        "ci95": [
+          -24.18292373954902,
+          6.865114648165993
+        ],
+        "value": -7.193610289922714
+      },
+      "SO_OS_spend": {
+        "ci95": [
+          20.16580710825847,
+          40.83597347647232
+        ],
+        "value": 30.59131264123526
+      },
+      "SO_O_wins": {
+        "ci95": [
+          2.5,
+          13.3
+        ],
+        "value": 7.399999999999993
+      },
+      "SO_SSS_wins": {
+        "ci95": [
+          -4.100000000000001,
+          7.8999999999999915
+        ],
+        "value": 1.1500000000000021
+      },
+      "SO_SS_wins": {
+        "ci95": [
+          -0.9999999999999964,
+          10.8
+        ],
+        "value": 4.1499999999999915
+      }
+    },
+    "matching": {
+      "maximum": {
+        "exact": [
+          155088542533,
+          467876544777
+        ],
+        "iterations": 2,
+        "pct": 33.14732150270934,
+        "wins_here": 0.855
+      },
+      "minimum": {
+        "exact": [
+          129859902913,
+          466044712437
+        ],
+        "iterations": 2,
+        "pct": 27.864258395712294,
+        "wins_here": 0.83
+      },
+      "wins": [
+        0.825,
+        0.86
+      ]
+    },
+    "mixtures": {
+      "2": {
+        "max_fraction": {
+          "first": "OO",
+          "fraction_first": 0.30217755147370046,
+          "second": "SS",
+          "value": 0.8092989949081583
+        },
+        "min_charge": null
+      },
+      "3": {
+        "max_fraction": {
+          "first": "OOO",
+          "fraction_first": 0.18455644893090378,
+          "second": "SSS",
+          "value": 0.8357297378562908
+        },
+        "min_charge": {
+          "first": "OOO",
+          "fraction_first": 0.6571428571428571,
+          "second": "SSS",
+          "value": 12.73309013789268
+        }
+      },
+      "5": {
+        "max_fraction": {
+          "first": "OOOOO",
+          "fraction_first": 0.06427276607135879,
+          "second": "SSSSS",
+          "value": 0.8516068191517839
+        },
+        "min_charge": {
+          "first": "SSS",
+          "fraction_first": 0.08,
+          "second": "SSSS",
+          "value": 6.767268104725
+        }
+      }
+    },
+    "paired_per_task": [
+      {
+        "task": "terminal-bench/freecad-platform-drawing",
+        "variables": {
+          "A": {
+            "calls": 16.8,
+            "execution": 342.3370922,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 16.8,
+            "execution": 342.3370922,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 24.2,
+            "execution": 563.5688016,
+            "spend": 2.35941816,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 24.2,
+            "execution": 563.5688016,
+            "spend": 2.35941816,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 24.2,
+            "execution": 563.5688016,
+            "spend": 2.35941816,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 29.8,
+            "execution": 432.620456,
+            "spend": 1.0418959,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 29.8,
+            "execution": 432.620456,
+            "spend": 1.0418959,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 29.8,
+            "execution": 432.620456,
+            "spend": 1.0418959,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 29.8,
+            "execution": 432.620456,
+            "spend": 1.0418959,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 29.8,
+            "execution": 432.620456,
+            "spend": 1.0418959,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/nextjs-performance",
+        "variables": {
+          "A": {
+            "calls": 74.6,
+            "execution": 1512.2944634,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 74.6,
+            "execution": 1512.2944634,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 65.0,
+            "execution": 3321.5173284,
+            "spend": 10.18260232,
+            "wins": 0.8
+          },
+          "OO": {
+            "calls": 76.6,
+            "execution": 3908.08975805,
+            "spend": 11.9286727,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 76.72,
+            "execution": 3734.18600544,
+            "spend": 10.75048026,
+            "wins": 0.96
+          },
+          "S": {
+            "calls": 58.6,
+            "execution": 2063.3433852,
+            "spend": 2.8393897,
+            "wins": 0.8
+          },
+          "SA": {
+            "calls": 73.52,
+            "execution": 2365.80227788,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 71.6,
+            "execution": 2727.64685088,
+            "spend": 4.875910164,
+            "wins": 0.96
+          },
+          "SS": {
+            "calls": 69.75,
+            "execution": 2437.98347765,
+            "spend": 3.360970705,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 69.75,
+            "execution": 2437.98347765,
+            "spend": 3.360970705,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/layout-config-recreation2",
+        "variables": {
+          "A": {
+            "calls": 18.4,
+            "execution": 203.4875308,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 18.4,
+            "execution": 203.4875308,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 21.8,
+            "execution": 463.1418712,
+            "spend": 1.24333232,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 21.8,
+            "execution": 463.1418712,
+            "spend": 1.24333232,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 21.8,
+            "execution": 463.1418712,
+            "spend": 1.24333232,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 25.6,
+            "execution": 588.5761112,
+            "spend": 0.59876742,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 25.6,
+            "execution": 588.5761112,
+            "spend": 0.59876742,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 25.6,
+            "execution": 588.5761112,
+            "spend": 0.59876742,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 25.6,
+            "execution": 588.5761112,
+            "spend": 0.59876742,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 25.6,
+            "execution": 588.5761112,
+            "spend": 0.59876742,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/heat-pump-warranty",
+        "variables": {
+          "A": {
+            "calls": 22.2,
+            "execution": 214.3476552,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 22.2,
+            "execution": 214.3476552,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 25.0,
+            "execution": 410.7486188,
+            "spend": 2.63714612,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 25.0,
+            "execution": 410.7486188,
+            "spend": 2.63714612,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 25.0,
+            "execution": 410.7486188,
+            "spend": 2.63714612,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 21.0,
+            "execution": 662.9327806,
+            "spend": 2.25552402,
+            "wins": 0.0
+          },
+          "SA": {
+            "calls": 43.2,
+            "execution": 877.2804358,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 46.0,
+            "execution": 1073.6813994,
+            "spend": 4.89267014,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 42.0,
+            "execution": 1325.8655612,
+            "spend": 4.51104804,
+            "wins": 0.0
+          },
+          "SSS": {
+            "calls": 63.0,
+            "execution": 1988.7983418,
+            "spend": 6.76657206,
+            "wins": 0.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/ks-solver-cpp",
+        "variables": {
+          "A": {
+            "calls": 54.2,
+            "execution": 1628.2294812,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 54.2,
+            "execution": 1628.2294812,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 66.8,
+            "execution": 5224.0903594,
+            "spend": 13.95303184,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 66.8,
+            "execution": 5224.0903594,
+            "spend": 13.95303184,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 66.8,
+            "execution": 5224.0903594,
+            "spend": 13.95303184,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 53.2,
+            "execution": 4929.8315546,
+            "spend": 5.3782874,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 53.2,
+            "execution": 4929.8315546,
+            "spend": 5.3782874,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 53.2,
+            "execution": 4929.8315546,
+            "spend": 5.3782874,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 53.2,
+            "execution": 4929.8315546,
+            "spend": 5.3782874,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 53.2,
+            "execution": 4929.8315546,
+            "spend": 5.3782874,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/vba-userform-port",
+        "variables": {
+          "A": {
+            "calls": 69.0,
+            "execution": 2894.9045428,
+            "spend": null,
+            "wins": 0.2
+          },
+          "AS": {
+            "calls": 128.04,
+            "execution": 4571.70865672,
+            "spend": null,
+            "wins": 0.68
+          },
+          "O": {
+            "calls": 101.6,
+            "execution": 4747.420852,
+            "spend": 22.22015132,
+            "wins": 0.2
+          },
+          "OO": {
+            "calls": 181.55,
+            "execution": 8513.8304389,
+            "spend": 39.75574587,
+            "wins": 0.4
+          },
+          "OS": {
+            "calls": 160.64,
+            "execution": 6424.22496592,
+            "spend": 27.129625656,
+            "wins": 0.68
+          },
+          "S": {
+            "calls": 73.8,
+            "execution": 2096.0051424,
+            "spend": 6.13684292,
+            "wins": 0.6
+          },
+          "SA": {
+            "calls": 101.4,
+            "execution": 3253.96695952,
+            "spend": null,
+            "wins": 0.68
+          },
+          "SO": {
+            "calls": 114.44,
+            "execution": 3994.9734832,
+            "spend": 15.024903448,
+            "wins": 0.68
+          },
+          "SS": {
+            "calls": 103.35,
+            "execution": 2950.55896755,
+            "spend": 8.636089045,
+            "wins": 0.9
+          },
+          "SSS": {
+            "calls": 110.75,
+            "execution": 3170.92732725,
+            "spend": 9.279445975,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/freecad-impeller",
+        "variables": {
+          "A": {
+            "calls": 33.2,
+            "execution": 626.3703024,
+            "spend": null,
+            "wins": 0.0
+          },
+          "AS": {
+            "calls": 66.8,
+            "execution": 2049.8224618,
+            "spend": null,
+            "wins": 0.0
+          },
+          "O": {
+            "calls": 27.6,
+            "execution": 1563.4795836,
+            "spend": 5.04806892,
+            "wins": 0.0
+          },
+          "OO": {
+            "calls": 55.2,
+            "execution": 3126.9591672,
+            "spend": 10.09613784,
+            "wins": 0.0
+          },
+          "OS": {
+            "calls": 61.2,
+            "execution": 2986.931743,
+            "spend": 7.14104754,
+            "wins": 0.0
+          },
+          "S": {
+            "calls": 33.6,
+            "execution": 1423.4521594,
+            "spend": 2.09297862,
+            "wins": 0.0
+          },
+          "SA": {
+            "calls": 66.8,
+            "execution": 2049.8224618,
+            "spend": null,
+            "wins": 0.0
+          },
+          "SO": {
+            "calls": 61.2,
+            "execution": 2986.931743,
+            "spend": 7.14104754,
+            "wins": 0.0
+          },
+          "SS": {
+            "calls": 67.2,
+            "execution": 2846.9043188,
+            "spend": 4.18595724,
+            "wins": 0.0
+          },
+          "SSS": {
+            "calls": 100.8,
+            "execution": 4270.3564782,
+            "spend": 6.27893586,
+            "wins": 0.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/react-lead-form",
+        "variables": {
+          "A": {
+            "calls": 37.4,
+            "execution": 1338.6167482,
+            "spend": null,
+            "wins": 0.6
+          },
+          "AS": {
+            "calls": 47.24,
+            "execution": 1766.5918666,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 65.0,
+            "execution": 3147.9215688,
+            "spend": 13.22717608,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 65.0,
+            "execution": 3147.9215688,
+            "spend": 13.22717608,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 65.0,
+            "execution": 3147.9215688,
+            "spend": 13.22717608,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 24.6,
+            "execution": 1069.937796,
+            "spend": 2.56527084,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 24.6,
+            "execution": 1069.937796,
+            "spend": 2.56527084,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 24.6,
+            "execution": 1069.937796,
+            "spend": 2.56527084,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 24.6,
+            "execution": 1069.937796,
+            "spend": 2.56527084,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 24.6,
+            "execution": 1069.937796,
+            "spend": 2.56527084,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/telecom-entity-resolution",
+        "variables": {
+          "A": {
+            "calls": 52.6,
+            "execution": 816.2038894,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 52.6,
+            "execution": 816.2038894,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 54.8,
+            "execution": 1836.66951,
+            "spend": 8.0258284,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 54.8,
+            "execution": 1836.66951,
+            "spend": 8.0258284,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 54.8,
+            "execution": 1836.66951,
+            "spend": 8.0258284,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 91.8,
+            "execution": 3496.3938208,
+            "spend": 5.02629564,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 91.8,
+            "execution": 3496.3938208,
+            "spend": 5.02629564,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 91.8,
+            "execution": 3496.3938208,
+            "spend": 5.02629564,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 91.8,
+            "execution": 3496.3938208,
+            "spend": 5.02629564,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 91.8,
+            "execution": 3496.3938208,
+            "spend": 5.02629564,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/hof-topology-interpenetration",
+        "variables": {
+          "A": {
+            "calls": 17.2,
+            "execution": 250.914614,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 17.2,
+            "execution": 250.914614,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 14.4,
+            "execution": 633.7352272,
+            "spend": 2.18740776,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 14.4,
+            "execution": 633.7352272,
+            "spend": 2.18740776,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 14.4,
+            "execution": 633.7352272,
+            "spend": 2.18740776,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 23.6,
+            "execution": 724.2758268,
+            "spend": 1.24644026,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 23.6,
+            "execution": 724.2758268,
+            "spend": 1.24644026,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 23.6,
+            "execution": 724.2758268,
+            "spend": 1.24644026,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 23.6,
+            "execution": 724.2758268,
+            "spend": 1.24644026,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 23.6,
+            "execution": 724.2758268,
+            "spend": 1.24644026,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/session-window-debug",
+        "variables": {
+          "A": {
+            "calls": 13.0,
+            "execution": 610.9750188,
+            "spend": null,
+            "wins": 0.8
+          },
+          "AS": {
+            "calls": 14.92,
+            "execution": 706.31552164,
+            "spend": null,
+            "wins": 0.88
+          },
+          "O": {
+            "calls": 16.4,
+            "execution": 1610.4933738,
+            "spend": 5.012811,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 16.4,
+            "execution": 1610.4933738,
+            "spend": 5.012811,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 16.4,
+            "execution": 1610.4933738,
+            "spend": 5.012811,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 9.6,
+            "execution": 476.7025142,
+            "spend": 0.86816508,
+            "wins": 0.4
+          },
+          "SA": {
+            "calls": 17.4,
+            "execution": 843.28752548,
+            "spend": null,
+            "wins": 0.88
+          },
+          "SO": {
+            "calls": 19.44,
+            "execution": 1442.99853848,
+            "spend": 3.87585168,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 15.35,
+            "execution": 752.2434736,
+            "spend": 1.378426125,
+            "wins": 0.7
+          },
+          "SSS": {
+            "calls": 18.216666666666665,
+            "execution": 881.2801623666667,
+            "spend": 1.624691645,
+            "wins": 0.9
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/distributed-dedup",
+        "variables": {
+          "A": {
+            "calls": 82.6,
+            "execution": 2599.4780782,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 82.6,
+            "execution": 2599.4780782,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 131.4,
+            "execution": 12113.8876828,
+            "spend": 28.15219416,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 131.4,
+            "execution": 12113.8876828,
+            "spend": 28.15219416,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 131.4,
+            "execution": 12113.8876828,
+            "spend": 28.15219416,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 114.8,
+            "execution": 10681.572954,
+            "spend": 9.34468014,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 114.8,
+            "execution": 10681.572954,
+            "spend": 9.34468014,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 114.8,
+            "execution": 10681.572954,
+            "spend": 9.34468014,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 114.8,
+            "execution": 10681.572954,
+            "spend": 9.34468014,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 114.8,
+            "execution": 10681.572954,
+            "spend": 9.34468014,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/wdm-design",
+        "variables": {
+          "A": {
+            "calls": 106.0,
+            "execution": 1270.9705442,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 106.0,
+            "execution": 1270.9705442,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 56.6,
+            "execution": 1572.7345284,
+            "spend": 4.99171652,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 56.6,
+            "execution": 1572.7345284,
+            "spend": 4.99171652,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 56.6,
+            "execution": 1572.7345284,
+            "spend": 4.99171652,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 104.8,
+            "execution": 10003.1165182,
+            "spend": 7.41607002,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 104.8,
+            "execution": 10003.1165182,
+            "spend": 7.41607002,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 104.8,
+            "execution": 10003.1165182,
+            "spend": 7.41607002,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 104.8,
+            "execution": 10003.1165182,
+            "spend": 7.41607002,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 104.8,
+            "execution": 10003.1165182,
+            "spend": 7.41607002,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/fin-saccr-rwa",
+        "variables": {
+          "A": {
+            "calls": 20.2,
+            "execution": 724.296353,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 20.2,
+            "execution": 724.296353,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 32.8,
+            "execution": 1140.0698834,
+            "spend": 5.15692216,
+            "wins": 0.8
+          },
+          "OO": {
+            "calls": 38.65,
+            "execution": 1356.9351823,
+            "spend": 6.11710037,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 39.08,
+            "execution": 1299.4899216,
+            "spend": 5.60595312,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 31.4,
+            "execution": 797.100191,
+            "spend": 2.2451548,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 31.4,
+            "execution": 797.100191,
+            "spend": 2.2451548,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 31.4,
+            "execution": 797.100191,
+            "spend": 2.2451548,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 31.4,
+            "execution": 797.100191,
+            "spend": 2.2451548,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 31.4,
+            "execution": 797.100191,
+            "spend": 2.2451548,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/freecad-spring-clip",
+        "variables": {
+          "A": {
+            "calls": 21.6,
+            "execution": 390.6874906,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 21.6,
+            "execution": 390.6874906,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 28.4,
+            "execution": 1105.6076298,
+            "spend": 4.11430312,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 28.4,
+            "execution": 1105.6076298,
+            "spend": 4.11430312,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 28.4,
+            "execution": 1105.6076298,
+            "spend": 4.11430312,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 20.0,
+            "execution": 652.2233976,
+            "spend": 1.52347774,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 20.0,
+            "execution": 652.2233976,
+            "spend": 1.52347774,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 20.0,
+            "execution": 652.2233976,
+            "spend": 1.52347774,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 20.0,
+            "execution": 652.2233976,
+            "spend": 1.52347774,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 20.0,
+            "execution": 652.2233976,
+            "spend": 1.52347774,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/vf2-speedup-networkx",
+        "variables": {
+          "A": {
+            "calls": 59.4,
+            "execution": 1695.6560416,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 59.4,
+            "execution": 1695.6560416,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 140.6,
+            "execution": 7812.6010836,
+            "spend": 27.19120236,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 140.6,
+            "execution": 7812.6010836,
+            "spend": 27.19120236,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 140.6,
+            "execution": 7812.6010836,
+            "spend": 27.19120236,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 111.8,
+            "execution": 6905.631284,
+            "spend": 8.99659082,
+            "wins": 0.4
+          },
+          "SA": {
+            "calls": 147.44,
+            "execution": 7923.02490896,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 196.16,
+            "execution": 11593.19193416,
+            "spend": 25.311312236,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 179.75,
+            "execution": 11088.12478655,
+            "spend": 14.43322194,
+            "wins": 0.7
+          },
+          "SSS": {
+            "calls": 214.45,
+            "execution": 13211.96714795,
+            "spend": 17.183768023333332,
+            "wins": 0.9
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/cargo-flight-dispatch",
+        "variables": {
+          "A": {
+            "calls": 13.8,
+            "execution": 471.657869,
+            "spend": null,
+            "wins": 0.0
+          },
+          "AS": {
+            "calls": 25.6,
+            "execution": 949.0638994,
+            "spend": null,
+            "wins": 0.0
+          },
+          "O": {
+            "calls": 16.0,
+            "execution": 852.1397806,
+            "spend": 3.28942784,
+            "wins": 0.4
+          },
+          "OO": {
+            "calls": 25.85,
+            "execution": 1381.1263821,
+            "spend": 5.32697519,
+            "wins": 0.7
+          },
+          "OS": {
+            "calls": 23.08,
+            "execution": 1138.58339884,
+            "spend": 3.953687576,
+            "wins": 0.4
+          },
+          "S": {
+            "calls": 11.8,
+            "execution": 477.4060304,
+            "spend": 1.10709956,
+            "wins": 0.0
+          },
+          "SA": {
+            "calls": 25.6,
+            "execution": 949.0638994,
+            "spend": null,
+            "wins": 0.0
+          },
+          "SO": {
+            "calls": 27.8,
+            "execution": 1329.545811,
+            "spend": 4.3965274,
+            "wins": 0.4
+          },
+          "SS": {
+            "calls": 23.6,
+            "execution": 954.8120608,
+            "spend": 2.21419912,
+            "wins": 0.0
+          },
+          "SSS": {
+            "calls": 35.4,
+            "execution": 1432.2180912,
+            "spend": 3.32129868,
+            "wins": 0.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/wal-recovery-ordering",
+        "variables": {
+          "A": {
+            "calls": 16.6,
+            "execution": 585.7240778,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 16.6,
+            "execution": 585.7240778,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 19.4,
+            "execution": 2004.7861088,
+            "spend": 6.38054068,
+            "wins": 0.6
+          },
+          "OO": {
+            "calls": 26.95,
+            "execution": 2810.4524195,
+            "spend": 8.92481601,
+            "wins": 0.9
+          },
+          "OS": {
+            "calls": 24.04,
+            "execution": 2253.7048748,
+            "spend": 6.822397832,
+            "wins": 0.76
+          },
+          "S": {
+            "calls": 11.6,
+            "execution": 622.296915,
+            "spend": 1.10464288,
+            "wins": 0.4
+          },
+          "SA": {
+            "calls": 21.56,
+            "execution": 973.73136168,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 23.24,
+            "execution": 1825.16858028,
+            "spend": 4.932967288,
+            "wins": 0.76
+          },
+          "SS": {
+            "calls": 18.55,
+            "execution": 990.74673805,
+            "spend": 1.769474445,
+            "wins": 0.7
+          },
+          "SSS": {
+            "calls": 22.016666666666666,
+            "execution": 1170.8647112833332,
+            "spend": 2.1035950916666666,
+            "wins": 0.9
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/risk-scorer-replay",
+        "variables": {
+          "A": {
+            "calls": 28.4,
+            "execution": 624.4777014,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 28.4,
+            "execution": 624.4777014,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 30.8,
+            "execution": 1120.0398296,
+            "spend": 4.32982216,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 30.8,
+            "execution": 1120.0398296,
+            "spend": 4.32982216,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 30.8,
+            "execution": 1120.0398296,
+            "spend": 4.32982216,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 50.0,
+            "execution": 1470.9181324,
+            "spend": 2.3002456,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 50.0,
+            "execution": 1470.9181324,
+            "spend": 2.3002456,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 50.0,
+            "execution": 1470.9181324,
+            "spend": 2.3002456,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 50.0,
+            "execution": 1470.9181324,
+            "spend": 2.3002456,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 50.0,
+            "execution": 1470.9181324,
+            "spend": 2.3002456,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/kv-live-surgery",
+        "variables": {
+          "A": {
+            "calls": 50.8,
+            "execution": 1035.8560608,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 50.8,
+            "execution": 1035.8560608,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 64.0,
+            "execution": 3054.2429106,
+            "spend": 10.91449024,
+            "wins": 0.6
+          },
+          "OO": {
+            "calls": 88.15,
+            "execution": 4206.56734985,
+            "spend": 15.10755773,
+            "wins": 0.9
+          },
+          "OS": {
+            "calls": 96.4,
+            "execution": 4035.54419476,
+            "spend": 12.737773808,
+            "wins": 0.84
+          },
+          "S": {
+            "calls": 81.0,
+            "execution": 2453.2532104,
+            "spend": 4.55820892,
+            "wins": 0.6
+          },
+          "SA": {
+            "calls": 101.32,
+            "execution": 2867.59563472,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 106.6,
+            "execution": 3674.95037464,
+            "spend": 8.924005016,
+            "wins": 0.84
+          },
+          "SS": {
+            "calls": 114.5,
+            "execution": 3479.30835415,
+            "spend": 6.45491252,
+            "wins": 0.9
+          },
+          "SSS": {
+            "calls": 123.33333333333333,
+            "execution": 3754.4695815833334,
+            "spend": 6.9596801,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/retro-console-soc",
+        "variables": {
+          "A": {
+            "calls": 54.4,
+            "execution": 1321.1928438,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 54.4,
+            "execution": 1321.1928438,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 72.0,
+            "execution": 3958.8415636,
+            "spend": 13.93390672,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 72.0,
+            "execution": 3958.8415636,
+            "spend": 13.93390672,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 72.0,
+            "execution": 3958.8415636,
+            "spend": 13.93390672,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 153.8,
+            "execution": 6392.569427,
+            "spend": 10.37288388,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 153.8,
+            "execution": 6392.569427,
+            "spend": 10.37288388,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 153.8,
+            "execution": 6392.569427,
+            "spend": 10.37288388,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 153.8,
+            "execution": 6392.569427,
+            "spend": 10.37288388,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 153.8,
+            "execution": 6392.569427,
+            "spend": 10.37288388,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/vllm-deepseek-streaming",
+        "variables": {
+          "A": {
+            "calls": 99.6,
+            "execution": 2234.3833078,
+            "spend": null,
+            "wins": 0.0
+          },
+          "AS": {
+            "calls": 187.4,
+            "execution": 4341.8923048,
+            "spend": null,
+            "wins": 0.0
+          },
+          "O": {
+            "calls": 148.8,
+            "execution": 7004.1175384,
+            "spend": 24.52360676,
+            "wins": 0.0
+          },
+          "OO": {
+            "calls": 297.6,
+            "execution": 14008.2350768,
+            "spend": 49.04721352,
+            "wins": 0.0
+          },
+          "OS": {
+            "calls": 236.6,
+            "execution": 9111.6265354,
+            "spend": 29.48175996,
+            "wins": 0.0
+          },
+          "S": {
+            "calls": 87.8,
+            "execution": 2107.508997,
+            "spend": 4.9581532,
+            "wins": 0.0
+          },
+          "SA": {
+            "calls": 187.4,
+            "execution": 4341.8923048,
+            "spend": null,
+            "wins": 0.0
+          },
+          "SO": {
+            "calls": 236.6,
+            "execution": 9111.6265354,
+            "spend": 29.48175996,
+            "wins": 0.0
+          },
+          "SS": {
+            "calls": 175.6,
+            "execution": 4215.017994,
+            "spend": 9.9163064,
+            "wins": 0.0
+          },
+          "SSS": {
+            "calls": 263.4,
+            "execution": 6322.526991,
+            "spend": 14.8744596,
+            "wins": 0.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/photonic-waveguide-routing",
+        "variables": {
+          "A": {
+            "calls": 30.0,
+            "execution": 950.085056,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 30.0,
+            "execution": 950.085056,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 27.6,
+            "execution": 2745.7396742,
+            "spend": 7.89229508,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 27.6,
+            "execution": 2745.7396742,
+            "spend": 7.89229508,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 27.6,
+            "execution": 2745.7396742,
+            "spend": 7.89229508,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 96.6,
+            "execution": 8736.361474,
+            "spend": 10.7504082,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 96.6,
+            "execution": 8736.361474,
+            "spend": 10.7504082,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 96.6,
+            "execution": 8736.361474,
+            "spend": 10.7504082,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 96.6,
+            "execution": 8736.361474,
+            "spend": 10.7504082,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 96.6,
+            "execution": 8736.361474,
+            "spend": 10.7504082,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/layout-config-recreation",
+        "variables": {
+          "A": {
+            "calls": 108.4,
+            "execution": 1476.188764,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 108.4,
+            "execution": 1476.188764,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 205.6,
+            "execution": 5723.9137916,
+            "spend": 23.37929584,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 205.6,
+            "execution": 5723.9137916,
+            "spend": 23.37929584,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 205.6,
+            "execution": 5723.9137916,
+            "spend": 23.37929584,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 219.6,
+            "execution": 6623.1874718,
+            "spend": 9.88511988,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 219.6,
+            "execution": 6623.1874718,
+            "spend": 9.88511988,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 219.6,
+            "execution": 6623.1874718,
+            "spend": 9.88511988,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 219.6,
+            "execution": 6623.1874718,
+            "spend": 9.88511988,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 219.6,
+            "execution": 6623.1874718,
+            "spend": 9.88511988,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/biped-contact-dynamics",
+        "variables": {
+          "A": {
+            "calls": 33.0,
+            "execution": 1250.7713318,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 33.0,
+            "execution": 1250.7713318,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 55.2,
+            "execution": 3054.2027064,
+            "spend": 10.4342132,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 55.2,
+            "execution": 3054.2027064,
+            "spend": 10.4342132,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 55.2,
+            "execution": 3054.2027064,
+            "spend": 10.4342132,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 103.2,
+            "execution": 5775.448374,
+            "spend": 8.48314312,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 103.2,
+            "execution": 5775.448374,
+            "spend": 8.48314312,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 103.2,
+            "execution": 5775.448374,
+            "spend": 8.48314312,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 103.2,
+            "execution": 5775.448374,
+            "spend": 8.48314312,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 103.2,
+            "execution": 5775.448374,
+            "spend": 8.48314312,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/lake-temp-glm",
+        "variables": {
+          "A": {
+            "calls": 142.8,
+            "execution": 2504.5021268,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 142.8,
+            "execution": 2504.5021268,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 152.6,
+            "execution": 5527.5870846,
+            "spend": 17.10475744,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 152.6,
+            "execution": 5527.5870846,
+            "spend": 17.10475744,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 152.6,
+            "execution": 5527.5870846,
+            "spend": 17.10475744,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 109.4,
+            "execution": 17390.7507184,
+            "spend": 15.4401636,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 109.4,
+            "execution": 17390.7507184,
+            "spend": 15.4401636,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 109.4,
+            "execution": 17390.7507184,
+            "spend": 15.4401636,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 109.4,
+            "execution": 17390.7507184,
+            "spend": 15.4401636,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 109.4,
+            "execution": 17390.7507184,
+            "spend": 15.4401636,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/math-eval-grader",
+        "variables": {
+          "A": {
+            "calls": 37.6,
+            "execution": 1117.3498076,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 37.6,
+            "execution": 1117.3498076,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 156.4,
+            "execution": 6619.1624224,
+            "spend": 33.94709996,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 156.4,
+            "execution": 6619.1624224,
+            "spend": 33.94709996,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 156.4,
+            "execution": 6619.1624224,
+            "spend": 33.94709996,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 63.6,
+            "execution": 2390.2231626,
+            "spend": 4.89263822,
+            "wins": 0.6
+          },
+          "SA": {
+            "calls": 78.64,
+            "execution": 2837.16308564,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 126.16,
+            "execution": 5037.88813156,
+            "spend": 18.471478204,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 89.0,
+            "execution": 3378.83725865,
+            "spend": 6.85513267,
+            "wins": 0.9
+          },
+          "SSS": {
+            "calls": 95.33333333333333,
+            "execution": 3639.5427955833334,
+            "spend": 7.3480226,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/satb-audio-transcription",
+        "variables": {
+          "A": {
+            "calls": 20.0,
+            "execution": 227.6603732,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 20.0,
+            "execution": 227.6603732,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 18.0,
+            "execution": 404.7760134,
+            "spend": 1.40582252,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 18.0,
+            "execution": 404.7760134,
+            "spend": 1.40582252,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 18.0,
+            "execution": 404.7760134,
+            "spend": 1.40582252,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 34.0,
+            "execution": 583.6086138,
+            "spend": 0.99733786,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 34.0,
+            "execution": 583.6086138,
+            "spend": 0.99733786,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 34.0,
+            "execution": 583.6086138,
+            "spend": 0.99733786,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 34.0,
+            "execution": 583.6086138,
+            "spend": 0.99733786,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 34.0,
+            "execution": 583.6086138,
+            "spend": 0.99733786,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/cumulative-layout-shift",
+        "variables": {
+          "A": {
+            "calls": 164.4,
+            "execution": 2306.5941802,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 164.4,
+            "execution": 2306.5941802,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 203.0,
+            "execution": 9410.6140232,
+            "spend": 27.38928872,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 203.0,
+            "execution": 9410.6140232,
+            "spend": 27.38928872,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 203.0,
+            "execution": 9410.6140232,
+            "spend": 27.38928872,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 220.8,
+            "execution": 18775.1288124,
+            "spend": 19.96059726,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 220.8,
+            "execution": 18775.1288124,
+            "spend": 19.96059726,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 220.8,
+            "execution": 18775.1288124,
+            "spend": 19.96059726,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 220.8,
+            "execution": 18775.1288124,
+            "spend": 19.96059726,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 220.8,
+            "execution": 18775.1288124,
+            "spend": 19.96059726,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/vpp-loss-divergence",
+        "variables": {
+          "A": {
+            "calls": 34.2,
+            "execution": 286.3079326,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 34.2,
+            "execution": 286.3079326,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 127.6,
+            "execution": 3313.0133518,
+            "spend": 12.98254248,
+            "wins": 0.2
+          },
+          "OO": {
+            "calls": 228.85,
+            "execution": 5904.5346037,
+            "spend": 23.17043794,
+            "wins": 0.4
+          },
+          "OS": {
+            "calls": 185.68,
+            "execution": 4787.01048332,
+            "spend": 16.660288528,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 72.6,
+            "execution": 1842.4964144,
+            "spend": 4.59718256,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 72.6,
+            "execution": 1842.4964144,
+            "spend": 4.59718256,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 72.6,
+            "execution": 1842.4964144,
+            "spend": 4.59718256,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 72.6,
+            "execution": 1842.4964144,
+            "spend": 4.59718256,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 72.6,
+            "execution": 1842.4964144,
+            "spend": 4.59718256,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/intrastat-meldung",
+        "variables": {
+          "A": {
+            "calls": 50.4,
+            "execution": 576.8975644,
+            "spend": null,
+            "wins": 0.4
+          },
+          "AS": {
+            "calls": 81.96,
+            "execution": 922.54019296,
+            "spend": null,
+            "wins": 0.76
+          },
+          "O": {
+            "calls": 37.8,
+            "execution": 521.1815864,
+            "spend": 3.7379786,
+            "wins": 0.0
+          },
+          "OO": {
+            "calls": 75.6,
+            "execution": 1042.3631728,
+            "spend": 7.4759572,
+            "wins": 0.0
+          },
+          "OS": {
+            "calls": 90.4,
+            "execution": 1097.252634,
+            "spend": 6.28643052,
+            "wins": 0.6
+          },
+          "S": {
+            "calls": 52.6,
+            "execution": 576.0710476,
+            "spend": 2.54845192,
+            "wins": 0.6
+          },
+          "SA": {
+            "calls": 72.76,
+            "execution": 806.83007336,
+            "spend": null,
+            "wins": 0.76
+          },
+          "SO": {
+            "calls": 67.72,
+            "execution": 784.54368216,
+            "spend": 4.04364336,
+            "wins": 0.6
+          },
+          "SS": {
+            "calls": 73.4,
+            "execution": 805.79819675,
+            "spend": 3.56500835,
+            "wins": 0.9
+          },
+          "SSS": {
+            "calls": 78.5,
+            "execution": 862.93778825,
+            "spend": 3.81797065,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/cad-model",
+        "variables": {
+          "A": {
+            "calls": 20.6,
+            "execution": 257.3403076,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 20.6,
+            "execution": 257.3403076,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 12.0,
+            "execution": 348.1717656,
+            "spend": 1.1808562,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 12.0,
+            "execution": 348.1717656,
+            "spend": 1.1808562,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 12.0,
+            "execution": 348.1717656,
+            "spend": 1.1808562,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 21.2,
+            "execution": 426.7392912,
+            "spend": 0.85902754,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 21.2,
+            "execution": 426.7392912,
+            "spend": 0.85902754,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 21.2,
+            "execution": 426.7392912,
+            "spend": 0.85902754,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 21.2,
+            "execution": 426.7392912,
+            "spend": 0.85902754,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 21.2,
+            "execution": 426.7392912,
+            "spend": 0.85902754,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/live-database-cutover",
+        "variables": {
+          "A": {
+            "calls": 85.8,
+            "execution": 1992.3359214,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 85.8,
+            "execution": 1992.3359214,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 115.0,
+            "execution": 4948.7526484,
+            "spend": 17.55502556,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 115.0,
+            "execution": 4948.7526484,
+            "spend": 17.55502556,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 115.0,
+            "execution": 4948.7526484,
+            "spend": 17.55502556,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 201.0,
+            "execution": 5808.063864,
+            "spend": 11.151781,
+            "wins": 0.8
+          },
+          "SA": {
+            "calls": 218.16,
+            "execution": 6206.53104828,
+            "spend": null,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 224.0,
+            "execution": 6797.81439368,
+            "spend": 14.662786112,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 244.7,
+            "execution": 7047.028195,
+            "spend": 13.523219575,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 244.7,
+            "execution": 7047.028195,
+            "spend": 13.523219575,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/coq-block-bound",
+        "variables": {
+          "A": {
+            "calls": 19.8,
+            "execution": 405.5191284,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 19.8,
+            "execution": 405.5191284,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 7.4,
+            "execution": 186.801757,
+            "spend": 0.55361648,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 7.4,
+            "execution": 186.801757,
+            "spend": 0.55361648,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 7.4,
+            "execution": 186.801757,
+            "spend": 0.55361648,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 7.8,
+            "execution": 153.8789628,
+            "spend": 0.34676006,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 7.8,
+            "execution": 153.8789628,
+            "spend": 0.34676006,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 7.8,
+            "execution": 153.8789628,
+            "spend": 0.34676006,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 7.8,
+            "execution": 153.8789628,
+            "spend": 0.34676006,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 7.8,
+            "execution": 153.8789628,
+            "spend": 0.34676006,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/mvcc-lsm-compaction",
+        "variables": {
+          "A": {
+            "calls": 11.0,
+            "execution": 204.4055456,
+            "spend": null,
+            "wins": 0.4
+          },
+          "AS": {
+            "calls": 17.72,
+            "execution": 417.16688048,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 11.2,
+            "execution": 539.7068004,
+            "spend": 1.6255044,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 11.2,
+            "execution": 539.7068004,
+            "spend": 1.6255044,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 11.2,
+            "execution": 539.7068004,
+            "spend": 1.6255044,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 11.2,
+            "execution": 354.6022248,
+            "spend": 0.47202406,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 11.2,
+            "execution": 354.6022248,
+            "spend": 0.47202406,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 11.2,
+            "execution": 354.6022248,
+            "spend": 0.47202406,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 11.2,
+            "execution": 354.6022248,
+            "spend": 0.47202406,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 11.2,
+            "execution": 354.6022248,
+            "spend": 0.47202406,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/ontology-kg-querying",
+        "variables": {
+          "A": {
+            "calls": 34.0,
+            "execution": 1264.4994634,
+            "spend": null,
+            "wins": 0.0
+          },
+          "AS": {
+            "calls": 76.6,
+            "execution": 2946.796011,
+            "spend": null,
+            "wins": 0.0
+          },
+          "O": {
+            "calls": 61.4,
+            "execution": 4092.9073804,
+            "spend": 16.637141,
+            "wins": 0.0
+          },
+          "OO": {
+            "calls": 122.8,
+            "execution": 8185.8147608,
+            "spend": 33.274282,
+            "wins": 0.0
+          },
+          "OS": {
+            "calls": 104.0,
+            "execution": 5775.203928,
+            "spend": 21.36715786,
+            "wins": 0.0
+          },
+          "S": {
+            "calls": 42.6,
+            "execution": 1682.2965476,
+            "spend": 4.73001686,
+            "wins": 0.0
+          },
+          "SA": {
+            "calls": 76.6,
+            "execution": 2946.796011,
+            "spend": null,
+            "wins": 0.0
+          },
+          "SO": {
+            "calls": 104.0,
+            "execution": 5775.203928,
+            "spend": 21.36715786,
+            "wins": 0.0
+          },
+          "SS": {
+            "calls": 85.2,
+            "execution": 3364.5930952,
+            "spend": 9.46003372,
+            "wins": 0.0
+          },
+          "SSS": {
+            "calls": 127.8,
+            "execution": 5046.8896428,
+            "spend": 14.19005058,
+            "wins": 0.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/batched-eval-parity",
+        "variables": {
+          "A": {
+            "calls": 26.4,
+            "execution": 907.3927934,
+            "spend": null,
+            "wins": 0.0
+          },
+          "AS": {
+            "calls": 44.8,
+            "execution": 1719.1777844,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 42.0,
+            "execution": 1902.319783,
+            "spend": 9.052321173,
+            "wins": 0.8
+          },
+          "OO": {
+            "calls": 51.0,
+            "execution": 2293.9569402,
+            "spend": 10.94253389625,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 45.68,
+            "execution": 2064.6767812,
+            "spend": 9.399715225,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 18.4,
+            "execution": 811.784991,
+            "spend": 1.73697026,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 18.4,
+            "execution": 811.784991,
+            "spend": 1.73697026,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 18.4,
+            "execution": 811.784991,
+            "spend": 1.73697026,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 18.4,
+            "execution": 811.784991,
+            "spend": 1.73697026,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 18.4,
+            "execution": 811.784991,
+            "spend": 1.73697026,
+            "wins": 1.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/music-harmony",
+        "variables": {
+          "A": {
+            "calls": 51.4,
+            "execution": 1096.9316578,
+            "spend": null,
+            "wins": 0.6
+          },
+          "AS": {
+            "calls": 69.16,
+            "execution": 1596.90802348,
+            "spend": null,
+            "wins": 0.68
+          },
+          "O": {
+            "calls": 44.4,
+            "execution": 2512.2145716,
+            "spend": 10.12120524,
+            "wins": 0.4
+          },
+          "OO": {
+            "calls": 70.8,
+            "execution": 3989.71815455,
+            "spend": 16.09112413,
+            "wins": 0.7
+          },
+          "OS": {
+            "calls": 71.04,
+            "execution": 3262.17912012,
+            "spend": 12.006811692,
+            "wins": 0.52
+          },
+          "S": {
+            "calls": 44.4,
+            "execution": 1249.9409142,
+            "spend": 3.14267742,
+            "wins": 0.2
+          },
+          "SA": {
+            "calls": 85.52,
+            "execution": 2127.48624044,
+            "spend": null,
+            "wins": 0.68
+          },
+          "SO": {
+            "calls": 79.92,
+            "execution": 3259.71257148,
+            "spend": 11.239641612,
+            "wins": 0.52
+          },
+          "SS": {
+            "calls": 80.65,
+            "execution": 2263.98311155,
+            "spend": 5.69176574,
+            "wins": 0.4
+          },
+          "SSS": {
+            "calls": 108.75,
+            "execution": 3042.12659205,
+            "spend": 7.64726496,
+            "wins": 0.6
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/data-anonymization",
+        "variables": {
+          "A": {
+            "calls": 36.6,
+            "execution": 957.6164496,
+            "spend": null,
+            "wins": 0.0
+          },
+          "AS": {
+            "calls": 83.6,
+            "execution": 4131.0546466,
+            "spend": null,
+            "wins": 0.0
+          },
+          "O": {
+            "calls": 90.2,
+            "execution": 3335.7855506,
+            "spend": 18.185892904,
+            "wins": 0.0
+          },
+          "OO": {
+            "calls": 180.4,
+            "execution": 6671.5711012,
+            "spend": 36.371785808,
+            "wins": 0.0
+          },
+          "OS": {
+            "calls": 137.2,
+            "execution": 6509.2237476,
+            "spend": 21.273245884,
+            "wins": 0.0
+          },
+          "S": {
+            "calls": 47.0,
+            "execution": 3173.438197,
+            "spend": 3.08735298,
+            "wins": 0.0
+          },
+          "SA": {
+            "calls": 83.6,
+            "execution": 4131.0546466,
+            "spend": null,
+            "wins": 0.0
+          },
+          "SO": {
+            "calls": 137.2,
+            "execution": 6509.2237476,
+            "spend": 21.273245884,
+            "wins": 0.0
+          },
+          "SS": {
+            "calls": 94.0,
+            "execution": 6346.876394,
+            "spend": 6.17470596,
+            "wins": 0.0
+          },
+          "SSS": {
+            "calls": 141.0,
+            "execution": 9520.314591,
+            "spend": 9.26205894,
+            "wins": 0.0
+          }
+        }
+      },
+      {
+        "task": "terminal-bench/mp-checkpoint-consolidation",
+        "variables": {
+          "A": {
+            "calls": 54.0,
+            "execution": 802.4816458,
+            "spend": null,
+            "wins": 1.0
+          },
+          "AS": {
+            "calls": 54.0,
+            "execution": 802.4816458,
+            "spend": null,
+            "wins": 1.0
+          },
+          "O": {
+            "calls": 21.0,
+            "execution": 625.6860148,
+            "spend": 2.3585976,
+            "wins": 1.0
+          },
+          "OO": {
+            "calls": 21.0,
+            "execution": 625.6860148,
+            "spend": 2.3585976,
+            "wins": 1.0
+          },
+          "OS": {
+            "calls": 21.0,
+            "execution": 625.6860148,
+            "spend": 2.3585976,
+            "wins": 1.0
+          },
+          "S": {
+            "calls": 26.6,
+            "execution": 867.4218546,
+            "spend": 1.49806018,
+            "wins": 1.0
+          },
+          "SA": {
+            "calls": 26.6,
+            "execution": 867.4218546,
+            "spend": 1.49806018,
+            "wins": 1.0
+          },
+          "SO": {
+            "calls": 26.6,
+            "execution": 867.4218546,
+            "spend": 1.49806018,
+            "wins": 1.0
+          },
+          "SS": {
+            "calls": 26.6,
+            "execution": 867.4218546,
+            "spend": 1.49806018,
+            "wins": 1.0
+          },
+          "SSS": {
+            "calls": 26.6,
+            "execution": 867.4218546,
+            "spend": 1.49806018,
+            "wins": 1.0
+          }
+        }
+      }
+    ],
+    "rows": {
+      "A": {
+        "attempts": 1.0,
+        "calls": 48.06,
+        "calls_per_pass": 62.012903225806454,
+        "execution": 1049.448543905,
+        "execution_per_pass": 1354.1271534258065,
+        "output": 54082.915,
+        "spend": null,
+        "spend_per_pass": null,
+        "whole": 1274.00394558,
+        "wins": 0.775
+      },
+      "AA": {
+        "attempts": 1.225,
+        "calls": 57.4075,
+        "calls_per_pass": 70.43865030674847,
+        "execution": 1309.08196521625,
+        "execution_per_pass": 1606.235540142638,
+        "output": 67639.80125,
+        "spend": null,
+        "spend_per_pass": null,
+        "whole": 1582.31911705,
+        "wins": 0.815
+      },
+      "AO": {
+        "attempts": 1.225,
+        "calls": 61.653,
+        "calls_per_pass": 73.13523131672598,
+        "execution": 1693.732855435,
+        "execution_per_pass": 2009.1730194958482,
+        "output": 125818.373,
+        "spend": null,
+        "spend_per_pass": null,
+        "whole": 1963.281100449,
+        "wins": 0.843
+      },
+      "AS": {
+        "attempts": 1.225,
+        "calls": 57.261,
+        "calls_per_pass": 67.36588235294117,
+        "execution": 1372.808218572,
+        "execution_per_pass": 1615.0684924376471,
+        "output": 89514.733,
+        "spend": null,
+        "spend_per_pass": null,
+        "whole": 1644.622619274,
+        "wins": 0.85
+      },
+      "O": {
+        "attempts": 1.0,
+        "calls": 65.295,
+        "calls_per_pass": 84.7987012987013,
+        "execution": 3026.859814005,
+        "execution_per_pass": 3930.986771435065,
+        "output": 280529.9,
+        "spend": 10.865464033925,
+        "spend_per_pass": 14.11099225185065,
+        "whole": 3238.51940668,
+        "wins": 0.77
+      },
+      "OA": {
+        "attempts": 1.23,
+        "calls": 75.962,
+        "calls_per_pass": 90.1091340450771,
+        "execution": 3287.44280304,
+        "execution_per_pass": 3899.6949027758005,
+        "output": 293805.84,
+        "spend": null,
+        "spend_per_pass": null,
+        "whole": 3549.463733408,
+        "wins": 0.843
+      },
+      "OO": {
+        "attempts": 1.23,
+        "calls": 81.33,
+        "calls_per_pass": 98.58181818181818,
+        "execution": 3727.73377146375,
+        "execution_per_pass": 4518.465177531818,
+        "output": 355659.7825,
+        "spend": 13.74540024810625,
+        "spend_per_pass": 16.66109120982576,
+        "whole": 3985.8699012925,
+        "wins": 0.825
+      },
+      "OOO": {
+        "attempts": 1.405,
+        "calls": 94.43916666666667,
+        "calls_per_pass": 111.10490196078432,
+        "execution": 4293.438717624584,
+        "execution_per_pass": 5051.10437367598,
+        "output": 416104.4825,
+        "spend": 16.09433365420625,
+        "spend_per_pass": 18.934510181419117,
+        "whole": 4586.591575716667,
+        "wins": 0.85
+      },
+      "OOOO": {
+        "attempts": 1.555,
+        "calls": 105.86541666666666,
+        "calls_per_pass": 122.38776493256262,
+        "execution": 4788.306436538333,
+        "execution_per_pass": 5535.614377500963,
+        "output": 468768.13,
+        "spend": 18.14933166205625,
+        "spend_per_pass": 20.981886314515897,
+        "whole": 5111.208166852916,
+        "wins": 0.865
+      },
+      "OOOOO": {
+        "attempts": 1.69,
+        "calls": 115.94041666666666,
+        "calls_per_pass": 132.50333333333333,
+        "execution": 5232.503746118334,
+        "execution_per_pass": 5980.004281278095,
+        "output": 515895.87,
+        "spend": 19.98479583265625,
+        "spend_per_pass": 22.839766665892856,
+        "whole": 5582.542571392916,
+        "wins": 0.875
+      },
+      "OOS": {
+        "attempts": 1.405,
+        "calls": 90.769,
+        "calls_per_pass": 104.5725806451613,
+        "execution": 4031.52444592875,
+        "execution_per_pass": 4644.613416968606,
+        "output": 387241.8705,
+        "spend": 14.38786492665625,
+        "spend_per_pass": 16.575881251908122,
+        "whole": 4326.1464145005,
+        "wins": 0.868
+      },
+      "OS": {
+        "attempts": 1.23,
+        "calls": 77.124,
+        "calls_per_pass": 91.37914691943128,
+        "execution": 3404.725867115,
+        "execution_per_pass": 4034.0353875770143,
+        "output": 321091.844,
+        "spend": 11.670051129525,
+        "spend_per_pass": 13.827074798015403,
+        "whole": 3663.866602384,
+        "wins": 0.844
+      },
+      "OSO": {
+        "attempts": 1.386,
+        "calls": 87.6885,
+        "calls_per_pass": 101.02361751152074,
+        "execution": 3916.82486807075,
+        "execution_per_pass": 4512.471046164458,
+        "output": 376241.0165,
+        "spend": 13.751816818925,
+        "spend_per_pass": 15.843106934245391,
+        "whole": 4207.7141550425,
+        "wins": 0.868
+      },
+      "OSS": {
+        "attempts": 1.386,
+        "calls": 84.691,
+        "calls_per_pass": 97.6265129682997,
+        "execution": 3675.41749341825,
+        "execution_per_pass": 4236.792499617579,
+        "output": 348161.20075,
+        "spend": 12.20022857915,
+        "spend_per_pass": 14.063664068184439,
+        "whole": 3967.00289915275,
+        "wins": 0.8675
+      },
+      "S": {
+        "attempts": 1.0,
+        "calls": 65.415,
+        "calls_per_pass": 89.0,
+        "execution": 3443.72778851,
+        "execution_per_pass": 4685.343929945579,
+        "output": 190798.86,
+        "spend": 4.7139194585,
+        "spend_per_pass": 6.413495861904762,
+        "whole": 3657.33608469,
+        "wins": 0.735
+      },
+      "SA": {
+        "attempts": 1.265,
+        "calls": 76.643,
+        "calls_per_pass": 90.16823529411765,
+        "execution": 3727.046856604,
+        "execution_per_pass": 4384.761007769412,
+        "output": 206087.876,
+        "spend": null,
+        "spend_per_pass": null,
+        "whole": 3996.166786148,
+        "wins": 0.85
+      },
+      "SO": {
+        "attempts": 1.265,
+        "calls": 82.672,
+        "calls_per_pass": 97.95260663507109,
+        "execution": 4287.641177343,
+        "execution_per_pass": 5080.143575050948,
+        "output": 281176.774,
+        "spend": 8.1000293031,
+        "spend_per_pass": 9.597191117417061,
+        "whole": 4553.800973159,
+        "wins": 0.844
+      },
+      "SOO": {
+        "attempts": 1.421,
+        "calls": 93.2365,
+        "calls_per_pass": 107.41532258064517,
+        "execution": 4799.74017829875,
+        "execution_per_pass": 5529.654583293491,
+        "output": 336325.9465,
+        "spend": 10.1817949925,
+        "spend_per_pass": 11.73017856278802,
+        "whole": 5097.6485258175,
+        "wins": 0.868
+      },
+      "SOS": {
+        "attempts": 1.421,
+        "calls": 90.239,
+        "calls_per_pass": 104.02190201729107,
+        "execution": 4558.33280364625,
+        "execution_per_pass": 5254.562309678674,
+        "output": 308246.13075,
+        "spend": 8.630206752725,
+        "spend_per_pass": 9.948365132824208,
+        "whole": 4856.93726992775,
+        "wins": 0.8675
+      },
+      "SS": {
+        "attempts": 1.265,
+        "calls": 78.535,
+        "calls_per_pass": 97.86292834890966,
+        "execution": 3945.7306843075,
+        "execution_per_pass": 4916.798360507788,
+        "output": 238547.64625,
+        "spend": 5.655418395375,
+        "spend_per_pass": 7.047250336915888,
+        "whole": 4211.397771405,
+        "wins": 0.8025
+      },
+      "SSO": {
+        "attempts": 1.4625,
+        "calls": 90.6485,
+        "calls_per_pass": 104.49394812680116,
+        "execution": 4537.9574878665,
+        "execution_per_pass": 5231.074913967147,
+        "output": 302011.17725,
+        "spend": 8.031702018175,
+        "spend_per_pass": 9.258446130461095,
+        "whole": 4842.1393978335,
+        "wins": 0.8675
+      },
+      "SSS": {
+        "attempts": 1.4625,
+        "calls": 87.05,
+        "calls_per_pass": 104.56456456456456,
+        "execution": 4284.519432594167,
+        "execution_per_pass": 5146.569889002002,
+        "output": 271177.66875,
+        "spend": 6.290706731625,
+        "spend_per_pass": 7.556404482432432,
+        "whole": 4589.373609338333,
+        "wins": 0.8325
+      },
+      "SSSS": {
+        "attempts": 1.63,
+        "calls": 93.9975,
+        "calls_per_pass": 111.2396449704142,
+        "execution": 4556.8556426954165,
+        "execution_per_pass": 5392.7285712371795,
+        "output": 297849.27875,
+        "spend": 6.808708224125,
+        "spend_per_pass": 8.057642868786981,
+        "whole": 4894.744474937083,
+        "wins": 0.845
+      },
+      "SSSSS": {
+        "attempts": 1.785,
+        "calls": 100.3875,
+        "calls_per_pass": 118.1029411764706,
+        "execution": 4802.690161665417,
+        "execution_per_pass": 5650.2237196063725,
+        "output": 322201.50875,
+        "spend": 7.283694380625,
+        "spend_per_pass": 8.5690522125,
+        "whole": 5170.579952522084,
+        "wins": 0.85
+      }
+    },
+    "saving_pct": 30.591312641235263,
+    "slots": {
+      "O": 200,
+      "S": 200
+    },
+    "tasks": 40,
+    "trial_hour_value": 14.441602658786802
+  }
+}

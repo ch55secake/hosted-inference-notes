@@ -1,0 +1,266 @@
+{
+  "calls": {
+    "all_pairings_percent": {
+      "both_fail": [
+        15.649746851875893,
+        19.158419086321032
+      ],
+      "oracle": [
+        31.28842380640942,
+        35.51219512195122
+      ],
+      "order": [
+        24.45655743087936,
+        26.08639336830516
+      ]
+    },
+    "amount_per_pass": {
+      "first": 67.36588235294117,
+      "reversed": 90.16823529411765
+    },
+    "first": "A",
+    "mean_amount": {
+      "candidate_first": 57.261,
+      "reference_first": 76.643
+    },
+    "pass_fraction": 0.85,
+    "pass_range": [
+      0.84,
+      0.865
+    ],
+    "percent": {
+      "both_failed_share": 17.68589434129666,
+      "pair_oracle_ceiling": 33.3742155187036,
+      "saved": 25.288676069569302,
+      "skipped_candidate": 48.0565739858826,
+      "skipped_reference": 73.3452500554519,
+      "task_oracle_ceiling": 30.803856842764507
+    },
+    "second": "S",
+    "slots": {
+      "A": 200,
+      "S": 200
+    },
+    "tasks": 40
+  },
+  "claude": {
+    "all_pairings_percent": {
+      "both_fail": [
+        20.02120644544368,
+        25.72748188383583
+      ],
+      "oracle": [
+        32.39154409730855,
+        40.6938550033407
+      ],
+      "order": [
+        27.864258395712294,
+        33.14732150270934
+      ]
+    },
+    "amount_per_pass": {
+      "first": 9.597191117417061,
+      "reversed": 13.827074798015403
+    },
+    "first": "S",
+    "mean_amount": {
+      "candidate_first": 8.1000293031,
+      "reference_first": 11.670051129525
+    },
+    "pass_fraction": 0.844,
+    "pass_range": [
+      0.825,
+      0.86
+    ],
+    "percent": {
+      "both_failed_share": 22.56564329043507,
+      "pair_oracle_ceiling": 36.98259900855008,
+      "saved": 30.591312641235263,
+      "skipped_candidate": 33.49884520222423,
+      "skipped_reference": 64.0901578434595,
+      "task_oracle_ceiling": 32.30099462450624
+    },
+    "second": "O",
+    "slots": {
+      "O": 200,
+      "S": 200
+    },
+    "tasks": 40
+  },
+  "strict_claude": {
+    "all_pairings_percent": {
+      "both_fail": [
+        20.42643981832414,
+        26.77309314390593
+      ],
+      "oracle": [
+        28.112542433428693,
+        37.187310486880676
+      ],
+      "order": [
+        22.6705168584165,
+        28.55342787361247
+      ]
+    },
+    "amount_per_pass": {
+      "first": 9.511910737484737,
+      "reversed": 12.802731629395604
+    },
+    "first": "S",
+    "mean_amount": {
+      "candidate_first": 7.99000501948718,
+      "reference_first": 10.754294568692307
+    },
+    "pass_fraction": 0.84,
+    "pass_range": [
+      0.8205128205128205,
+      0.8564102564102564
+    ],
+    "percent": {
+      "both_failed_share": 23.2568009997643,
+      "pair_oracle_ceiling": 33.166222298206236,
+      "saved": 25.704052753515548,
+      "skipped_candidate": 37.04352199655826,
+      "skipped_reference": 62.74757475007381,
+      "task_oracle_ceiling": 28.042907589204578
+    },
+    "second": "O",
+    "slots": {
+      "O": 187,
+      "S": 195
+    },
+    "tasks": 39
+  },
+  "timing": {
+    "all_pairings_percent": {
+      "both_fail": [
+        10.409240018524677,
+        12.305707716564836
+      ],
+      "oracle": [
+        65.24939384052828,
+        66.45830987337567
+      ],
+      "order": [
+        62.77717329461889,
+        63.51573344966515
+      ]
+    },
+    "amount_per_pass": {
+      "first": 1615.0684924376471,
+      "reversed": 4384.761007769412
+    },
+    "first": "A",
+    "mean_amount": {
+      "candidate_first": 1372.808218572,
+      "reference_first": 3727.046856604
+    },
+    "pass_fraction": 0.85,
+    "pass_range": [
+      0.84,
+      0.865
+    ],
+    "percent": {
+      "both_failed_share": 11.435519324121142,
+      "pair_oracle_ceiling": 65.86560969348253,
+      "saved": 63.16632788934477,
+      "skipped_candidate": 20.55593893201224,
+      "skipped_reference": 83.72226682135701,
+      "task_oracle_ceiling": 65.41455794321509
+    },
+    "second": "S",
+    "slots": {
+      "A": 200,
+      "S": 200
+    },
+    "tasks": 40
+  },
+  "zero2repo": {
+    "all_pairings_percent": {
+      "both_fail": [
+        96.58489961551318,
+        96.90723782497098
+      ],
+      "oracle": [
+        0.9465578181918513,
+        1.3089264084222496
+      ],
+      "order": [
+        0.2859126881217994,
+        0.7545203716240946
+      ]
+    },
+    "amount_per_pass": {
+      "first": 197.90428284148936,
+      "reversed": 198.93910624148936
+    },
+    "first": "S",
+    "mean_amount": {
+      "candidate_first": 41.340005749111114,
+      "reference_first": 41.55616885933333
+    },
+    "pass_fraction": 0.2088888888888889,
+    "pass_range": [
+      0.2,
+      0.22
+    ],
+    "percent": {
+      "both_failed_share": 96.75719405247659,
+      "pair_oracle_ceiling": 1.101593326464871,
+      "saved": 0.520170930467458,
+      "skipped_candidate": 1.3946740582090427,
+      "skipped_reference": 1.9148449886765007,
+      "task_oracle_ceiling": 0.9503840276282611
+    },
+    "second": "O",
+    "slots": {
+      "O": 150,
+      "S": 150
+    },
+    "tasks": 50
+  },
+  "zero2repo_timing": {
+    "all_pairings_percent": {
+      "both_fail": [
+        89.46178025161932,
+        90.7000475426293
+      ],
+      "oracle": [
+        5.910065102779217,
+        7.270382731998301
+      ],
+      "order": [
+        5.770314458751816,
+        7.201311973894978
+      ]
+    },
+    "amount_per_pass": {
+      "first": 14598.608524590163,
+      "reversed": 15591.359180327869
+    },
+    "first": "A",
+    "mean_amount": {
+      "candidate_first": 3957.844977777778,
+      "reference_first": 4226.9907111111115
+    },
+    "pass_fraction": 0.27111111111111114,
+    "pass_range": [
+      0.26666666666666666,
+      0.2733333333333333
+    ],
+    "percent": {
+      "both_failed_share": 90.19802382973982,
+      "pair_oracle_ceiling": 6.484352498274816,
+      "saved": 6.367313101158564,
+      "skipped_candidate": 1.642003976330269,
+      "skipped_reference": 8.009317077488832,
+      "task_oracle_ceiling": 6.420055114386551
+    },
+    "second": "S",
+    "slots": {
+      "A": 150,
+      "S": 150
+    },
+    "tasks": 50
+  }
+}

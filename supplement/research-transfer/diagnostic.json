@@ -1,0 +1,14 @@
+{
+  "SA_time_cs": {
+    "cases_with_exact_tie": 35,
+    "cases_without_any_observed_pass": 35,
+    "share_sonnet_first": 0.8815173696830456,
+    "share_sonnet_second": 0.9414632847559062
+  },
+  "SO_spend": {
+    "cases_with_exact_tie": 37,
+    "cases_without_any_observed_pass": 37,
+    "share_sonnet_first": 0.9572030092469007,
+    "share_sonnet_second": 0.9522239174472387
+  }
+}

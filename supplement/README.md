@@ -4,7 +4,7 @@
 
 * The [trial audit](research-claude-bench/README.md) joins the three
   Terminal-Bench submissions to 765 matching trials. The
-  [two-attempt comparison](research-frontier/protocol.md) and
+  [30 · Two-attempt comparison and offline CSV audit](research-frontier/README.md) and
   [external check](research-transfer/protocol.md) use distinct tasks.
 * [32 · Reasoning effort](research-claude-sources/README.md) checks the
   cost comparison, usage accounting and project splits.

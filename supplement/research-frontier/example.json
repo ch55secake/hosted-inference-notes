@@ -1,0 +1,44 @@
+{
+  "all_pairings_percent": {
+    "both_fail": [
+      50.0,
+      50.0
+    ],
+    "oracle": [
+      16.666666666666668,
+      22.22222222222222
+    ],
+    "order": [
+      5.555555555555555,
+      11.11111111111111
+    ]
+  },
+  "amount_per_pass": {
+    "first": 8.25,
+    "reversed": 9.0
+  },
+  "first": "basic",
+  "mean_amount": {
+    "candidate_first": 4.125,
+    "reference_first": 4.5
+  },
+  "pass_fraction": 0.5,
+  "pass_range": [
+    0.5,
+    0.5
+  ],
+  "percent": {
+    "both_failed_share": 50.0,
+    "pair_oracle_ceiling": 19.444444444444443,
+    "saved": 8.333333333333334,
+    "skipped_candidate": 16.666666666666668,
+    "skipped_reference": 25.0,
+    "task_oracle_ceiling": 8.333333333333334
+  },
+  "second": "large",
+  "slots": {
+    "basic": 4,
+    "large": 4
+  },
+  "tasks": 2
+}

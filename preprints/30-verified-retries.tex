@@ -1,0 +1,768 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={How Much Can Retry Order Save in Coding Agents?},
+  pdfauthor={},
+  pdfsubject={Working paper 30},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{How Much Can Retry Order Save\\in Coding Agents?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A coding agent can try a second system after a failed check. How
+much can it save just by changing the order? We replay two clean
+attempts per task, stopping at the first verified pass. On 40 held-out
+Terminal-Bench 4.1 tasks, placing the Sonnet job before the Opus job
+reduced estimated cost per pass from \$13.83 to \$9.60 at a common
+84.4\% pass rate. It took 25.9\% more agent time. The saving persists
+under every pairing that preserves the empirical trial frequencies.
+On 50 repository construction tasks the analogous saving fell to
+0.52\%. Pairs on which both agents failed consumed 96.8\% of the
+reference spend. Even perfect knowledge of each pair could save at
+most 1.31\% under any such pairing. In a separate comparison of
+GPT-6.3 Astra and Sonnet, Astra first reduced recorded inferences
+by 25.3\% on the terminal tasks. We provide an offline audit for
+estimating the scope for reordering before investing in a router.
+\end{abstract}
+
+\section{What is left to save?}
+
+Consider a queue of build failures. For each one an operator has two
+agents, a clean checkout and a trusted regression test. Both agents
+may fail. If they do, switching their order still buys two failed runs.
+Those runs can account for most of the bill even if the cheaper agent
+occasionally solves an issue unaided. A preliminary question for a
+router designer is how much of the bill any ordering could change.
+
+Model cascades are well established~\cite{frugal}. Brunet directly
+compares reversed coding-agent orders on DeepSWE under an oracle
+verdict~\cite{brunet}. Bhola et al.\ study a different intervention
+in which repository exploration produces a handoff to a fixer
+\cite{scouting}. We take the two-attempt order comparison as given.
+Our contribution is to bound its sensitivity to the unknown matching
+of repeated runs, including the best possible order with full
+hindsight. We test the bounds on two benchmarks, distinguish
+submitted jobs from trace-level model names, and measure how
+the choice changes when we count calls or elapsed time.
+
+The common success rate below is an accounting identity. The
+empirical questions are how large the resource difference is,
+whether it survives other pairings, and whether better baselines
+make the apparent gain irrelevant. A user with a weak check or
+an agent that edits the first attempt's workspace faces a different
+decision.
+
+\section{The experiment}
+
+\subsection{Two fresh attempts}
+
+Fix a task and two systems $X,Y$. Independently draw one recorded
+attempt of each. Let $s_x,s_y$ be the binary grades and $c_x,c_y$
+the measured resources. Use one unit at a time. The policy launches
+$X$, returns immediately on a pass, and otherwise launches $Y$ from
+the original task in isolation. It has no preview of the second grade.
+The caller receives a verified answer or a failure. Neither candidate
+sees the other's output. For a fixed pair define
+\begin{align}
+ A &= c_x+(1-s_x)c_y, & B &= c_y+(1-s_y)c_x, \label{eq:ab}\\
+ W &= 1-(1-s_x)(1-s_y), & B-A &=s_x c_y-s_y c_x. \label{eq:diff}
+\end{align}
+$A$ charges $X$ first, $B$ the reverse. Both orders return a pass
+exactly when $W=1$. They can choose different passing programs.
+Use an overbar for the average over tasks after averaging draws
+within task. With $\bar W>0$, the cost per pass is
+$\bar A/\bar W$. Its relative reduction against the reverse is
+$R=1-\bar A/\bar B$.
+
+Under the product of the two empirical distributions, write $p_x$
+and $\mu_x$ for the within-task success fraction and mean resource
+use. Then the saving in units on a task is
+$p_x\mu_y-p_y\mu_x$. This allows arbitrary dependence between cost
+and grade within one attempt. Multiplying means across all tasks
+would lose the association between difficulty and cost. An agent
+that succeeds on cheap tasks may displace little work.
+
+We enumerate all 25 cross-system pairs per terminal task and all
+nine per repository task. For two tries of the same system we draw
+distinct slots in order, giving 20 and six pairs respectively.
+For longer plans we sample one uniform permutation per system and
+consume its entries in order. Every reached failure counts.
+The supplement independently computes each slot's probability
+of being reached using the number of remaining failed slots.
+
+\subsection{Tasks and source records}
+
+The primary study uses three maximum-effort public jobs from
+Terminal-Bench 4.1.0~\cite{terminal}. S and O requested Claude
+Sonnet 5.6 and Opus 5.6 in Claude Code 2.1.354. A requested
+GPT-6.3 Astra in Codex 0.177.1. These December 2026 jobs ran on
+different dates. We restricted the 66 task names to 51 before
+inspecting individual outcomes, omitting sensitive and uncertain
+subjects. The retained set includes software maintenance, numerical
+work, design and data processing. We sorted prefixed labels by a
+fixed SHA-256 digest and allocated the first eleven to development
+and the other forty to evaluation. Five trials per task per system
+yield 165 and 600 observations.
+
+The benchmark submission lists and public job records agree on
+all selected identifiers. The three jobs share one recorded task
+digest on each retained task. The job reward, evaluation entry
+and verifier grade agree in all 765 trials. There were no listed
+disqualifications. Earlier infrastructure attempts are outside
+the submissions. Four S, four O and 26 A test slots report at
+least one prior retry. The primary comparison charges only the
+published attempts. We also remove slots with a recorded retry
+and renormalize within task. The cost of an earlier launch
+remains unknown.
+
+\begin{table}[t]
+\centering\small
+\caption{Recorded model identity on Terminal-Bench. A match requires
+the correct harness version, header and every named agent step.
+Other means a single different name throughout. Mixed means multiple
+names. All 50,287 agent steps are named.}\label{tab:labels}
+\begin{tabular}{lcrrrrr}
+\toprule
+Split & Job & Trials & Match & Other & Mixed & Agent steps \\
+\midrule
+Dev. & S & 55 & 55 & 0 & 0 & 5,072 \\
+Dev. & O & 55 & 43 & 10 & 2 & 5,952 \\
+Dev. & A & 55 & 55 & 0 & 0 & 3,509 \\
+Test & S & 200 & 200 & 0 & 0 & 13,083 \\
+Test & O & 200 & 187 & 5 & 8 & 13,059 \\
+Test & A & 200 & 200 & 0 & 0 & 9,612 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Which model ran?}
+A development audit found conflicting names in the Opus job.
+Before opening test results we specified an additional comparison
+using the header and all named agent steps in the published
+ATIF-v1.7 trajectories~\cite{atif}. Table~\ref{tab:labels} includes
+every retained trial. All 15 consistently different headers name
+Opus 5.5. The 200 O test trials include 11,734 steps labelled
+Opus 5.6, 1,257 Opus 5.5, 54 Sonnet 5.6 and 14 Haiku 5.5.
+The 187 consistent O records cover 39 tasks. We keep the
+submitted-job comparison primary. Filtering on names can also
+filter on behavior. Neither source independently establishes
+serving weights, routing or the cause of a discrepancy.
+
+\paragraph{Resources.}
+All 510 Claude job charges match the corresponding final Claude Code
+estimates to within \$0.0000001. We use these estimates. The job and
+final input counters disagree in 51 S and 71 O test runs. Astra lacks
+30 of 255 job charges, including 26 of 200 in the test split. We give
+no price comparison with A. Agent seconds span the recorded execution
+phase. Whole-trial seconds additionally include setup, verification
+and other intervals. We add times serially. Queueing, infrastructure
+and the speed of the model service can all affect these measurements.
+
+We count calls by summing the agent steps' \texttt{llm\_call\_count}
+fields. Each is one here. The Codex adapter generates sequential
+identifiers from usage events~\cite{adapter}. Across 200 A test runs,
+all 9,612 markers are unique within their respective sessions. They
+therefore establish internal consistency only. Claude's inline side-agent steps enter its total.
+Neither recorder gives an independent count of provider requests,
+internal retries or billable events. Output tokens are the submitted
+job totals, with different tokenizers across model families.
+
+\paragraph{Analysis sequence.}
+The initial plan fixed the population, direction SO against OS,
+spending per pass and task resampling before outcome analysis. A
+second record fixed the identity checks after development. We knew
+leaderboard summaries. The common pass indicators had to agree
+and the primary lower endpoint had to exceed zero. We also report
+whether it exceeds 10\%. For each interval we sample whole tasks
+with replacement 10,000 times using common indices within a contrast,
+recompute the ratio of sums, and take ordered values 250 and 9,750.
+All reported intervals have defined denominators. They describe
+variation across tasks under exchangeability. Overlap between
+tasks can reduce effective sample size. The multiple products of
+five trials are never treated as independent tasks.
+
+The all-pairing bounds, call and overhead analyses, longer plans and
+analysis of concentrated expenditure are follow-ups. The external
+test was specified after the terminal comparison and before reading
+individual external outcomes. Records of these decisions are
+internal and time ordered. They do not constitute external registration.
+
+\section{What an ordering policy can change}
+
+\subsection{Two limits with full information}
+
+For each draw a policy restricted to reordering the two attempts
+must incur $A$ or $B$. Even an oracle that sees both costs and both
+grades cannot save more than
+\begin{equation}
+ R_{\rm pair}=1-\frac{\overline{\min(A,B)}}{\bar B}
+ =\frac{\overline{\max(B-A,0)}}{\bar B}.
+ \label{eq:oracle}
+\end{equation}
+The oracle that chooses one order per task sees the two task means
+instead. Its ceiling $R_{\rm task}$ takes the minimum of those means
+on each task, then averages the minima. Consequently
+\begin{equation}
+ \max(0,R)\le R_{\rm task}\le R_{\rm pair}
+ \le 1-\frac{\overline{(1-W)B}}{\bar B}.
+ \label{eq:chain}
+\end{equation}
+The middle inequality follows by comparing one fixed choice on
+each task with the cheaper choice on every draw. For the last
+inequality, every pair with $W=0$ costs $c_x+c_y$ either way.
+Both oracles are retrospective. A controller that can abandon a
+task, edit a partial solution or choose a third agent has other
+options.
+
+\subsection{Unknown dependence between attempts}
+
+The archive specifies the marginal distribution of each system,
+with no natural pairing of trial seeds. Let a coupling be any joint
+distribution preserving those two empirical marginals on each
+task. The same coupling must be used for both orders. Its pass
+fraction may change, but still cancels in their cost ratio.
+
+\paragraph{Sharp bounds.}
+Take a task with $n$ and $m$ observed slots. Set $L$ to their least
+common multiple. Duplicate every first slot $L/n$ times and every
+second slot $L/m$ times. Any coupling lifts to a matrix with each
+row and column sum $1/L$ by dividing each original mass equally
+among its copies. Conversely, aggregating any such matrix gives
+a valid coupling. For a proposed saving $q$ the test
+\[
+ R\ge q\quad\Longleftrightarrow\quad
+ \overline{(1-q)B-A}\ge 0
+\]
+is linear in the matrices. A linear objective over the scaled doubly
+stochastic matrices attains an extremum at a scaled permutation.
+Thus one minimum-cost assignment per task, each divided by its
+own $L$, suffices for the worst margin. A maximum gives the other
+end. This applies equally with $\min(A,B)$ in place of $A$.
+
+We solve the assignments with a primal and dual certificate
+\cite{kuhn}. At each step we set $q$ to the realized ratio at
+the optimizing assignment and stop at zero margin, using rational
+arithmetic~\cite{dinkelbach}. Positive reference costs and the finite
+set of permutations ensure termination. A nonzero residual moves
+the ratio strictly toward the extremum after the first update.
+Each endpoint is attainable. Tests enumerate tiny problems
+including unequal sizes. These are identification bounds for fixed
+observations. Resampling tasks asks a separate question.
+
+\section{Terminal tasks}
+
+\begin{table}[tbp]
+\centering\small
+\caption{Forty held-out tasks, using the submitted jobs. Plan letters
+give the order. The dollar columns give spending per task and per
+pass. Calls, minutes of agent execution and thousands of output
+tokens are per task. Dashes indicate unavailable price comparisons.}
+\label{tab:primary}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Plan & Pass (\%) & Tries & \$/task & \$/pass & Calls & Min. & Out.\ (k)\\
+\midrule
+S & 73.50 & 1.000 & 4.71 & 6.41 & 65.42 & 57.40 & 190.8 \\
+O & 77.00 & 1.000 & 10.87 & 14.11 & 65.30 & 50.45 & 280.5 \\
+SS & 80.25 & 1.265 & 5.66 & 7.05 & 78.53 & 65.76 & 238.5 \\
+OO & 82.50 & 1.230 & 13.75 & 16.66 & 81.33 & 62.13 & 355.7 \\
+OS & 84.40 & 1.230 & 11.67 & 13.83 & 77.12 & 56.75 & 321.1 \\
+SO & 84.40 & 1.265 & 8.10 & 9.60 & 82.67 & 71.46 & 281.2 \\
+A & 77.50 & 1.000 & -- & -- & 48.06 & 17.49 & 54.1 \\
+AA & 81.50 & 1.225 & -- & -- & 57.41 & 21.82 & 67.6 \\
+AS & 85.00 & 1.225 & -- & -- & 57.26 & 22.88 & 89.5 \\
+SA & 85.00 & 1.265 & -- & -- & 76.64 & 62.12 & 206.1 \\
+AO & 84.30 & 1.225 & -- & -- & 61.65 & 28.23 & 125.8 \\
+OA & 84.30 & 1.230 & -- & -- & 75.96 & 54.79 & 293.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Claude spending}
+
+Of 1,000 cross-pairs, 844 contain a pass. Reversing the order changes
+none of those indicators. SO spends \$8.10 per task against \$11.67
+for OS, or \$9.60 against \$13.83 per pass (Table~\ref{tab:primary}).
+The reduction is 30.59\% with a paired 95\% interval of 20.17 to
+40.84\%. The lower endpoint clears both thresholds. SO is cheaper on
+32 tasks, more expensive on four and tied on four. Deleting one task
+at a time gives 28.27 to 32.65\%. Pairing by digest rank of the two
+trial identifiers instead yields 84.5\% success and a 30.46\% saving.
+Across all empirical pairings success ranges from 82.5 to 86.0\%,
+and savings range from 27.86 to 33.15\%. Adding the eleven
+development tasks gives a 27.23\% reduction under the product rule.
+
+\begin{table}[tbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Sensitivity of the Claude spending result. Prices are
+dollars per pass. The middle interval resamples tasks. The right
+interval permits all empirical pairings at fixed data. The last row
+drops slots with earlier Harbor retries.}\label{tab:sensitivity}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Filter & $n$ & Pass \% & SO & OS & Saved \% & Task 95\% & Pairings \%\\
+\midrule
+Jobs & 40 & 84.40 & 9.60 & 13.83 & 30.59 & 20.17--40.84 & 27.86--33.15 \\
+Header & 39 & 84.00 & 9.75 & 13.74 & 29.04 & 18.64--39.53 & 26.22--31.69 \\
+All labels & 39 & 84.00 & 9.51 & 12.80 & 25.70 & 16.03--35.59 & 22.67--28.55 \\
+No retry & 40 & 84.35 & 9.55 & 13.92 & 31.41 & -- & 28.70--33.99 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Missing identities.}
+The all-label comparison uses 195 S and 187 O trials on common
+tasks. The 25.70\% reduction (Table~\ref{tab:sensitivity}) is
+conditional on that selection. We also restore every unconfirmed
+slot with an arbitrary pass or failure and an arbitrary cost between zero
+and $C$. For a target saving $q$, the product-rule margin on a task is
+\begin{equation}
+ (1-q)E[B]-E[A]=(p_s-q)\mu_o-\{p_o+q(1-p_o)\}\mu_s .
+ \label{eq:replace}
+\end{equation}
+To minimize it, make each missing S trial fail at the cap and each
+missing O trial pass. Give each missing O slot zero cost if $p_s\ge q$
+and the cap otherwise. This follows directly from the signs of the
+coefficients and allows success and cost to vary freely.
+
+Here all missing slots are O. Averaging over the original forty tasks
+gives a worst margin of \$2.3481 for $q=0$, independent of the cap.
+For $q=0.1$ it is \$1.33836 minus $0.0015C$, positive at each of
+\$25, \$50, \$100 and \$200. Its zero is about \$892.24.
+This hypothetical replacement test fixes product pairing. Combining
+both sources of uncertainty would require a joint optimization.
+
+\paragraph{Price reconstruction.}
+At standard rates per million tokens, S uses \$2 for fresh input,
+\$0.10 for cache reads, \$2.50 for short writes and \$10 for output.
+O uses twice each rate. One-hour writes cost \$4 and \$8 respectively
+\cite{prices}. Treating reads and writes as parts of input, we let a
+missing write count range from zero to all non-read input. This affects
+36 S and 26 O test slots. Of the label-consistent trials, 27 S and
+23 O job costs fall outside the short-write bands. None falls outside
+the expanded long-write bands. Applying opposite price extremes
+to the two orders gives conservative savings ranges of 29.55 to
+31.35\% with short writes and 15.43 to 40.75\% with long writes
+allowed. The all-label ranges are 24.77 to 26.69\% and 9.59 to 36.57\%.
+These endpoints need not be jointly attainable. Public rates provide
+scenarios, and the job estimates do not establish invoices.
+
+\subsection{Time and calls favor a different order}
+
+SO requires 71.46 agent minutes per task against 56.75 for OS.
+The increase is 25.93\% (95\% interval 1.30 to 55.90\%), or 24.29\%
+using the whole trial. If each additional serial agent hour costs
+the operator \$14.56, the \$3.57 average advantage disappears.
+The break-even value falls to \$8.14 on consistent labels. Charging
+a common fee per launched attempt instead gives a \$102.00
+break-even fee in the job comparison, since SO adds just 0.035
+attempts per task. SO uses 12.43\% fewer recorded output tokens
+and 7.19\% more recorded calls. The call interval includes zero.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Relative reductions on terminal tasks, in percent. Positive
+values favor the first listed plan. The last two columns give paired
+task percentiles. Only the first row is the primary endpoint.}
+\label{tab:checks}
+\begin{tabular}{lrrr}
+\toprule
+Contrast and measure & Saved & 2.5th & 97.5th\\
+\midrule
+SO versus OS, spend & $30.59$ & $20.17$ & $40.84$ \\
+SO versus OS, calls & $-7.19$ & $-24.18$ & $6.87$ \\
+AS versus SA, calls & $25.29$ & $12.06$ & $36.57$ \\
+AS versus SA, seconds & $63.17$ & $46.92$ & $73.17$ \\
+AS versus SA, whole trial & $58.84$ & $42.35$ & $69.48$ \\
+AS versus SA, output & $56.56$ & $43.32$ & $67.63$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The largest timing contrast in Table~\ref{tab:checks} is between
+AS and SA. Either order has 850 passing pairs out of 1,000. AS
+averages 57.261 reported inferences against 76.643 for SA, a 25.29\%
+reduction. All empirical pairings place it between 24.46 and
+26.09\%. Agent execution falls from 3,727 to 1,373 seconds.
+The equivalent comparisons of AS with a single A or a second A
+are much less attractive. A alone needs 62.01 reported inferences
+per pass against 67.37 for AS, with lower coverage. AA has almost
+the same mean calls per task as AS. Their success difference of
+3.5 percentage points has an interval of $-0.7$ to $9.6$.
+
+Removing 42 S steps marked as side-agent activity leaves a 25.22\%
+call reduction. Excluding trials with prior infrastructure retries
+leaves 38 common tasks and 25.02\%. If only A were undercounted,
+the amount needed to erase the difference depends on where the
+missing calls occur. Adding $u_t$ calls per A trial on task $t$
+shrinks the average gap by the task mean of $p_{s,t}u_t$. At
+least 19.382 additional calls per A trial on average are necessary
+even if all occur where S always passes. A uniform increment requires
+26.37. This calculation cannot establish recorder completeness.
+
+\section{What transfers to building a repository?}
+
+Zero2Repo asks an agent to implement a repository from a behavioral
+specification~\cite{zero}. We used the December 25 run index
+\cite{index}, with the publisher's final reward. Fourteen of the
+64 case headings were set aside for scope or uncertainty before
+individual outcome analysis. All 50 retained projects have three
+runs per system. The 450 selected records cover Claude Sonnet
+and Opus 5.5 in Claude Code 2.1.280 and GPT-6.3 Astra in Codex
+0.166.0. Requested and resolved names agree throughout the index.
+We have no per-step identity requirement here. The project, client,
+model generation and price source change together.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Fifty repository tasks. The first five measurements use a
+reliable gate. The last two use timely submission to stop. Times are
+mean reported solve seconds per task. Dollars apply a common schedule
+to complete usage counters.}\label{tab:transfer}
+\begin{tabular}{lrrrrrrr}
+\toprule
+&\multicolumn{5}{c}{Stop after passing}&\multicolumn{2}{c}{After submission}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-8}
+Plan & Pass \% & Tries & \$/task & \$/pass & Seconds & Pass \% & Seconds \\
+\midrule
+S & 14.67 & 1.000 & 17.53 & 119.52 & 3362.4 & 14.67 & 3362.4 \\
+O & 19.33 & 1.000 & 24.61 & 127.27 & 3089.5 & 19.33 & 3089.5 \\
+SS & 17.33 & 1.853 & 34.72 & 200.31 & 6603.5 & 14.67 & 3877.7 \\
+OO & 23.33 & 1.807 & 47.98 & 205.64 & 5917.2 & 19.33 & 3294.0 \\
+SO & 20.89 & 1.853 & 41.34 & 197.90 & 6278.9 & 14.67 & 3824.2 \\
+OS & 20.89 & 1.807 & 41.56 & 198.94 & 6225.5 & 19.33 & 3324.0 \\
+A & 26.67 & 1.000 & -- & -- & 934.0 & 26.67 & 934.0 \\
+AA & 28.67 & 1.733 & -- & -- & 1736.8 & 26.67 & 934.0 \\
+AS & 27.11 & 1.733 & -- & -- & 3957.8 & 26.67 & 934.0 \\
+SA & 27.11 & 1.853 & -- & -- & 4227.0 & 14.67 & 3435.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A failed cost replication.}
+The index has no direct charges. The four token categories sum
+exactly to each recorded total. We apply the standard 5.5 prices,
+equal to the two short-write schedules above~\cite{prices}.
+The two Claude orders solve 94 of 450 cross-pairs. SO costs \$197.90
+per pass against \$198.94 for OS. Its 0.52\% reduction has a 95\%
+project interval of $-0.31$ to $1.60$\%. This fails the transfer
+criterion. Eight tasks favor SO, five favor OS and 37 tie.
+Deletion of one project gives 0.30 to 0.70\%. Pairing by attempt
+index gives 0.52\%, and one-hour writes give 0.48\%.
+SO takes 0.86\% more solve time with an interval spanning zero.
+Table~\ref{tab:transfer} shows that the two-model policies also cost
+more per success than either single system.
+
+\paragraph{A smaller timing advantage.}
+We separately fixed a time test on the same 50 projects before
+opening the Astra rows. Both orders of A and S solve 122 of
+450 cross-pairs. The planned SA reduction relative to AS is
+$-6.80$\% with interval $-12.75$ to $-2.86$\%. Expressed in the same
+direction as the terminal comparison, AS saves 6.37\% with interval
+2.78 to 11.31\%. Crucially, AA solves 28.67\% in 1,737 seconds
+against 27.11\% in 3,958 seconds for AS. This is a direct reason
+to compare against repeating the faster system before adopting
+a mixed plan. No Astra dollar figure enters either comparison.
+
+\subsection{The role of the checker}
+
+An agent can signal that it has finished without satisfying a hidden
+test. We replayed a second rule that stops on the first timely
+submission marker. If absent it returns the second attempt.
+The final grade still determines true credit. For SO, the number of
+passing pairs falls from 94 to 66. For OS it falls to 87. The apparent
+expense of SO is now \$20.26 per task against \$25.11 for OS,
+but \$138.15 per true pass against \$129.89. A submitted on all
+150 attempts, so AS never reaches S under this rule. A completion
+signal has a different meaning from a correctness judgment.
+
+For a separate sensitivity, let the first check mistakenly accept a
+failure with probability $f$ and discard a success with probability
+$r$, uniformly within each class. Evaluate the selected output against
+its original grade. If $w$ is the reliable pass fraction and $p_x,p_y$
+are now the population means, the true pass fraction becomes
+\[
+ w-f(w-p_x)-r(w-p_y).
+\]
+The first subtraction loses recoverable failures. The second loses
+successes that the alternative would fail to replace. On the terminal
+SO comparison, $f=0.10,r=0$ reduces 84.4\% to 83.31\% and accepts a
+failed first answer on 2.65\% of tasks. The same errors give 83.66\%
+for OS. With $r=0$, SO ties O alone at $f=67.89$\%. OS stays ahead
+of S alone throughout. The high crossover gives little assurance on
+the quality of returned patches.
+
+Errors concentrated where the second system often succeeds can do
+more damage. Among the 53 failed S slots, sort the corresponding
+task-level O pass fractions in decreasing order. The sum of the
+first $k$ divided by 200 is the sharp worst loss for $k$ incorrect
+stops without seeing the second draw. The bound is 0.5, 1, 2.5 and
+5 percentage points for $k=1,2,5,10$. A verifier needs its own
+evaluation on the intended workload.
+
+\section{Diagnosing a small return}
+
+\begin{table}[tbp]
+\centering\small
+\caption{Limits on savings from changing order alone, relative to
+the reverse of the indicated plan. T denotes Terminal-Bench and
+Z denotes Zero2Repo. Failed is the share of reference expenditure on
+pairs with two failures. Fixed, Task and Pair give the observed order
+and the two oracle reductions. The last column varies the pairing
+for the pair oracle. All entries are percentages.}
+\label{tab:ceiling}
+\begin{tabular}{lrrrrr}
+\toprule
+Workload & Failed & Fixed & Task & Pair & Pair range\\
+\midrule
+T, SO, spend & 22.57 & 30.59 & 32.30 & 36.98 & 32.39--40.69 \\
+T, SO, strict & 23.26 & 25.70 & 28.04 & 33.17 & 28.11--37.19 \\
+Z, SO, spend & 96.76 & 0.52 & 0.95 & 1.10 & 0.95--1.31 \\
+T, AS, calls & 17.69 & 25.29 & 30.80 & 33.37 & 31.29--35.51 \\
+T, AS, seconds & 11.44 & 63.17 & 65.41 & 65.87 & 65.25--66.46 \\
+Z, AS, seconds & 90.20 & 6.37 & 6.42 & 6.48 & 5.91--7.27 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On Terminal-Bench, presenting S first avoids O spending worth 64.09\%
+of the OS total. It gives up opportunities to skip S worth 33.50\%.
+The net reduction is 30.59\%. On Zero2Repo the same calculation
+is only 1.91\% less 1.39\%. The 37 tied projects have no success
+in any of their six Claude trials and account for 95.22\% of
+reference spending. Including pairs of failures on the other
+projects raises that share to 96.76\%. Almost all of the expensive
+work survives reordering.
+
+Table~\ref{tab:ceiling} gives sharper limits. Even with advance
+knowledge of every cost and outcome, the pair oracle on Zero2Repo
+saves 1.10\% on the Claude comparison. Varying the empirical coupling
+can raise this to at most 1.31\%. The corresponding ceiling for
+AS solve time is 7.27\%. Thus neither can reach 10\% through order
+alone on these fixed marginals. A different attempt distribution
+would change this conclusion.
+
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=0.092cm,y=0.53cm,font=\small]
+\foreach \a in {0,10,20,30,40,50,60,70}{
+  \draw[black!20] (\a,0.55) -- (\a,5.4);
+  \node[below] at (\a,0.5) {\footnotesize \a};
+}
+\foreach \y/\lab/\fixed/\upper in {
+ 5/{Terminal, SO spend}/30.59/36.98,
+ 4/{Repository, SO spend}/0.52/1.10,
+ 3/{Terminal, AS calls}/25.29/33.37,
+ 2/{Terminal, AS time}/63.17/65.87,
+ 1/{Repository, AS time}/6.37/6.48}{
+ \node[left] at (-1,\y) {\lab};
+ \draw[line width=0.75pt] (0,\y) -- (\upper,\y);
+ \draw[line width=0.9pt] (\upper,\y-0.22) -- (\upper,\y+0.22);
+ \fill (\fixed,\y) circle[radius=1.7pt];
+}
+\node at (35,-0.8) {Reduction against the reverse order (\%)};
+\end{tikzpicture}
+\caption{A fixed order (dot) and the best order with knowledge of each
+pair (vertical mark), under product pairing. Where the two overlap,
+much of the available saving is already captured.}
+\label{fig:headroom}
+\end{figure}
+
+Figure~\ref{fig:headroom} shows how much an additional routing
+decision might buy. The two terminal AS time oracles add only
+2.25 and 2.70 percentage points over a fixed choice of A first.
+A router designer can compute these upper bounds before training
+a predictor. If their target exceeds the pair bound, improving
+order prediction alone cannot meet it.
+
+\section{The attempt limit changes the comparison}
+
+\begin{table}[tbp]
+\centering\small
+\caption{Exploratory longer plans on the same 40 terminal tasks.
+Statistics use the units in Table~\ref{tab:primary}. Slots of a
+repeated system are sampled without replacement.}\label{tab:extra}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Plan & Pass (\%) & Tries & \$/task & \$/pass & Calls & Min. & Out.\ (k)\\
+\midrule
+SSS & 83.25 & 1.462 & 6.29 & 7.56 & 87.05 & 71.41 & 271.2 \\
+SSSS & 84.50 & 1.630 & 6.81 & 8.06 & 94.00 & 75.95 & 297.8 \\
+SSSSS & 85.00 & 1.785 & 7.28 & 8.57 & 100.39 & 80.04 & 322.2 \\
+OOO & 85.00 & 1.405 & 16.09 & 18.93 & 94.44 & 71.56 & 416.1 \\
+SSO & 86.75 & 1.462 & 8.03 & 9.26 & 90.65 & 75.63 & 302.0 \\
+SOS & 86.75 & 1.421 & 8.63 & 9.95 & 90.24 & 75.97 & 308.2 \\
+OSS & 86.75 & 1.386 & 12.20 & 14.06 & 84.69 & 61.26 & 348.2 \\
+SOO & 86.80 & 1.421 & 10.18 & 11.73 & 93.24 & 80.00 & 336.3 \\
+OSO & 86.80 & 1.386 & 13.75 & 15.84 & 87.69 & 65.28 & 376.2 \\
+OOS & 86.80 & 1.405 & 14.39 & 16.58 & 90.77 & 67.19 & 387.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With at most two Claude attempts, S and SS are cheaper per task
+than SO and have lower observed coverage. SO dominates O, OO and
+OS on mean spend and pass fraction. The SO gain in pass fraction
+is 7.4 points against O alone (interval 2.5 to 13.3), 4.15 points
+against SS ($-1.0$ to $10.8$) and 1.9 against OO ($-2.3$ to $7.0$).
+The last two differences are inconclusive. A cheaper two-attempt
+baseline therefore matters even with a favorable ordering result.
+
+With three attempts the SSS pass fraction is 83.25\%, 1.15 points
+below SO (interval $-4.1$ to $7.9$). SSO costs slightly less per task
+than SO and reaches 86.75\%, with 90.65 calls per task. Four tries
+of S reach 84.50\% at \$8.06 per pass, with 94.00 calls
+(Table~\ref{tab:extra}). These plans increase serial work. They were
+examined after seeing the first comparison.
+
+As a stronger cost control, allow a task-independent mixture of
+policies that repeat just one model, subject to the observed
+\$8.10 mean spending of SO before rounding. The optimal mixture
+at this budget needs at most two policies because it solves a
+linear program with a probability constraint and a spending cap.
+The best observed coverage is 80.93\% with at most two attempts,
+83.57\% with three and 85.16\% with five. These optima use the
+evaluation sample itself. They describe an empirical frontier and
+provide no prospective budget guarantee.
+
+\section{Implications and reproducibility}
+
+For a queue with reliable checks, the first quantity to measure is
+the share of spending on pairs of failures. Subtracting this share
+from one gives a quick upper bound. The pair oracle gives a tighter
+limit. A promising
+result still requires comparison with a second attempt from the
+same agent, separate accounting of time and price, and validation
+of the checker. A team that values a serial hour above the local
+break-even rate may prefer the more expensive order.
+
+This study reuses recorded grades. We did not run the agents in
+the new orders, ask one to repair another's answer, or observe
+the effects of changed context, cache state, provider load or
+deadlines. The benchmark verifier may be unavailable during normal
+development. Timely submissions provide a concrete example of a
+weaker stopping rule. The observed failure of cost transfer argues
+against adopting a universal preference between the two families.
+
+The companion \texttt{research-frontier} directory contains the
+dated plans, identity ledger and exact recount. The matching code
+checks a dual certificate on every assignment. The \texttt{order\_audit.py}
+utility accepts a local file of task, system, trial, binary outcome
+and one resource measure. It reports the actual order contrast,
+failure share and ceilings without running a model. The companion
+\texttt{research-claude-bench} and \texttt{research-transfer}
+directories pin the source revisions, job identifiers, filters and
+verification procedures. They omit program contents and private
+reasoning. The external individual observations can be reconstructed
+from the pinned public index.
+
+\appendix
+\section{A small audit from run records}
+
+For a local queue, record one row per task, system and independent
+attempt, including failures. The same attempt cannot be counted
+twice under different labels. Supply one positive amount per row,
+such as wall seconds or the number of model calls. Use comparable
+budgets and checkouts. Separate model settings and harness versions
+when they differ. A missing system on a task prevents us from
+computing the pair distribution on that task. The utility rejects
+such input. In deployment logs that record the second system only
+after a first failure, the counterfactual grade and cost for the
+unreached slots are missing. The bounds here cannot restore them.
+
+Consider two equally weighted tasks in the included example.
+On the first, a basic system passes once at cost 1 and fails once at
+cost 2. A larger system passes twice at costs 5 and 4. Starting with
+the basic system costs $1.5+0.5(4.5)=3.75$ on average, against
+$4.5$ in reverse. On the second task both systems always fail, with
+respective mean costs $1.5$ and $3$. Either order costs $4.5$.
+The queue spends $4.125$ against $4.5$ per task at a common pass
+fraction of $0.5$. That is $8.25$ against $9$ per pass.
+
+The product-pairing reduction of $8.33\%$ is close to a hypothetical
+10\% target. If the basic failure pairs with the larger system's
+cost of 5, the saving falls to $5.56\%$. Pair it with 4 and the
+saving rises to $11.11\%$. Those are the attainable endpoints.
+The example illustrates why a comparison near a decision threshold
+deserves a pairing sensitivity even when the two orders agree on
+every grade. It also shows why a confidence interval over tasks
+answers a different question.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}
+\bibitem{frugal}
+L. Chen, M. Zaharia and J. Zou.
+\href{https://arxiv.org/abs/2305.05176}{FrugalGPT}.
+arXiv 2305.05176, 2023.
+\bibitem{brunet}
+K. Brunet.
+\href{https://kevinbrunet.github.io/en/articles/most-expensive-model-better-left-last/}
+{The Most Expensive Model May Be Better Left for Last}.
+The Oracle, part 2. Accessed 26 December 2026.
+\bibitem{scouting}
+I. Bhola, A. Krishnan, M. NS and D. Jaglan.
+\href{https://arxiv.org/abs/2608.04804}{Scrouting}.
+arXiv 2608.04804, version 2, 2026.
+\bibitem{terminal}
+Terminal-Bench contributors.
+\href{https://www.tbench.ai/leaderboard/terminal-bench/4.1}{Terminal-Bench 4.1}
+and \href{https://github.com/harbor-framework/terminal-bench/tree/567c989ec147751f955f5e29f6c2d57a51f636f2/leaderboard/submissions}
+{pinned submissions}, December 2026.
+\bibitem{atif}
+Harbor contributors.
+\href{https://github.com/harbor-framework/harbor/blob/459ff6ec99417589b7f679d14ddf3b3f0ae4f1dc/rfcs/0001-trajectory-format.md}
+{Agent Trajectory Interchange Format}, v1.7.
+\bibitem{adapter}
+Harbor contributors.
+\href{https://github.com/harbor-framework/harbor/blob/459ff6ec99417589b7f679d14ddf3b3f0ae4f1dc/src/harbor/agents/installed/codex.py}
+{Codex trajectory adapter}. Accessed 26 December 2026.
+\bibitem{kuhn}
+H. W. Kuhn.
+\href{https://doi.org/10.1002/nav.3800020109}{The Hungarian method
+for the assignment problem}. \emph{Naval Research Logistics Quarterly}
+2, 83--97, 1955.
+\bibitem{dinkelbach}
+W. Dinkelbach.
+\href{https://doi.org/10.1287/mnsc.13.7.492}{On nonlinear fractional
+programming}. \emph{Management Science} 13, 492--498, 1967.
+\bibitem{prices}
+Anthropic.
+\href{https://platform.claude.com/docs/en/about-claude/pricing}
+{Claude API pricing}. Standard rates accessed 26 December 2026.
+\bibitem{zero}
+P. Yang et al.
+\href{https://arxiv.org/abs/2609.38269}{Zero2Repo}.
+arXiv 2609.38269, 2026.
+\bibitem{index}
+Amorth710.
+\href{https://huggingface.co/datasets/Amorth710/Zero2repo_Trajectory/tree/df4217feaee3921e169986d3b462efe3d50c58d7}
+{Zero2Repo trajectories and reviewed run index}.
+Revision df4217f, December 2026.
+\end{thebibliography}
+\end{document}
