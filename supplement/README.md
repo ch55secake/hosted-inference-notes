@@ -198,6 +198,14 @@ cover the two nonpilot cohorts before reserved scoring. The
 intervals. See [the controller](research-splice/controller.md) for usage
 and [reproduction](research-splice/reproduce.md) for the separate macOS runs.
 
+**16 · [How many tokens does a row address need?](../pdf/16-row-labels.pdf).**
+The [archive replay](research-handles/archive/README.md) prices four
+label systems and a per-view explanation. The [live experiment](research-handles/README.md)
+compares 1,152 fresh selections on 144 SWE-rebench issues. The
+[model manifest](research-handles/runs.json) covers both readers.
+[Reproduction](research-handles/reproduce.md) includes a second
+calculation of the [exploratory fallback](research-handles/recovery.md).
+
 ## Optional reconstruction from upstream data
 
 The commands below need the network. Use a new directory outside the

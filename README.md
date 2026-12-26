@@ -1,6 +1,6 @@
 # Hosted Inference Notes
 
-**Boxing Day edition · 26 December 2026 · 15 working papers**
+**Boxing Day edition · 26 December 2026 · 16 working papers**
 
 [Read the collection (PDF)](pdf/hosted-inference-notes.pdf) · [Experiments and data](supplement/README.md) · [LaTeX sources](src/)
 
@@ -16,23 +16,6 @@ includes this edition with its sources and measurements. The build below
 creates a PDF-only ZIP.
 
 ## In progress
-
-[Selecting a row on a real issue](supplement/research-handles/protocol.md).
-On 144 different repositories the next study asks which visible row
-a reference patch changed. Simple text retrieval finds one on 22 issues.
-The [four displays](supplement/research-handles/README.md) have identical
-source content. Changing the label alphabet reduces the two local
-models’ input totals from 771,386 to 654,511 tokens each. The experiment
-checks how much of this survives when we charge per correct selection.
-The [7B output](supplement/research-handles/results-7.json) had no valid
-numerical selections and 14 exact dictionary hits. Keeping valid dictionary
-answers and falling back to lexical retrieval gave [27 hits](supplement/research-handles/fallback-7.json)
-in an [exploratory comparison](supplement/research-handles/recovery.md).
-The second reader is running.
-In an [archive replay](supplement/research-handles/archive/README.md)
-a rule that charges for a short explanation saved 10.89% of Qwen view
-tokens and 0.21% on o200k_base against compact absolute line numbers.
-This requires a host that knows the exact view behind each selection.
 
 [Five edit locations from one token](supplement/research-ranking/README.md).
 When a tool exposes first-token scores, we can rank multiple labels
@@ -92,8 +75,17 @@ the front can displace a successful answer. No extra inference is needed.
 | [13 · Who should submit the patch?](pdf/13-finalization.pdf) | Can the harness issue a fixed final command after inspecting the patch? |
 | [14 · Can a coding agent trust a line number?](pdf/14-addresses.pdf) | What must a tool preserve when it cuts out the middle of a file? |
 | [15 · Where should a coding agent search after a failed repair?](pdf/15-repair-search.pdf) | What would the retry displaced by a local edit have done? |
+| [16 · How many tokens does a row address need?](pdf/16-row-labels.pdf) | Will a model use the shortest labels correctly? |
 
 ## Decisions for a coding agent
+
+- **Can a tool use shorter labels?** In [16](pdf/16-row-labels.pdf),
+  single-token labels cut input by 15.15% across 144 real issues. The
+  main cost-per-hit comparison was inconclusive. On the 4B reader,
+  spreadsheet labels raised strict hits from 13 to 26. A separate
+  [fallback](supplement/research-handles/recount.json) using identifiers
+  and lexical ranking reached 41. A keyword search alone reached 22.
+  A local label only works when bound to the exact view that issued it.
 
 - **When should a repair agent retry?** In [15](pdf/15-repair-search.pdf),
   searching the original after a failed rewrite and requiring one passing

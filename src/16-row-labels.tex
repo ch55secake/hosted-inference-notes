@@ -1,0 +1,668 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={How Many Tokens Does a Row Address Need?},
+  pdfauthor={},
+  pdfsubject={Working paper 16},
+  pdfdisplaydoctitle=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\setlength{\textwidth}{6in}
+\setlength{\textheight}{9in}
+\setlength{\oddsidemargin}{0.25in}
+\setlength{\evensidemargin}{0.25in}
+\setlength{\headheight}{12pt}
+\setlength{\headsep}{25pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.05}
+\pagestyle{plain}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\title{How Many Tokens Does a Row Address Need?}
+\author{}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An agent that selects a row from a single immutable file view can
+point to it with a short local label. We derive the token cost of
+decimal labels and test a dictionary shared by two tokenizers.
+Across 62,632 recorded file reads a rule charging a new instruction
+on every switched view saves 10.89\% of Qwen view tokens and
+0.21\% on \texttt{o200k\_base}, relative to unpadded line numbers.
+The calculation holds later actions fixed. We then ask two local
+models to locate a changed line on 144 real issues, supplying the
+right file and at least one visible target. Dictionary labels cut
+input by 15.15\% for both models. The 7B coder returns no decimal
+selections and hits 14 targets using the dictionary. This leaves
+the planned relative cost per hit undefined.
+On the 4B model the dictionary raises hits from 13 to 15 with an
+inconclusive cost comparison. Spreadsheet columns give 26 hits and
+57.07\% less input per hit, a secondary result.
+A keyword search hits 22 targets without generation. A smaller
+address helps only when the host can resolve it and the reader can
+use it.
+\end{abstract}
+
+\section{Choosing a row}
+
+Suppose an agent sees six rows starting at line 1,000. One tokenizer
+charges 24 tokens for the six decimal labels. Another charges 12.
+Six one-token labels save 18 tokens on the first and six on the
+second. Explaining how to use them takes 16 tokens in either
+encoding. The same change cuts input length in one case and raises
+it in the other.
+
+The operation matters. A request such as ``read the line from the
+traceback'' needs a shared coordinate system. A request such as
+``choose one of these rows'' requires only an unambiguous pointer
+into an existing display. A host can store the mapping from labels
+to source addresses. A similar distinction arises with marked
+regions in visual grounding~\cite{mark} and in the design of
+tool interfaces for coding agents~\cite{swe}. Location selection
+is a component of larger repair systems~\cite{less}.
+
+Paper~14 studies how to preserve absolute addresses under a middle
+cut. Removing spaces in a fixed-width field already saves tokens,
+a change also made in Claude Code~\cite{claude}. Here we start with
+the unpadded format. We ask how much of the remaining cost comes from
+the decimal alphabet, and whether a model can use a cheaper address.
+A method that makes each request smaller can still increase the input
+consumed per correct selection.
+
+\section{What the host must know}
+
+Fix a file identity, a normalized source revision and one immutable
+display. Let $a_1,\ldots,a_n$ be the original addresses of the
+complete rows shown, in order. These can have gaps. The host binds
+the selection request to this display and an injective labeling
+$f:\{1,\ldots,n\}\to\mathcal L$. A successful lookup of a literal
+string $\ell$ returns $a_{f^{-1}(\ell)}$. Reject an unknown label,
+a missing binding or a changed revision. Clipped fragments have no
+label. A later write would also require authorization and an atomic
+revision check.
+
+\paragraph{Why the binding matters.}
+Two ranges of the same unmodified file can both begin with the local
+label \texttt{AA}. If the first range starts on line 51 and the second
+on line 61, a receiver given the path, file content and label has
+identical inputs in two cases requiring different answers. No
+deterministic decoder can be right in both. A single outstanding
+selection can supply the binding implicitly. Concurrent views need
+separate routing. In our archive, of 34,144 repeated views of a path
+in a history, 31,876 changed their starting line from the preceding
+view of that path.
+
+This is a narrower contract than an editor that also requires a
+content check for stale anchors, as in Hashline~\cite{hashline}.
+Labels do not encode the revision. They cannot recover the identity
+of a previous view or support reasoning about distances across a
+cut. A general editing conversation may need the absolute numbers
+even when a selection step can omit them.
+
+\subsection{Four alphabets}
+
+All four formats put a label and a tab before each complete source
+row. The text after the tab stays unchanged, including indentation.
+Absolute decimal uses $a_i$. Local decimal uses $i$. Spreadsheet
+columns count \texttt{A} through \texttt{Z}, then \texttt{AA},
+\texttt{AB} and so on. The final format enumerates all strings of
+two or three uppercase ASCII letters in length order, breaking ties
+alphabetically. Keep only strings that encode as one token on both
+the Qwen3-Coder tokenizer and \texttt{o200k\_base}~\cite{qwen,oai}.
+The resulting dictionary has 551 pairs and 896 triples. Use entry
+$i$ for row $i$. The caller does not transmit the dictionary.
+A display with more than 1,447 rows needs a fallback.
+
+\paragraph{A conditional minimum.}
+Keep a separately tokenized, nonempty span for each label and fix
+the intervening text. Every label costs at least one token, so $n$
+is a lower bound for the total label cost. If $n$ distinct
+single-token strings are available in this position, assigning
+them injectively attains the bound. The dictionary does so for
+$n\leq 1{,}447$ under the stated conditions. This count is a
+sufficient vocabulary size. A different choice of strings could
+have a larger capacity.
+
+This argument cannot bound a format that omits some labels, groups
+rows or merges labels with neighboring separators. A tokenization
+in isolation need not hold after concatenation. We therefore
+re-encode the entire wrapped message or request for each comparison
+and compare its change in length with the predicted change from
+the labels.
+
+\subsection{When to explain a new format}
+
+Let $d(a)$ be the number of digits of address $a$. Consider a
+tokenizer grouping decimal runs into blocks of up to $g$ digits
+at a time. Under the preceding assumptions the excess cost of the
+absolute labels over the dictionary is
+\begin{equation}
+ E_g = \sum_{i=1}^n \left(\left\lceil\frac{d(a_i)}{g}\right\rceil-1\right)
+      =\sum_{j\geq 1}\#\{i:a_i\geq 10^{gj}\}.
+ \label{eq:excess}
+\end{equation}
+Indeed a label incurs its $j$th extra token when its digit length
+first exceeds $gj$. Summing these indicators in either order yields
+the identity. For consecutive addresses starting at $b$, each count
+on the right is $\max\{0,b+n-\max(b,10^{gj})\}$. The host needs only
+the two endpoints. With a gap it can sum the contributions of the
+individual runs.
+
+Suppose explaining the switch costs $c$ tokens per switched display.
+A rule minimizing tokens independently on each view switches exactly
+when $E_g>c$ and the display fits the dictionary. In a tie it retains
+absolute numbers. This saves $(E_g-c)_+$ on every eligible display,
+where $x_+=\max(x,0)$. The calculation assumes additive costs and
+no effect on subsequent behavior. It ignores any change in model
+accuracy or confusion caused by alternating formats.
+
+\section{Historical context costs}
+
+\subsection{Population and verification}
+
+We use the Nebius SWE-rebench OpenHands trajectories~\cite{data}
+from paper~14. Choose the smallest digest of a trajectory ID per
+repository and issue. A repository digest split reserves 1,605
+development issues. The other 4,701 issues span 1,473 repositories
+and 299,479 assistant turns. These histories already supplied the
+earlier padding results. The fixed comparisons below were specified
+after those results and before the new label measurements.
+
+There are 62,640 candidate numbered read responses. A valid record
+has a single paired call, a matching path and header, consecutive
+padded labels and tab separators. Four responses lack a subsequent
+assistant consumer and four have unexpected numbering. Leave those
+eight unchanged. The 44,419 ranged and 18,213 whole-file responses
+that remain contain 4,058,122 display rows. The longest display has
+1,062 rows.
+
+The historical measurement includes all displayed rows. There are
+1,536 responses containing a clipping marker and 15,927 whole-file
+responses with a final empty row. The archived strings do not certify
+each of these rows as source. We measure a reversible encoding of the
+recorded text. The live selection experiment separately constructs
+its own verified source maps.
+
+\begin{table}[ht]
+\centering
+\caption{Tokens in 62,632 wrapped views without a new instruction.
+The second encoder sees the same strings as ordinary text.
+Characters count the response including the path, before wrapping.}
+\label{tab:cost}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Labels & Qwen3-Coder & \texttt{o200k\_base} & Characters\\
+\midrule
+Absolute decimal &48,572,160&42,886,904&164,758,164\\
+Local decimal    &47,180,781&42,725,883&163,366,785\\
+Spreadsheet      &42,567,906&42,815,572&161,246,974\\
+Dictionary       &42,349,636&42,725,759&162,601,449\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For each transformation we restore and compare the original text,
+then independently count the tokens in the wrapped message. The
+isolated label differences predict the full differences on every
+view for both encoders. As a cross-check, the earlier study counted
+228,657 one-digit, 1,598,303 two-digit, 2,070,017 three-digit,
+160,417 four-digit, 704 five-digit and 24 six-digit labels.
+Equation~\eqref{eq:excess} with $g=1$ gives 6,222,524 extra tokens.
+For $g=3$ only the last three groups contribute, giving 161,145.
+
+Relative to compact absolute labels, the dictionary saves 12.81\%
+on Qwen (95\% interval 12.67--12.95\%) and 0.376\% on
+\texttt{o200k\_base} (0.306--0.454\%). The intervals use 10,000
+paired resamples of repositories with counts pooled within each
+draw. Spreadsheet columns capture most of the Qwen saving.
+The entire dictionary advantage over local decimal on
+\texttt{o200k\_base} is 124 tokens in two views. The least expensive
+representation in characters is more expensive in tokens on both
+encoders (Table~\ref{tab:cost}).
+
+\subsection{Instruction overhead}
+
+An explanation after the path header costs 16 tokens on either
+encoder, including the terminating line break. It reads ``Labels
+identify rows in this view only. Copy a label to select its row.''
+Charging this on every dictionary view makes 7,656 Qwen and 58,771
+\texttt{o200k\_base} responses larger than compact decimal. A single
+instruction per issue assumes persistent knowledge of the convention.
+
+\begin{table}[ht]
+\centering
+\caption{Percentage savings against compact absolute labels.
+View columns count observations. Warm and cold use all Qwen requests.
+The switch rule was added after the fixed comparisons.}
+\label{tab:overhead}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Dictionary use & Qwen views & \texttt{o200k} views & Warm & Cold\\
+\midrule
+No instruction &12.811&0.376&2.505&3.085\\
+Explain once per issue &12.656&0.200&2.469&3.039\\
+Explain every view &10.748&$-1.961$&2.144&2.649\\
+Switch only above 16 &10.886&0.207&2.166&2.676\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The last row of Table~\ref{tab:overhead} applies the threshold
+separately to each encoder. It switches 53,818 Qwen views and 3,531
+\texttt{o200k\_base} views. Re-encoding each result verifies that
+none grows and the total reductions are 5,287,365 and 88,779 tokens.
+With 64 tokens of overhead the savings fall to 3,515,809 and 12,600.
+
+We charge one unit for each fresh input token, either 0.1 or one for
+each repeated input token, and four for each of the 64,442,459 output
+tokens. Every observation enters one fresh input and each subsequent
+request in that history. Assume complete reuse of the preceding
+input for warm pricing and unchanged later requests. A direct
+comparison against the original padded observations, including the
+earlier padding change, gives 23.643\% fewer Qwen view tokens and
+5.272\% lower warm cost for the switch rule. These savings use the
+padded totals as denominators.
+
+Of 949 histories with a reconstructed input exceeding 65,536 tokens
+under padding, 820 still exceed it after simple unpadding and 737
+after also applying the threshold rule. This allows no decoding
+reserve. The replay holds the answers fixed even where the model
+used an absolute address. It gives context sizes under a proposed
+encoding, without showing that the historical tasks would still
+succeed.
+
+\section{A selection experiment on real issues}
+
+\subsection{Cases and ground truth}
+
+We use the 1,351 evaluation issues from paper~14 for which a public
+base file agrees exactly with the prefix and formatting in a historical
+whole-file response. The recorded tool showed a prefix. We construct
+a new two-sided display at the recorded base revision, using the first
+and last 7,875 source characters with an unnumbered join and short
+notice. All addresses refer to the base file. We do not assume that
+the historical agent saw the same suffix.
+
+Restrict to Python paths with simple characters, source up to 500,000
+characters, issues of 50--5,000 characters and the stated scope
+filters. Exclude the 96 debugger repositories from paper~14 and
+copies of their files. Require a reference patch that matches the
+exact old-side path, context and removed lines. Mark each nonblank
+deleted row, including the old side of a replacement. At least
+one such row must be complete and visible. A pure addition does
+not qualify by itself.
+
+Of 234 eligible records in 160 repositories, take one per repository
+and up to 144 distinct files in seeded digest order. All 144 issue
+texts and normalized file contents are distinct. A second patch
+parser verifies all 1,030 visible targets among 65,126 complete
+rows. The median number of visible targets is three. In 64 files
+the targets occur only in the head, in 51 only in the tail, and in
+29 on both sides.
+
+This is a conditional localization task. It supplies the correct file
+and guarantees at least one visible answer. Reference changes can
+include incidental edits and omit alternative valid repairs. The
+study measures agreement with a patch at the level of one old
+line. It cannot identify which changes were necessary.
+
+\subsection{What the model sees}
+
+A user message contains the issue, path, labeled code and a request
+for one row most likely to need modification or removal. The reader
+must copy its label or give a question mark. All four variants have
+identical instructions. None mentions an alphabet by name. The
+ellipsis on the joined fragments is never selectable and does not
+advance the local numbering. The host verifies the mapping and the
+equality of every source field across the four views. Reference
+patches and targets are absent from the input packets.
+
+Use the four-bit MLX conversions of Qwen2.5-Coder-7B-Instruct and
+Qwen3-4B-Instruct-2507~\cite{models}. We run the second as a separate
+check on the same cases. Each request has a fresh context, greedy
+decoding and a limit of 16 new tokens. Shuffle the four requests
+within each file. Retain every outcome except two artificial warm-ups
+per model. Timing starts before building the view and includes chat
+formatting, input processing and generation. It excludes model
+loading and upstream file access. We used an Apple M5 Pro with
+24 GB of unified memory, MLX 0.33.0 and MLX LM 0.32.2. Other work
+ran on the same machine. The 7B process was interrupted after
+551 recorded answers. We verified the snapshot again, checked
+all saved prompt and reply digests, repeated the two warm-ups
+and resumed at answer 552. Only completed requests have timing
+records. Elapsed time for the interruption is excluded.
+
+\begin{table}[ht]
+\centering
+\caption{Token counts per model for the 144 issue requests. The
+total less the label cost is 589,385 tokens in every condition.}
+\label{tab:input}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Format & Labels & Complete inputs & Saved vs.\ absolute\\
+\midrule
+Absolute decimal &182,001&771,386&0\\
+Local decimal &179,826&769,211&2,175\\
+Spreadsheet &72,861&662,246&109,140\\
+Dictionary &65,126&654,511&116,875\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two model tokenizers agree on every input length and assign
+one token to each dictionary entry in isolation. For each of the
+144 prompts, the complete length less the isolated label costs
+is invariant across formats (Table~\ref{tab:input}). This tests
+the accounting even where labels change width or the surrounding
+code is unusual.
+
+\subsection{Decisions and uncertainty}
+
+The primary hit requires the complete, whitespace-trimmed reply to
+be a valid label whose address is marked. Count every malformed
+reply, abstention or unrecognized label as a miss. A separate
+sensitivity accepts one matching quote, inline code wrapper or
+single-line code fence. A near hit requires a valid selected address
+within three original lines of a visible target. This includes exact
+hits. A different label alphabet can change what the reader selects,
+as choice identifier bias elsewhere suggests~\cite{bias}.
+
+Let $T_D,T_A$ denote total prompt tokens for dictionary and absolute
+and $H_D,H_A$ their strict hit counts. With positive counts the
+relative saving in input per hit is
+\[
+                    1-\frac{T_D H_A}{T_A H_D}.
+\]
+This is positive if $H_D/H_A > T_D/T_A$, here about 0.8485.
+The protocol sets a stricter criterion for a favorable result.
+Require at least as many observed hits and a positive lower endpoint
+of the paired interval for the saving. This does not establish
+noninferiority. Resample repositories with replacement 10,000 times,
+keeping all replies to a case together. Report marginal 95\%
+percentile intervals. With an undefined ratio draw the primary
+interval is withheld.
+
+A keyword control ranks the nonblank rows of the same file using
+BM25~\cite{bm25}, with the issue as the query and the earliest row
+winning a tie. Its first choice hits 22 of 144 issues. Including the
+text of the immediate neighbors in the score for each row yields 14.
+Choosing the first nonblank row hits two. Uniform sampling over
+nonblank rows gives 2.77 expected hits. These controls need no
+generation.
+
+\section{Selections on repository issues}
+
+The two readers answered 1,152 requests in all. Table~\ref{tab:live}
+counts every reply under the strict rule.
+
+\begin{table}[ht]
+\centering
+\caption{Complete replies for each set of 144 issues. Valid counts
+in-view labels. Near includes exact hits. Output counts generated
+tokens. Times are sums in seconds.}
+\label{tab:live}
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Model & Labels & Valid & Abstain & Exact & Near & Output & Time\\
+\midrule
+7B & Absolute & 0 & 31 & 0 & 0 & 720 & 619.82\\
+ & Local decimal & 0 & 26 & 0 & 0 & 736 & 612.17\\
+ & Spreadsheet & 58 & 58 & 13 & 22 & 365 & 521.02\\
+ & Dictionary & 63 & 48 & 14 & 25 & 370 & 510.93\\
+\midrule
+4B & Absolute & 51 & 1 & 13 & 21 & 763 & 393.73\\
+ & Local decimal & 48 & 1 & 13 & 21 & 806 & 391.40\\
+ & Spreadsheet & 84 & 8 & 26 & 45 & 596 & 326.57\\
+ & Dictionary & 68 & 7 & 15 & 35 & 665 & 325.99\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The primary reader}
+
+In all 288 requests with decimal labels the 7B model returned
+\emph{no} decimal answer. This is a property of the trimmed model
+text before the label parser runs. Absolute labels produced 31
+abstentions and 113 invalid replies. Relative labels produced 26
+and 118. The dictionary produced 63 in-view selections,
+48 abstentions, 32 format errors and one label absent from the view.
+The difference between valid selections and hits matters. Just 14
+of those 63 selections pointed to a visible patch target.
+
+Changing from absolute labels to the dictionary cut input on all
+144 requests, saving 15.15\% in total (14.73--15.55\%). The
+dictionary was faster on 143 pairs. Combined time fell from 619.82
+to 510.93 seconds, a reduction of 17.57\% (16.50--18.64\%). The
+change in hit rate was $+9.72$ percentage points (5.56--14.58).
+All 10,000 draws have an undefined input-per-hit comparison because
+the absolute count is zero. We cannot report a finite percentage
+improvement for the prespecified ratio.
+
+Both letter alphabets were usable. Ten issues were hits under both,
+four only under the dictionary and three only under spreadsheet
+labels. The dictionary required 46,751 input tokens per hit, against
+50,942 for the spreadsheet. The estimated 8.23\% reduction has an
+interval from $-37.24$ to $40.69$\%. Allowing one wrapper added
+one valid address under each letter scheme and no hits.
+The 14 dictionary hits include nine of 64 head-only, two of 51
+tail-only and three of 29 mixed cases. This task supplies a relevant
+file with a visible answer. Even under those conditions, ranking
+rows by words alone found eight more exact hits than this reader.
+
+\subsection{Can the host use an invalid answer?}
+
+After inspecting the 7B response formats we defined a separate
+exploratory analysis. Keep any directly resolved label. For an
+unresolved answer, including an out-of-view label, check whether
+the entire trimmed string is a Python identifier. Find lines with
+that exact case-sensitive word among the displayed nonblank rows.
+Match at word boundaries and retain comments and string literals.
+The first rule uses a match only when one row contains it. A second
+rule ignores the word and substitutes the file's top lexical row
+after any unsuccessful parse. A third uses the highest-ranked
+matching row, falling back to the lexical leader when none matches.
+Both defaults can select a row even after an abstention. All such
+outputs are suggestions for inspection.
+
+Of the 144 absolute replies, 79 were identifier-shaped and 76
+appeared in the file view. Seventeen appeared on just one row.
+None of those seventeen rows was marked. Ranking word matches
+and falling back to the lexical leader gained ten hits and lost ten
+against lexical retrieval alone. A recognizable name can occur in
+the right file far from an edit.
+
+The simpler default after dictionary selection produced 27 hits,
+gaining eleven and losing six against the 22-hit lexical rule.
+Preferring a returned identifier on failed parses reduced that to
+23. These policies reuse the same model responses as the original
+experiment. The extra analysis was specified before examining the
+second reader's replies. It neither changes the strict result nor
+establishes that the first request was worth its cost.
+
+\subsection{The second reader}
+
+The 4B reader produced 51 valid absolute numbers, including 13
+hits. A different set of 13 hits came from local numbers. Each
+format hit three issues missed by the other. Allowing a wrapper
+left all four hit counts unchanged for this reader as well.
+
+Changing from absolute numbers to the dictionary gained eight
+hits and lost six. The two methods hit seven issues together,
+sometimes at different locations. The change in hit rate is
+$+1.39$ points ($-3.47$ to $6.25$). The dictionary was faster on
+all 144 pairs and saved 17.21\% of total time (16.11--18.25\%).
+Its estimated input saving per hit is 26.46\% with a wide interval
+($-27.19$ to $57.80$\%). The lower endpoint fails the study
+criterion. The comparison with local decimal gives a similar
+26.26\% ($-27.37$ to $59.68$\%).
+
+Spreadsheet labels do better in a secondary comparison.
+They take 14.15\% fewer input tokens than absolute numbers, gain
+16 hits and lose three. This raises the hit rate by 9.03 points
+(3.47--14.58). Input per hit falls from 59,337 to 25,471, a saving
+of 57.07\% (33.96--75.55\%). All 10,000 ratio draws for the 4B reader
+are defined. Choosing the dictionary instead saves a further 1.17\%
+in input but gives up eleven hits on balance. Its input per hit
+is 71.31\% higher (15.28--184.11\%). These estimates use the same
+files as the main comparison, with no adjustment for the number of
+alternatives examined.
+
+\begin{table}[ht]
+\centering
+\caption{Exact hits after a failed parse. Default substitutes the
+lexical leader. Word first looks for the returned identifier.
+The final two columns count gains and losses for Word against
+lexical retrieval alone, which has 22 hits throughout.}
+\label{tab:word}
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Reader & Format & Strict & Default & Word & Gains & Losses \\
+\midrule
+7B & Absolute &0&22&22&10&10\\
+   & Local decimal &0&22&21&9&10\\
+   & Spreadsheet &13&23&23&12&11\\
+   & Dictionary &14&27&23&15&14\\
+\midrule
+4B & Absolute &13&29&31&18&9\\
+   & Local decimal &13&29&31&18&9\\
+   & Spreadsheet &26&34&41&26&7\\
+   & Dictionary &15&27&32&17&7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Where seven additional hits came from.}
+For spreadsheet labels, 84 of 144 replies resolved on their own,
+with 26 hits. Using the lexical leader on the other 60 supplied
+eight more. On 22 of those 60 issues the model had returned an
+identifier present in the view. Searching for the word and taking
+its highest-ranked occurrence hit eight of those 22, including the
+one hit the default already made on this subset. This added seven
+without losing any against the default. The total reached 41,
+with 26 gains and seven losses against lexical retrieval alone
+(Table~\ref{tab:word}).
+
+An independent implementation recomputed the row rankings and
+word matches from the raw source and replies for all 1,152
+requests. It also decoded the labels in reverse, for example by
+accumulating a spreadsheet column as a base-26 number with digits
+one through 26. It reproduced all counts in Table~\ref{tab:word}.
+This checks the arithmetic of the exploratory comparison. Choosing
+the best combination on these issues leaves its performance on
+new repositories open.
+
+\section{Implications for a coding tool}
+
+A host can decide whether to pay for a change of alphabet before
+sending the view. The measured benefit depends on the tokenizer,
+the addresses and the lifetime of the instruction. For example,
+on the encoder grouping three digits at once, one extra instruction
+per view costs more than the entire saving on most files. The
+threshold rule prevents this loss for isolated observations. A
+host pricing a conversation would also have to account for reuse
+of each observation.
+
+The behavioral comparison has a different unit. An address the
+model cannot return saves no useful work. Greedy decoding of a
+single label gives the reader one opportunity to follow the
+format. An explicit example, a typed output constraint or several
+candidates might change the result. None is present in this
+comparison. File content and numeric identifiers in an issue can
+also interact differently with the alphabets. Varying four entire
+label systems cannot isolate the cause of an individual error.
+
+The sample comes from historical tool calls whose base revisions
+could be matched. A patch target provides a reproducible evaluation,
+but the model never attempts a repair and no tests are run on the
+suggested changes. The local quantized readers differ from the
+archive model. The estimates do not predict the effect of replacing
+line numbers throughout an agent session.
+
+\paragraph{Reproduction.}
+The accompanying \texttt{research-handles} directory contains the
+two protocols, label vocabulary, prompt fingerprints, reference
+addresses and checks for the four displays. The numeric records
+support paired scoring, including abstentions and invalid replies.
+Rebuilding the inputs requires the public base files. Verifying
+identifier matches against the original invalid strings also
+requires the private response logs. Neither the source programs
+nor the generated replies were executed.
+
+\begin{thebibliography}{99}
+\small\raggedright
+
+\bibitem{mark}
+J.~Yang et al.
+\href{https://arxiv.org/abs/2310.11441}{Set-of-Mark prompting
+unleashes extraordinary visual grounding in GPT-4V}. 2023.
+
+\bibitem{swe}
+J.~Yang et al.
+\href{https://arxiv.org/abs/2405.15793}{SWE-agent. Agent-computer
+interfaces enable automated software engineering}. 2024.
+
+\bibitem{less}
+C.~S.~Xia, Y.~Deng, S.~Dunn and L.~Zhang.
+\href{https://arxiv.org/abs/2407.01489}{Agentless.
+Demystifying LLM-based software engineering agents}. 2024.
+
+\bibitem{claude}
+Anthropic.
+\href{https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\#2186}
+{Claude Code changelog, release 2.1.86}. Compact line numbers.
+
+\bibitem{hashline}
+Hashline contributors.
+\href{https://github.com/quangdang46/hashline}{Hash-anchored file editing
+for coding agents}. Anchor format and stale-read checks.
+
+\bibitem{qwen}
+Qwen.
+\href{https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/tree/9d90cf8fca1bf7b7acca42d3fc9ae694a2194069}
+{Qwen3-Coder-480B-A35B-Instruct tokenizer and chat template}.
+
+\bibitem{oai}
+OpenAI.
+\href{https://github.com/openai/tiktoken}{Tiktoken},
+\texttt{o200k\_base} encoding.
+
+\bibitem{data}
+Trofimova et al.
+\href{https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories/tree/35455389ab51bf5e2306bfd436ef72d0f98bf882}
+{SWE-rebench OpenHands trajectories}
+and \href{https://huggingface.co/datasets/nebius/SWE-rebench/tree/89cdfbab4ab1bd8f5a658bb212d1b63624f4f881}
+{SWE-rebench issue and patch archive}. Nebius.
+
+\bibitem{models}
+Qwen and MLX Community.
+\href{https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/tree/019cc73c45c770444708a6dd8690c66243cc5c80}
+{Qwen2.5-Coder-7B-Instruct}
+and
+\href{https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit/tree/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b}
+{Qwen3-4B-Instruct-2507}, four-bit MLX conversions.
+
+\bibitem{bias}
+C.~Zheng, H.~Zhou, F.~Meng, J.~Zhou and M.~Huang.
+\href{https://arxiv.org/abs/2309.03882}{Large language models are
+not robust multiple choice selectors}. ICLR, 2024.
+
+\bibitem{bm25}
+S.~Robertson and H.~Zaragoza.
+\href{https://doi.org/10.1561/1500000019}{The probabilistic relevance
+framework. BM25 and beyond}. Foundations and Trends in Information
+Retrieval, 2009.
+
+\end{thebibliography}
+\end{document}

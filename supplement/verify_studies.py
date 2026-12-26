@@ -1,4 +1,4 @@
-"""One offline entry point for the recorded experiments in papers 01 through 15.
+"""One offline entry point for the recorded experiments in papers 01 through 16.
 
 Python 3.11+ standard library only. No model calls or task program execution.
 Run this file from the supplement. Supply one or more two-digit numbers
@@ -11,6 +11,7 @@ import math
 import os
 import subprocess
 import sys
+from hashlib import file_digest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -60,6 +61,21 @@ def run(where, *args, expected=None):
     print("  ", where, *args, "OK" + skips, flush=True)
 
 
+def fingerprints(where, manifest):
+    folder = HERE / ("research-" + where)
+    for entry in (folder / manifest).read_text().splitlines():
+        value, filename = entry.split()
+        source = (folder / filename).resolve()
+        if not source.is_relative_to(HERE):
+            raise ValueError(filename)
+        with source.open("rb") as f:
+            if file_digest(f, "sha256").hexdigest() != value:
+                raise ValueError(
+                    f"File changed since {manifest} was written: {filename}"
+                )
+    print("  ", where, manifest, "OK", flush=True)
+
+
 def earlier():
     run("", "verify_earlier.py")
 
@@ -99,11 +115,24 @@ def fifteen():
     run("splice", "test_controller.py", "test.jsonl", "he.jsonl")
 
 
+def sixteen():
+    fingerprints("handles", "recovery.sha256")
+    run("handles", "../run_identity.py", "handles")
+    run("handles/archive", "test_labels.py")
+    run("handles/archive", "audit.py")
+    run("handles", "-m", "unittest", "test_handles", "test_recover")
+    run("handles", "recount.py", expected="recount.json")
+    for size in ("7", "4"):
+        run("handles", "analyze.py", size, expected=f"results-{size}.json")
+        run("handles", "recover.py", size, expected=f"fallback-{size}.json")
+
+
 STUDIES = {
     "01-12": earlier,
     "13": thirteen,
     "14": fourteen,
     "15": fifteen,
+    "16": sixteen,
 }
 
 

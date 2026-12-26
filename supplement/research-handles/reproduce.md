@@ -92,3 +92,46 @@ The release pass in [analyze.py](analyze.py) preserves only answers
 matching the strict or secondary label grammar. It retains hashes, timing,
 cost and failure classification for the others. It checks prompt length
 and digest on each request, and keeps every failure in the denominator.
+
+## Checking model identity
+
+Both tokenizers give identical input fingerprints on these tasks. An
+unchanged prompt digest therefore cannot detect a change of weights
+during a restart. Keep separate journals. Before running or resuming
+a specific model, verify the files at the intended model path with
+`"$py" ../research-address/checkpoint.py "$model" "$size"`.
+
+For the published runs we observed each launch command during
+generation, checked every file under its model path and recorded a
+digest of the complete rows written up to that point. The
+[manifest](runs.json) links that partial journal to the final journal
+and its 576-request published ledger. The model association is an
+experiment record. The public checks verify the snapshot manifest,
+generator and ledger digests. They cannot infer which model produced
+the text. An independent check of the partial journal also needs the
+private raw log.
+
+```sh
+python3 -B ../run_identity.py handles
+```
+
+The 7B run was stopped after 551 complete rows. The file ended on
+a complete record with 551 distinct issue and display pairs. We checked
+the model files again and used `--resume` for requests 552–576.
+The two warm-ups ran again. The intervening pause and any partial work
+on the interrupted request are outside the sum of completed times.
+No completed answer was regenerated.
+
+## Independent tally
+
+[recount.py](recount.py) decodes labels, joins decisions to the
+reference addresses and rebuilds the counts from numeric records.
+The optional raw check reconstructs file-wide BM25 ordering and
+identifier occurrences using a separate implementation. The private
+journals include complete answers. Their hashes must agree with the
+releases for this check. A new model run can differ.
+
+```sh
+python3 -B recount.py | cmp - recount.json
+python3 -B recount.py --raw "$work/handles" | cmp - recount.json
+```

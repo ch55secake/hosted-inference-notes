@@ -1,0 +1,110 @@
+{
+  "4": {
+    "absolute": {
+      "best": 22,
+      "default": 29,
+      "exact": 13,
+      "gained": 18,
+      "lost": 9,
+      "ranked": 31,
+      "valid": 51,
+      "word_gains": 9,
+      "word_hits": 12,
+      "word_losses": 7,
+      "word_used": 58
+    },
+    "column": {
+      "best": 22,
+      "default": 34,
+      "exact": 26,
+      "gained": 26,
+      "lost": 7,
+      "ranked": 41,
+      "valid": 84,
+      "word_gains": 7,
+      "word_hits": 8,
+      "word_losses": 0,
+      "word_used": 22
+    },
+    "dictionary": {
+      "best": 22,
+      "default": 27,
+      "exact": 15,
+      "gained": 17,
+      "lost": 7,
+      "ranked": 32,
+      "valid": 68,
+      "word_gains": 6,
+      "word_hits": 7,
+      "word_losses": 1,
+      "word_used": 26
+    },
+    "relative": {
+      "best": 22,
+      "default": 29,
+      "exact": 13,
+      "gained": 18,
+      "lost": 9,
+      "ranked": 31,
+      "valid": 48,
+      "word_gains": 8,
+      "word_hits": 11,
+      "word_losses": 6,
+      "word_used": 54
+    }
+  },
+  "7": {
+    "absolute": {
+      "best": 22,
+      "default": 22,
+      "exact": 0,
+      "gained": 10,
+      "lost": 10,
+      "ranked": 22,
+      "valid": 0,
+      "word_gains": 10,
+      "word_hits": 12,
+      "word_losses": 10,
+      "word_used": 76
+    },
+    "column": {
+      "best": 22,
+      "default": 23,
+      "exact": 13,
+      "gained": 12,
+      "lost": 11,
+      "ranked": 23,
+      "valid": 58,
+      "word_gains": 3,
+      "word_hits": 4,
+      "word_losses": 3,
+      "word_used": 18
+    },
+    "dictionary": {
+      "best": 22,
+      "default": 27,
+      "exact": 14,
+      "gained": 15,
+      "lost": 14,
+      "ranked": 23,
+      "valid": 63,
+      "word_gains": 4,
+      "word_hits": 5,
+      "word_losses": 8,
+      "word_used": 24
+    },
+    "relative": {
+      "best": 22,
+      "default": 22,
+      "exact": 0,
+      "gained": 9,
+      "lost": 10,
+      "ranked": 21,
+      "valid": 0,
+      "word_gains": 9,
+      "word_hits": 12,
+      "word_losses": 10,
+      "word_used": 77
+    }
+  }
+}
