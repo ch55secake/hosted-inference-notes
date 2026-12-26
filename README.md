@@ -45,6 +45,13 @@ locally confirmed proposal before asking the model. Subsequent requests
 recover the answers it skipped and measure the cost of spending the same
 call budget on retries.
 
+[Can a new filename predict a whole tool call?](supplement/research-draft/archive.md)
+On 1,605 development trajectories a fixed draft matched the entire next
+assistant reply in 7,682 of 8,363 eligible cases, including its stop
+token. Those replies covered just 1.52% of all generated tokens. We are
+checking whether this transfers and whether local verification is faster.
+Archive contents serve only as data. Predictions authorize no action.
+
 ## Contents
 
 | PDF | Question |
