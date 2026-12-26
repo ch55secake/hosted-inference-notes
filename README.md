@@ -100,6 +100,14 @@ partial prefixes reversed the ranking. The [two-harness transfer](supplement/res
 confirmed the value of matching both boundaries. The extra gain from
 a revised fallback was inconclusive.
 
+[Can both sides of an agent connection share compression history?](supplement/research-duplex/duplex.py)
+On 1,605 development sessions, one shared Zstandard history cut
+traffic 4.57% against two streams at level 3. Two streams at level 5
+sent slightly fewer bytes at lower processing cost. We are checking
+whether folding repeated line labels first can beat that control.
+A [separate study](supplement/research-duplex-transfer/protocol.md)
+tests compression between an agent and a sandbox.
+
 ## Contents
 
 | PDF | Question |
