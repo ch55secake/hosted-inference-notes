@@ -21,3 +21,12 @@ Each stage hashes the raw journal and all decisions as it closes. The
 first stage also hashes the saved request choices. A separate commitment
 over the public, text-free records covers the two models before grading.
 Raw programs and outputs stay outside the repository.
+
+The [synthetic run](test_flow.py) interrupts the first pass between
+recording a reply and checking it, then resumes with both models mocked.
+It checks the route log, actual call order, candidate digests, budget,
+shadow calls, public records, gains, losses and false acceptances. The
+[commitment builder](commitments.py) validates matching confirmations,
+timeouts and displaced responses directly before producing the public
+records. The independent [counter](estimate.py) checks numeric routing
+again as it prices the decisions.

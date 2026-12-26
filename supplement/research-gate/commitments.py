@@ -46,6 +46,7 @@ def verify_raw(root, size):
     )
     budget = {v["id"]: v["model"] for v in phases["budget"]}
     shadow = {v["id"]: v["model"] for v in phases["shadow"]}
+    assert all(value is not None for value in (*budget.values(), *shadow.values()))
     initial = phases["first"]
     missing = [r["id"] for r in initial if not r["model"]]
     failed = [r["id"] for r in initial if r["model"] and not r["model"]["green"]]
@@ -54,8 +55,20 @@ def verify_raw(root, size):
     combined = []
     for v in initial:
         assert digest(v["source_pick"]) == v["search"]["sha"]
-        if v["confirm"]:
-            assert digest(v["confirm"]["text"]) == v["confirm"]["sha"]
+        s, c = v["search"], v["confirm"]
+        gate = (
+            s["n"] == 1
+            and not s["timeouts"]
+            and not s["aborted"]
+            and not s["worker_timeout"]
+        )
+        assert gate == (c is not None)
+        if c:
+            assert digest(c["text"]) == c["sha"]
+            assert c["same"] == bool(
+                c["text"] and c["text"].rstrip() == v["source_pick"].rstrip()
+            )
+        assert (v["model"] is None) == bool(gate and c["green"] and c["same"])
         combined.append(
             dict(**v, shadow=shadow.get(v["id"]), budget=budget.get(v["id"]))
         )
