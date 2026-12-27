@@ -1,13 +1,14 @@
 # Hosted Inference Notes
 
-**[ch55secake](https://github.com/ch55secake)** · 26 December 2026
+**[ch55secake](https://github.com/ch55secake)** · 27 December 2026
 
-When does another model call help a coding agent produce a better patch? These 37 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 43 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
+| [OpenCode and agent context](pdf/opencode-repairs.pdf) | 6 | 47 |
 | [Frontier coding agents](pdf/frontier-coding-agents.pdf) | 15 | 113 |
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
@@ -16,9 +17,24 @@ Each volume has bookmarks for the papers and their sections. The original paper 
 
 ## Where to start
 
+- [Avoiding a background request](pdf/50-session-titles.pdf) — Supplying a title at creation with `opencode run --title` removed one request in each of 16 paired tests with a scripted local provider. All coding request bodies matched. The experiment did not measure billing or speed.
+- [Choosing what to attach](pdf/47-automatic-context.pdf) — On 12 JavaScript and Python repairs, automatic excerpts cut tool requests from 127 to 99. Time per verified repair rose from 40.86 to 46.05 seconds.
 - [Finding the right code](pdf/43-location-transfer.pdf) — Across 72 Python repair attempts, a short list of likely source locations reduced host operations per passing repair by 14.44%. Reply bytes rose 3.25%.
 - [Keeping line numbers accurate](pdf/14-addresses.pdf) — When a tool hid the middle of a file, counting the omitted line breaks raised correctly placed insertions from 96 to 192 out of 192 probes.
 - [Deciding when to retry](pdf/34-retry-signals.pdf) — Retrying after a recent shell failure added one success across two replay studies and increased time per success by 10–11%.
+
+## OpenCode and agent context
+
+Papers 45, 47 and 49 cover 132 live OpenCode 2.6.7 attempts, including a 24-attempt pilot. Paper 46 measures source coverage. Paper 48 examines public Claude and GPT trajectories and replays searches from the repair studies. Paper 50 counts HTTP requests using the real client and scripted responses.
+
+| No. | Paper | Pages |
+| ---: | --- | ---: |
+| 45 | [Do Source Locations Save Time in OpenCode?](pdf/45-opencode-locations.pdf) | 8 |
+| 46 | [How Much Code Fits in a Repair Prompt?](pdf/46-source-excerpts.pdf) | 8 |
+| 47 | [Can an Automatic Attachment Save a Model Step?](pdf/47-automatic-context.pdf) | 8 |
+| 48 | [How Many Coding Agent Decisions Are Just Lookups?](pdf/48-lookup-decisions.pdf) | 8 |
+| 49 | [How Much Guidance Does a Code Search Tool Need?](pdf/49-mcp-guidance.pdf) | 7 |
+| 50 | [Can a Session Title Save a Provider Request?](pdf/50-session-titles.pdf) | 8 |
 
 ## Frontier coding agents
 
