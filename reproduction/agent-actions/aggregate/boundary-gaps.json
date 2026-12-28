@@ -1,0 +1,1 @@
+{"dev": {"total": 13, "idle.synthetic": 2, "idle.system.user": 3, "idle.user": 6, "idle.agent-switched.model-switched.system.user": 1, "role": 1, "equality": 2, "idle.model-switched.user": 1}, "reserved": {"total": 24, "idle.user": 7, "idle.model-switched.user": 3, "equality": 6, "idle.system.user": 11, "idle.model-switched.system.user": 3}}

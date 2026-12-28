@@ -76,5 +76,11 @@
     "title": "When Does Shorter Output Save Time?",
     "pages": 8,
     "note": "Apply per-turn length changes to the recorded client clock."
+  },
+  {
+    "file": "78-light-warnings.pdf",
+    "title": "Can OpenCode Warn Without a Tokenizer Vocabulary?",
+    "pages": 9,
+    "note": "Try a small observer that also sees compactions and long returns."
   }
 ]

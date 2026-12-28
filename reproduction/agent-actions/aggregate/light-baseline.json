@@ -1,0 +1,403 @@
+{
+  "dev": {
+    "byte": {
+      "above_formula": 5,
+      "below_formula": 9,
+      "flag": 90,
+      "fn": 9,
+      "fp": 5,
+      "large": 94,
+      "n": 2377,
+      "taken": 1202028,
+      "tn": 2278,
+      "tp": 85,
+      "volume": 1283979
+    },
+    "full": {
+      "above_formula": 0,
+      "below_formula": 0,
+      "flag": 94,
+      "large": 94,
+      "n": 2377,
+      "taken": 1283979,
+      "tn": 2283,
+      "tp": 94,
+      "volume": 1283979
+    },
+    "gap": {
+      "above_formula": 0,
+      "below_formula": 1,
+      "flag": 93,
+      "fn": 1,
+      "large": 94,
+      "n": 2377,
+      "taken": 1275624,
+      "tn": 2283,
+      "tp": 93,
+      "volume": 1283979
+    },
+    "piece": {
+      "above_formula": 0,
+      "below_formula": 0,
+      "flag": 94,
+      "large": 94,
+      "n": 2377,
+      "taken": 1283979,
+      "tn": 2283,
+      "tp": 94,
+      "volume": 1283979
+    },
+    "quarter": {
+      "above_formula": 0,
+      "below_formula": 19,
+      "flag": 75,
+      "fn": 19,
+      "large": 94,
+      "n": 2377,
+      "taken": 1113664,
+      "tn": 2283,
+      "tp": 75,
+      "volume": 1283979
+    },
+    "split": {
+      "above_formula": 0,
+      "below_formula": 11,
+      "flag": 83,
+      "fn": 11,
+      "large": 94,
+      "n": 2377,
+      "taken": 1189905,
+      "tn": 2283,
+      "tp": 83,
+      "volume": 1283979
+    }
+  },
+  "later": {
+    "byte": {
+      "above_formula": 4,
+      "below_formula": 9,
+      "flag": 301,
+      "fn": 9,
+      "fp": 7,
+      "large": 303,
+      "n": 1932,
+      "taken": 4318491,
+      "tn": 1622,
+      "tp": 294,
+      "volume": 4394376
+    },
+    "full": {
+      "above_formula": 0,
+      "below_formula": 0,
+      "flag": 306,
+      "fp": 3,
+      "large": 303,
+      "n": 1932,
+      "taken": 4394376,
+      "tn": 1626,
+      "tp": 303,
+      "volume": 4394376
+    },
+    "gap": {
+      "above_formula": 1,
+      "below_formula": 7,
+      "flag": 300,
+      "fn": 7,
+      "fp": 4,
+      "large": 303,
+      "n": 1932,
+      "taken": 4336321,
+      "tn": 1625,
+      "tp": 296,
+      "volume": 4394376
+    },
+    "piece": {
+      "above_formula": 3,
+      "below_formula": 7,
+      "flag": 302,
+      "fn": 7,
+      "fp": 6,
+      "large": 303,
+      "n": 1932,
+      "taken": 4336150,
+      "tn": 1623,
+      "tp": 296,
+      "volume": 4394376
+    },
+    "quarter": {
+      "above_formula": 0,
+      "below_formula": 33,
+      "flag": 273,
+      "fn": 33,
+      "fp": 3,
+      "large": 303,
+      "n": 1932,
+      "taken": 4109427,
+      "tn": 1626,
+      "tp": 270,
+      "volume": 4394376
+    },
+    "split": {
+      "above_formula": 0,
+      "below_formula": 27,
+      "flag": 279,
+      "fn": 27,
+      "fp": 3,
+      "large": 303,
+      "n": 1932,
+      "taken": 4166370,
+      "tn": 1626,
+      "tp": 276,
+      "volume": 4394376
+    }
+  },
+  "other": {
+    "byte": {
+      "above_formula": 6,
+      "below_formula": 15,
+      "flag": 109,
+      "fn": 15,
+      "fp": 7,
+      "large": 117,
+      "n": 5993,
+      "taken": 1324810,
+      "tn": 5869,
+      "tp": 102,
+      "volume": 1462168
+    },
+    "full": {
+      "above_formula": 0,
+      "below_formula": 0,
+      "flag": 118,
+      "fn": 2,
+      "fp": 3,
+      "large": 117,
+      "n": 5993,
+      "taken": 1438606,
+      "tn": 5873,
+      "tp": 115,
+      "volume": 1462168
+    },
+    "gap": {
+      "above_formula": 2,
+      "below_formula": 4,
+      "flag": 116,
+      "fn": 4,
+      "fp": 3,
+      "large": 117,
+      "n": 5993,
+      "taken": 1421852,
+      "tn": 5873,
+      "tp": 113,
+      "volume": 1462168
+    },
+    "piece": {
+      "above_formula": 1,
+      "below_formula": 3,
+      "flag": 116,
+      "fn": 4,
+      "fp": 3,
+      "large": 117,
+      "n": 5993,
+      "taken": 1421852,
+      "tn": 5873,
+      "tp": 113,
+      "volume": 1462168
+    },
+    "quarter": {
+      "above_formula": 1,
+      "below_formula": 32,
+      "flag": 87,
+      "fn": 33,
+      "fp": 3,
+      "large": 117,
+      "n": 5993,
+      "taken": 1159925,
+      "tn": 5873,
+      "tp": 84,
+      "volume": 1462168
+    },
+    "split": {
+      "above_formula": 0,
+      "below_formula": 18,
+      "flag": 100,
+      "fn": 18,
+      "fp": 1,
+      "large": 117,
+      "n": 5993,
+      "taken": 1301767,
+      "tn": 5875,
+      "tp": 99,
+      "volume": 1462168
+    }
+  },
+  "reserved": {
+    "byte": {
+      "above_formula": 10,
+      "below_formula": 24,
+      "flag": 410,
+      "fn": 24,
+      "fp": 14,
+      "large": 420,
+      "n": 7925,
+      "taken": 5643301,
+      "tn": 7491,
+      "tp": 396,
+      "volume": 5856544
+    },
+    "full": {
+      "above_formula": 0,
+      "below_formula": 0,
+      "flag": 424,
+      "fn": 2,
+      "fp": 6,
+      "large": 420,
+      "n": 7925,
+      "taken": 5832982,
+      "tn": 7499,
+      "tp": 418,
+      "volume": 5856544
+    },
+    "gap": {
+      "above_formula": 3,
+      "below_formula": 11,
+      "flag": 416,
+      "fn": 11,
+      "fp": 7,
+      "large": 420,
+      "n": 7925,
+      "taken": 5758173,
+      "tn": 7498,
+      "tp": 409,
+      "volume": 5856544
+    },
+    "piece": {
+      "above_formula": 4,
+      "below_formula": 10,
+      "flag": 418,
+      "fn": 11,
+      "fp": 9,
+      "large": 420,
+      "n": 7925,
+      "taken": 5758002,
+      "tn": 7496,
+      "tp": 409,
+      "volume": 5856544
+    },
+    "quarter": {
+      "above_formula": 1,
+      "below_formula": 65,
+      "flag": 360,
+      "fn": 66,
+      "fp": 6,
+      "large": 420,
+      "n": 7925,
+      "taken": 5269352,
+      "tn": 7499,
+      "tp": 354,
+      "volume": 5856544
+    },
+    "split": {
+      "above_formula": 0,
+      "below_formula": 45,
+      "flag": 379,
+      "fn": 45,
+      "fp": 4,
+      "large": 420,
+      "n": 7925,
+      "taken": 5468137,
+      "tn": 7501,
+      "tp": 375,
+      "volume": 5856544
+    }
+  },
+  "rules": {
+    "byte": [
+      7704,
+      28289
+    ],
+    "gap": [
+      211,
+      9862
+    ],
+    "piece": [
+      7463,
+      7041
+    ]
+  },
+  "trials": {
+    "byte": {
+      "above_formula": 1,
+      "below_formula": 4,
+      "flag": 60,
+      "fn": 4,
+      "fp": 1,
+      "large": 63,
+      "n": 723,
+      "taken": 1010946,
+      "tn": 659,
+      "tp": 59,
+      "volume": 1044780
+    },
+    "full": {
+      "above_formula": 0,
+      "below_formula": 0,
+      "flag": 63,
+      "large": 63,
+      "n": 723,
+      "taken": 1044780,
+      "tn": 660,
+      "tp": 63,
+      "volume": 1044780
+    },
+    "gap": {
+      "above_formula": 2,
+      "below_formula": 1,
+      "flag": 64,
+      "fn": 1,
+      "fp": 2,
+      "large": 63,
+      "n": 723,
+      "taken": 1036522,
+      "tn": 658,
+      "tp": 62,
+      "volume": 1044780
+    },
+    "piece": {
+      "above_formula": 2,
+      "below_formula": 0,
+      "flag": 65,
+      "fp": 2,
+      "large": 63,
+      "n": 723,
+      "taken": 1044780,
+      "tn": 658,
+      "tp": 63,
+      "volume": 1044780
+    },
+    "quarter": {
+      "above_formula": 0,
+      "below_formula": 7,
+      "flag": 56,
+      "fn": 7,
+      "large": 63,
+      "n": 723,
+      "taken": 984707,
+      "tn": 660,
+      "tp": 56,
+      "volume": 1044780
+    },
+    "split": {
+      "above_formula": 0,
+      "below_formula": 6,
+      "flag": 57,
+      "fn": 6,
+      "large": 63,
+      "n": 723,
+      "taken": 993522,
+      "tn": 660,
+      "tp": 57,
+      "volume": 1044780
+    }
+  }
+}

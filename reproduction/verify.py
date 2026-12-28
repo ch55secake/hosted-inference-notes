@@ -64,5 +64,5 @@ def main():
         for test in ('opencode/local-title/test_policy','opencode/prototype/test_selector',
                     'opencode/prototype/test_preview','opencode/pointers/test_gate','engineering/retainer/checks/test'):
             run('.', [test+'.mjs'],js=str(Path(exe).resolve()))
-    print('Earlier offline checks passed. Run agent-actions/verify.py for studies 65–77.')
+    print('Earlier offline checks passed. Run agent-actions/verify.py for studies 65–78.')
 if __name__=='__main__':main()

@@ -1,0 +1,86 @@
+{
+  "below_guarded": {
+    "alerts": 2,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 0,
+    "same_tools": 1,
+    "summary": 1,
+    "title": 1,
+    "tool": 1
+  },
+  "exact_guarded": {
+    "alerts": 3,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 1,
+    "same_tools": 1,
+    "summary": 1,
+    "title": 1,
+    "tool": 1
+  },
+  "long_guarded": {
+    "alerts": 3,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 1,
+    "same_tools": 1,
+    "summary": 1,
+    "title": 1,
+    "tool": 1
+  },
+  "long_throw": {
+    "alerts": 3,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 1,
+    "same_tools": 1,
+    "summary": 1,
+    "title": 1,
+    "tool": 1
+  },
+  "long_variant": {
+    "alerts": 0,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 0,
+    "same_tools": 1,
+    "summary": 0,
+    "title": 1,
+    "tool": 0
+  },
+  "long_wrong": {
+    "alerts": 0,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 0,
+    "same_tools": 1,
+    "summary": 0,
+    "title": 1,
+    "tool": 0
+  },
+  "short_guarded": {
+    "alerts": 2,
+    "equal_json": 7,
+    "identical": 7,
+    "primary": 6,
+    "requests": 7,
+    "resumed": 0,
+    "same_tools": 1,
+    "summary": 1,
+    "title": 1,
+    "tool": 1
+  }
+}

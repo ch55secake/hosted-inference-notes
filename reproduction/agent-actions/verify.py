@@ -172,9 +172,66 @@ def arithmetic():
     values(costs['reserved']['scenarios']['all'],minimum=2457956)
     values(costs['reserved']['scenarios']['us'],minimum=55524)
     values(speed['reserved']['concentration']['free']['gain'],fraction=.04128698)
-    print('Aggregate comparisons for 65–77 agree')
+    observer_checks()
+
+
+def observer_checks():
+    q=aggregate('boundary-light')
+    v=aggregate('boundary-field')
+    controls=aggregate('light-baseline')
+    schedules=aggregate('timing-warnings')
+    field=aggregate('boundary-first')
+    client=aggregate('boundary-host')
+    assert len(client)==12
+    assert all(d['identical']==d['equal_json']==d['requests']==7 and d['same_tools']==d['title']==1 for d in client.values())
+    totals=Counter()
+    for row in client.values():totals.update(row)
+    values(totals,primary=72,requests=84,replay=10,alerts=26,summary=10,tool=8,resumed=7,estimated=1)
+    for name,entry in aggregate('boundary-client').items():
+        assert all(client[name][k]==n for k,n in entry.items())
+    assert aggregate('boundary-gaps')['reserved']['total']==24
+    for panel,parts in q.items():
+        for mode in ('bytes','complete','estimated','bound'):
+            summary=parts[mode]['summary']
+            for name,d in summary.items():
+                assert d['n']==sum(d[t]for t in ('tp','fp','fn','tn'))
+                assert d['large']==d['tp']+d['fn'] and d['flagged']==d['tp']+d['fp']
+                assert 8192*d['tp']<=d['captured']<=d['volume']
+                if panel=='reserved':
+                    assert all(d[k]==sum(q[z][mode]['summary'][name][k] for z in ('later','other'))for k in d)
+            for k in ('flagged','tp','fp','captured'):
+                assert summary['strict'][k]==sum(summary[tag][k]for tag in ('tool','after_compaction','resumed'))
+                assert summary['with_system'][k]==summary['strict'][k]+summary['extra_system'][k]
+            if mode!='bytes':
+                compare=controls[panel][{'complete':'full','estimated':'gap','bound':'split'}[mode]]
+                assert summary['tool']['tp']==compare['tp']
+                assert summary['tool']['captured']==compare['taken']
+        if panel!='trials':
+            assert v[panel]['implemented']==field[panel]['implemented']
+            for name,tag in [('strict','implemented'),('with_system','secondary'),('extra_system','additional')]:
+                assert all(v[panel][tag][k]==n for k,n in parts['complete']['summary'][name].items())
+    for k,tp,fp in [('bound',485,10),('estimated',519,13),('complete',528,12)]:
+        values(q['reserved'][k]['summary']['strict'],n=11077,large=734,tp=tp,fp=fp)
+    assert controls['rules']['gap']==[211,9862]
+    values(controls['reserved']['gap'],n=7925,tp=409,fp=7,above_formula=3,below_formula=11)
+    values(controls['trials']['gap'],n=723,tp=62,fp=2)
+    for key,d in schedules.items():
+        assert d['bytes']==3613922 and d['cases']==controls[key]['full']['n']
+        for name,row in d['totals'].items():
+            rule={'split':'split','estimate':'gap'}.get(name,'full')
+            base=controls[key][rule]
+            values(row,alerts=base['flag'],higher=base['above_formula'],lower=base['below_formula'])
+            assert len(row['cpu_us'])==len(row['elapsed_us'])==5
+    other=aggregate('public-alert')
+    for name,d in aggregate('light-transfer').items():
+        for tag in ('tp','fp','tn','fn','volume','taken','large'):
+            assert d['full'].get(tag,0)==other[name]['totals']['standard'].get('8192_'+tag,0)
+    modules='warn.ts boundary.mjs light.mjs next-input.mjs o200k.mjs threshold.mjs'
+    assert sum((ROOT/'grouping'/f).stat().st_size for f in modules.split())==13403
+    print('Aggregate comparisons for 65–78 agree')
 
 SUITES={
+    'grouping/test_contrast':'test-contrast',
     'waits/test_budget':'test-budget','waits/test_export':'test-export',
     'waits/test_phases':'test-phases','waits/test_changes':'test-changes',
     'public/test_numeric':'test-numeric',
@@ -246,7 +303,8 @@ def main():
         node=shutil.which(o.node)
         if not node:raise SystemExit('Provide an installed Node executable.')
         node=str(Path(node).resolve())
-        for script in ('next','threshold'):
+        assert json.loads(command([node,'grouping/test_boundary.mjs']))==aggregate('test-boundary')
+        for script in ('next','threshold','light'):
             expected=aggregate('test-'+script)|{'local_tokenizer':bool(ranks)}
             assert json.loads(command([node,'grouping/test_'+script+'.mjs',*ranks]))==expected
         if ranks:

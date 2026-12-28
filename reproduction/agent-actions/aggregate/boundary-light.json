@@ -1,0 +1,1442 @@
+{
+  "dev": {
+    "bound": {
+      "summary": {
+        "after_compaction": {
+          "captured": 624797,
+          "flagged": 21,
+          "fn": 148,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 21,
+          "volume": 4722538
+        },
+        "extra_system": {
+          "captured": 342327,
+          "flagged": 3,
+          "fn": 166,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 3,
+          "volume": 4722538
+        },
+        "resumed": {
+          "captured": 856026,
+          "flagged": 8,
+          "fn": 162,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 7,
+          "volume": 4722538
+        },
+        "strict": {
+          "captured": 2670728,
+          "flagged": 113,
+          "fn": 58,
+          "fp": 2,
+          "large": 169,
+          "n": 3479,
+          "tn": 3308,
+          "tp": 111,
+          "volume": 4722538
+        },
+        "tool": {
+          "captured": 1189905,
+          "flagged": 84,
+          "fn": 86,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 83,
+          "volume": 4722538
+        },
+        "with_system": {
+          "captured": 3013055,
+          "flagged": 116,
+          "fn": 55,
+          "fp": 2,
+          "large": 169,
+          "n": 3479,
+          "tn": 3308,
+          "tp": 114,
+          "volume": 4722538
+        }
+      }
+    },
+    "bytePos": 2,
+    "bytes": {
+      "summary": {
+        "after_compaction": {
+          "captured": 624797,
+          "flagged": 21,
+          "fn": 148,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 21,
+          "volume": 4722538
+        },
+        "extra_system": {
+          "captured": 342327,
+          "flagged": 3,
+          "fn": 166,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 3,
+          "volume": 4722538
+        },
+        "resumed": {
+          "captured": 856026,
+          "flagged": 8,
+          "fn": 162,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 7,
+          "volume": 4722538
+        },
+        "strict": {
+          "captured": 1499663,
+          "flagged": 31,
+          "fn": 139,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 30,
+          "volume": 4722538
+        },
+        "tool": {
+          "captured": 18840,
+          "flagged": 2,
+          "fn": 167,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 2,
+          "volume": 4722538
+        },
+        "with_system": {
+          "captured": 1841990,
+          "flagged": 34,
+          "fn": 136,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 33,
+          "volume": 4722538
+        }
+      }
+    },
+    "complete": {
+      "summary": {
+        "after_compaction": {
+          "captured": 624797,
+          "flagged": 21,
+          "fn": 148,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 21,
+          "volume": 4722538
+        },
+        "extra_system": {
+          "captured": 342327,
+          "flagged": 3,
+          "fn": 166,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 3,
+          "volume": 4722538
+        },
+        "resumed": {
+          "captured": 856026,
+          "flagged": 8,
+          "fn": 162,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 7,
+          "volume": 4722538
+        },
+        "strict": {
+          "captured": 2764802,
+          "flagged": 124,
+          "fn": 47,
+          "fp": 2,
+          "large": 169,
+          "n": 3479,
+          "tn": 3308,
+          "tp": 122,
+          "volume": 4722538
+        },
+        "tool": {
+          "captured": 1283979,
+          "flagged": 95,
+          "fn": 75,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 94,
+          "volume": 4722538
+        },
+        "with_system": {
+          "captured": 3107129,
+          "flagged": 127,
+          "fn": 44,
+          "fp": 2,
+          "large": 169,
+          "n": 3479,
+          "tn": 3308,
+          "tp": 125,
+          "volume": 4722538
+        }
+      }
+    },
+    "estimated": {
+      "summary": {
+        "after_compaction": {
+          "captured": 624797,
+          "flagged": 21,
+          "fn": 148,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 21,
+          "volume": 4722538
+        },
+        "extra_system": {
+          "captured": 342327,
+          "flagged": 3,
+          "fn": 166,
+          "fp": 0,
+          "large": 169,
+          "n": 3479,
+          "tn": 3310,
+          "tp": 3,
+          "volume": 4722538
+        },
+        "resumed": {
+          "captured": 856026,
+          "flagged": 8,
+          "fn": 162,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 7,
+          "volume": 4722538
+        },
+        "strict": {
+          "captured": 2756447,
+          "flagged": 123,
+          "fn": 48,
+          "fp": 2,
+          "large": 169,
+          "n": 3479,
+          "tn": 3308,
+          "tp": 121,
+          "volume": 4722538
+        },
+        "tool": {
+          "captured": 1275624,
+          "flagged": 94,
+          "fn": 76,
+          "fp": 1,
+          "large": 169,
+          "n": 3479,
+          "tn": 3309,
+          "tp": 93,
+          "volume": 4722538
+        },
+        "with_system": {
+          "captured": 3098774,
+          "flagged": 126,
+          "fn": 45,
+          "fp": 2,
+          "large": 169,
+          "n": 3479,
+          "tn": 3308,
+          "tp": 124,
+          "volume": 4722538
+        }
+      }
+    },
+    "kept": 84,
+    "knownFalse": 1791,
+    "n": 2384,
+    "positive": 95,
+    "unknown": 509
+  },
+  "later": {
+    "bound": {
+      "summary": {
+        "after_compaction": {
+          "captured": 1355173,
+          "flagged": 44,
+          "fn": 414,
+          "fp": 1,
+          "large": 457,
+          "n": 2817,
+          "tn": 2359,
+          "tp": 43,
+          "volume": 7321825
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 457,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 0,
+          "volume": 7321825
+        },
+        "resumed": {
+          "captured": 280011,
+          "flagged": 2,
+          "fn": 455,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 2,
+          "volume": 7321825
+        },
+        "strict": {
+          "captured": 5801554,
+          "flagged": 326,
+          "fn": 136,
+          "fp": 5,
+          "large": 457,
+          "n": 2817,
+          "tn": 2355,
+          "tp": 321,
+          "volume": 7321825
+        },
+        "tool": {
+          "captured": 4166370,
+          "flagged": 280,
+          "fn": 181,
+          "fp": 4,
+          "large": 457,
+          "n": 2817,
+          "tn": 2356,
+          "tp": 276,
+          "volume": 7321825
+        },
+        "with_system": {
+          "captured": 5801554,
+          "flagged": 326,
+          "fn": 136,
+          "fp": 5,
+          "large": 457,
+          "n": 2817,
+          "tn": 2355,
+          "tp": 321,
+          "volume": 7321825
+        }
+      }
+    },
+    "bytePos": 0,
+    "bytes": {
+      "summary": {
+        "after_compaction": {
+          "captured": 1355173,
+          "flagged": 44,
+          "fn": 414,
+          "fp": 1,
+          "large": 457,
+          "n": 2817,
+          "tn": 2359,
+          "tp": 43,
+          "volume": 7321825
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 457,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 0,
+          "volume": 7321825
+        },
+        "resumed": {
+          "captured": 280011,
+          "flagged": 2,
+          "fn": 455,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 2,
+          "volume": 7321825
+        },
+        "strict": {
+          "captured": 1635184,
+          "flagged": 46,
+          "fn": 412,
+          "fp": 1,
+          "large": 457,
+          "n": 2817,
+          "tn": 2359,
+          "tp": 45,
+          "volume": 7321825
+        },
+        "tool": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 457,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 0,
+          "volume": 7321825
+        },
+        "with_system": {
+          "captured": 1635184,
+          "flagged": 46,
+          "fn": 412,
+          "fp": 1,
+          "large": 457,
+          "n": 2817,
+          "tn": 2359,
+          "tp": 45,
+          "volume": 7321825
+        }
+      }
+    },
+    "complete": {
+      "summary": {
+        "after_compaction": {
+          "captured": 1355173,
+          "flagged": 44,
+          "fn": 414,
+          "fp": 1,
+          "large": 457,
+          "n": 2817,
+          "tn": 2359,
+          "tp": 43,
+          "volume": 7321825
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 457,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 0,
+          "volume": 7321825
+        },
+        "resumed": {
+          "captured": 280011,
+          "flagged": 2,
+          "fn": 455,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 2,
+          "volume": 7321825
+        },
+        "strict": {
+          "captured": 6029560,
+          "flagged": 353,
+          "fn": 109,
+          "fp": 5,
+          "large": 457,
+          "n": 2817,
+          "tn": 2355,
+          "tp": 348,
+          "volume": 7321825
+        },
+        "tool": {
+          "captured": 4394376,
+          "flagged": 307,
+          "fn": 154,
+          "fp": 4,
+          "large": 457,
+          "n": 2817,
+          "tn": 2356,
+          "tp": 303,
+          "volume": 7321825
+        },
+        "with_system": {
+          "captured": 6029560,
+          "flagged": 353,
+          "fn": 109,
+          "fp": 5,
+          "large": 457,
+          "n": 2817,
+          "tn": 2355,
+          "tp": 348,
+          "volume": 7321825
+        }
+      }
+    },
+    "estimated": {
+      "summary": {
+        "after_compaction": {
+          "captured": 1355173,
+          "flagged": 44,
+          "fn": 414,
+          "fp": 1,
+          "large": 457,
+          "n": 2817,
+          "tn": 2359,
+          "tp": 43,
+          "volume": 7321825
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 457,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 0,
+          "volume": 7321825
+        },
+        "resumed": {
+          "captured": 280011,
+          "flagged": 2,
+          "fn": 455,
+          "fp": 0,
+          "large": 457,
+          "n": 2817,
+          "tn": 2360,
+          "tp": 2,
+          "volume": 7321825
+        },
+        "strict": {
+          "captured": 5971505,
+          "flagged": 347,
+          "fn": 116,
+          "fp": 6,
+          "large": 457,
+          "n": 2817,
+          "tn": 2354,
+          "tp": 341,
+          "volume": 7321825
+        },
+        "tool": {
+          "captured": 4336321,
+          "flagged": 301,
+          "fn": 161,
+          "fp": 5,
+          "large": 457,
+          "n": 2817,
+          "tn": 2355,
+          "tp": 296,
+          "volume": 7321825
+        },
+        "with_system": {
+          "captured": 5971505,
+          "flagged": 347,
+          "fn": 116,
+          "fp": 6,
+          "large": 457,
+          "n": 2817,
+          "tn": 2354,
+          "tp": 341,
+          "volume": 7321825
+        }
+      }
+    },
+    "kept": 280,
+    "knownFalse": 997,
+    "n": 1945,
+    "positive": 307,
+    "unknown": 668
+  },
+  "other": {
+    "bound": {
+      "summary": {
+        "after_compaction": {
+          "captured": 2446412,
+          "flagged": 60,
+          "fn": 217,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 60,
+          "volume": 9286963
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 266,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 11,
+          "volume": 9286963
+        },
+        "resumed": {
+          "captured": 627492,
+          "flagged": 5,
+          "fn": 272,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 5,
+          "volume": 9286963
+        },
+        "strict": {
+          "captured": 4375671,
+          "flagged": 169,
+          "fn": 113,
+          "fp": 5,
+          "large": 277,
+          "n": 8260,
+          "tn": 7978,
+          "tp": 164,
+          "volume": 9286963
+        },
+        "tool": {
+          "captured": 1301767,
+          "flagged": 104,
+          "fn": 178,
+          "fp": 5,
+          "large": 277,
+          "n": 8260,
+          "tn": 7978,
+          "tp": 99,
+          "volume": 9286963
+        },
+        "with_system": {
+          "captured": 5596187,
+          "flagged": 180,
+          "fn": 102,
+          "fp": 5,
+          "large": 277,
+          "n": 8260,
+          "tn": 7978,
+          "tp": 175,
+          "volume": 9286963
+        }
+      }
+    },
+    "bytePos": 0,
+    "bytes": {
+      "summary": {
+        "after_compaction": {
+          "captured": 2446412,
+          "flagged": 60,
+          "fn": 217,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 60,
+          "volume": 9286963
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 266,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 11,
+          "volume": 9286963
+        },
+        "resumed": {
+          "captured": 627492,
+          "flagged": 5,
+          "fn": 272,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 5,
+          "volume": 9286963
+        },
+        "strict": {
+          "captured": 3073904,
+          "flagged": 65,
+          "fn": 212,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 65,
+          "volume": 9286963
+        },
+        "tool": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 277,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 0,
+          "volume": 9286963
+        },
+        "with_system": {
+          "captured": 4294420,
+          "flagged": 76,
+          "fn": 201,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 76,
+          "volume": 9286963
+        }
+      }
+    },
+    "complete": {
+      "summary": {
+        "after_compaction": {
+          "captured": 2446412,
+          "flagged": 60,
+          "fn": 217,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 60,
+          "volume": 9286963
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 266,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 11,
+          "volume": 9286963
+        },
+        "resumed": {
+          "captured": 627492,
+          "flagged": 5,
+          "fn": 272,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 5,
+          "volume": 9286963
+        },
+        "strict": {
+          "captured": 4512510,
+          "flagged": 187,
+          "fn": 97,
+          "fp": 7,
+          "large": 277,
+          "n": 8260,
+          "tn": 7976,
+          "tp": 180,
+          "volume": 9286963
+        },
+        "tool": {
+          "captured": 1438606,
+          "flagged": 122,
+          "fn": 162,
+          "fp": 7,
+          "large": 277,
+          "n": 8260,
+          "tn": 7976,
+          "tp": 115,
+          "volume": 9286963
+        },
+        "with_system": {
+          "captured": 5733026,
+          "flagged": 198,
+          "fn": 86,
+          "fp": 7,
+          "large": 277,
+          "n": 8260,
+          "tn": 7976,
+          "tp": 191,
+          "volume": 9286963
+        }
+      }
+    },
+    "estimated": {
+      "summary": {
+        "after_compaction": {
+          "captured": 2446412,
+          "flagged": 60,
+          "fn": 217,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 60,
+          "volume": 9286963
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 266,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 11,
+          "volume": 9286963
+        },
+        "resumed": {
+          "captured": 627492,
+          "flagged": 5,
+          "fn": 272,
+          "fp": 0,
+          "large": 277,
+          "n": 8260,
+          "tn": 7983,
+          "tp": 5,
+          "volume": 9286963
+        },
+        "strict": {
+          "captured": 4495756,
+          "flagged": 185,
+          "fn": 99,
+          "fp": 7,
+          "large": 277,
+          "n": 8260,
+          "tn": 7976,
+          "tp": 178,
+          "volume": 9286963
+        },
+        "tool": {
+          "captured": 1421852,
+          "flagged": 120,
+          "fn": 164,
+          "fp": 7,
+          "large": 277,
+          "n": 8260,
+          "tn": 7976,
+          "tp": 113,
+          "volume": 9286963
+        },
+        "with_system": {
+          "captured": 5716272,
+          "flagged": 196,
+          "fn": 88,
+          "fp": 7,
+          "large": 277,
+          "n": 8260,
+          "tn": 7976,
+          "tp": 189,
+          "volume": 9286963
+        }
+      }
+    },
+    "kept": 104,
+    "knownFalse": 5168,
+    "n": 6005,
+    "positive": 122,
+    "unknown": 733
+  },
+  "reserved": {
+    "bound": {
+      "summary": {
+        "after_compaction": {
+          "captured": 3801585,
+          "flagged": 104,
+          "fn": 631,
+          "fp": 1,
+          "large": 734,
+          "n": 11077,
+          "tn": 10342,
+          "tp": 103,
+          "volume": 16608788
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 723,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 11,
+          "volume": 16608788
+        },
+        "resumed": {
+          "captured": 907503,
+          "flagged": 7,
+          "fn": 727,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 7,
+          "volume": 16608788
+        },
+        "strict": {
+          "captured": 10177225,
+          "flagged": 495,
+          "fn": 249,
+          "fp": 10,
+          "large": 734,
+          "n": 11077,
+          "tn": 10333,
+          "tp": 485,
+          "volume": 16608788
+        },
+        "tool": {
+          "captured": 5468137,
+          "flagged": 384,
+          "fn": 359,
+          "fp": 9,
+          "large": 734,
+          "n": 11077,
+          "tn": 10334,
+          "tp": 375,
+          "volume": 16608788
+        },
+        "with_system": {
+          "captured": 11397741,
+          "flagged": 506,
+          "fn": 238,
+          "fp": 10,
+          "large": 734,
+          "n": 11077,
+          "tn": 10333,
+          "tp": 496,
+          "volume": 16608788
+        }
+      }
+    },
+    "bytePos": 0,
+    "bytes": {
+      "summary": {
+        "after_compaction": {
+          "captured": 3801585,
+          "flagged": 104,
+          "fn": 631,
+          "fp": 1,
+          "large": 734,
+          "n": 11077,
+          "tn": 10342,
+          "tp": 103,
+          "volume": 16608788
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 723,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 11,
+          "volume": 16608788
+        },
+        "resumed": {
+          "captured": 907503,
+          "flagged": 7,
+          "fn": 727,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 7,
+          "volume": 16608788
+        },
+        "strict": {
+          "captured": 4709088,
+          "flagged": 111,
+          "fn": 624,
+          "fp": 1,
+          "large": 734,
+          "n": 11077,
+          "tn": 10342,
+          "tp": 110,
+          "volume": 16608788
+        },
+        "tool": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 734,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 0,
+          "volume": 16608788
+        },
+        "with_system": {
+          "captured": 5929604,
+          "flagged": 122,
+          "fn": 613,
+          "fp": 1,
+          "large": 734,
+          "n": 11077,
+          "tn": 10342,
+          "tp": 121,
+          "volume": 16608788
+        }
+      }
+    },
+    "complete": {
+      "summary": {
+        "after_compaction": {
+          "captured": 3801585,
+          "flagged": 104,
+          "fn": 631,
+          "fp": 1,
+          "large": 734,
+          "n": 11077,
+          "tn": 10342,
+          "tp": 103,
+          "volume": 16608788
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 723,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 11,
+          "volume": 16608788
+        },
+        "resumed": {
+          "captured": 907503,
+          "flagged": 7,
+          "fn": 727,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 7,
+          "volume": 16608788
+        },
+        "strict": {
+          "captured": 10542070,
+          "flagged": 540,
+          "fn": 206,
+          "fp": 12,
+          "large": 734,
+          "n": 11077,
+          "tn": 10331,
+          "tp": 528,
+          "volume": 16608788
+        },
+        "tool": {
+          "captured": 5832982,
+          "flagged": 429,
+          "fn": 316,
+          "fp": 11,
+          "large": 734,
+          "n": 11077,
+          "tn": 10332,
+          "tp": 418,
+          "volume": 16608788
+        },
+        "with_system": {
+          "captured": 11762586,
+          "flagged": 551,
+          "fn": 195,
+          "fp": 12,
+          "large": 734,
+          "n": 11077,
+          "tn": 10331,
+          "tp": 539,
+          "volume": 16608788
+        }
+      }
+    },
+    "estimated": {
+      "summary": {
+        "after_compaction": {
+          "captured": 3801585,
+          "flagged": 104,
+          "fn": 631,
+          "fp": 1,
+          "large": 734,
+          "n": 11077,
+          "tn": 10342,
+          "tp": 103,
+          "volume": 16608788
+        },
+        "extra_system": {
+          "captured": 1220516,
+          "flagged": 11,
+          "fn": 723,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 11,
+          "volume": 16608788
+        },
+        "resumed": {
+          "captured": 907503,
+          "flagged": 7,
+          "fn": 727,
+          "fp": 0,
+          "large": 734,
+          "n": 11077,
+          "tn": 10343,
+          "tp": 7,
+          "volume": 16608788
+        },
+        "strict": {
+          "captured": 10467261,
+          "flagged": 532,
+          "fn": 215,
+          "fp": 13,
+          "large": 734,
+          "n": 11077,
+          "tn": 10330,
+          "tp": 519,
+          "volume": 16608788
+        },
+        "tool": {
+          "captured": 5758173,
+          "flagged": 421,
+          "fn": 325,
+          "fp": 12,
+          "large": 734,
+          "n": 11077,
+          "tn": 10331,
+          "tp": 409,
+          "volume": 16608788
+        },
+        "with_system": {
+          "captured": 11687777,
+          "flagged": 543,
+          "fn": 204,
+          "fp": 13,
+          "large": 734,
+          "n": 11077,
+          "tn": 10330,
+          "tp": 530,
+          "volume": 16608788
+        }
+      }
+    },
+    "kept": 384,
+    "knownFalse": 6165,
+    "n": 7950,
+    "positive": 429,
+    "unknown": 1401
+  },
+  "trials": {
+    "bound": {
+      "summary": {
+        "after_compaction": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "resumed": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "strict": {
+          "captured": 993522,
+          "flagged": 57,
+          "fn": 6,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 57,
+          "volume": 1044780
+        },
+        "tool": {
+          "captured": 993522,
+          "flagged": 57,
+          "fn": 6,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 57,
+          "volume": 1044780
+        },
+        "with_system": {
+          "captured": 993522,
+          "flagged": 57,
+          "fn": 6,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 57,
+          "volume": 1044780
+        }
+      }
+    },
+    "bytePos": 0,
+    "bytes": {
+      "summary": {
+        "after_compaction": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "resumed": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "strict": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "tool": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "with_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        }
+      }
+    },
+    "complete": {
+      "summary": {
+        "after_compaction": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "resumed": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "strict": {
+          "captured": 1044780,
+          "flagged": 63,
+          "fn": 0,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 63,
+          "volume": 1044780
+        },
+        "tool": {
+          "captured": 1044780,
+          "flagged": 63,
+          "fn": 0,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 63,
+          "volume": 1044780
+        },
+        "with_system": {
+          "captured": 1044780,
+          "flagged": 63,
+          "fn": 0,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 63,
+          "volume": 1044780
+        }
+      }
+    },
+    "estimated": {
+      "summary": {
+        "after_compaction": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "extra_system": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "resumed": {
+          "captured": 0,
+          "flagged": 0,
+          "fn": 63,
+          "fp": 0,
+          "large": 63,
+          "n": 723,
+          "tn": 660,
+          "tp": 0,
+          "volume": 1044780
+        },
+        "strict": {
+          "captured": 1036522,
+          "flagged": 64,
+          "fn": 1,
+          "fp": 2,
+          "large": 63,
+          "n": 723,
+          "tn": 658,
+          "tp": 62,
+          "volume": 1044780
+        },
+        "tool": {
+          "captured": 1036522,
+          "flagged": 64,
+          "fn": 1,
+          "fp": 2,
+          "large": 63,
+          "n": 723,
+          "tn": 658,
+          "tp": 62,
+          "volume": 1044780
+        },
+        "with_system": {
+          "captured": 1036522,
+          "flagged": 64,
+          "fn": 1,
+          "fp": 2,
+          "large": 63,
+          "n": 723,
+          "tn": 658,
+          "tp": 62,
+          "volume": 1044780
+        }
+      }
+    },
+    "kept": 57,
+    "knownFalse": 517,
+    "n": 723,
+    "positive": 63,
+    "unknown": 149
+  }
+}

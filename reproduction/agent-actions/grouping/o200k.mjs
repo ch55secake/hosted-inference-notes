@@ -99,3 +99,22 @@ export function ordinary(ranks){
     return total
   }
 }
+
+/** Vocabulary-free lower bound for this split rule and the pinned 128-byte
+ * maximum token length. A partial piece never crosses a split boundary.
+ */
+export function minimumPieces(text){
+  need(typeof text==="string" && text.length<=2**21 && !/[\p{Cs}]/u.test(text))
+  const rule=new RegExp(groups.join("|"),"uy")
+  let total=0,p=0
+  while(p<text.length){
+    rule.lastIndex=p
+    const m=rule.exec(text)
+    need(m && rule.lastIndex>p)
+    p=rule.lastIndex
+    const bytes=Buffer.byteLength(m[0],"utf8")
+    need(bytes<=65536)
+    total+=Math.ceil(bytes/128)
+  }
+  return total
+}

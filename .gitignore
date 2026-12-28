@@ -50,3 +50,4 @@
 !/reproduction/agent-actions/public/changes.json.gz
 !/reproduction/agent-actions/waits/*example.jsonl
 !/reproduction/agent-actions/waits/export.json
+!/reproduction/agent-actions/grouping/preview-example.json

@@ -38,6 +38,32 @@
   for (const select of document.querySelectorAll(".level")) {
     for (const n of [4096,8192,16384]) select.add(new Option(number(n), String(n), n === 8192, n === 8192));
   }
+  function observer() {
+    const group = field("observerGroup"), mode = field("observerCount");
+    const d = data.observer[group][mode][field("observerGuard")];
+    write("observerShare",pct(d.tp/d.large));
+    write("observerHits",`${number(d.tp)} of ${number(d.large)} large inputs flagged`);
+    const stats = [[number(d.n),"All decisions"],[pct(d.tp/d.flagged),"Warning precision"],
+      [number(d.fp),"False alarms"],[number(d.fn),"Large inputs missed"]];
+    id("observerStats").innerHTML = stats.map(([v,s]) => `<div class="stat"><b>${v}</b><span>${s}</span></div>`).join("");
+    id("observerVolume").innerHTML=labelled("Large input volume flagged",d.captured,d.volume);
+    const messages={
+      bound:"Tool warnings require the local lower bound to reach the threshold. The real input may still differ from the formula.",
+      estimated:"The fitted rule uses the ordinary text splitter and one coefficient learned on the 25 development sessions.",
+      complete:"The full rule counts each supported tool result with the local dictionary. The next cache read remains uncertain."
+    };
+    write("observerMode",messages[mode]);
+    write("observerBytes",mode==="complete"?"3.61 MB":"13.4 KB");
+    write("observerFiles",mode==="complete"?"Optional dictionary, plus 13.4 KB of source. The client and runtime are separate.":
+      "Six source modules. No tokenizer dictionary or model service is needed. The client and runtime are separate.");
+    const text=(key,label)=>{
+      const v=data.conditional[key][mode];
+      return `${label} · ${number(v.tp)} of ${number(v.large)} large inputs and ${number(v.fp||0)} false alarms across ${number(v.n)} pairs.`;
+    };
+    write("observerPairs",text("reserved","Comparison sessions")+" "+text("trials","Earlier repairs"));
+  }
+  on("observerGroup observerCount observerGuard",observer);
+  observer();
   function warning() {
     const d = data.risk[field("sample")][field("threshold") + "_" + field("rule")];
     write("detected", pct(d.tp / d.large));

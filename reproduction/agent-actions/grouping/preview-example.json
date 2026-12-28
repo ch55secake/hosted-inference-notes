@@ -1,0 +1,23 @@
+{
+  "info":{"id":"demo"},
+  "messages":[
+    {"id":"m1","type":"user","time":{"created":100},"text":"Inspect the invoice."},
+    {"id":"m2","type":"assistant","agent":"build","model":{"id":"m","providerID":"lab","variant":"default"},
+     "tokens":{"input":3500,"output":8178,"reasoning":0},"time":{"streamed":1100},
+     "content":[{"type":"tool","name":"read","state":{"status":"completed","content":[{"type":"text","text":"x"}]}}]},
+    {"id":"m3","type":"assistant","agent":"build","model":{"id":"m","providerID":"lab","variant":"default"},
+     "tokens":{"input":8192,"output":134},"time":{"streamed":2000},"content":[]},
+    {"id":"m4","type":"compaction","status":"completed","time":{"created":2300}},
+    {"id":"m5","type":"assistant","agent":"build","model":{"id":"m","providerID":"lab","variant":"default"},
+     "tokens":{"input":8300,"output":40},"time":{"streamed":5000},"content":[]},
+    {"id":"m6","type":"idle","time":{"created":5010}},
+    {"id":"m7","type":"user","time":{"created":30000000},"text":"Check it again."},
+    {"id":"m8","type":"assistant","agent":"build","model":{"id":"m","providerID":"lab","variant":"default"},
+     "tokens":{"input":12000,"output":20},"time":{"streamed":30001000},"content":[]},
+    {"id":"m9","type":"idle","time":{"created":30002000}},
+    {"id":"m10","type":"system","time":{"created":30003000},"text":"Tax is included."},
+    {"id":"m11","type":"user","time":{"created":65000000},"text":"What was the total?"},
+    {"id":"m12","type":"assistant","agent":"build","model":{"id":"m","providerID":"lab","variant":"default"},
+     "tokens":{"input":300,"output":30},"time":{"streamed":65001000},"content":[]}
+  ]
+}

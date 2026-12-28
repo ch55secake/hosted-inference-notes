@@ -45,18 +45,23 @@ def main():
             if o.screens:page.screenshot(path=o.screens/(o.engine+'-'+key+'.png'),full_page=True)
         def rate(v):return format(v,'.2%').replace('-','−')
         assert not errors,errors
+        assert '519 of 734' in content('#observerHits') and '63.02%' in content('#observerVolume')
+        page.goto(URI+'#warning')
+        sel('#warning').wait_for(state='visible')
         assert '544 of 734' in content('#reacted') and '74.81%' in content('#cover')
         assert '13' in content('#sideStats')
+        page.goto(URI)
+        page.reload()
         # WebKit on macOS can skip anchors by default when tabbing.
         if o.engine=='webkit':sel('.skip').focus()
         else:page.keyboard.press('Tab')
         assert page.evaluate("document.activeElement.className")=='skip'
         page.keyboard.press('Enter')
         assert page.evaluate("document.activeElement.id")=='main'
-        for key in ('warning','transfer','calls','versions','duration','waiting','generation','papers'):
+        for key in ('observer','warning','transfer','calls','versions','duration','waiting','generation','papers'):
             nav(key)
-            if key in ('warning','transfer','duration','versions','waiting','generation'):snap(key)
-        assert sel('.library li').count()==13
+            if key in ('warning','transfer','duration','versions','waiting','generation','observer'):snap(key)
+        assert sel('.library li').count()==14
         links=set()
         for link in sel('a[href]').all():
             value=link.get_attribute('href')
@@ -66,7 +71,23 @@ def main():
             path=Path(unquote(uri.path))
             assert path.is_file(),path
             links.add(path.name)
-        assert len(links)==15,links
+        assert len(links)==17,links
+        nav('observer')
+        click('#observer details:first-of-type summary')
+        for group,row in data['observer'].items():
+            choose('observerGroup',group)
+            for method,records in row.items():
+                choose('observerCount',method)
+                for kind in ('tool','strict','with_system'):
+                    choose('observerGuard',kind)
+                    entry=records[kind]
+                    assert content('#observerShare')==rate(entry['tp']/entry['large'])
+                    assert rate(entry['captured']/entry['volume']) in content('#observerVolume')
+                    assert rate(entry['tp']/entry['flagged']) in content('#observerStats')
+                for setname in ('reserved','trials'):
+                    y=data['conditional'][setname][method]
+                    assert str(y['tp'])+' of '+str(y['large']) in content('#observerPairs')
+                assert ('MB' in content('#observerBytes'))==(method=='complete')
         nav('warning')
         for sample in data['risk']:
             choose('sample',sample)
@@ -179,15 +200,15 @@ def main():
                 assert bars==[rate(clock['stages'][k]['gain_ms'][pct]/total)
                               for k in ('first','after','stream','service')]
         page.goto(URI+'#missing')
-        sel('#warning').wait_for(state='visible')
+        sel('#observer').wait_for(state='visible')
         page.reload()
         for width in (320,375,768,1024,1360):
             page.set_viewport_size(dict(width=width,height=860))
-            for key in ('warning','transfer','calls','versions','duration','waiting','generation','papers'):
+            for key in ('observer','warning','transfer','calls','versions','duration','waiting','generation','papers'):
                 nav(key)
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),(key,width)
-                if width==375 and key in ('warning','calls','versions','waiting','generation'):snap('small-'+key)
+                if width==375 and key in ('warning','calls','versions','waiting','generation','observer'):snap('small-'+key)
         assert not errors and not requests,(errors,requests)
         browser.close()
-        print(o.engine,'offline OK, 8 panels, 15 file links, 5 widths and all comparison cells')
+        print(o.engine,'offline OK, 9 panels, 17 file links, 5 widths and all comparison cells')
 if __name__=='__main__':main()
