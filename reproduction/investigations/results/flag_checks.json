@@ -1,0 +1,18 @@
+{
+ "bare": {
+  "build": false
+ },
+ "grow": {
+  "build": true,
+  "passed": 16,
+  "total": 16
+ },
+ "marker": {
+  "build": true,
+  "passed": 16,
+  "total": 16
+ },
+ "three": {
+  "build": false
+ }
+}

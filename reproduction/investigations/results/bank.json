@@ -1,0 +1,7926 @@
+{
+ "P01": {
+  "exact_no_fallback": true,
+  "native_names": [
+   4,
+   0,
+   4
+  ],
+  "native_units": [
+   186,
+   17460,
+   483
+  ],
+  "packet_units": 2454,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 142
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 136
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 142
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 137
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 72
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 67
+    },
+    "secondary": true,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 152
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 143
+    },
+    "secondary": null,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 157
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 152
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 142
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 137
+    },
+    "secondary": null,
+    "variant": 6
+   }
+  ],
+  "plan_units": 41,
+  "stage1_grep": 7,
+  "stage1_read": 0
+ },
+ "P02": {
+  "exact_no_fallback": true,
+  "native_names": [
+   1,
+   0
+  ],
+  "native_units": [
+   69,
+   4931
+  ],
+  "packet_units": 1677,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 14
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": null,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 14
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 14
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "secondary": null,
+    "variant": 3
+   }
+  ],
+  "plan_units": 34,
+  "stage1_grep": 3,
+  "stage1_read": 0
+ },
+ "P03": {
+  "exact_no_fallback": true,
+  "native_names": [
+   1,
+   1
+  ],
+  "native_units": [
+   143,
+   3494
+  ],
+  "packet_units": 3001,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 2
+   }
+  ],
+  "plan_units": 32,
+  "stage1_grep": 6,
+  "stage1_read": 0
+ },
+ "P04": {
+  "exact_no_fallback": true,
+  "native_names": [
+   2,
+   1
+  ],
+  "native_units": [
+   181,
+   6593
+  ],
+  "packet_units": 2904,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain",
+       "flat"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "locations",
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-anchored",
+    "secondary": null,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain",
+       "flat"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 6
+   }
+  ],
+  "plan_units": 31,
+  "stage1_grep": 8,
+  "stage1_read": 0
+ },
+ "P05": {
+  "exact_no_fallback": true,
+  "native_names": [
+   2,
+   3
+  ],
+  "native_units": [
+   2828,
+   3327
+  ],
+  "packet_units": 3082,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 6
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain"
+      ],
+      "8192": [
+       "plain",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 15
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain"
+      ],
+      "8192": [
+       "plain",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 15
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 11
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 15
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 13
+    },
+    "secondary": null,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 18
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 18
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain"
+      ],
+      "8192": [
+       "plain",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 18
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 16
+    },
+    "secondary": null,
+    "variant": 6
+   }
+  ],
+  "plan_units": 43,
+  "stage1_grep": 30,
+  "stage1_read": 1
+ },
+ "P06": {
+  "exact_no_fallback": true,
+  "native_names": [
+   1,
+   1
+  ],
+  "native_units": [
+   547,
+   6193
+  ],
+  "packet_units": 2757,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "near"
+      ],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "flat",
+       "all",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 8
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 6
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "near"
+      ],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "flat",
+       "all",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 7
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 5
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "near"
+      ],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "flat",
+       "all",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 8
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 6
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "near"
+      ],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "flat",
+       "all",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 7
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 5
+    },
+    "secondary": null,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "near"
+      ],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "flat",
+       "all",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 7
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 5
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "near"
+      ],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "flat",
+       "all",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 8
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 6
+    },
+    "secondary": null,
+    "variant": 6
+   }
+  ],
+  "plan_units": 37,
+  "stage1_grep": 28,
+  "stage1_read": 0
+ },
+ "P07": {
+  "exact_no_fallback": false,
+  "native_names": [
+   10,
+   0
+  ],
+  "native_units": [
+   352,
+   5258
+  ],
+  "packet_units": 2297,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 44,
+  "stage1_grep": 13,
+  "stage1_read": 0
+ },
+ "P08": {
+  "exact_no_fallback": false,
+  "native_names": [
+   1,
+   0
+  ],
+  "native_units": [
+   263,
+   1637
+  ],
+  "packet_units": 2385,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 2
+   }
+  ],
+  "plan_units": 29,
+  "stage1_grep": 11,
+  "stage1_read": 0
+ },
+ "P09": {
+  "exact_no_fallback": true,
+  "native_names": [
+   2
+  ],
+  "native_units": [
+   4776
+  ],
+  "packet_units": 0,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 30,
+  "stage1_grep": 4,
+  "stage1_read": 1
+ },
+ "P10": {
+  "exact_no_fallback": true,
+  "native_names": [
+   4,
+   0
+  ],
+  "native_units": [
+   397,
+   3195
+  ],
+  "packet_units": 2417,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "plain",
+       "all",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "plain",
+       "all",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "plain",
+       "all",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "plain",
+       "all",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "plain",
+       "all",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "plain",
+       "all",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 29,
+  "stage1_grep": 17,
+  "stage1_read": 0
+ },
+ "P11": {
+  "exact_no_fallback": true,
+  "native_names": [
+   1,
+   3,
+   2,
+   3,
+   0
+  ],
+  "native_units": [
+   108,
+   3408,
+   5272,
+   1368,
+   504
+  ],
+  "packet_units": 2188,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 32
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 30
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 32
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 30
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 32
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 30
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 33
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 31
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 37
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 3,
+     "size": 35
+    },
+    "secondary": null,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "plain",
+       "near",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": null,
+    "variant": 5
+   }
+  ],
+  "plan_units": 49,
+  "stage1_grep": 5,
+  "stage1_read": 0
+ },
+ "P12": {
+  "exact_no_fallback": true,
+  "native_names": [
+   3
+  ],
+  "native_units": [
+   5448
+  ],
+  "packet_units": 0,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "locations",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "cg",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 34,
+  "stage1_grep": 22,
+  "stage1_read": 1
+ },
+ "P13": {
+  "exact_no_fallback": true,
+  "native_names": [
+   2,
+   2,
+   2,
+   0,
+   3
+  ],
+  "native_units": [
+   265,
+   5921,
+   995,
+   940,
+   112
+  ],
+  "packet_units": 2237,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": true,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": true,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 16
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 16
+    },
+    "secondary": null,
+    "variant": 6
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "secondary": null,
+    "variant": 7
+   }
+  ],
+  "plan_units": 30,
+  "stage1_grep": 7,
+  "stage1_read": 0
+ },
+ "P14": {
+  "exact_no_fallback": true,
+  "native_names": [
+   2,
+   0
+  ],
+  "native_units": [
+   592,
+   1213
+  ],
+  "packet_units": 592,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   }
+  ],
+  "plan_units": 31,
+  "stage1_grep": 2,
+  "stage1_read": 0
+ },
+ "P15": {
+  "exact_no_fallback": true,
+  "native_names": [
+   0,
+   0,
+   8
+  ],
+  "native_units": [
+   111,
+   3256,
+   966
+  ],
+  "packet_units": 2366,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 11
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 9
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "flat"
+      ]
+     },
+     "native": 2,
+     "size": 18
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "flat"
+      ]
+     },
+     "native": 2,
+     "size": 16
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 8
+    },
+    "secondary": true,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 11
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 7
+    },
+    "secondary": true,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 6
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 10
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 8
+    },
+    "secondary": null,
+    "variant": 6
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 11
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "all"
+      ]
+     },
+     "native": 2,
+     "size": 7
+    },
+    "secondary": null,
+    "variant": 7
+   }
+  ],
+  "plan_units": 34,
+  "stage1_grep": 0,
+  "stage1_read": 0
+ },
+ "P16": {
+  "exact_no_fallback": true,
+  "native_names": [
+   0,
+   2,
+   0
+  ],
+  "native_units": [
+   31,
+   6393,
+   409
+  ],
+  "packet_units": 2462,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 90
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 84
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 83
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 79
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 81
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 77
+    },
+    "secondary": true,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 86
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 82
+    },
+    "secondary": true,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 90
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 84
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 91
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 85
+    },
+    "secondary": null,
+    "variant": 6
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 72
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 70
+    },
+    "secondary": null,
+    "variant": 7
+   }
+  ],
+  "plan_units": 40,
+  "stage1_grep": 0,
+  "stage1_read": 0
+ },
+ "P17": {
+  "exact_no_fallback": true,
+  "native_names": [
+   1,
+   0
+  ],
+  "native_units": [
+   165,
+   8051
+  ],
+  "packet_units": 2604,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 4
+    },
+    "secondary": null,
+    "variant": 4
+   }
+  ],
+  "plan_units": 34,
+  "stage1_grep": 5,
+  "stage1_read": 0
+ },
+ "P18": {
+  "exact_no_fallback": true,
+  "native_names": [
+   3,
+   0
+  ],
+  "native_units": [
+   382,
+   4480
+  ],
+  "packet_units": 1900,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "4096": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 1,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 3
+   }
+  ],
+  "plan_units": 26,
+  "stage1_grep": 15,
+  "stage1_read": 0
+ },
+ "P19": {
+  "exact_no_fallback": true,
+  "native_names": [
+   2,
+   0
+  ],
+  "native_units": [
+   123,
+   6635
+  ],
+  "packet_units": 2095,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 13
+    },
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 51,
+  "stage1_grep": 3,
+  "stage1_read": 0
+ },
+ "P20": {
+  "exact_no_fallback": false,
+  "native_names": [
+   0,
+   2,
+   0,
+   2,
+   0,
+   0
+  ],
+  "native_units": [
+   102,
+   16226,
+   8233,
+   2607,
+   2187,
+   1038
+  ],
+  "packet_units": 2150,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 5
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 5
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 5
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 6
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 6
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 6
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 6
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 6
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 7
+   }
+  ],
+  "plan_units": 48,
+  "stage1_grep": 0,
+  "stage1_read": 0
+ },
+ "P21": {
+  "exact_no_fallback": true,
+  "native_names": [
+   3,
+   2
+  ],
+  "native_units": [
+   242,
+   16872
+  ],
+  "packet_units": 2543,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "stock",
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "bridge",
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "excerpts",
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "addresses",
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-last",
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-anchored",
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-stock",
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 35,
+  "stage1_grep": 6,
+  "stage1_read": 0
+ },
+ "P22": {
+  "exact_no_fallback": true,
+  "native_names": [
+   3,
+   0
+  ],
+  "native_units": [
+   294,
+   17462
+  ],
+  "packet_units": 2276,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 9
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 9
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 12
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": [
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 8
+    },
+    "secondary": true,
+    "variant": 3
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 7
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": true,
+    "variant": 4
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 9
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": null,
+    "variant": 5
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 9
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": null,
+    "variant": 6
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [],
+      "8192": []
+     },
+     "native": 2,
+     "size": 7
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced"
+      ],
+      "8192": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": null,
+    "variant": 7
+   }
+  ],
+  "plan_units": 40,
+  "stage1_grep": 11,
+  "stage1_read": 0
+ },
+ "P23": {
+  "exact_no_fallback": true,
+  "native_names": [
+   1,
+   0
+  ],
+  "native_units": [
+   131,
+   7653
+  ],
+  "packet_units": 2392,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [
+       "branch",
+       "primary",
+       "balanced"
+      ],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "issue"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue",
+       "ranges"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 1
+   }
+  ],
+  "plan_units": 26,
+  "stage1_grep": 3,
+  "stage1_read": 0
+ },
+ "P24": {
+  "exact_no_fallback": true,
+  "native_names": [
+   4,
+   0
+  ],
+  "native_units": [
+   355,
+   3695
+  ],
+  "packet_units": 2461,
+  "patches": [
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "arm": "addresses",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "arm": "excerpts",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "arm": "stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "arm": "bridge",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": true,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "arm": "resume-anchored",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 3
+    },
+    "secondary": null,
+    "variant": 2
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "arm": "resume-last",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "balanced",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 1
+    },
+    "secondary": null,
+    "variant": 1
+   },
+   {
+    "all": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "arm": "resume-stock",
+    "removed": {
+     "matches": {
+      "2048": [],
+      "4096": [
+       "branch",
+       "primary",
+       "near"
+      ],
+      "8192": [
+       "branch",
+       "plain",
+       "flat",
+       "all",
+       "primary",
+       "balanced",
+       "near",
+       "issue"
+      ]
+     },
+     "native": 2,
+     "size": 2
+    },
+    "secondary": null,
+    "variant": 3
+   }
+  ],
+  "plan_units": 21,
+  "stage1_grep": 9,
+  "stage1_read": 0
+ }
+}

@@ -2,12 +2,13 @@
 
 **[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 71 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 74 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
+| [Coding investigations](pdf/investigations.pdf) | 3 | 34 |
 | [Agent actions](pdf/agent-actions.pdf) | 14 | 94 |
 | [Engineering sessions](pdf/engineering-sessions.pdf) | 14 | 119 |
 | [OpenCode and agent context](pdf/opencode-repairs.pdf) | 6 | 47 |
@@ -15,14 +16,16 @@ When does another model call help a coding agent produce a better patch? These 7
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The six volumes contain 545 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The seven volumes contain 579 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
-[Reproduction guide](reproduction/README.md) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html)
+[Reproduction guide](reproduction/README.md) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html)
 
 Open the HTML files from a downloaded checkout to use the interactive comparisons offline.
 
 ## Where to start
 
+- [Trying a repair after one search](pdf/79-early-repairs.pdf) — On six of 22 tasks where the agent kept looking, a second solver produced a passing change from numbered search hits alone. [Explore the 24 issues](reproduction/investigations/explore.html) and switch between the original and wider grades.
+- [Keeping the intended line](pdf/81-patch-placement.pdf) — Two successful patch calls produced Go programs that failed to compile. Two short location hints restored both intended sites for 17 additional bytes. Try the [offline example](reproduction/investigations/example.py).
 - [Small OpenCode observer](pdf/78-light-warnings.pdf) — A client can flag a likely large request before it leaves. The six source modules total 13,403 bytes and can run without a tokenizer vocabulary. Try the [local replay](reproduction/agent-actions/grouping/README.md) on a fictional example or a compatible export.
 - [Predicting the next prompt](pdf/72-next-prompt.pdf) — A count using the previous output, reasoning and completed tool results matched prompt growth exactly on 7,922 of 7,925 eligible pairs. [The timing experiment](pdf/73-early-warning.pdf) shows where an observer can deliver the estimate in time. [Other clients](pdf/74-alert-transfer.pdf) have different failure modes.
 - [Checking an edit in the same turn](pdf/56-checking-edits.pdf) — On 12 repairs requiring a specific check, separate verification took 61 assistant decisions. Attaching it after each successful edit took 49. Letting the model choose took 48. Fresh input increased by 15% and 27%, respectively. On [six Python tasks with optional inspection](pdf/57-optional-inspection.pdf), automatic inspection saved only 0.37 seconds in total.
@@ -34,6 +37,26 @@ Open the HTML files from a downloaded checkout to use the interactive comparison
 - [Finding the right code](pdf/43-location-transfer.pdf) — Across 72 Python repair attempts, a short list of likely source locations reduced host operations per passing repair by 14.44%. Reply bytes rose 3.25%.
 - [Keeping line numbers accurate](pdf/14-addresses.pdf) — When a tool hid the middle of a file, counting the omitted line breaks raised correctly placed insertions from 96 to 192 out of 192 probes.
 - [Deciding when to retry](pdf/34-retry-signals.pdf) — Retrying after a recent shell failure added one success across two replay studies and increased time per success by 10–11%.
+
+## Coding investigations
+
+The same 24 public repairs support two questions. How early can an agent propose a passing change, and when can a tool choose the next file? A third paper follows the proposed changes through the patch tool.
+
+The study solver submitted eight passing repairs after one round. A bounded search supported 15 more. Wider checks left 22 passes, one missed filename and one decline. Removing the conditional fallback returned identical extra evidence on 14 of the 15 additional successes. These were attempts by the investigator using frozen observations. The historical agent solved all 24.
+
+On 28 scripted OpenCode configurations, conditional reads took 84 requests, matching parallel reads and improving on 112 serial requests. In 29 additional configurations, conditional reading used fewer bytes than parallel reading on 19 when only the conditional client advertised the extra tool. It won all 29 with the same tool available on both clients. The definition added 553 bytes per request.
+
+Across 46 retained engineering sessions, only 382 of 10,468 decisions followed another eligible native lookup in the same run. They accounted for 2.00% of summed decision time. One project contributed 349 of the 382 positions.
+
+A separate placement test started from 92 known destinations. The ordinary client reproduced 63 with bare replacement text and all 92 with adaptive adjacent context. A fixed margin also reproduced all 92. Adaptive context used 31.51% fewer patch bytes than that control. In the engineering replay, the projected reduction against the agent’s issued patches amounted to 0.23% of total generation. No general speedup was measured.
+
+[Interactive comparisons](reproduction/investigations/explore.html) · [Source-free placement replay](reproduction/investigations/replay.py) · [Evidence and limits](reproduction/investigations/EVIDENCE.md) · [Reproduction tools](reproduction/investigations/README.md)
+
+| No. | Paper | Pages |
+| ---: | --- | ---: |
+| 79 | [How Early Can a Coding Agent Propose a Passing Repair?](pdf/79-early-repairs.pdf) | 11 |
+| 80 | [When Can a Conditional Lookup Save a Model Request?](pdf/80-conditional-lookups.pdf) | 12 |
+| 81 | [Will a Passing Repair Land on the Right Lines?](pdf/81-patch-placement.pdf) | 11 |
 
 ## Agent actions
 

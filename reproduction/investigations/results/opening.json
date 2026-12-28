@@ -1,0 +1,9266 @@
+{
+ "P01": {
+  "base": 7,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 30349,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 30088,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 115
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 13679,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 13418,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 13679,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 13418,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 115
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 27169,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 26908,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 81
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 13679,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 13418,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 13679,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 13418,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 115
+   }
+  },
+  "needed": 252
+ },
+ "P02": {
+  "base": 3,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 101
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 101
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 25638,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 25509,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 71
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5728,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 5599,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 101
+   }
+  },
+  "needed": 3
+ },
+ "P03": {
+  "base": 6,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2044,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32766,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32764,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 104
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16378,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 17060,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16729,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 104
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 78
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16378,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 17060,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16729,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 104
+   }
+  },
+  "needed": 6
+ },
+ "P04": {
+  "base": 8,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 13202,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12826,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 13202,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12826,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 86
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12650,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12274,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12650,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12274,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 86
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 17824,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 17448,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 81
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12650,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12274,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12650,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 12274,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 86
+   }
+  },
+  "needed": 294
+ },
+ "P05": {
+  "base": 223,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 28252,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 21493,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 145
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11821,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 18580,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11821,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 145
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 15070,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 9377,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 15070,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 9377,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 73
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11821,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 18580,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11821,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 145
+   }
+  },
+  "needed": 525
+ },
+ "P06": {
+  "base": 28,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32225,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 115
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 19622,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 18334,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 115
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 32764,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 75
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 19622,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 18334,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 115
+   }
+  },
+  "needed": 287
+ },
+ "P07": {
+  "base": 13,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 153
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32766,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 153
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 68
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 153
+   }
+  },
+  "needed": 240
+ },
+ "P08": {
+  "base": 11,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32766,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 97
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32764,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 97
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2044,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 28609,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 28046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 82
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4576,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4013,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2044,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4576,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4013,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4092,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4013,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4576,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4013,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 97
+   }
+  },
+  "needed": 11
+ },
+ "P09": {
+  "base": 422,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 9027,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 9027,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 67
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4624,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4624,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4091,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4624,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 67
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14934,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2079,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2026,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14934,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2079,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2079,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2079,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 79
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4624,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4624,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4091,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4624,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 67
+   }
+  },
+  "needed": 422
+ },
+ "P10": {
+  "base": 17,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32764,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 97
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 27396,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 26593,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 97
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 31814,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 31732,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 78
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 27396,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 26593,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 97
+   }
+  },
+  "needed": 17
+ },
+ "P11": {
+  "base": 5,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 159
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32766,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32764,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8187,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 159
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32763,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32761,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 84
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32766,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32764,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8187,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 159
+   }
+  },
+  "needed": 234
+ },
+ "P12": {
+  "base": 470,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14573,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14573,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 92
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14573,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14573,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 92
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15435,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 25385,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15435,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 83
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14573,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 14573,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 0,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 92
+   }
+  },
+  "needed": 470
+ },
+ "P13": {
+  "base": 7,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 123
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11662,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10954,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2044,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11662,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10954,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4091,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 123
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 32764,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32764,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 78
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11662,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10954,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2044,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11662,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10954,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4091,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 123
+   }
+  },
+  "needed": 201
+ },
+ "P14": {
+  "base": 2,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 26294,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 26180,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 110
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 110
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 7815,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 7701,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 7815,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 7701,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 7815,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 7701,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 79
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2160,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 110
+   }
+  },
+  "needed": 2
+ },
+ "P15": {
+  "base": 0,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11055,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11055,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11055,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 11055,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 148
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 148
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8290,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8290,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8290,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8290,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8187,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8187,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 92
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 10430,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 148
+   }
+  },
+  "needed": 175
+ },
+ "P16": {
+  "base": 0,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 161
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 161
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 18152,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 18152,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 81
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 15068,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 161
+   }
+  },
+  "needed": 284
+ },
+ "P17": {
+  "base": 5,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10948,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10506,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10948,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10506,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 140
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10826,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10826,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8186,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 140
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32763,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32763,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 79
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10826,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10826,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 10384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8186,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 140
+   }
+  },
+  "needed": 260
+ },
+ "P18": {
+  "base": 15,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 72
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 7085,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 6700,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 7085,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 6700,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4092,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 7085,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 6700,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 72
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 86
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 7085,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 6700,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 7085,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 6700,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4092,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 7085,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 6700,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 72
+   }
+  },
+  "needed": 15
+ },
+ "P19": {
+  "base": 3,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32765,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32766,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 190
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32429,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32340,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 190
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16380,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 18200,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 18111,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 72
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32429,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32340,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 190
+   }
+  },
+  "needed": 208
+ },
+ "P20": {
+  "base": 0,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 170
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 170
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 76
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32765,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32765,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 170
+   }
+  },
+  "needed": 206
+ },
+ "P21": {
+  "base": 6,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 130
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 27066,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 26765,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 130
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 78
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 27066,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 26765,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 130
+   }
+  },
+  "needed": 222
+ },
+ "P22": {
+  "base": 11,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16382,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32765,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 164
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 15065,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 14560,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 15065,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 14560,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 164
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 16380,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2044,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2044,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 29218,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 29011,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     }
+    },
+    "plan": 79
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 15065,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 14560,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 15065,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 14560,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 8191,
+       "evidence": 1,
+       "stock": 0,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 164
+   }
+  },
+  "needed": 204
+ },
+ "P23": {
+  "base": 3,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32694,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32540,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 87
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 24355,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 24201,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 87
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 29038,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 28884,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 4094,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 76
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2047,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 1
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 24355,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 24201,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4095,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8188,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 87
+   }
+  },
+  "needed": 233
+ },
+ "P24": {
+  "base": 9,
+  "methods": {
+   "all": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2045,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32767,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 76
+   },
+   "branch": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 27844,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 27362,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 76
+   },
+   "issue": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16384,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 32768,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 0,
+       "base": 0,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 0,
+       "bytes": 8189,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8190,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 74
+   },
+   "primary": {
+    "blocks": {
+     "16384": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16381,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 16383,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "2048": {
+      "alone": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2046,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      },
+      "extra": {
+       "any": 0,
+       "base": 1,
+       "bytes": 2048,
+       "evidence": 0,
+       "stock": 0,
+       "trial": 0
+      }
+     },
+     "32768": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 27844,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 27362,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "4096": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4093,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 4096,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      }
+     },
+     "8192": {
+      "alone": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 0,
+       "stock": 1,
+       "trial": 1
+      },
+      "extra": {
+       "any": 1,
+       "base": 1,
+       "bytes": 8192,
+       "evidence": 1,
+       "stock": 1,
+       "trial": 1
+      }
+     }
+    },
+    "plan": 76
+   }
+  },
+  "needed": 207
+ }
+}

@@ -1,0 +1,3466 @@
+{
+ "P01": {
+  "cg": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 4941,
+   "single": false,
+   "steps": 8,
+   "visible": 2295
+  },
+  "locations": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 4397,
+   "single": false,
+   "steps": 7,
+   "visible": 2968
+  },
+  "resume-anchored": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 4890,
+   "single": false,
+   "steps": 7,
+   "visible": 3019
+  },
+  "resume-last": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 6032,
+   "single": false,
+   "steps": 7,
+   "visible": 3427
+  },
+  "resume-stock": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 5035,
+   "single": false,
+   "steps": 7,
+   "visible": 3185
+  },
+  "stock": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 6872,
+   "single": false,
+   "steps": 9,
+   "visible": 3209
+  }
+ },
+ "P02": {
+  "cg": {
+   "actual": {
+    "encoded": 374,
+    "plain": 313,
+    "size": 1173
+   },
+   "adaptive": {
+    "encoded": 368,
+    "plain": 315,
+    "size": 1176
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 524,
+   "relative": {
+    "encoded": 374,
+    "plain": 313,
+    "size": 1173
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 511
+  },
+  "locations": {
+   "actual": {
+    "encoded": 365,
+    "plain": 320,
+    "size": 1204
+   },
+   "adaptive": {
+    "encoded": 347,
+    "plain": 304,
+    "size": 1150
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 492,
+   "relative": {
+    "encoded": 365,
+    "plain": 320,
+    "size": 1204
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 478
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 365,
+    "plain": 320,
+    "size": 1214
+   },
+   "adaptive": {
+    "encoded": 347,
+    "plain": 304,
+    "size": 1160
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 523,
+   "relative": {
+    "encoded": 365,
+    "plain": 320,
+    "size": 1214
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 509
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 391,
+    "plain": 326,
+    "size": 1233
+   },
+   "adaptive": {
+    "encoded": 368,
+    "plain": 315,
+    "size": 1176
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 577,
+   "relative": {
+    "encoded": 391,
+    "plain": 326,
+    "size": 1233
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 538
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 398,
+    "plain": 335,
+    "size": 1261
+   },
+   "adaptive": {
+    "encoded": 385,
+    "plain": 333,
+    "size": 1250
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 548,
+   "relative": {
+    "encoded": 398,
+    "plain": 335,
+    "size": 1261
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 527
+  },
+  "stock": {
+   "actual": {
+    "encoded": 365,
+    "plain": 320,
+    "size": 1222
+   },
+   "adaptive": {
+    "encoded": 347,
+    "plain": 304,
+    "size": 1168
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 649,
+   "relative": {
+    "encoded": 365,
+    "plain": 320,
+    "size": 1222
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 634
+  }
+ },
+ "P03": {
+  "cg": {
+   "actual": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "adaptive": {
+    "encoded": 250,
+    "plain": 200,
+    "size": 607
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 592,
+   "relative": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 500
+  },
+  "locations": {
+   "actual": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "adaptive": {
+    "encoded": 250,
+    "plain": 200,
+    "size": 607
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 688,
+   "relative": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 654
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "adaptive": {
+    "encoded": 250,
+    "plain": 200,
+    "size": 607
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 607,
+   "relative": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 583
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 422,
+    "plain": 340,
+    "size": 1061
+   },
+   "adaptive": {
+    "encoded": 253,
+    "plain": 203,
+    "size": 622
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 624,
+   "relative": {
+    "encoded": 422,
+    "plain": 340,
+    "size": 1061
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 550
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "adaptive": {
+    "encoded": 250,
+    "plain": 200,
+    "size": 607
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 613,
+   "relative": {
+    "encoded": 419,
+    "plain": 337,
+    "size": 1046
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 563
+  },
+  "stock": {
+   "actual": {
+    "encoded": 422,
+    "plain": 340,
+    "size": 1061
+   },
+   "adaptive": {
+    "encoded": 253,
+    "plain": 203,
+    "size": 622
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 780,
+   "relative": {
+    "encoded": 422,
+    "plain": 340,
+    "size": 1061
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 690
+  }
+ },
+ "P04": {
+  "cg": {
+   "actual": {
+    "encoded": 167,
+    "plain": 140,
+    "size": 449
+   },
+   "adaptive": {
+    "encoded": 125,
+    "plain": 107,
+    "size": 354
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 323,
+   "relative": {
+    "encoded": 167,
+    "plain": 140,
+    "size": 449
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 299
+  },
+  "locations": {
+   "actual": {
+    "encoded": 119,
+    "plain": 100,
+    "size": 312
+   },
+   "adaptive": {
+    "encoded": 80,
+    "plain": 67,
+    "size": 210
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 333,
+   "relative": {
+    "encoded": 119,
+    "plain": 100,
+    "size": 312
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 289
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 119,
+    "plain": 100,
+    "size": 311
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 97,
+    "size": 318
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 247,
+   "relative": {
+    "encoded": 119,
+    "plain": 100,
+    "size": 311
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 235
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 174,
+    "plain": 153,
+    "size": 495
+   },
+   "adaptive": {
+    "encoded": 156,
+    "plain": 139,
+    "size": 482
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 384,
+   "relative": {
+    "encoded": 174,
+    "plain": 153,
+    "size": 495
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 365
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 156,
+    "plain": 130,
+    "size": 399
+   },
+   "adaptive": {
+    "encoded": 114,
+    "plain": 97,
+    "size": 305
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 317,
+   "relative": {
+    "encoded": 156,
+    "plain": 130,
+    "size": 399
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 301
+  },
+  "stock": {
+   "actual": {
+    "encoded": 160,
+    "plain": 140,
+    "size": 431
+   },
+   "adaptive": {
+    "encoded": 142,
+    "plain": 126,
+    "size": 418
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 469,
+   "relative": {
+    "encoded": 160,
+    "plain": 140,
+    "size": 431
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 412
+  }
+ },
+ "P05": {
+  "cg": {
+   "actual": {
+    "encoded": 302,
+    "plain": 261,
+    "size": 769
+   },
+   "adaptive": {
+    "encoded": 274,
+    "plain": 235,
+    "size": 689
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 719,
+   "relative": {
+    "encoded": 302,
+    "plain": 261,
+    "size": 769
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 460
+  },
+  "locations": {
+   "actual": {
+    "encoded": 499,
+    "plain": 436,
+    "size": 1355
+   },
+   "adaptive": {
+    "encoded": 417,
+    "plain": 360,
+    "size": 1126
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1313,
+   "relative": {
+    "encoded": 499,
+    "plain": 436,
+    "size": 1355
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 762
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 504,
+    "plain": 442,
+    "size": 1378
+   },
+   "adaptive": {
+    "encoded": 459,
+    "plain": 399,
+    "size": 1246
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1081,
+   "relative": {
+    "encoded": 504,
+    "plain": 442,
+    "size": 1378
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 686
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 541,
+    "plain": 472,
+    "size": 1412
+   },
+   "adaptive": {
+    "encoded": 497,
+    "plain": 432,
+    "size": 1313
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1078,
+   "relative": {
+    "encoded": 541,
+    "plain": 472,
+    "size": 1412
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 832
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 568,
+    "plain": 497,
+    "size": 1536
+   },
+   "adaptive": {
+    "encoded": 500,
+    "plain": 435,
+    "size": 1372
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1307,
+   "relative": {
+    "encoded": 568,
+    "plain": 497,
+    "size": 1536
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 820
+  },
+  "stock": {
+   "actual": {
+    "encoded": 469,
+    "plain": 405,
+    "size": 1251
+   },
+   "adaptive": {
+    "encoded": 434,
+    "plain": 373,
+    "size": 1167
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1159,
+   "relative": {
+    "encoded": 469,
+    "plain": 405,
+    "size": 1251
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 798
+  }
+ },
+ "P06": {
+  "cg": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 680,
+   "single": false,
+   "steps": 5,
+   "visible": 608
+  },
+  "locations": {
+   "actual": {
+    "encoded": 356,
+    "plain": 304,
+    "size": 1103
+   },
+   "adaptive": {
+    "encoded": 373,
+    "plain": 317,
+    "size": 1120
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 632,
+   "relative": {
+    "encoded": 356,
+    "plain": 304,
+    "size": 1103
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 561
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 347,
+    "plain": 294,
+    "size": 1047
+   },
+   "adaptive": {
+    "encoded": 383,
+    "plain": 325,
+    "size": 1139
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 611,
+   "relative": {
+    "encoded": 347,
+    "plain": 294,
+    "size": 1047
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 577
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 340,
+    "plain": 288,
+    "size": 1010
+   },
+   "adaptive": {
+    "encoded": 315,
+    "plain": 268,
+    "size": 922
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 662,
+   "relative": {
+    "encoded": 340,
+    "plain": 288,
+    "size": 1010
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 608
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 333,
+    "plain": 281,
+    "size": 993
+   },
+   "adaptive": {
+    "encoded": 327,
+    "plain": 279,
+    "size": 980
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 631,
+   "relative": {
+    "encoded": 333,
+    "plain": 281,
+    "size": 993
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 595
+  },
+  "stock": {
+   "actual": {
+    "encoded": 363,
+    "plain": 310,
+    "size": 1090
+   },
+   "adaptive": {
+    "encoded": 380,
+    "plain": 323,
+    "size": 1107
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 750,
+   "relative": {
+    "encoded": 363,
+    "plain": 310,
+    "size": 1090
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 694
+  }
+ },
+ "P07": {
+  "cg": {
+   "actual": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "adaptive": {
+    "encoded": 86,
+    "plain": 73,
+    "size": 231
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 308,
+   "relative": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 244
+  },
+  "locations": {
+   "actual": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "adaptive": {
+    "encoded": 86,
+    "plain": 73,
+    "size": 231
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 469,
+   "relative": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 469
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "adaptive": {
+    "encoded": 86,
+    "plain": 73,
+    "size": 231
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 312,
+   "relative": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 312
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "adaptive": {
+    "encoded": 86,
+    "plain": 73,
+    "size": 231
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 347,
+   "relative": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 347
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "adaptive": {
+    "encoded": 86,
+    "plain": 73,
+    "size": 231
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 311,
+   "relative": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 311
+  },
+  "stock": {
+   "actual": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "adaptive": {
+    "encoded": 86,
+    "plain": 73,
+    "size": 231
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 430,
+   "relative": {
+    "encoded": 171,
+    "plain": 150,
+    "size": 478
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 430
+  }
+ },
+ "P08": {
+  "cg": {
+   "actual": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 493
+   },
+   "adaptive": {
+    "encoded": 111,
+    "plain": 97,
+    "size": 388
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 430,
+   "relative": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 493
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 357
+  },
+  "locations": {
+   "actual": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 495
+   },
+   "adaptive": {
+    "encoded": 111,
+    "plain": 97,
+    "size": 390
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 369,
+   "relative": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 495
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 326
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 493
+   },
+   "adaptive": {
+    "encoded": 111,
+    "plain": 97,
+    "size": 388
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 337,
+   "relative": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 493
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 299
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 493
+   },
+   "adaptive": {
+    "encoded": 111,
+    "plain": 97,
+    "size": 388
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 313,
+   "relative": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 493
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 261
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 495
+   },
+   "adaptive": {
+    "encoded": 111,
+    "plain": 97,
+    "size": 390
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 362,
+   "relative": {
+    "encoded": 137,
+    "plain": 120,
+    "size": 495
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 317
+  },
+  "stock": {
+   "actual": {
+    "encoded": 112,
+    "plain": 98,
+    "size": 389
+   },
+   "adaptive": {
+    "encoded": 111,
+    "plain": 97,
+    "size": 388
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 310,
+   "relative": {
+    "encoded": 112,
+    "plain": 98,
+    "size": 389
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 274
+  }
+ },
+ "P09": {
+  "cg": {
+   "actual": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 104,
+    "size": 243
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 200,
+   "relative": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 200
+  },
+  "locations": {
+   "actual": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 104,
+    "size": 243
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 236,
+   "relative": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 236
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 104,
+    "size": 243
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 191,
+   "relative": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 191
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 104,
+    "size": 243
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 195,
+   "relative": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 195
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 104,
+    "size": 243
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 193,
+   "relative": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 193
+  },
+  "stock": {
+   "actual": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "adaptive": {
+    "encoded": 112,
+    "plain": 104,
+    "size": 243
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 227,
+   "relative": {
+    "encoded": 113,
+    "plain": 105,
+    "size": 244
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 227
+  }
+ },
+ "P10": {
+  "cg": {
+   "actual": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "adaptive": {
+    "encoded": 283,
+    "plain": 245,
+    "size": 814
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 445,
+   "relative": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 430
+  },
+  "locations": {
+   "actual": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "adaptive": {
+    "encoded": 283,
+    "plain": 245,
+    "size": 814
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 545,
+   "relative": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 531
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "adaptive": {
+    "encoded": 283,
+    "plain": 245,
+    "size": 814
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 466,
+   "relative": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 455
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "adaptive": {
+    "encoded": 283,
+    "plain": 245,
+    "size": 814
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 464,
+   "relative": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 452
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "adaptive": {
+    "encoded": 283,
+    "plain": 245,
+    "size": 814
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 453,
+   "relative": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 440
+  },
+  "stock": {
+   "actual": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "adaptive": {
+    "encoded": 283,
+    "plain": 245,
+    "size": 814
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 495,
+   "relative": {
+    "encoded": 298,
+    "plain": 257,
+    "size": 858
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 484
+  }
+ },
+ "P11": {
+  "cg": {
+   "actual": {
+    "encoded": 971,
+    "plain": 877,
+    "size": 3340
+   },
+   "adaptive": {
+    "encoded": 821,
+    "plain": 744,
+    "size": 2720
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1380,
+   "relative": {
+    "encoded": 971,
+    "plain": 877,
+    "size": 3340
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1287
+  },
+  "locations": {
+   "actual": {
+    "encoded": 996,
+    "plain": 899,
+    "size": 3435
+   },
+   "adaptive": {
+    "encoded": 866,
+    "plain": 785,
+    "size": 2903
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1972,
+   "relative": {
+    "encoded": 996,
+    "plain": 899,
+    "size": 3435
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1659
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 1086,
+    "plain": 979,
+    "size": 3821
+   },
+   "adaptive": {
+    "encoded": 960,
+    "plain": 868,
+    "size": 3291
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1735,
+   "relative": {
+    "encoded": 1086,
+    "plain": 979,
+    "size": 3821
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 1474
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 1065,
+    "plain": 958,
+    "size": 3676
+   },
+   "adaptive": {
+    "encoded": 927,
+    "plain": 838,
+    "size": 3104
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1764,
+   "relative": {
+    "encoded": 1065,
+    "plain": 958,
+    "size": 3676
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1506
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 565,
+    "plain": 513,
+    "size": 2015
+   },
+   "adaptive": {
+    "encoded": 495,
+    "plain": 451,
+    "size": 1772
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1277,
+   "relative": {
+    "encoded": 565,
+    "plain": 513,
+    "size": 2015
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1025
+  },
+  "stock": {
+   "actual": {
+    "encoded": 996,
+    "plain": 899,
+    "size": 3435
+   },
+   "adaptive": {
+    "encoded": 866,
+    "plain": 785,
+    "size": 2903
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1825,
+   "relative": {
+    "encoded": 996,
+    "plain": 899,
+    "size": 3435
+   },
+   "single": true,
+   "steps": 8,
+   "verified": true,
+   "visible": 1657
+  }
+ },
+ "P12": {
+  "cg": {
+   "actual": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "adaptive": {
+    "encoded": 56,
+    "plain": 48,
+    "size": 128
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 159,
+   "relative": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 152
+  },
+  "locations": {
+   "actual": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "adaptive": {
+    "encoded": 56,
+    "plain": 48,
+    "size": 128
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 176,
+   "relative": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 168
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "adaptive": {
+    "encoded": 56,
+    "plain": 48,
+    "size": 128
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 248,
+   "relative": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 240
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "adaptive": {
+    "encoded": 56,
+    "plain": 48,
+    "size": 128
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 225,
+   "relative": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 217
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "adaptive": {
+    "encoded": 56,
+    "plain": 48,
+    "size": 128
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 177,
+   "relative": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 169
+  },
+  "stock": {
+   "actual": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "adaptive": {
+    "encoded": 56,
+    "plain": 48,
+    "size": 128
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 221,
+   "relative": {
+    "encoded": 57,
+    "plain": 49,
+    "size": 129
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 213
+  }
+ },
+ "P13": {
+  "addresses": {
+   "actual": {
+    "encoded": 397,
+    "plain": 354,
+    "size": 1496
+   },
+   "adaptive": {
+    "encoded": 375,
+    "plain": 334,
+    "size": 1397
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1567,
+   "relative": {
+    "encoded": 397,
+    "plain": 354,
+    "size": 1496
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1029
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 406,
+    "plain": 362,
+    "size": 1545
+   },
+   "adaptive": {
+    "encoded": 372,
+    "plain": 331,
+    "size": 1406
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1708,
+   "relative": {
+    "encoded": 406,
+    "plain": 362,
+    "size": 1545
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 965
+  },
+  "excerpts": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 1655,
+   "single": false,
+   "steps": 7,
+   "visible": 959
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 396,
+    "plain": 355,
+    "size": 1489
+   },
+   "adaptive": {
+    "encoded": 374,
+    "plain": 335,
+    "size": 1390
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1362,
+   "relative": {
+    "encoded": 396,
+    "plain": 355,
+    "size": 1489
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 640
+  },
+  "resume-last": {
+   "attempts": 3,
+   "complete": 3,
+   "recorded": 2172,
+   "single": false,
+   "steps": 6,
+   "visible": 1295
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 432,
+    "plain": 384,
+    "size": 1620
+   },
+   "adaptive": {
+    "encoded": 431,
+    "plain": 383,
+    "size": 1609
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1275,
+   "relative": {
+    "encoded": 432,
+    "plain": 384,
+    "size": 1620
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 674
+  },
+  "stock": {
+   "actual": {
+    "encoded": 358,
+    "plain": 319,
+    "size": 1362
+   },
+   "adaptive": {
+    "encoded": 336,
+    "plain": 299,
+    "size": 1263
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1589,
+   "relative": {
+    "encoded": 358,
+    "plain": 319,
+    "size": 1362
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 876
+  }
+ },
+ "P14": {
+  "addresses": {
+   "actual": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "adaptive": {
+    "encoded": 168,
+    "plain": 157,
+    "size": 515
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 401,
+   "relative": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 393
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "adaptive": {
+    "encoded": 168,
+    "plain": 157,
+    "size": 515
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 460,
+   "relative": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 453
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "adaptive": {
+    "encoded": 168,
+    "plain": 157,
+    "size": 515
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 370,
+   "relative": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 370
+  },
+  "stock": {
+   "actual": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "adaptive": {
+    "encoded": 168,
+    "plain": 157,
+    "size": 515
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 460,
+   "relative": {
+    "encoded": 169,
+    "plain": 158,
+    "size": 516
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 453
+  }
+ },
+ "P15": {
+  "addresses": {
+   "actual": {
+    "encoded": 654,
+    "plain": 590,
+    "size": 1879
+   },
+   "adaptive": {
+    "encoded": 622,
+    "plain": 562,
+    "size": 1766
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2703,
+   "relative": {
+    "encoded": 654,
+    "plain": 590,
+    "size": 1879
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1207
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 994,
+    "plain": 901,
+    "size": 2807
+   },
+   "adaptive": {
+    "encoded": 927,
+    "plain": 840,
+    "size": 2587
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2522,
+   "relative": {
+    "encoded": 994,
+    "plain": 901,
+    "size": 2807
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1544
+  },
+  "excerpts": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 2905,
+   "single": false,
+   "steps": 6,
+   "visible": 1355
+  },
+  "resume-anchored": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 3394,
+   "single": false,
+   "steps": 5,
+   "visible": 1375
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 643,
+    "plain": 578,
+    "size": 1955
+   },
+   "adaptive": {
+    "encoded": 591,
+    "plain": 528,
+    "size": 1808
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2430,
+   "relative": {
+    "encoded": 643,
+    "plain": 578,
+    "size": 1955
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 963
+  },
+  "resume-stock": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 2104,
+   "single": false,
+   "steps": 6,
+   "visible": 1117
+  },
+  "stock": {
+   "actual": {
+    "encoded": 658,
+    "plain": 592,
+    "size": 1909
+   },
+   "adaptive": {
+    "encoded": 624,
+    "plain": 563,
+    "size": 1793
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1931,
+   "relative": {
+    "encoded": 658,
+    "plain": 592,
+    "size": 1909
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1177
+  }
+ },
+ "P16": {
+  "addresses": {
+   "actual": {
+    "encoded": 1443,
+    "plain": 1255,
+    "size": 4561
+   },
+   "adaptive": {
+    "encoded": 1349,
+    "plain": 1167,
+    "size": 4159
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 3078,
+   "relative": {
+    "encoded": 1443,
+    "plain": 1255,
+    "size": 4561
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1668
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 1444,
+    "plain": 1255,
+    "size": 4472
+   },
+   "adaptive": {
+    "encoded": 1351,
+    "plain": 1170,
+    "size": 4123
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 3487,
+   "relative": {
+    "encoded": 1444,
+    "plain": 1255,
+    "size": 4472
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1678
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 1387,
+    "plain": 1209,
+    "size": 4433
+   },
+   "adaptive": {
+    "encoded": 1268,
+    "plain": 1099,
+    "size": 3972
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 3180,
+   "relative": {
+    "encoded": 1387,
+    "plain": 1209,
+    "size": 4433
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 1520
+  },
+  "resume-anchored": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 3981,
+   "single": false,
+   "steps": 5,
+   "visible": 1623
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 1236,
+    "plain": 1081,
+    "size": 3998
+   },
+   "adaptive": {
+    "encoded": 1152,
+    "plain": 1005,
+    "size": 3666
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2907,
+   "relative": {
+    "encoded": 1236,
+    "plain": 1081,
+    "size": 3998
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 1301
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 1443,
+    "plain": 1255,
+    "size": 4473
+   },
+   "adaptive": {
+    "encoded": 1349,
+    "plain": 1169,
+    "size": 4138
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 3658,
+   "relative": {
+    "encoded": 1443,
+    "plain": 1255,
+    "size": 4473
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 1469
+  },
+  "stock": {
+   "actual": {
+    "encoded": 1463,
+    "plain": 1272,
+    "size": 4601
+   },
+   "adaptive": {
+    "encoded": 1303,
+    "plain": 1121,
+    "size": 4025
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2743,
+   "relative": {
+    "encoded": 1463,
+    "plain": 1272,
+    "size": 4601
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1650
+  }
+ },
+ "P17": {
+  "addresses": {
+   "actual": {
+    "encoded": 136,
+    "plain": 115,
+    "size": 393
+   },
+   "adaptive": {
+    "encoded": 135,
+    "plain": 114,
+    "size": 392
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 412,
+   "relative": {
+    "encoded": 136,
+    "plain": 115,
+    "size": 393
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 405
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 241,
+    "plain": 191,
+    "size": 660
+   },
+   "adaptive": {
+    "encoded": 218,
+    "plain": 179,
+    "size": 612
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 446,
+   "relative": {
+    "encoded": 241,
+    "plain": 191,
+    "size": 660
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 410
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 241,
+    "plain": 191,
+    "size": 660
+   },
+   "adaptive": {
+    "encoded": 218,
+    "plain": 179,
+    "size": 612
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 434,
+   "relative": {
+    "encoded": 241,
+    "plain": 191,
+    "size": 660
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 423
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 143,
+    "plain": 118,
+    "size": 399
+   },
+   "adaptive": {
+    "encoded": 142,
+    "plain": 117,
+    "size": 398
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 340,
+   "relative": {
+    "encoded": 143,
+    "plain": 118,
+    "size": 399
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 324
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 248,
+    "plain": 194,
+    "size": 666
+   },
+   "adaptive": {
+    "encoded": 225,
+    "plain": 182,
+    "size": 618
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 354,
+   "relative": {
+    "encoded": 248,
+    "plain": 194,
+    "size": 666
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 343
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 143,
+    "plain": 118,
+    "size": 399
+   },
+   "adaptive": {
+    "encoded": 142,
+    "plain": 117,
+    "size": 398
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 345,
+   "relative": {
+    "encoded": 143,
+    "plain": 118,
+    "size": 399
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 331
+  },
+  "stock": {
+   "actual": {
+    "encoded": 136,
+    "plain": 115,
+    "size": 393
+   },
+   "adaptive": {
+    "encoded": 135,
+    "plain": 114,
+    "size": 392
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 404,
+   "relative": {
+    "encoded": 136,
+    "plain": 115,
+    "size": 393
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 391
+  }
+ },
+ "P18": {
+  "addresses": {
+   "actual": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "adaptive": {
+    "encoded": 99,
+    "plain": 86,
+    "size": 262
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 559,
+   "relative": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 466
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "adaptive": {
+    "encoded": 99,
+    "plain": 86,
+    "size": 262
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 296,
+   "relative": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 235
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 92,
+    "plain": 79,
+    "size": 260
+   },
+   "adaptive": {
+    "encoded": 91,
+    "plain": 78,
+    "size": 259
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 269,
+   "relative": {
+    "encoded": 92,
+    "plain": 79,
+    "size": 260
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 248
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "adaptive": {
+    "encoded": 99,
+    "plain": 86,
+    "size": 262
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 258,
+   "relative": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 233
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "adaptive": {
+    "encoded": 99,
+    "plain": 86,
+    "size": 262
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 266,
+   "relative": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 232
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "adaptive": {
+    "encoded": 99,
+    "plain": 86,
+    "size": 262
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 279,
+   "relative": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 214
+  },
+  "stock": {
+   "actual": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "adaptive": {
+    "encoded": 99,
+    "plain": 86,
+    "size": 262
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 406,
+   "relative": {
+    "encoded": 100,
+    "plain": 87,
+    "size": 263
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 370
+  }
+ },
+ "P19": {
+  "addresses": {
+   "actual": {
+    "encoded": 683,
+    "plain": 601,
+    "size": 2206
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 1026,
+   "relative": {
+    "encoded": 683,
+    "plain": 601,
+    "size": 2206
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 995
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 523,
+    "plain": 452,
+    "size": 1489
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 875,
+   "relative": {
+    "encoded": 523,
+    "plain": 452,
+    "size": 1489
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 866
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 512,
+    "plain": 442,
+    "size": 1448
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 832,
+   "relative": {
+    "encoded": 512,
+    "plain": 442,
+    "size": 1448
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 815
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 683,
+    "plain": 601,
+    "size": 2206
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 865,
+   "relative": {
+    "encoded": 683,
+    "plain": 601,
+    "size": 2206
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 855
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 683,
+    "plain": 601,
+    "size": 2206
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 926,
+   "relative": {
+    "encoded": 683,
+    "plain": 601,
+    "size": 2206
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 907
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 686,
+    "plain": 605,
+    "size": 2216
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 905,
+   "relative": {
+    "encoded": 686,
+    "plain": 605,
+    "size": 2216
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 895
+  },
+  "stock": {
+   "actual": {
+    "encoded": 512,
+    "plain": 442,
+    "size": 1448
+   },
+   "adaptive": {
+    "encoded": 511,
+    "plain": 441,
+    "size": 1447
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 844,
+   "relative": {
+    "encoded": 512,
+    "plain": 442,
+    "size": 1448
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 836
+  }
+ },
+ "P20": {
+  "addresses": {
+   "actual": {
+    "encoded": 323,
+    "plain": 295,
+    "size": 1234
+   },
+   "adaptive": {
+    "encoded": 287,
+    "plain": 258,
+    "size": 1086
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2810,
+   "relative": {
+    "encoded": 323,
+    "plain": 295,
+    "size": 1234
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1047
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 328,
+    "plain": 299,
+    "size": 1222
+   },
+   "adaptive": {
+    "encoded": 292,
+    "plain": 262,
+    "size": 1074
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2500,
+   "relative": {
+    "encoded": 328,
+    "plain": 299,
+    "size": 1222
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 1002
+  },
+  "excerpts": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 4042,
+   "single": false,
+   "steps": 7,
+   "visible": 1122
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 328,
+    "plain": 302,
+    "size": 1256
+   },
+   "adaptive": {
+    "encoded": 306,
+    "plain": 278,
+    "size": 1138
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 3082,
+   "relative": {
+    "encoded": 328,
+    "plain": 302,
+    "size": 1256
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 784
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 438,
+    "plain": 398,
+    "size": 1608
+   },
+   "adaptive": {
+    "encoded": 426,
+    "plain": 384,
+    "size": 1540
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 3191,
+   "relative": {
+    "encoded": 438,
+    "plain": 398,
+    "size": 1608
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 997
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 345,
+    "plain": 316,
+    "size": 1290
+   },
+   "adaptive": {
+    "encoded": 323,
+    "plain": 292,
+    "size": 1172
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2921,
+   "relative": {
+    "encoded": 345,
+    "plain": 316,
+    "size": 1290
+   },
+   "single": true,
+   "steps": 7,
+   "verified": true,
+   "visible": 934
+  },
+  "stock": {
+   "actual": {
+    "encoded": 341,
+    "plain": 313,
+    "size": 1294
+   },
+   "adaptive": {
+    "encoded": 319,
+    "plain": 289,
+    "size": 1176
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2559,
+   "relative": {
+    "encoded": 341,
+    "plain": 313,
+    "size": 1294
+   },
+   "single": true,
+   "steps": 9,
+   "verified": true,
+   "visible": 1177
+  }
+ },
+ "P21": {
+  "addresses": {
+   "actual": {
+    "encoded": 160,
+    "plain": 131,
+    "size": 275
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 510,
+   "relative": {
+    "encoded": 160,
+    "plain": 131,
+    "size": 275
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 466
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 437,
+   "relative": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 388
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 160,
+    "plain": 131,
+    "size": 275
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 459,
+   "relative": {
+    "encoded": 160,
+    "plain": 131,
+    "size": 275
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 371
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 327,
+   "relative": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 291
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 160,
+    "plain": 131,
+    "size": 275
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 384,
+   "relative": {
+    "encoded": 160,
+    "plain": 131,
+    "size": 275
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 322
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 392,
+   "relative": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 352
+  },
+  "stock": {
+   "actual": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "adaptive": {
+    "encoded": 127,
+    "plain": 104,
+    "size": 222
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 418,
+   "relative": {
+    "encoded": 140,
+    "plain": 114,
+    "size": 245
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 381
+  }
+ },
+ "P22": {
+  "addresses": {
+   "actual": {
+    "encoded": 562,
+    "plain": 508,
+    "size": 1899
+   },
+   "adaptive": {
+    "encoded": 528,
+    "plain": 471,
+    "size": 1728
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2121,
+   "relative": {
+    "encoded": 562,
+    "plain": 508,
+    "size": 1899
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 929
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 538,
+    "plain": 488,
+    "size": 1803
+   },
+   "adaptive": {
+    "encoded": 438,
+    "plain": 388,
+    "size": 1386
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2126,
+   "relative": {
+    "encoded": 538,
+    "plain": 488,
+    "size": 1803
+   },
+   "single": true,
+   "steps": 6,
+   "verified": true,
+   "visible": 1022
+  },
+  "excerpts": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 3093,
+   "single": false,
+   "steps": 6,
+   "visible": 1048
+  },
+  "resume-anchored": {
+   "attempts": 2,
+   "complete": 2,
+   "recorded": 2541,
+   "single": false,
+   "steps": 5,
+   "visible": 1078
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 598,
+    "plain": 532,
+    "size": 1968
+   },
+   "adaptive": {
+    "encoded": 514,
+    "plain": 452,
+    "size": 1613
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2338,
+   "relative": {
+    "encoded": 598,
+    "plain": 532,
+    "size": 1968
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 924
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 534,
+    "plain": 482,
+    "size": 1780
+   },
+   "adaptive": {
+    "encoded": 455,
+    "plain": 405,
+    "size": 1437
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2553,
+   "relative": {
+    "encoded": 534,
+    "plain": 482,
+    "size": 1780
+   },
+   "single": true,
+   "steps": 5,
+   "verified": true,
+   "visible": 890
+  },
+  "stock": {
+   "actual": {
+    "encoded": 491,
+    "plain": 443,
+    "size": 1615
+   },
+   "adaptive": {
+    "encoded": 412,
+    "plain": 366,
+    "size": 1272
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 2259,
+   "relative": {
+    "encoded": 491,
+    "plain": 443,
+    "size": 1615
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 712
+  }
+ },
+ "P23": {
+  "addresses": {
+   "actual": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "adaptive": {
+    "encoded": 104,
+    "plain": 94,
+    "size": 371
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 401,
+   "relative": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 340
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "adaptive": {
+    "encoded": 104,
+    "plain": 94,
+    "size": 371
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 313,
+   "relative": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 234
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 72,
+    "plain": 63,
+    "size": 229
+   },
+   "adaptive": {
+    "encoded": 71,
+    "plain": 62,
+    "size": 228
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 289,
+   "relative": {
+    "encoded": 72,
+    "plain": 63,
+    "size": 229
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 274
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "adaptive": {
+    "encoded": 104,
+    "plain": 94,
+    "size": 371
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 326,
+   "relative": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 282
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "adaptive": {
+    "encoded": 104,
+    "plain": 94,
+    "size": 371
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 347,
+   "relative": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 297
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "adaptive": {
+    "encoded": 104,
+    "plain": 94,
+    "size": 371
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 335,
+   "relative": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 292
+  },
+  "stock": {
+   "actual": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "adaptive": {
+    "encoded": 104,
+    "plain": 94,
+    "size": 371
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 417,
+   "relative": {
+    "encoded": 105,
+    "plain": 95,
+    "size": 372
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 370
+  }
+ },
+ "P24": {
+  "addresses": {
+   "actual": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "adaptive": {
+    "encoded": 91,
+    "plain": 77,
+    "size": 192
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 346,
+   "relative": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 313
+  },
+  "bridge": {
+   "actual": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "adaptive": {
+    "encoded": 91,
+    "plain": 77,
+    "size": 192
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 270,
+   "relative": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 254
+  },
+  "excerpts": {
+   "actual": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "adaptive": {
+    "encoded": 91,
+    "plain": 77,
+    "size": 192
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 285,
+   "relative": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 269
+  },
+  "resume-anchored": {
+   "actual": {
+    "encoded": 141,
+    "plain": 125,
+    "size": 389
+   },
+   "adaptive": {
+    "encoded": 140,
+    "plain": 124,
+    "size": 388
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 346,
+   "relative": {
+    "encoded": 141,
+    "plain": 125,
+    "size": 389
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 318
+  },
+  "resume-last": {
+   "actual": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "adaptive": {
+    "encoded": 91,
+    "plain": 77,
+    "size": 192
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 279,
+   "relative": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 264
+  },
+  "resume-stock": {
+   "actual": {
+    "encoded": 118,
+    "plain": 103,
+    "size": 305
+   },
+   "adaptive": {
+    "encoded": 117,
+    "plain": 102,
+    "size": 304
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 316,
+   "relative": {
+    "encoded": 118,
+    "plain": 103,
+    "size": 305
+   },
+   "single": true,
+   "steps": 3,
+   "verified": true,
+   "visible": 299
+  },
+  "stock": {
+   "actual": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "adaptive": {
+    "encoded": 91,
+    "plain": 77,
+    "size": 192
+   },
+   "attempts": 1,
+   "complete": 1,
+   "recorded": 318,
+   "relative": {
+    "encoded": 92,
+    "plain": 78,
+    "size": 193
+   },
+   "single": true,
+   "steps": 4,
+   "verified": true,
+   "visible": 304
+  }
+ }
+}

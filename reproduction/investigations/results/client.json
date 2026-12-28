@@ -1,0 +1,1194 @@
+{
+ "groups": [
+  {
+   "conditional": {
+    "bytes": 21118,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6666,
+     7075,
+     7377
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 0,
+   "padding": 0,
+   "parallel": {
+    "bytes": 19999,
+    "calls": 4,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     6792,
+     7094
+    ],
+    "requests": 3,
+    "results": 130
+   },
+   "serial": {
+    "bytes": 26065,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     6378,
+     6636,
+     6938
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 2
+  },
+  {
+   "conditional": {
+    "bytes": 21118,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6666,
+     7075,
+     7377
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 1,
+   "padding": 0,
+   "parallel": {
+    "bytes": 19999,
+    "calls": 4,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     6792,
+     7094
+    ],
+    "requests": 3,
+    "results": 130
+   },
+   "serial": {
+    "bytes": 26065,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     6378,
+     6636,
+     6938
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 2
+  },
+  {
+   "conditional": {
+    "bytes": 34160,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6666,
+     13596,
+     13898
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 0,
+   "padding": 96,
+   "parallel": {
+    "bytes": 46083,
+    "calls": 4,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     19834,
+     20136
+    ],
+    "requests": 3,
+    "results": 12980
+   },
+   "serial": {
+    "bytes": 39107,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     6378,
+     13157,
+     13459
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 2
+  },
+  {
+   "conditional": {
+    "bytes": 34160,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6666,
+     13596,
+     13898
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 1,
+   "padding": 96,
+   "parallel": {
+    "bytes": 46083,
+    "calls": 4,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     19834,
+     20136
+    ],
+    "requests": 3,
+    "results": 12980
+   },
+   "serial": {
+    "bytes": 39107,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6113,
+     6378,
+     13157,
+     13459
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 2
+  },
+  {
+   "conditional": {
+    "bytes": 21370,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     7185,
+     7487
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 0,
+   "padding": 0,
+   "parallel": {
+    "bytes": 20923,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     7238,
+     7540
+    ],
+    "requests": 3,
+    "results": 214
+   },
+   "serial": {
+    "bytes": 26193,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     6668,
+     6970
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 21370,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     7185,
+     7487
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 1,
+   "padding": 0,
+   "parallel": {
+    "bytes": 20923,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     7238,
+     7540
+    ],
+    "requests": 3,
+    "results": 214
+   },
+   "serial": {
+    "bytes": 26193,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     6668,
+     6970
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 21370,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     7185,
+     7487
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 2,
+   "padding": 0,
+   "parallel": {
+    "bytes": 20923,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     7238,
+     7540
+    ],
+    "requests": 3,
+    "results": 214
+   },
+   "serial": {
+    "bytes": 26193,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     6668,
+     6970
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 21370,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     7185,
+     7487
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 3,
+   "padding": 0,
+   "parallel": {
+    "bytes": 20923,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     7238,
+     7540
+    ],
+    "requests": 3,
+    "results": 214
+   },
+   "serial": {
+    "bytes": 26193,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     6668,
+     6970
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 34412,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     13706,
+     14008
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 0,
+   "padding": 96,
+   "parallel": {
+    "bytes": 73091,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     33322,
+     33624
+    ],
+    "requests": 3,
+    "results": 25914
+   },
+   "serial": {
+    "bytes": 39235,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     13189,
+     13491
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 34412,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     13706,
+     14008
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 1,
+   "padding": 96,
+   "parallel": {
+    "bytes": 73091,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     33322,
+     33624
+    ],
+    "requests": 3,
+    "results": 25914
+   },
+   "serial": {
+    "bytes": 39235,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     13189,
+     13491
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 34412,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     13706,
+     14008
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 2,
+   "padding": 96,
+   "parallel": {
+    "bytes": 73091,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     33322,
+     33624
+    ],
+    "requests": 3,
+    "results": 25914
+   },
+   "serial": {
+    "bytes": 39235,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     13189,
+     13491
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 34412,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6698,
+     13706,
+     14008
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 3,
+   "padding": 96,
+   "parallel": {
+    "bytes": 73091,
+    "calls": 6,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     33322,
+     33624
+    ],
+    "requests": 3,
+    "results": 25914
+   },
+   "serial": {
+    "bytes": 39235,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6145,
+     6410,
+     13189,
+     13491
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 4
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 0,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 1,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 2,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 3,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 4,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 5,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 6,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 21874,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     7405,
+     7707
+    ],
+    "requests": 3,
+    "results": 90
+   },
+   "index": 7,
+   "padding": 0,
+   "parallel": {
+    "bytes": 22771,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     8130,
+     8432
+    ],
+    "requests": 3,
+    "results": 382
+   },
+   "serial": {
+    "bytes": 26449,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     6732,
+     7034
+    ],
+    "requests": 4,
+    "results": 88
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 0,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 1,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 2,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 3,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 4,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 5,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 6,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  },
+  {
+   "conditional": {
+    "bytes": 34916,
+    "calls": 2,
+    "patch_bytes": 67,
+    "request_body": [
+     6762,
+     13926,
+     14228
+    ],
+    "requests": 3,
+    "results": 6515
+   },
+   "index": 7,
+   "padding": 96,
+   "parallel": {
+    "bytes": 127107,
+    "calls": 10,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     60298,
+     60600
+    ],
+    "requests": 3,
+    "results": 51782
+   },
+   "serial": {
+    "bytes": 39491,
+    "calls": 3,
+    "patch_bytes": 67,
+    "request_body": [
+     6209,
+     6474,
+     13253,
+     13555
+    ],
+    "requests": 4,
+    "results": 6513
+   },
+   "width": 8
+  }
+ ],
+ "negative": {
+  "bad_route": "rejected",
+  "denied": "rejected",
+  "denied_config": "rejected",
+  "extra_member": "accepted with correct selection",
+  "missing": "rejected",
+  "multiline": "rejected",
+  "out_of_bounds": "rejected",
+  "out_of_tree": "rejected",
+  "redirect": "rejected",
+  "same_file": "rejected",
+  "same_key": "rejected",
+  "unavailable": "rejected"
+ }
+}

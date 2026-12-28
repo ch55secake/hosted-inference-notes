@@ -1,0 +1,876 @@
+{
+ "P01": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1542
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1542
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1542
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 2031
+  }
+ },
+ "P02": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 534
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 534
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 534
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 534
+  }
+ },
+ "P03": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 707
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 707
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 707
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 707
+  }
+ },
+ "P04": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 188
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 188
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 188
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 353
+  }
+ },
+ "P05": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 818
+  }
+ },
+ "P06": {
+  "bare": {
+   "actual": false,
+   "exact": false,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 407
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 467
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 2,
+   "ok": true,
+   "predicts": true,
+   "size": 424
+  },
+  "three": {
+   "actual": false,
+   "exact": false,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 608
+  }
+ },
+ "P07": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 231
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 231
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 231
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 485
+  }
+ },
+ "P08": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 262
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 262
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 262
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 262
+  }
+ },
+ "P09": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 243
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 243
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 243
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 456
+  }
+ },
+ "P10": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 862
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 862
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 862
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 862
+  }
+ },
+ "P11": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1610
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1610
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1610
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 2200
+  }
+ },
+ "P12": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 128
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 128
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 128
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 360
+  }
+ },
+ "P13": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 515
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 515
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 515
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 699
+  }
+ },
+ "P14": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 441
+  }
+ },
+ "P15": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 831
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 831
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 831
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1653
+  }
+ },
+ "P16": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 2876
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 2876
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 2876
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 3507
+  }
+ },
+ "P17": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 392
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 392
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 392
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 579
+  }
+ },
+ "P18": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 222
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 222
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 222
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 338
+  }
+ },
+ "P19": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1335
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1335
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 1335
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 3742
+  }
+ },
+ "P21": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 175
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 175
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 175
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 372
+  }
+ },
+ "P22": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 399
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 399
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 399
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 799
+  }
+ },
+ "P23": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 228
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 228
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 228
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 415
+  }
+ },
+ "P24": {
+  "bare": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 181
+  },
+  "grow": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 181
+  },
+  "marker": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 181
+  },
+  "three": {
+   "actual": true,
+   "exact": true,
+   "guard": true,
+   "markers": 0,
+   "ok": true,
+   "predicts": true,
+   "size": 480
+  }
+ }
+}

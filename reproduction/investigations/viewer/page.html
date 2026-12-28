@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Coding investigations · Hosted Inference Notes</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<header><div class="mast">
+<a class="brand" href="../../pdf/investigations.pdf"><span class="mark" aria-hidden="true">⌁</span> Hosted Inference Notes</a>
+<div class="stamp">Studies 79–81 <span>· 28 Dec 2026</span></div>
+</div></header>
+<main>
+<div class="pagehead">
+<div><p class="kicker">Results explorer</p>
+<h1>Coding investigations</h1></div>
+<a class="book" href="../../pdf/investigations.pdf">Collected PDF <span aria-hidden="true">↗</span></a>
+</div>
+<nav aria-label="Questions">
+<a href="#early"><span>79</span> Early repairs</a>
+<a href="#reads"><span>80</span> Conditional reads</a>
+<a href="#placement"><span>81</span> Patch placement</a>
+</nav>
+<noscript>Enable JavaScript to use the controls, or read the collected PDF.</noscript>
+<section id="early" aria-label="Early repairs">
+<div class="intro"><div><h2>How soon could a repair pass?</h2>
+<p>One solver tried each task after the first round of lookups. Only a decline unlocked a second packet of up to 8&nbsp;KiB. Both attempts could change only displayed lines.</p></div>
+<a href="../../pdf/79-early-repairs.pdf">Read 79 ↗</a></div>
+<div class="controls">
+<label>Language <select id="language"><option value="all">All four</option><option>Go</option><option>Rust</option><option>JavaScript</option><option>Python</option></select></label>
+<label>Before the edit <select id="opportunity"><option value="all">All investigations</option><option value="long">More lookups</option><option value="short">One round</option></select></label>
+<label>Grade <select id="grade"><option value="strict">Wider checks</option><option value="passed">Original checks</option></select></label>
+</div>
+<div class="metrics" id="repair-numbers" aria-live="polite"></div>
+<div class="split">
+<div class="panel">
+<h3>Explore the 24 issues</h3>
+<p class="micro">Choose an issue to inspect its original investigation.</p>
+<div id="matrix"></div>
+<div class="legend"><span class="first">First round</span><span class="more">Extra packet</span><span class="miss">Missed check</span><span class="none">Declined</span></div>
+</div>
+<article class="panel detail" id="case-detail" aria-live="polite"></article>
+</div>
+<div class="note"><strong>What this establishes</strong>
+<p>Six of 22 longer investigations had a passing repair available from numbered search hits alone. Replaying a different solution can beat the point where the historical agent’s own edits were visible. One solver wrote the search plans and tried the repairs. No agent was interrupted in a live session.</p></div>
+<div class="divider"></div>
+<h2>Could one search replace the opening?</h2>
+<p>These searches received the issue and the original source, with no earlier tool results. A line can be easy to find even when the surrounding evidence is hard to reproduce.</p>
+<div class="controls">
+<label>Packet ceiling <select id="opening-cap"><option value="2048">2 KiB</option><option value="4096">4 KiB</option><option value="8192" selected>8 KiB</option><option value="16384">16 KiB</option><option value="32768">32 KiB</option></select></label>
+<label>Search rule <select id="opening-rule"><option value="branch">Conditional</option><option value="primary">Primary terms</option><option value="all">Union</option><option value="issue">Issue terms</option></select></label>
+</div>
+<div class="metrics" id="opening-numbers" aria-live="polite"></div>
+<p id="opening-note"></p>
+<div class="divider"></div>
+<h2>How many decisions might disappear?</h2>
+<p>The original 24 histories contain 59 investigation rounds and 60 other decisions. Each projection keeps those 60 and the ordinary fallback on a decline.</p>
+<div class="panel"><div id="scenarios"></div>
+<p class="micro">Only the original history was observed end to end. Text includes results and applicable plan bytes. Both packet schedules retain the repair that missed a wider check. The up-front schedule assumes a plan was available before any result returned.</p></div>
+</section>
+
+<section id="reads" aria-label="Conditional reads" hidden>
+<div class="intro"><div><h2>Can one lookup choose the next?</h2>
+<p>A configuration names exactly one rate file. A local scripted receiver followed three paths in OpenCode 2.6.7. All 28 configurations produced identical edits and final files.</p></div>
+<a href="../../pdf/80-conditional-lookups.pdf">Read 80 ↗</a></div>
+<div class="controls">
+<label>Candidate files <select id="width"><option>2</option><option>4</option><option selected>8</option></select></label>
+<label>File length <select id="padding"><option value="96">97 lines</option><option value="0">1 line</option></select></label>
+<label>Comparison <select id="baseline"><option value="parallel">Against parallel</option><option value="serial">Against serial</option></select></label>
+</div>
+<div id="wire-numbers" class="metrics" aria-live="polite"></div>
+<div class="panel"><h3>Request body bytes per case</h3><p class="micro">Includes repeated history and tool definitions. Each file choice at this size had the same cost.</p><div id="wire"></div></div>
+<div class="note"><strong>Across all 28 fixtures</strong>
+<p>The serial path made 112 requests. Parallel and conditional reads each made 84. The conditional tool pays for an extra tool definition and a list of candidates. With two or four short files, reading everything in parallel cost fewer bytes. These are local HTTP measurements with no model inference.</p></div>
+<div class="panel threshold">
+<h3>Where is the crossover?</h3>
+<p class="micro">A fitted formula predicted the exact byte difference on 29 more configurations. Change the total growth of the unselected files’ encoded results beyond the one-line baseline. Each result appears twice in the subsequent requests.</p>
+<div class="controls">
+<label>Choices <select id="fan"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<label>Extra bytes <input type="number" value="560" min="0" max="1000000" step="1" id="extra-bytes"></label>
+<label>Tool available <select id="availability"><option value="one">Conditional client only</option><option value="both">Both clients</option></select></label>
+</div>
+<div id="boundary" aria-live="polite"></div>
+<p class="micro">On these fixtures the definition added 553 bytes to each request. Conditional reads won 19 of 29 comparisons against plain parallel reads and 29 of 29 when both clients advertised the tool. This calculation applies to the tested request format.</p>
+</div>
+<div class="divider"></div>
+<h2>Which search exposes the edit?</h2>
+<p>All 24 public issues get the same opening. Change the budget for extra evidence and count issues with every required old line visible. A visible location cannot establish a passing repair.</p>
+<div class="controls">
+<label>Additional packet <select id="cap"><option value="2048">2 KiB</option><option value="4096">4 KiB</option><option value="8192" selected>8 KiB</option></select></label>
+<label>Target <select id="target"><option value="stock">Original patch</option><option value="any">Any past repair</option><option value="chosen">New proposals</option></select></label>
+<label>Insertion evidence <select id="anchor"><option value="both">Both neighbors</option><option value="one">Either neighbor</option></select></label>
+</div>
+<div class="panel"><div id="exposure"></div><p class="micro" id="target-note"></p></div>
+<div class="divider"></div>
+<h2>How large is the opportunity in engineering work?</h2>
+<div class="controls long-choice">
+<label>Session group <select id="group"><option value="reserved">Comparison (46)</option><option value="later">Same project</option><option value="other">Other projects</option><option value="dev">Development</option></select></label>
+<label>Eligible actions <select id="scope"><option value="native">Native lookups</option><option value="tracked">Verified snapshots only</option><option value="native_text">Allow accompanying prose</option><option value="inspect">Include likely shell inspection</option></select></label>
+</div>
+<div class="metrics" id="field" aria-live="polite"></div>
+<p id="field-note"></p>
+<div class="panel threshold">
+<h3>Preserving all returned text</h3>
+<div class="controls"><label>Native lookup limit <select id="limit"><option value="cap8192">8 KiB per group</option><option value="cap32768">32 KiB per group</option><option value="cap131072">128 KiB per group</option><option value="limit2">2 decisions</option><option value="limit3">3 decisions</option><option value="limit4">4 decisions</option><option value="limit8">8 decisions</option><option value="after_first">Unlimited</option></select></label></div>
+<p id="bound" aria-live="polite"></p>
+<p class="micro">This separate calculation always uses native reads, searches and listings without prose. Each byte cap keeps unknown and oversized results separate. Length limits replace the byte cap. They never break a simultaneous lookup into pieces.</p>
+</div>
+</section>
+
+<section id="placement" aria-label="Patch placement" hidden>
+<div class="intro"><div><h2>Did the patch land where intended?</h2>
+<p>In a Go repair, two branches repeated the same old text. OpenCode reported success on every rendering. Two versions failed to compile. Choose a rendering to see which original lines changed.</p></div>
+<a href="../../pdf/81-patch-placement.pdf">Read 81 ↗</a></div>
+<div class="controls"><label>Patch rendering <select id="patch"><option value="bare">Bare replacement</option><option value="three">Up to three neighbors</option><option value="grow">Adaptive neighbors</option><option value="marker">Earlier line headers</option></select></label></div>
+<div class="split">
+<div class="panel"><h3>P06 · Forwarding unknown flags</h3><p class="micro">Original row numbers, before any replacements</p><div id="landings"></div></div>
+<div id="patch-detail" class="panel detail" aria-live="polite"></div>
+</div>
+<div class="divider"></div>
+<h2>How often did the outputs agree?</h2>
+<p>Each reconstruction starts from known positions and a fixed authorized buffer. Correct means identical bytes in every touched file. Refusals remain visible. Sizes count emitted patches only.</p>
+<div class="controls">
+<label>Sample <select id="sample"><option value="distinct">92 distinct destinations</option><option value="assigned">153 submissions</option><option value="trial">23 early study proposals</option><option value="large">329 engineering simulations</option></select></label>
+<label>Evidence <select id="point"><option value="earliest">First fitting checkpoint</option><option value="complete">Full pre-edit history</option></select></label>
+</div>
+<div class="panel"><div id="placement-table"></div><p class="micro" id="sample-note"></p></div>
+<div class="note"><strong>What the saving buys</strong>
+<p>The engineering simulation cut 11,542 ordinary text units on the 329 eligible requests. That is 3.82% of their patch text and 0.23% of generated units across the sessions. The actual issued edits define the targets. These discrepancies arise when removing addressing information from reconstructed patches.</p></div>
+</section>
+<footer><div>ch55secake<br><span>Codex assisted with research, analysis and writing.</span></div>
+<div><a href="EVIDENCE.md">Evidence guide</a> · <a href="results/tables.json">Numeric tables</a> · <a href="README.md">Reproduction</a></div></footer>
+</main>
+<script id="data" type="application/json">@DATA@</script>
+<script>@SCRIPT@</script>
+</body></html>

@@ -1,0 +1,1920 @@
+{
+ "cases": [
+  {
+   "by_mode": {
+    "available": [
+     6666,
+     7904,
+     8206
+    ],
+    "conditional": [
+     6666,
+     7075,
+     7377
+    ],
+    "parallel": [
+     6113,
+     7351,
+     7653
+    ],
+    "serial": [
+     6113,
+     6378,
+     6636,
+     6938
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 559,
+   "width": 2
+  },
+  {
+   "by_mode": {
+    "available": [
+     6666,
+     8863,
+     9165
+    ],
+    "conditional": [
+     6666,
+     8034,
+     8336
+    ],
+    "parallel": [
+     6113,
+     8310,
+     8612
+    ],
+    "serial": [
+     6113,
+     6378,
+     7595,
+     7897
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 559,
+   "width": 2
+  },
+  {
+   "by_mode": {
+    "available": [
+     6666,
+     7905,
+     8207
+    ],
+    "conditional": [
+     6666,
+     7075,
+     7377
+    ],
+    "parallel": [
+     6113,
+     7352,
+     7654
+    ],
+    "serial": [
+     6113,
+     6378,
+     6636,
+     6938
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 560,
+   "width": 2
+  },
+  {
+   "by_mode": {
+    "available": [
+     6666,
+     8864,
+     9166
+    ],
+    "conditional": [
+     6666,
+     8034,
+     8336
+    ],
+    "parallel": [
+     6113,
+     8311,
+     8613
+    ],
+    "serial": [
+     6113,
+     6378,
+     7595,
+     7897
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 560,
+   "width": 2
+  },
+  {
+   "by_mode": {
+    "available": [
+     6666,
+     8354,
+     8656
+    ],
+    "conditional": [
+     6666,
+     8034,
+     8336
+    ],
+    "parallel": [
+     6113,
+     7801,
+     8103
+    ],
+    "serial": [
+     6113,
+     6378,
+     7595,
+     7897
+    ]
+   },
+   "difference": 1019,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1019,
+   "unused": 50,
+   "width": 2
+  },
+  {
+   "by_mode": {
+    "available": [
+     6682,
+     7959,
+     8261
+    ],
+    "conditional": [
+     6682,
+     7130,
+     7432
+    ],
+    "parallel": [
+     6129,
+     7406,
+     7708
+    ],
+    "serial": [
+     6129,
+     6394,
+     6652,
+     6954
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 391,
+   "width": 3
+  },
+  {
+   "by_mode": {
+    "available": [
+     6682,
+     8918,
+     9220
+    ],
+    "conditional": [
+     6682,
+     8089,
+     8391
+    ],
+    "parallel": [
+     6129,
+     8365,
+     8667
+    ],
+    "serial": [
+     6129,
+     6394,
+     7611,
+     7913
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 391,
+   "width": 3
+  },
+  {
+   "by_mode": {
+    "available": [
+     6682,
+     7960,
+     8262
+    ],
+    "conditional": [
+     6682,
+     7130,
+     7432
+    ],
+    "parallel": [
+     6129,
+     7407,
+     7709
+    ],
+    "serial": [
+     6129,
+     6394,
+     6652,
+     6954
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 392,
+   "width": 3
+  },
+  {
+   "by_mode": {
+    "available": [
+     6682,
+     8919,
+     9221
+    ],
+    "conditional": [
+     6682,
+     8089,
+     8391
+    ],
+    "parallel": [
+     6129,
+     8366,
+     8668
+    ],
+    "serial": [
+     6129,
+     6394,
+     7611,
+     7913
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 392,
+   "width": 3
+  },
+  {
+   "by_mode": {
+    "available": [
+     6682,
+     8685,
+     8987
+    ],
+    "conditional": [
+     6682,
+     8089,
+     8391
+    ],
+    "parallel": [
+     6129,
+     8132,
+     8434
+    ],
+    "serial": [
+     6129,
+     6394,
+     7611,
+     7913
+    ]
+   },
+   "difference": 467,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 467,
+   "unused": 158,
+   "width": 3
+  },
+  {
+   "by_mode": {
+    "available": [
+     6698,
+     8014,
+     8316
+    ],
+    "conditional": [
+     6698,
+     7185,
+     7487
+    ],
+    "parallel": [
+     6145,
+     7461,
+     7763
+    ],
+    "serial": [
+     6145,
+     6410,
+     6668,
+     6970
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 223,
+   "width": 4
+  },
+  {
+   "by_mode": {
+    "available": [
+     6698,
+     8973,
+     9275
+    ],
+    "conditional": [
+     6698,
+     8144,
+     8446
+    ],
+    "parallel": [
+     6145,
+     8420,
+     8722
+    ],
+    "serial": [
+     6145,
+     6410,
+     7627,
+     7929
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 223,
+   "width": 4
+  },
+  {
+   "by_mode": {
+    "available": [
+     6698,
+     8015,
+     8317
+    ],
+    "conditional": [
+     6698,
+     7185,
+     7487
+    ],
+    "parallel": [
+     6145,
+     7462,
+     7764
+    ],
+    "serial": [
+     6145,
+     6410,
+     6668,
+     6970
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 224,
+   "width": 4
+  },
+  {
+   "by_mode": {
+    "available": [
+     6698,
+     8974,
+     9276
+    ],
+    "conditional": [
+     6698,
+     8144,
+     8446
+    ],
+    "parallel": [
+     6145,
+     8421,
+     8723
+    ],
+    "serial": [
+     6145,
+     6410,
+     7627,
+     7929
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 224,
+   "width": 4
+  },
+  {
+   "by_mode": {
+    "available": [
+     6698,
+     9018,
+     9320
+    ],
+    "conditional": [
+     6698,
+     8144,
+     8446
+    ],
+    "parallel": [
+     6145,
+     8465,
+     8767
+    ],
+    "serial": [
+     6145,
+     6410,
+     7627,
+     7929
+    ]
+   },
+   "difference": -89,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -89,
+   "unused": 268,
+   "width": 4
+  },
+  {
+   "by_mode": {
+    "available": [
+     6714,
+     8069,
+     8371
+    ],
+    "conditional": [
+     6714,
+     7240,
+     7542
+    ],
+    "parallel": [
+     6161,
+     7516,
+     7818
+    ],
+    "serial": [
+     6161,
+     6426,
+     6684,
+     6986
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 55,
+   "width": 5
+  },
+  {
+   "by_mode": {
+    "available": [
+     6714,
+     9028,
+     9330
+    ],
+    "conditional": [
+     6714,
+     8199,
+     8501
+    ],
+    "parallel": [
+     6161,
+     8475,
+     8777
+    ],
+    "serial": [
+     6161,
+     6426,
+     7643,
+     7945
+    ]
+   },
+   "difference": 1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "below",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": 1,
+   "unused": 55,
+   "width": 5
+  },
+  {
+   "by_mode": {
+    "available": [
+     6714,
+     8070,
+     8372
+    ],
+    "conditional": [
+     6714,
+     7240,
+     7542
+    ],
+    "parallel": [
+     6161,
+     7517,
+     7819
+    ],
+    "serial": [
+     6161,
+     6426,
+     6684,
+     6986
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 56,
+   "width": 5
+  },
+  {
+   "by_mode": {
+    "available": [
+     6714,
+     9029,
+     9331
+    ],
+    "conditional": [
+     6714,
+     8199,
+     8501
+    ],
+    "parallel": [
+     6161,
+     8476,
+     8778
+    ],
+    "serial": [
+     6161,
+     6426,
+     7643,
+     7945
+    ]
+   },
+   "difference": -1,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "above",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1,
+   "unused": 56,
+   "width": 5
+  },
+  {
+   "by_mode": {
+    "available": [
+     6714,
+     9415,
+     9717
+    ],
+    "conditional": [
+     6714,
+     8199,
+     8501
+    ],
+    "parallel": [
+     6161,
+     8862,
+     9164
+    ],
+    "serial": [
+     6161,
+     6426,
+     7643,
+     7945
+    ]
+   },
+   "difference": -773,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -773,
+   "unused": 442,
+   "width": 5
+  },
+  {
+   "by_mode": {
+    "available": [
+     6730,
+     8237,
+     8539
+    ],
+    "conditional": [
+     6730,
+     7295,
+     7597
+    ],
+    "parallel": [
+     6177,
+     7684,
+     7986
+    ],
+    "serial": [
+     6177,
+     6442,
+     6700,
+     7002
+    ]
+   },
+   "difference": -225,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "short",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -225,
+   "unused": 0,
+   "width": 6
+  },
+  {
+   "by_mode": {
+    "available": [
+     6730,
+     9196,
+     9498
+    ],
+    "conditional": [
+     6730,
+     8254,
+     8556
+    ],
+    "parallel": [
+     6177,
+     8643,
+     8945
+    ],
+    "serial": [
+     6177,
+     6442,
+     7659,
+     7961
+    ]
+   },
+   "difference": -225,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "short",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -225,
+   "unused": 0,
+   "width": 6
+  },
+  {
+   "by_mode": {
+    "available": [
+     6730,
+     9816,
+     10118
+    ],
+    "conditional": [
+     6730,
+     8254,
+     8556
+    ],
+    "parallel": [
+     6177,
+     9263,
+     9565
+    ],
+    "serial": [
+     6177,
+     6442,
+     7659,
+     7961
+    ]
+   },
+   "difference": -1465,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -1465,
+   "unused": 620,
+   "width": 6
+  },
+  {
+   "by_mode": {
+    "available": [
+     6746,
+     8460,
+     8762
+    ],
+    "conditional": [
+     6746,
+     7350,
+     7652
+    ],
+    "parallel": [
+     6193,
+     7907,
+     8209
+    ],
+    "serial": [
+     6193,
+     6458,
+     6716,
+     7018
+    ]
+   },
+   "difference": -561,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "short",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -561,
+   "unused": 0,
+   "width": 7
+  },
+  {
+   "by_mode": {
+    "available": [
+     6746,
+     9419,
+     9721
+    ],
+    "conditional": [
+     6746,
+     8309,
+     8611
+    ],
+    "parallel": [
+     6193,
+     8866,
+     9168
+    ],
+    "serial": [
+     6193,
+     6458,
+     7675,
+     7977
+    ]
+   },
+   "difference": -561,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "short",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -561,
+   "unused": 0,
+   "width": 7
+  },
+  {
+   "by_mode": {
+    "available": [
+     6746,
+     10287,
+     10589
+    ],
+    "conditional": [
+     6746,
+     8309,
+     8611
+    ],
+    "parallel": [
+     6193,
+     9734,
+     10036
+    ],
+    "serial": [
+     6193,
+     6458,
+     7675,
+     7977
+    ]
+   },
+   "difference": -2297,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -2297,
+   "unused": 868,
+   "width": 7
+  },
+  {
+   "by_mode": {
+    "available": [
+     6762,
+     8683,
+     8985
+    ],
+    "conditional": [
+     6762,
+     7405,
+     7707
+    ],
+    "parallel": [
+     6209,
+     8130,
+     8432
+    ],
+    "serial": [
+     6209,
+     6474,
+     6732,
+     7034
+    ]
+   },
+   "difference": -897,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "short",
+   "long_active": false,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -897,
+   "unused": 0,
+   "width": 8
+  },
+  {
+   "by_mode": {
+    "available": [
+     6762,
+     9642,
+     9944
+    ],
+    "conditional": [
+     6762,
+     8364,
+     8666
+    ],
+    "parallel": [
+     6209,
+     9089,
+     9391
+    ],
+    "serial": [
+     6209,
+     6474,
+     7691,
+     7993
+    ]
+   },
+   "difference": -897,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "short",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -897,
+   "unused": 0,
+   "width": 8
+  },
+  {
+   "by_mode": {
+    "available": [
+     6762,
+     10766,
+     11068
+    ],
+    "conditional": [
+     6762,
+     8364,
+     8666
+    ],
+    "parallel": [
+     6209,
+     10213,
+     10515
+    ],
+    "serial": [
+     6209,
+     6474,
+     7691,
+     7993
+    ]
+   },
+   "difference": -3145,
+   "equal_without_schema": [
+    false,
+    false,
+    false
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "overhead": [
+    553,
+    553,
+    553
+   ],
+   "predicted": -3145,
+   "unused": 1124,
+   "width": 8
+  }
+ ],
+ "control": [
+  {
+   "available": [
+    6666,
+    7904,
+    8206
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": false,
+   "parallel": [
+    6113,
+    7351,
+    7653
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 2
+  },
+  {
+   "available": [
+    6666,
+    8863,
+    9165
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": true,
+   "parallel": [
+    6113,
+    8310,
+    8612
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 2
+  },
+  {
+   "available": [
+    6666,
+    7905,
+    8207
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": false,
+   "parallel": [
+    6113,
+    7352,
+    7654
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 2
+  },
+  {
+   "available": [
+    6666,
+    8864,
+    9166
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": true,
+   "parallel": [
+    6113,
+    8311,
+    8613
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 2
+  },
+  {
+   "available": [
+    6666,
+    8354,
+    8656
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6113,
+    7801,
+    8103
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 2
+  },
+  {
+   "available": [
+    6682,
+    7959,
+    8261
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": false,
+   "parallel": [
+    6129,
+    7406,
+    7708
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 3
+  },
+  {
+   "available": [
+    6682,
+    8918,
+    9220
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": true,
+   "parallel": [
+    6129,
+    8365,
+    8667
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 3
+  },
+  {
+   "available": [
+    6682,
+    7960,
+    8262
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": false,
+   "parallel": [
+    6129,
+    7407,
+    7709
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 3
+  },
+  {
+   "available": [
+    6682,
+    8919,
+    9221
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": true,
+   "parallel": [
+    6129,
+    8366,
+    8668
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 3
+  },
+  {
+   "available": [
+    6682,
+    8685,
+    8987
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6129,
+    8132,
+    8434
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 3
+  },
+  {
+   "available": [
+    6698,
+    8014,
+    8316
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": false,
+   "parallel": [
+    6145,
+    7461,
+    7763
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 4
+  },
+  {
+   "available": [
+    6698,
+    8973,
+    9275
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": true,
+   "parallel": [
+    6145,
+    8420,
+    8722
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 4
+  },
+  {
+   "available": [
+    6698,
+    8015,
+    8317
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": false,
+   "parallel": [
+    6145,
+    7462,
+    7764
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 4
+  },
+  {
+   "available": [
+    6698,
+    8974,
+    9276
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": true,
+   "parallel": [
+    6145,
+    8421,
+    8723
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 4
+  },
+  {
+   "available": [
+    6698,
+    9018,
+    9320
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6145,
+    8465,
+    8767
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 4
+  },
+  {
+   "available": [
+    6714,
+    8069,
+    8371
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": false,
+   "parallel": [
+    6161,
+    7516,
+    7818
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 5
+  },
+  {
+   "available": [
+    6714,
+    9028,
+    9330
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "below",
+   "long_active": true,
+   "parallel": [
+    6161,
+    8475,
+    8777
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 5
+  },
+  {
+   "available": [
+    6714,
+    8070,
+    8372
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": false,
+   "parallel": [
+    6161,
+    7517,
+    7819
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 5
+  },
+  {
+   "available": [
+    6714,
+    9029,
+    9331
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "above",
+   "long_active": true,
+   "parallel": [
+    6161,
+    8476,
+    8778
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 5
+  },
+  {
+   "available": [
+    6714,
+    9415,
+    9717
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6161,
+    8862,
+    9164
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 5
+  },
+  {
+   "available": [
+    6730,
+    8237,
+    8539
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "short",
+   "long_active": false,
+   "parallel": [
+    6177,
+    7684,
+    7986
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 6
+  },
+  {
+   "available": [
+    6730,
+    9196,
+    9498
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "short",
+   "long_active": true,
+   "parallel": [
+    6177,
+    8643,
+    8945
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 6
+  },
+  {
+   "available": [
+    6730,
+    9816,
+    10118
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6177,
+    9263,
+    9565
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 6
+  },
+  {
+   "available": [
+    6746,
+    8460,
+    8762
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "short",
+   "long_active": false,
+   "parallel": [
+    6193,
+    7907,
+    8209
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 7
+  },
+  {
+   "available": [
+    6746,
+    9419,
+    9721
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "short",
+   "long_active": true,
+   "parallel": [
+    6193,
+    8866,
+    9168
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 7
+  },
+  {
+   "available": [
+    6746,
+    10287,
+    10589
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6193,
+    9734,
+    10036
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 7
+  },
+  {
+   "available": [
+    6762,
+    8683,
+    8985
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "short",
+   "long_active": false,
+   "parallel": [
+    6209,
+    8130,
+    8432
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 8
+  },
+  {
+   "available": [
+    6762,
+    9642,
+    9944
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "short",
+   "long_active": true,
+   "parallel": [
+    6209,
+    9089,
+    9391
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 8
+  },
+  {
+   "available": [
+    6762,
+    10766,
+    11068
+   ],
+   "definition": [
+    553,
+    553,
+    553
+   ],
+   "group": "mixed",
+   "long_active": true,
+   "parallel": [
+    6209,
+    10213,
+    10515
+   ],
+   "same": [
+    true,
+    true,
+    true
+   ],
+   "width": 8
+  }
+ ]
+}

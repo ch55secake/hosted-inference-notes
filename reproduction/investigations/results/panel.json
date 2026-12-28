@@ -1,0 +1,5841 @@
+{
+ "P01": {
+  "blocks": 23,
+  "changes": 4,
+  "fallback": 0,
+  "full": 9,
+  "insert_blocks": 3,
+  "language": "Go",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 2,
+    "deleted": 0,
+    "positions": 7,
+    "size": 663,
+    "stock": 0
+   },
+   {
+    "calls": 6,
+    "chosen": 5,
+    "deleted": 137,
+    "positions": 1613,
+    "size": 56334,
+    "stock": 142
+   },
+   {
+    "calls": 2,
+    "chosen": 5,
+    "deleted": 137,
+    "positions": 1613,
+    "size": 1693,
+    "stock": 142
+   }
+  ],
+  "observations": {
+   "before": 6,
+   "primary": 20,
+   "secondary": 3394,
+   "stock": 20,
+   "stock_extra": 3394,
+   "trial": 20,
+   "trial_extra": 3393
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 69,
+     "chosen": 3,
+     "deleted": 14,
+     "size": 2048,
+     "stock": 16
+    },
+    "balanced": {
+     "additional": 69,
+     "chosen": 2,
+     "deleted": 7,
+     "size": 2048,
+     "stock": 9
+    },
+    "branch": {
+     "additional": 78,
+     "chosen": 2,
+     "deleted": 11,
+     "size": 2045,
+     "stock": 13
+    },
+    "flat": {
+     "additional": 49,
+     "chosen": 3,
+     "deleted": 9,
+     "size": 2046,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 41,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "near": {
+     "additional": 54,
+     "chosen": 5,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 67,
+     "chosen": 3,
+     "deleted": 22,
+     "size": 2048,
+     "stock": 22
+    },
+    "primary": {
+     "additional": 78,
+     "chosen": 2,
+     "deleted": 11,
+     "size": 2045,
+     "stock": 13
+    },
+    "ranges": {
+     "additional": 42,
+     "chosen": 5,
+     "deleted": 0,
+     "size": 2027,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 125,
+     "chosen": 3,
+     "deleted": 29,
+     "size": 4093,
+     "stock": 32
+    },
+    "balanced": {
+     "additional": 129,
+     "chosen": 4,
+     "deleted": 18,
+     "size": 4095,
+     "stock": 20
+    },
+    "branch": {
+     "additional": 140,
+     "chosen": 4,
+     "deleted": 26,
+     "size": 4094,
+     "stock": 29
+    },
+    "flat": {
+     "additional": 127,
+     "chosen": 4,
+     "deleted": 31,
+     "size": 4096,
+     "stock": 33
+    },
+    "issue": {
+     "additional": 82,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "near": {
+     "additional": 83,
+     "chosen": 5,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 108,
+     "chosen": 5,
+     "deleted": 22,
+     "size": 4095,
+     "stock": 22
+    },
+    "primary": {
+     "additional": 140,
+     "chosen": 4,
+     "deleted": 26,
+     "size": 4094,
+     "stock": 29
+    },
+    "ranges": {
+     "additional": 77,
+     "chosen": 5,
+     "deleted": 0,
+     "size": 4082,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 258,
+     "chosen": 5,
+     "deleted": 53,
+     "size": 8189,
+     "stock": 57
+    },
+    "balanced": {
+     "additional": 243,
+     "chosen": 5,
+     "deleted": 31,
+     "size": 8192,
+     "stock": 34
+    },
+    "branch": {
+     "additional": 245,
+     "chosen": 5,
+     "deleted": 31,
+     "size": 8191,
+     "stock": 34
+    },
+    "flat": {
+     "additional": 256,
+     "chosen": 5,
+     "deleted": 58,
+     "size": 8192,
+     "stock": 62
+    },
+    "issue": {
+     "additional": 189,
+     "chosen": 2,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    },
+    "near": {
+     "additional": 180,
+     "chosen": 5,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 211,
+     "chosen": 5,
+     "deleted": 24,
+     "size": 8189,
+     "stock": 26
+    },
+    "primary": {
+     "additional": 245,
+     "chosen": 5,
+     "deleted": 31,
+     "size": 8191,
+     "stock": 34
+    },
+    "ranges": {
+     "additional": 169,
+     "chosen": 5,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 0
+    }
+   }
+  },
+  "plan_bytes": 115,
+  "rounds": 3,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 5,
+   "deleted": 137,
+   "stock": 142
+  }
+ },
+ "P02": {
+  "blocks": 7,
+  "changes": 3,
+  "fallback": 1,
+  "full": 5,
+  "insert_blocks": 1,
+  "language": "Go",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 3,
+    "deleted": 0,
+    "positions": 3,
+    "size": 242,
+    "stock": 0
+   },
+   {
+    "calls": 2,
+    "chosen": 3,
+    "deleted": 10,
+    "positions": 485,
+    "size": 15614,
+    "stock": 12
+   }
+  ],
+  "observations": {
+   "before": 10,
+   "primary": 16,
+   "stock": 16,
+   "trial": 16
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 63,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "balanced": {
+     "additional": 63,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "branch": {
+     "additional": 63,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "flat": {
+     "additional": 63,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 37,
+     "chosen": 3,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "near": {
+     "additional": 63,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "plain": {
+     "additional": 62,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "primary": {
+     "additional": 63,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "ranges": {
+     "additional": 78,
+     "chosen": 3,
+     "deleted": 5,
+     "size": 2041,
+     "stock": 5
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 133,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4093,
+     "stock": 10
+    },
+    "balanced": {
+     "additional": 135,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4094,
+     "stock": 10
+    },
+    "branch": {
+     "additional": 133,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4093,
+     "stock": 10
+    },
+    "flat": {
+     "additional": 135,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4094,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 91,
+     "chosen": 3,
+     "deleted": 5,
+     "size": 4096,
+     "stock": 5
+    },
+    "near": {
+     "additional": 133,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4093,
+     "stock": 10
+    },
+    "plain": {
+     "additional": 66,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2186,
+     "stock": 10
+    },
+    "primary": {
+     "additional": 133,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4093,
+     "stock": 10
+    },
+    "ranges": {
+     "additional": 144,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 4093,
+     "stock": 10
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 178,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 5599,
+     "stock": 10
+    },
+    "balanced": {
+     "additional": 178,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 5599,
+     "stock": 10
+    },
+    "branch": {
+     "additional": 178,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 5599,
+     "stock": 10
+    },
+    "flat": {
+     "additional": 178,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 5599,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 219,
+     "chosen": 3,
+     "deleted": 6,
+     "size": 8189,
+     "stock": 6
+    },
+    "near": {
+     "additional": 173,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 5528,
+     "stock": 10
+    },
+    "plain": {
+     "additional": 66,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 2186,
+     "stock": 10
+    },
+    "primary": {
+     "additional": 178,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 5599,
+     "stock": 10
+    },
+    "ranges": {
+     "additional": 313,
+     "chosen": 3,
+     "deleted": 10,
+     "size": 8186,
+     "stock": 10
+    }
+   }
+  },
+  "plan_bytes": 101,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "first",
+  "targets": {
+   "chosen": 3,
+   "deleted": 10,
+   "stock": 12
+  }
+ },
+ "P03": {
+  "blocks": 8,
+  "changes": 4,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "Go",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 4,
+    "deleted": 0,
+    "positions": 6,
+    "size": 469,
+    "stock": 0
+   },
+   {
+    "calls": 3,
+    "chosen": 4,
+    "deleted": 12,
+    "positions": 303,
+    "size": 10126,
+    "stock": 12
+   }
+  ],
+  "observations": {
+   "before": 11,
+   "primary": 20,
+   "stock": 20,
+   "trial": 20
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 49,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 2045,
+     "stock": 4
+    },
+    "balanced": {
+     "additional": 54,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 2048,
+     "stock": 4
+    },
+    "branch": {
+     "additional": 50,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 2046,
+     "stock": 4
+    },
+    "flat": {
+     "additional": 44,
+     "chosen": 4,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 40,
+     "chosen": 4,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 2045,
+     "stock": 4
+    },
+    "plain": {
+     "additional": 86,
+     "chosen": 4,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 50,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 2046,
+     "stock": 4
+    },
+    "ranges": {
+     "additional": 70,
+     "chosen": 4,
+     "deleted": 6,
+     "size": 2038,
+     "stock": 6
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 133,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 4096,
+     "stock": 4
+    },
+    "balanced": {
+     "additional": 156,
+     "chosen": 4,
+     "deleted": 9,
+     "size": 4095,
+     "stock": 9
+    },
+    "branch": {
+     "additional": 153,
+     "chosen": 4,
+     "deleted": 11,
+     "size": 4095,
+     "stock": 11
+    },
+    "flat": {
+     "additional": 131,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 4096,
+     "stock": 4
+    },
+    "issue": {
+     "additional": 92,
+     "chosen": 4,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "near": {
+     "additional": 137,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 4096,
+     "stock": 12
+    },
+    "plain": {
+     "additional": 152,
+     "chosen": 4,
+     "deleted": 0,
+     "size": 4090,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 153,
+     "chosen": 4,
+     "deleted": 11,
+     "size": 4095,
+     "stock": 11
+    },
+    "ranges": {
+     "additional": 140,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 4059,
+     "stock": 12
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 271,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "balanced": {
+     "additional": 300,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "branch": {
+     "additional": 296,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "flat": {
+     "additional": 275,
+     "chosen": 4,
+     "deleted": 11,
+     "size": 8191,
+     "stock": 11
+    },
+    "issue": {
+     "additional": 207,
+     "chosen": 4,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 0
+    },
+    "near": {
+     "additional": 258,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 8187,
+     "stock": 12
+    },
+    "plain": {
+     "additional": 264,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 8191,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 296,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "ranges": {
+     "additional": 276,
+     "chosen": 4,
+     "deleted": 12,
+     "size": 8187,
+     "stock": 12
+    }
+   }
+  },
+  "plan_bytes": 104,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "first",
+  "targets": {
+   "chosen": 4,
+   "deleted": 12,
+   "stock": 12
+  }
+ },
+ "P04": {
+  "blocks": 2,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 1,
+  "language": "Go",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 8,
+    "size": 536,
+    "stock": 0
+   },
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 649,
+    "size": 20226,
+    "stock": 3
+   }
+  ],
+  "observations": {
+   "before": 8,
+   "primary": 16,
+   "stock": 16,
+   "trial": 16
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 64,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2045,
+     "stock": 3
+    },
+    "balanced": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2045,
+     "stock": 3
+    },
+    "branch": {
+     "additional": 63,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 3
+    },
+    "flat": {
+     "additional": 68,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2045,
+     "stock": 3
+    },
+    "issue": {
+     "additional": 56,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 0,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 72,
+     "chosen": 1,
+     "deleted": 0,
+     "size": 2047,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 63,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 3
+    },
+    "ranges": {
+     "additional": 42,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2019,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 133,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 3
+    },
+    "balanced": {
+     "additional": 129,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 3
+    },
+    "branch": {
+     "additional": 128,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 3
+    },
+    "flat": {
+     "additional": 133,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4094,
+     "stock": 3
+    },
+    "issue": {
+     "additional": 116,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "near": {
+     "additional": 122,
+     "chosen": 0,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 143,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4092,
+     "stock": 3
+    },
+    "primary": {
+     "additional": 128,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 3
+    },
+    "ranges": {
+     "additional": 115,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4094,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 280,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 3
+    },
+    "balanced": {
+     "additional": 281,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8190,
+     "stock": 3
+    },
+    "branch": {
+     "additional": 286,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 3
+    },
+    "flat": {
+     "additional": 273,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 3
+    },
+    "issue": {
+     "additional": 226,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 1
+    },
+    "near": {
+     "additional": 268,
+     "chosen": 0,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 193,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 5883,
+     "stock": 3
+    },
+    "primary": {
+     "additional": 286,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 3
+    },
+    "ranges": {
+     "additional": 260,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 0
+    }
+   }
+  },
+  "plan_bytes": 86,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 1,
+   "deleted": 1,
+   "stock": 3
+  }
+ },
+ "P05": {
+  "blocks": 6,
+  "changes": 2,
+  "fallback": 0,
+  "full": 5,
+  "insert_blocks": 1,
+  "language": "Go",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 10,
+    "positions": 223,
+    "size": 7877,
+    "stock": 10
+   },
+   {
+    "calls": 3,
+    "chosen": 2,
+    "deleted": 13,
+    "positions": 428,
+    "size": 8304,
+    "stock": 15
+   }
+  ],
+  "observations": {
+   "before": 12,
+   "primary": 24,
+   "stock": 24,
+   "trial": 24
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 40,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 2045,
+     "stock": 10
+    },
+    "balanced": {
+     "additional": 68,
+     "chosen": 2,
+     "deleted": 11,
+     "size": 2048,
+     "stock": 11
+    },
+    "branch": {
+     "additional": 81,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 2045,
+     "stock": 13
+    },
+    "flat": {
+     "additional": 40,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 2046,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 69,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 2048,
+     "stock": 10
+    },
+    "near": {
+     "additional": 94,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 2043,
+     "stock": 13
+    },
+    "plain": {
+     "additional": 68,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 2046,
+     "stock": 12
+    },
+    "primary": {
+     "additional": 81,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 2045,
+     "stock": 13
+    },
+    "ranges": {
+     "additional": 58,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 2028,
+     "stock": 10
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 97,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4095,
+     "stock": 10
+    },
+    "balanced": {
+     "additional": 148,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 4093,
+     "stock": 13
+    },
+    "branch": {
+     "additional": 149,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 4096,
+     "stock": 13
+    },
+    "flat": {
+     "additional": 90,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4096,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 134,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4096,
+     "stock": 10
+    },
+    "near": {
+     "additional": 126,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 3211,
+     "stock": 13
+    },
+    "plain": {
+     "additional": 135,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 4091,
+     "stock": 15
+    },
+    "primary": {
+     "additional": 149,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 4096,
+     "stock": 13
+    },
+    "ranges": {
+     "additional": 98,
+     "chosen": 2,
+     "deleted": 11,
+     "size": 4094,
+     "stock": 11
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 251,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 8191,
+     "stock": 13
+    },
+    "balanced": {
+     "additional": 305,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 8189,
+     "stock": 13
+    },
+    "branch": {
+     "additional": 302,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 8189,
+     "stock": 13
+    },
+    "flat": {
+     "additional": 247,
+     "chosen": 2,
+     "deleted": 11,
+     "size": 8191,
+     "stock": 11
+    },
+    "issue": {
+     "additional": 271,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8192,
+     "stock": 10
+    },
+    "near": {
+     "additional": 126,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 3211,
+     "stock": 13
+    },
+    "plain": {
+     "additional": 304,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 8190,
+     "stock": 15
+    },
+    "primary": {
+     "additional": 302,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 8189,
+     "stock": 13
+    },
+    "ranges": {
+     "additional": 173,
+     "chosen": 2,
+     "deleted": 13,
+     "size": 8165,
+     "stock": 15
+    }
+   }
+  },
+  "plan_bytes": 145,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 2,
+   "deleted": 13,
+   "stock": 15
+  }
+ },
+ "P06": {
+  "blocks": 4,
+  "changes": 2,
+  "fallback": 0,
+  "full": 5,
+  "insert_blocks": 1,
+  "language": "Go",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 28,
+    "size": 2123,
+    "stock": 1
+   },
+   {
+    "calls": 3,
+    "chosen": 2,
+    "deleted": 6,
+    "positions": 522,
+    "size": 19631,
+    "stock": 8
+   }
+  ],
+  "observations": {
+   "before": 7,
+   "primary": 16,
+   "stock": 16,
+   "trial": 16
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 39,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 55,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 2047,
+     "stock": 6
+    },
+    "branch": {
+     "additional": 54,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 2048,
+     "stock": 6
+    },
+    "flat": {
+     "additional": 38,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 41,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 1
+    },
+    "near": {
+     "additional": 65,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 2048,
+     "stock": 8
+    },
+    "plain": {
+     "additional": 65,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2044,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 54,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 2048,
+     "stock": 6
+    },
+    "ranges": {
+     "additional": 56,
+     "chosen": 1,
+     "deleted": 3,
+     "size": 2048,
+     "stock": 3
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 108,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 4
+    },
+    "balanced": {
+     "additional": 114,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 4096,
+     "stock": 6
+    },
+    "branch": {
+     "additional": 114,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 4096,
+     "stock": 6
+    },
+    "flat": {
+     "additional": 94,
+     "chosen": 1,
+     "deleted": 3,
+     "size": 4095,
+     "stock": 4
+    },
+    "issue": {
+     "additional": 99,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "near": {
+     "additional": 132,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 4093,
+     "stock": 8
+    },
+    "plain": {
+     "additional": 115,
+     "chosen": 1,
+     "deleted": 4,
+     "size": 4091,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 114,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 4096,
+     "stock": 6
+    },
+    "ranges": {
+     "additional": 133,
+     "chosen": 1,
+     "deleted": 3,
+     "size": 4085,
+     "stock": 3
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 244,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 8192,
+     "stock": 8
+    },
+    "balanced": {
+     "additional": 263,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 8189,
+     "stock": 7
+    },
+    "branch": {
+     "additional": 259,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 8191,
+     "stock": 7
+    },
+    "flat": {
+     "additional": 256,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 8192,
+     "stock": 8
+    },
+    "issue": {
+     "additional": 226,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "near": {
+     "additional": 247,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 8191,
+     "stock": 8
+    },
+    "plain": {
+     "additional": 232,
+     "chosen": 1,
+     "deleted": 4,
+     "size": 8190,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 259,
+     "chosen": 2,
+     "deleted": 6,
+     "size": 8191,
+     "stock": 7
+    },
+    "ranges": {
+     "additional": 300,
+     "chosen": 1,
+     "deleted": 3,
+     "size": 8192,
+     "stock": 3
+    }
+   }
+  },
+  "plan_bytes": 115,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 2,
+   "deleted": 6,
+   "stock": 8
+  }
+ },
+ "P07": {
+  "blocks": 2,
+  "changes": 2,
+  "fallback": 1,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "Rust",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 13,
+    "size": 1115,
+    "stock": 0
+   },
+   {
+    "calls": 4,
+    "chosen": 2,
+    "deleted": 2,
+    "positions": 479,
+    "size": 19056,
+    "stock": 2
+   }
+  ],
+  "observations": {
+   "before": 4,
+   "primary": 12,
+   "stock": 12,
+   "trial": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 58,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 64,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2045,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 61,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2047,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 58,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 29,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2046,
+     "stock": 0
+    },
+    "near": {
+     "additional": 76,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2045,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 64,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2040,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 75,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 48,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2033,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 150,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 152,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 145,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 153,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 69,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4094,
+     "stock": 0
+    },
+    "near": {
+     "additional": 147,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 120,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4094,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 143,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 102,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4089,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 237,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 229,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 227,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 230,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 162,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8190,
+     "stock": 0
+    },
+    "near": {
+     "additional": 233,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 208,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 225,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8190,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 207,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8187,
+     "stock": 0
+    }
+   }
+  },
+  "plan_bytes": 153,
+  "rounds": 2,
+  "same_patch": true,
+  "stage": "extension",
+  "targets": {
+   "chosen": 2,
+   "deleted": 2,
+   "stock": 2
+  }
+ },
+ "P08": {
+  "blocks": 2,
+  "changes": 1,
+  "fallback": 1,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "Rust",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 11,
+    "size": 889,
+    "stock": 1
+   },
+   {
+    "calls": 1,
+    "chosen": 1,
+    "deleted": 2,
+    "positions": 165,
+    "size": 5981,
+    "stock": 2
+   }
+  ],
+  "observations": {
+   "before": 5,
+   "primary": 12,
+   "stock": 12,
+   "trial": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 56,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2047,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 52,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 49,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2047,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 51,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 50,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2047,
+     "stock": 2
+    },
+    "near": {
+     "additional": 69,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2045,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 62,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2045,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2044,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 52,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2044,
+     "stock": 2
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 119,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 124,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 119,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 128,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 112,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "near": {
+     "additional": 125,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 122,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4092,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 126,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4013,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 128,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4090,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 256,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 246,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 251,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 257,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8190,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 255,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "near": {
+     "additional": 212,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 7969,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 244,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 126,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4013,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 277,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8163,
+     "stock": 2
+    }
+   }
+  },
+  "plan_bytes": 97,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "first",
+  "targets": {
+   "chosen": 1,
+   "deleted": 2,
+   "stock": 2
+  }
+ },
+ "P09": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 3,
+  "insert_blocks": 0,
+  "language": "Rust",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 422,
+    "size": 13768,
+    "stock": 1
+   }
+  ],
+  "observations": {
+   "before": 7,
+   "primary": 12,
+   "stock": 12,
+   "trial": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 59,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2026,
+     "stock": 1
+    },
+    "near": {
+     "additional": 58,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 17,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2039,
+     "stock": 1
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2079,
+     "stock": 1
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2079,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 43,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4086,
+     "stock": 1
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2079,
+     "stock": 1
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2079,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 60,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8189,
+     "stock": 1
+    }
+   }
+  },
+  "plan_bytes": 67,
+  "rounds": 1,
+  "same_patch": true,
+  "stage": "first",
+  "targets": {
+   "chosen": 1,
+   "deleted": 1,
+   "stock": 1
+  }
+ },
+ "P10": {
+  "blocks": 2,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 1,
+  "language": "Rust",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 2,
+    "deleted": 2,
+    "positions": 17,
+    "size": 1241,
+    "stock": 2
+   },
+   {
+    "calls": 2,
+    "chosen": 2,
+    "deleted": 2,
+    "positions": 270,
+    "size": 9495,
+    "stock": 4
+   }
+  ],
+  "observations": {
+   "before": 7,
+   "primary": 12,
+   "stock": 12,
+   "trial": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 47,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 51,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 55,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 37,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 36,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2047,
+     "stock": 2
+    },
+    "near": {
+     "additional": 64,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 3
+    },
+    "plain": {
+     "additional": 57,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2045,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 55,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 59,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2015,
+     "stock": 2
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 120,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 3
+    },
+    "balanced": {
+     "additional": 108,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4094,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 111,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 87,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 77,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "near": {
+     "additional": 140,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 4
+    },
+    "plain": {
+     "additional": 119,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 111,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 117,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4082,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 240,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 4
+    },
+    "balanced": {
+     "additional": 240,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 246,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 209,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8190,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 169,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "near": {
+     "additional": 255,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 4
+    },
+    "plain": {
+     "additional": 283,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8188,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 246,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 257,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8173,
+     "stock": 4
+    }
+   }
+  },
+  "plan_bytes": 97,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "first",
+  "targets": {
+   "chosen": 2,
+   "deleted": 2,
+   "stock": 4
+  }
+ },
+ "P11": {
+  "blocks": 18,
+  "changes": 4,
+  "fallback": 0,
+  "full": 8,
+  "insert_blocks": 1,
+  "language": "Rust",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 5,
+    "size": 336,
+    "stock": 0
+   },
+   {
+    "calls": 3,
+    "chosen": 8,
+    "deleted": 28,
+    "positions": 266,
+    "size": 12088,
+    "stock": 29
+   },
+   {
+    "calls": 7,
+    "chosen": 8,
+    "deleted": 30,
+    "positions": 751,
+    "size": 18722,
+    "stock": 32
+   },
+   {
+    "calls": 2,
+    "chosen": 8,
+    "deleted": 30,
+    "positions": 867,
+    "size": 5119,
+    "stock": 32
+   },
+   {
+    "calls": 2,
+    "chosen": 8,
+    "deleted": 30,
+    "positions": 921,
+    "size": 1759,
+    "stock": 32
+   }
+  ],
+  "observations": {
+   "before": 4,
+   "primary": 12,
+   "stock": 12,
+   "trial": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 44,
+     "chosen": 4,
+     "deleted": 21,
+     "size": 2048,
+     "stock": 21
+    },
+    "balanced": {
+     "additional": 47,
+     "chosen": 3,
+     "deleted": 21,
+     "size": 2048,
+     "stock": 21
+    },
+    "branch": {
+     "additional": 46,
+     "chosen": 5,
+     "deleted": 24,
+     "size": 2045,
+     "stock": 24
+    },
+    "flat": {
+     "additional": 41,
+     "chosen": 3,
+     "deleted": 21,
+     "size": 2048,
+     "stock": 21
+    },
+    "issue": {
+     "additional": 36,
+     "chosen": 8,
+     "deleted": 11,
+     "size": 2047,
+     "stock": 11
+    },
+    "near": {
+     "additional": 54,
+     "chosen": 8,
+     "deleted": 14,
+     "size": 2044,
+     "stock": 14
+    },
+    "plain": {
+     "additional": 65,
+     "chosen": 4,
+     "deleted": 7,
+     "size": 2048,
+     "stock": 7
+    },
+    "primary": {
+     "additional": 46,
+     "chosen": 5,
+     "deleted": 24,
+     "size": 2045,
+     "stock": 24
+    },
+    "ranges": {
+     "additional": 51,
+     "chosen": 6,
+     "deleted": 8,
+     "size": 2039,
+     "stock": 8
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 103,
+     "chosen": 8,
+     "deleted": 28,
+     "size": 4093,
+     "stock": 28
+    },
+    "balanced": {
+     "additional": 104,
+     "chosen": 7,
+     "deleted": 27,
+     "size": 4094,
+     "stock": 27
+    },
+    "branch": {
+     "additional": 107,
+     "chosen": 8,
+     "deleted": 28,
+     "size": 4096,
+     "stock": 28
+    },
+    "flat": {
+     "additional": 103,
+     "chosen": 5,
+     "deleted": 24,
+     "size": 4095,
+     "stock": 24
+    },
+    "issue": {
+     "additional": 90,
+     "chosen": 8,
+     "deleted": 12,
+     "size": 4095,
+     "stock": 12
+    },
+    "near": {
+     "additional": 111,
+     "chosen": 8,
+     "deleted": 14,
+     "size": 4095,
+     "stock": 14
+    },
+    "plain": {
+     "additional": 117,
+     "chosen": 8,
+     "deleted": 14,
+     "size": 4096,
+     "stock": 14
+    },
+    "primary": {
+     "additional": 107,
+     "chosen": 8,
+     "deleted": 28,
+     "size": 4096,
+     "stock": 28
+    },
+    "ranges": {
+     "additional": 105,
+     "chosen": 8,
+     "deleted": 14,
+     "size": 4071,
+     "stock": 14
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 222,
+     "chosen": 8,
+     "deleted": 29,
+     "size": 8192,
+     "stock": 30
+    },
+    "balanced": {
+     "additional": 226,
+     "chosen": 8,
+     "deleted": 29,
+     "size": 8192,
+     "stock": 31
+    },
+    "branch": {
+     "additional": 229,
+     "chosen": 8,
+     "deleted": 29,
+     "size": 8187,
+     "stock": 31
+    },
+    "flat": {
+     "additional": 229,
+     "chosen": 8,
+     "deleted": 29,
+     "size": 8192,
+     "stock": 31
+    },
+    "issue": {
+     "additional": 212,
+     "chosen": 8,
+     "deleted": 13,
+     "size": 8192,
+     "stock": 13
+    },
+    "near": {
+     "additional": 236,
+     "chosen": 8,
+     "deleted": 14,
+     "size": 8189,
+     "stock": 14
+    },
+    "plain": {
+     "additional": 234,
+     "chosen": 8,
+     "deleted": 26,
+     "size": 8191,
+     "stock": 28
+    },
+    "primary": {
+     "additional": 229,
+     "chosen": 8,
+     "deleted": 29,
+     "size": 8187,
+     "stock": 31
+    },
+    "ranges": {
+     "additional": 236,
+     "chosen": 8,
+     "deleted": 15,
+     "size": 8181,
+     "stock": 15
+    }
+   }
+  },
+  "plan_bytes": 159,
+  "rounds": 5,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 8,
+   "deleted": 30,
+   "stock": 32
+  }
+ },
+ "P12": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 3,
+  "insert_blocks": 0,
+  "language": "Rust",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 470,
+    "size": 19672,
+    "stock": 1
+   }
+  ],
+  "observations": {
+   "before": 7,
+   "primary": 12,
+   "stock": 12,
+   "trial": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 49,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2046,
+     "stock": 1
+    },
+    "near": {
+     "additional": 72,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 44,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2045,
+     "stock": 1
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 107,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4094,
+     "stock": 1
+    },
+    "near": {
+     "additional": 136,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4093,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 90,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 1
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 225,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "near": {
+     "additional": 164,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 5047,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 0,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 0,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 189,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8177,
+     "stock": 1
+    }
+   }
+  },
+  "plan_bytes": 92,
+  "rounds": 1,
+  "same_patch": true,
+  "stage": "first",
+  "targets": {
+   "chosen": 1,
+   "deleted": 1,
+   "stock": 1
+  }
+ },
+ "P13": {
+  "blocks": 4,
+  "changes": 1,
+  "fallback": 0,
+  "full": 7,
+  "insert_blocks": 0,
+  "language": "JavaScript",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 2,
+    "positions": 7,
+    "size": 851,
+    "stock": 2
+   },
+   {
+    "calls": 4,
+    "chosen": 1,
+    "deleted": 10,
+    "positions": 518,
+    "size": 21684,
+    "stock": 10
+   },
+   {
+    "calls": 4,
+    "chosen": 1,
+    "deleted": 10,
+    "positions": 607,
+    "size": 3418,
+    "stock": 10
+   },
+   {
+    "calls": 2,
+    "chosen": 1,
+    "deleted": 10,
+    "positions": 688,
+    "size": 3426,
+    "stock": 10
+   },
+   {
+    "calls": 1,
+    "chosen": 1,
+    "deleted": 10,
+    "positions": 689,
+    "size": 395,
+    "stock": 10
+   }
+  ],
+  "observations": {
+   "before": 9,
+   "primary": 20,
+   "secondary": 12,
+   "stock": 20,
+   "stock_extra": 12,
+   "trial": 20,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 42,
+     "chosen": 0,
+     "deleted": 8,
+     "size": 2047,
+     "stock": 8
+    },
+    "balanced": {
+     "additional": 42,
+     "chosen": 0,
+     "deleted": 6,
+     "size": 2043,
+     "stock": 6
+    },
+    "branch": {
+     "additional": 47,
+     "chosen": 0,
+     "deleted": 8,
+     "size": 2044,
+     "stock": 8
+    },
+    "flat": {
+     "additional": 27,
+     "chosen": 0,
+     "deleted": 4,
+     "size": 2048,
+     "stock": 4
+    },
+    "issue": {
+     "additional": 35,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "near": {
+     "additional": 42,
+     "chosen": 0,
+     "deleted": 9,
+     "size": 2046,
+     "stock": 9
+    },
+    "plain": {
+     "additional": 32,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 47,
+     "chosen": 0,
+     "deleted": 8,
+     "size": 2044,
+     "stock": 8
+    },
+    "ranges": {
+     "additional": 39,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 2021,
+     "stock": 2
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 81,
+     "chosen": 0,
+     "deleted": 9,
+     "size": 4096,
+     "stock": 9
+    },
+    "balanced": {
+     "additional": 84,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4092,
+     "stock": 10
+    },
+    "branch": {
+     "additional": 83,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4091,
+     "stock": 10
+    },
+    "flat": {
+     "additional": 64,
+     "chosen": 0,
+     "deleted": 9,
+     "size": 4096,
+     "stock": 9
+    },
+    "issue": {
+     "additional": 92,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "near": {
+     "additional": 100,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4096,
+     "stock": 10
+    },
+    "plain": {
+     "additional": 70,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 83,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 4091,
+     "stock": 10
+    },
+    "ranges": {
+     "additional": 78,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 4081,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 164,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8192,
+     "stock": 10
+    },
+    "balanced": {
+     "additional": 197,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8188,
+     "stock": 10
+    },
+    "branch": {
+     "additional": 194,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8191,
+     "stock": 10
+    },
+    "flat": {
+     "additional": 150,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8192,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 217,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "near": {
+     "additional": 200,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8187,
+     "stock": 10
+    },
+    "plain": {
+     "additional": 133,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 194,
+     "chosen": 1,
+     "deleted": 10,
+     "size": 8191,
+     "stock": 10
+    },
+    "ranges": {
+     "additional": 172,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 8183,
+     "stock": 2
+    }
+   }
+  },
+  "plan_bytes": 123,
+  "rounds": 5,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 1,
+   "deleted": 10,
+   "stock": 10
+  }
+ },
+ "P14": {
+  "blocks": 2,
+  "changes": 2,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "JavaScript",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 2,
+    "deleted": 0,
+    "positions": 2,
+    "size": 2284,
+    "stock": 0
+   },
+   {
+    "calls": 5,
+    "chosen": 2,
+    "deleted": 2,
+    "positions": 109,
+    "size": 4070,
+    "stock": 2
+   }
+  ],
+  "observations": {
+   "before": 12,
+   "primary": 20,
+   "secondary": 12,
+   "stock": 20,
+   "stock_extra": 12,
+   "trial": 20,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 30,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 36,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 49,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 2047,
+     "stock": 0
+    },
+    "near": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 42,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 49,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2042,
+     "stock": 2
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 74,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4094,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 69,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4094,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 104,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "near": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 92,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 118,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 167,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 159,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 214,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 7701,
+     "stock": 2
+    },
+    "near": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 198,
+     "chosen": 2,
+     "deleted": 0,
+     "size": 8183,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 56,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 157,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 5453,
+     "stock": 2
+    }
+   }
+  },
+  "plan_bytes": 110,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "first",
+  "targets": {
+   "chosen": 2,
+   "deleted": 2,
+   "stock": 2
+  }
+ },
+ "P15": {
+  "blocks": 8,
+  "changes": 4,
+  "fallback": 0,
+  "full": 6,
+  "insert_blocks": 1,
+  "language": "JavaScript",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 0,
+    "size": 384,
+    "stock": 0
+   },
+   {
+    "calls": 10,
+    "chosen": 4,
+    "deleted": 9,
+    "positions": 240,
+    "size": 11250,
+    "stock": 11
+   },
+   {
+    "calls": 3,
+    "chosen": 4,
+    "deleted": 9,
+    "positions": 269,
+    "size": 2988,
+    "stock": 11
+   }
+  ],
+  "observations": {
+   "before": 8,
+   "primary": 20,
+   "secondary": 12,
+   "stock": 20,
+   "stock_extra": 12,
+   "trial": 20,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 31,
+     "chosen": 3,
+     "deleted": 4,
+     "size": 2048,
+     "stock": 5
+    },
+    "balanced": {
+     "additional": 40,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 2048,
+     "stock": 5
+    },
+    "branch": {
+     "additional": 35,
+     "chosen": 3,
+     "deleted": 2,
+     "size": 2045,
+     "stock": 3
+    },
+    "flat": {
+     "additional": 31,
+     "chosen": 2,
+     "deleted": 1,
+     "size": 2045,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 30,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 48,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2032,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 35,
+     "chosen": 3,
+     "deleted": 2,
+     "size": 2045,
+     "stock": 3
+    },
+    "ranges": {
+     "additional": 47,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2042,
+     "stock": 1
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 85,
+     "chosen": 3,
+     "deleted": 6,
+     "size": 4095,
+     "stock": 7
+    },
+    "balanced": {
+     "additional": 86,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 4093,
+     "stock": 5
+    },
+    "branch": {
+     "additional": 87,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 4093,
+     "stock": 5
+    },
+    "flat": {
+     "additional": 81,
+     "chosen": 3,
+     "deleted": 5,
+     "size": 4093,
+     "stock": 7
+    },
+    "issue": {
+     "additional": 69,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 2
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 93,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4093,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 87,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 4093,
+     "stock": 5
+    },
+    "ranges": {
+     "additional": 90,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4080,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 185,
+     "chosen": 4,
+     "deleted": 9,
+     "size": 8190,
+     "stock": 11
+    },
+    "balanced": {
+     "additional": 175,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 8192,
+     "stock": 6
+    },
+    "branch": {
+     "additional": 175,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 8192,
+     "stock": 6
+    },
+    "flat": {
+     "additional": 176,
+     "chosen": 3,
+     "deleted": 8,
+     "size": 8192,
+     "stock": 10
+    },
+    "issue": {
+     "additional": 167,
+     "chosen": 2,
+     "deleted": 5,
+     "size": 8187,
+     "stock": 5
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 176,
+     "chosen": 3,
+     "deleted": 6,
+     "size": 8179,
+     "stock": 8
+    },
+    "primary": {
+     "additional": 175,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 8192,
+     "stock": 6
+    },
+    "ranges": {
+     "additional": 172,
+     "chosen": 2,
+     "deleted": 5,
+     "size": 7578,
+     "stock": 5
+    }
+   }
+  },
+  "plan_bytes": 148,
+  "rounds": 3,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 4,
+   "deleted": 9,
+   "stock": 11
+  }
+ },
+ "P16": {
+  "blocks": 11,
+  "changes": 5,
+  "fallback": 0,
+  "full": 6,
+  "insert_blocks": 2,
+  "language": "JavaScript",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 0,
+    "size": 100,
+    "stock": 0
+   },
+   {
+    "calls": 4,
+    "chosen": 47,
+    "deleted": 79,
+    "positions": 650,
+    "size": 19670,
+    "stock": 83
+   },
+   {
+    "calls": 2,
+    "chosen": 47,
+    "deleted": 79,
+    "positions": 687,
+    "size": 1191,
+    "stock": 83
+   }
+  ],
+  "observations": {
+   "before": 5,
+   "primary": 20,
+   "secondary": 12,
+   "stock": 20,
+   "stock_extra": 12,
+   "trial": 20,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 50,
+     "chosen": 6,
+     "deleted": 8,
+     "size": 2046,
+     "stock": 9
+    },
+    "balanced": {
+     "additional": 65,
+     "chosen": 15,
+     "deleted": 18,
+     "size": 2045,
+     "stock": 20
+    },
+    "branch": {
+     "additional": 58,
+     "chosen": 17,
+     "deleted": 21,
+     "size": 2046,
+     "stock": 23
+    },
+    "flat": {
+     "additional": 41,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 48,
+     "chosen": 0,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 85,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 58,
+     "chosen": 17,
+     "deleted": 21,
+     "size": 2046,
+     "stock": 23
+    },
+    "ranges": {
+     "additional": 61,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2031,
+     "stock": 1
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 99,
+     "chosen": 18,
+     "deleted": 24,
+     "size": 4096,
+     "stock": 26
+    },
+    "balanced": {
+     "additional": 138,
+     "chosen": 25,
+     "deleted": 32,
+     "size": 4096,
+     "stock": 34
+    },
+    "branch": {
+     "additional": 142,
+     "chosen": 32,
+     "deleted": 40,
+     "size": 4095,
+     "stock": 42
+    },
+    "flat": {
+     "additional": 96,
+     "chosen": 8,
+     "deleted": 11,
+     "size": 4096,
+     "stock": 12
+    },
+    "issue": {
+     "additional": 107,
+     "chosen": 0,
+     "deleted": 6,
+     "size": 4096,
+     "stock": 6
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 179,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4094,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 142,
+     "chosen": 32,
+     "deleted": 40,
+     "size": 4095,
+     "stock": 42
+    },
+    "ranges": {
+     "additional": 125,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4089,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 252,
+     "chosen": 38,
+     "deleted": 51,
+     "size": 8192,
+     "stock": 53
+    },
+    "balanced": {
+     "additional": 285,
+     "chosen": 46,
+     "deleted": 68,
+     "size": 8192,
+     "stock": 70
+    },
+    "branch": {
+     "additional": 284,
+     "chosen": 47,
+     "deleted": 65,
+     "size": 8190,
+     "stock": 67
+    },
+    "flat": {
+     "additional": 251,
+     "chosen": 23,
+     "deleted": 34,
+     "size": 8192,
+     "stock": 36
+    },
+    "issue": {
+     "additional": 229,
+     "chosen": 0,
+     "deleted": 6,
+     "size": 8192,
+     "stock": 6
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 278,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8188,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 284,
+     "chosen": 47,
+     "deleted": 65,
+     "size": 8190,
+     "stock": 67
+    },
+    "ranges": {
+     "additional": 264,
+     "chosen": 1,
+     "deleted": 6,
+     "size": 8179,
+     "stock": 8
+    }
+   }
+  },
+  "plan_bytes": 161,
+  "rounds": 3,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 47,
+   "deleted": 79,
+   "stock": 83
+  }
+ },
+ "P17": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "JavaScript",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 5,
+    "size": 539,
+    "stock": 0
+   },
+   {
+    "calls": 2,
+    "chosen": 2,
+    "deleted": 2,
+    "positions": 758,
+    "size": 25864,
+    "stock": 2
+   }
+  ],
+  "observations": {
+   "before": 9,
+   "primary": 20,
+   "secondary": 12,
+   "stock": 20,
+   "stock_extra": 12,
+   "trial": 20,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 62,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 66,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2047,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 65,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 65,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 38,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2046,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 62,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 65,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 70,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2044,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 122,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 132,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4094,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 127,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 132,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 101,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "near": {
+     "additional": 120,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4093,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 87,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2856,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 127,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 145,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4063,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 251,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 250,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 255,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 251,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8188,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 235,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8192,
+     "stock": 0
+    },
+    "near": {
+     "additional": 245,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8191,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 87,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2856,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 255,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 314,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 8186,
+     "stock": 2
+    }
+   }
+  },
+  "plan_bytes": 140,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 2,
+   "deleted": 2,
+   "stock": 2
+  }
+ },
+ "P18": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "JavaScript",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 15,
+    "size": 1338,
+    "stock": 1
+   },
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 483,
+    "size": 16147,
+    "stock": 1
+   }
+  ],
+  "observations": {
+   "before": 9,
+   "primary": 20,
+   "secondary": 12,
+   "stock": 20,
+   "stock_extra": 12,
+   "trial": 20,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 37,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 61,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 61,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 46,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 39,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2046,
+     "stock": 1
+    },
+    "near": {
+     "additional": 49,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 74,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2044,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 61,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 61,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2039,
+     "stock": 1
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 103,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 140,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4094,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 138,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 106,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 89,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 1
+    },
+    "near": {
+     "additional": 108,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 125,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 138,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 131,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4085,
+     "stock": 1
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 232,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 231,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 6700,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 231,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 6700,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 225,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 201,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "near": {
+     "additional": 227,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 236,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8188,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 231,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 6700,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 273,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    }
+   }
+  },
+  "plan_bytes": 72,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "first",
+  "targets": {
+   "chosen": 1,
+   "deleted": 1,
+   "stock": 1
+  }
+ },
+ "P19": {
+  "blocks": 13,
+  "changes": 12,
+  "fallback": 0,
+  "full": 5,
+  "insert_blocks": 0,
+  "language": "Python",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 2,
+    "deleted": 2,
+    "positions": 3,
+    "size": 431,
+    "stock": 2
+   },
+   {
+    "calls": 5,
+    "chosen": 12,
+    "deleted": 13,
+    "positions": 678,
+    "size": 26879,
+    "stock": 13
+   }
+  ],
+  "observations": {
+   "before": 3,
+   "primary": 12,
+   "secondary": 12,
+   "stock": 12,
+   "stock_extra": 12,
+   "trial": 12,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 41,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 2047,
+     "stock": 12
+    },
+    "balanced": {
+     "additional": 53,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 2045,
+     "stock": 12
+    },
+    "branch": {
+     "additional": 44,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 2047,
+     "stock": 12
+    },
+    "flat": {
+     "additional": 42,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 2048,
+     "stock": 12
+    },
+    "issue": {
+     "additional": 49,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 2048,
+     "stock": 3
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2046,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 66,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2039,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 44,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 2047,
+     "stock": 12
+    },
+    "ranges": {
+     "additional": 60,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 2
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 107,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 4096,
+     "stock": 12
+    },
+    "balanced": {
+     "additional": 105,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 4095,
+     "stock": 12
+    },
+    "branch": {
+     "additional": 107,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 4095,
+     "stock": 12
+    },
+    "flat": {
+     "additional": 112,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 4093,
+     "stock": 12
+    },
+    "issue": {
+     "additional": 97,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 4094,
+     "stock": 3
+    },
+    "near": {
+     "additional": 118,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 116,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 4093,
+     "stock": 4
+    },
+    "primary": {
+     "additional": 107,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 4095,
+     "stock": 12
+    },
+    "ranges": {
+     "additional": 127,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 4070,
+     "stock": 3
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 206,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "balanced": {
+     "additional": 203,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "branch": {
+     "additional": 205,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "flat": {
+     "additional": 212,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "issue": {
+     "additional": 212,
+     "chosen": 3,
+     "deleted": 3,
+     "size": 8192,
+     "stock": 3
+    },
+    "near": {
+     "additional": 161,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 5915,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 215,
+     "chosen": 6,
+     "deleted": 6,
+     "size": 8188,
+     "stock": 6
+    },
+    "primary": {
+     "additional": 205,
+     "chosen": 12,
+     "deleted": 12,
+     "size": 8192,
+     "stock": 12
+    },
+    "ranges": {
+     "additional": 234,
+     "chosen": 4,
+     "deleted": 4,
+     "size": 8188,
+     "stock": 4
+    }
+   }
+  },
+  "plan_bytes": 190,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 12,
+   "deleted": 13,
+   "stock": 13
+  }
+ },
+ "P20": {
+  "blocks": 4,
+  "changes": 0,
+  "fallback": 1,
+  "full": 9,
+  "insert_blocks": 3,
+  "language": "Python",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 0,
+    "size": 295,
+    "stock": 0
+   },
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 1,
+    "positions": 1414,
+    "size": 64456,
+    "stock": 6
+   },
+   {
+    "calls": 6,
+    "chosen": 0,
+    "deleted": 1,
+    "positions": 2152,
+    "size": 30066,
+    "stock": 6
+   },
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 1,
+    "positions": 2417,
+    "size": 9345,
+    "stock": 6
+   },
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 1,
+    "positions": 2628,
+    "size": 8487,
+    "stock": 6
+   },
+   {
+    "calls": 2,
+    "chosen": 0,
+    "deleted": 1,
+    "positions": 2729,
+    "size": 3461,
+    "stock": 6
+   }
+  ],
+  "observations": {
+   "before": 5,
+   "primary": 12,
+   "secondary": 12,
+   "stock": 12,
+   "stock_extra": 12,
+   "trial": 5,
+   "trial_extra": 4
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 39,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2047,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 53,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "branch": {
+     "additional": 47,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 30,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 37,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 46,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 54,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 63,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2043,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 103,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4093,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 109,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "branch": {
+     "additional": 106,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 88,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 82,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4094,
+     "stock": 0
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 89,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 106,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 134,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4057,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 205,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 215,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8188,
+     "stock": 0
+    },
+    "branch": {
+     "additional": 206,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8188,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 183,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8192,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 174,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 0
+    },
+    "near": {
+     "additional": 0,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 0,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 172,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8187,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 209,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8188,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 256,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 0
+    }
+   }
+  },
+  "plan_bytes": 170,
+  "rounds": 6,
+  "same_patch": false,
+  "stage": "none",
+  "targets": {
+   "chosen": 0,
+   "deleted": 1,
+   "stock": 6
+  }
+ },
+ "P21": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 1,
+  "language": "Python",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 6,
+    "size": 921,
+    "stock": 0
+   },
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 0,
+    "positions": 1570,
+    "size": 63428,
+    "stock": 2
+   }
+  ],
+  "observations": {
+   "before": 5,
+   "primary": 12,
+   "secondary": 12,
+   "stock": 12,
+   "stock_extra": 12,
+   "trial": 12,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 31,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "balanced": {
+     "additional": 46,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "branch": {
+     "additional": 48,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 33,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2047,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 39,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2046,
+     "stock": 0
+    },
+    "near": {
+     "additional": 55,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 47,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2031,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 48,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 61,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2036,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 70,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "balanced": {
+     "additional": 101,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4093,
+     "stock": 0
+    },
+    "branch": {
+     "additional": 102,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 65,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 88,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "near": {
+     "additional": 105,
+     "chosen": 1,
+     "deleted": 0,
+     "size": 4094,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 103,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4088,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 102,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 125,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 172,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 0
+    },
+    "balanced": {
+     "additional": 217,
+     "chosen": 1,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 216,
+     "chosen": 1,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 168,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 207,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8192,
+     "stock": 0
+    },
+    "near": {
+     "additional": 236,
+     "chosen": 1,
+     "deleted": 0,
+     "size": 8190,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 200,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8189,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 216,
+     "chosen": 1,
+     "deleted": 0,
+     "size": 8191,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 236,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8187,
+     "stock": 0
+    }
+   }
+  },
+  "plan_bytes": 130,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 1,
+   "deleted": 0,
+   "stock": 2
+  }
+ },
+ "P22": {
+  "blocks": 5,
+  "changes": 2,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 2,
+  "language": "Python",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 11,
+    "size": 1154,
+    "stock": 2
+   },
+   {
+    "calls": 4,
+    "chosen": 2,
+    "deleted": 3,
+    "positions": 1461,
+    "size": 64475,
+    "stock": 7
+   }
+  ],
+  "observations": {
+   "before": 4,
+   "primary": 12,
+   "secondary": 12,
+   "stock": 12,
+   "stock_extra": 12,
+   "trial": 12,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 37,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 3
+    },
+    "balanced": {
+     "additional": 53,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 2048,
+     "stock": 5
+    },
+    "branch": {
+     "additional": 50,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 2048,
+     "stock": 5
+    },
+    "flat": {
+     "additional": 43,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 2044,
+     "stock": 3
+    },
+    "issue": {
+     "additional": 33,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2044,
+     "stock": 2
+    },
+    "near": {
+     "additional": 55,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 2048,
+     "stock": 4
+    },
+    "plain": {
+     "additional": 53,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 50,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 2048,
+     "stock": 5
+    },
+    "ranges": {
+     "additional": 51,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2030,
+     "stock": 2
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 94,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 4094,
+     "stock": 4
+    },
+    "balanced": {
+     "additional": 93,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 4093,
+     "stock": 5
+    },
+    "branch": {
+     "additional": 96,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 4095,
+     "stock": 5
+    },
+    "flat": {
+     "additional": 90,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 4094,
+     "stock": 5
+    },
+    "issue": {
+     "additional": 88,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4093,
+     "stock": 2
+    },
+    "near": {
+     "additional": 103,
+     "chosen": 2,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 4
+    },
+    "plain": {
+     "additional": 99,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 96,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 4095,
+     "stock": 5
+    },
+    "ranges": {
+     "additional": 108,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4073,
+     "stock": 2
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 182,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 8188,
+     "stock": 5
+    },
+    "balanced": {
+     "additional": 195,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 8191,
+     "stock": 5
+    },
+    "branch": {
+     "additional": 193,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 8191,
+     "stock": 5
+    },
+    "flat": {
+     "additional": 190,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 8189,
+     "stock": 5
+    },
+    "issue": {
+     "additional": 176,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8190,
+     "stock": 2
+    },
+    "near": {
+     "additional": 189,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 8190,
+     "stock": 5
+    },
+    "plain": {
+     "additional": 183,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8189,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 193,
+     "chosen": 2,
+     "deleted": 3,
+     "size": 8191,
+     "stock": 5
+    },
+    "ranges": {
+     "additional": 198,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8150,
+     "stock": 2
+    }
+   }
+  },
+  "plan_bytes": 164,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 2,
+   "deleted": 3,
+   "stock": 7
+  }
+ },
+ "P23": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "Python",
+  "native": [
+   {
+    "calls": 3,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 3,
+    "size": 394,
+    "stock": 0
+   },
+   {
+    "calls": 3,
+    "chosen": 1,
+    "deleted": 2,
+    "positions": 809,
+    "size": 26313,
+    "stock": 2
+   }
+  ],
+  "observations": {
+   "before": 6,
+   "primary": 12,
+   "secondary": 12,
+   "stock": 12,
+   "stock_extra": 12,
+   "trial": 12,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 52,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "balanced": {
+     "additional": 47,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2047,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 47,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2046,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 50,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 45,
+     "chosen": 0,
+     "deleted": 1,
+     "size": 2048,
+     "stock": 1
+    },
+    "near": {
+     "additional": 60,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 71,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2046,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 47,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 2046,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 70,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2042,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 115,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 99,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4094,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 98,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 115,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4094,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 104,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4096,
+     "stock": 2
+    },
+    "near": {
+     "additional": 121,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 127,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4093,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 98,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4095,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 146,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4087,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 243,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "balanced": {
+     "additional": 224,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8190,
+     "stock": 2
+    },
+    "branch": {
+     "additional": 230,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "flat": {
+     "additional": 237,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "issue": {
+     "additional": 215,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    },
+    "near": {
+     "additional": 143,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 4956,
+     "stock": 2
+    },
+    "plain": {
+     "additional": 241,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "primary": {
+     "additional": 230,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8189,
+     "stock": 2
+    },
+    "ranges": {
+     "additional": 293,
+     "chosen": 1,
+     "deleted": 2,
+     "size": 8192,
+     "stock": 2
+    }
+   }
+  },
+  "plan_bytes": 87,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 1,
+   "deleted": 2,
+   "stock": 2
+  }
+ },
+ "P24": {
+  "blocks": 1,
+  "changes": 1,
+  "fallback": 0,
+  "full": 4,
+  "insert_blocks": 0,
+  "language": "Python",
+  "native": [
+   {
+    "calls": 2,
+    "chosen": 0,
+    "deleted": 0,
+    "positions": 9,
+    "size": 1217,
+    "stock": 0
+   },
+   {
+    "calls": 2,
+    "chosen": 1,
+    "deleted": 1,
+    "positions": 311,
+    "size": 12875,
+    "stock": 1
+   }
+  ],
+  "observations": {
+   "before": 5,
+   "primary": 12,
+   "secondary": 12,
+   "stock": 12,
+   "stock_extra": 12,
+   "trial": 12,
+   "trial_extra": 12
+  },
+  "packets": {
+   "2048": {
+    "all": {
+     "additional": 47,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "balanced": {
+     "additional": 48,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "branch": {
+     "additional": 46,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "flat": {
+     "additional": 47,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2046,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 54,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "near": {
+     "additional": 46,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2045,
+     "stock": 0
+    },
+    "plain": {
+     "additional": 53,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2047,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 46,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2048,
+     "stock": 0
+    },
+    "ranges": {
+     "additional": 49,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 2031,
+     "stock": 0
+    }
+   },
+   "4096": {
+    "all": {
+     "additional": 99,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "balanced": {
+     "additional": 100,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4095,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 98,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 101,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "issue": {
+     "additional": 105,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4096,
+     "stock": 0
+    },
+    "near": {
+     "additional": 94,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4093,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 105,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4095,
+     "stock": 0
+    },
+    "primary": {
+     "additional": 98,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 4096,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 103,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 4055,
+     "stock": 0
+    }
+   },
+   "8192": {
+    "all": {
+     "additional": 206,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8189,
+     "stock": 1
+    },
+    "balanced": {
+     "additional": 199,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "branch": {
+     "additional": 198,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    },
+    "flat": {
+     "additional": 207,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8189,
+     "stock": 1
+    },
+    "issue": {
+     "additional": 210,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8190,
+     "stock": 1
+    },
+    "near": {
+     "additional": 190,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8191,
+     "stock": 1
+    },
+    "plain": {
+     "additional": 191,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8172,
+     "stock": 1
+    },
+    "primary": {
+     "additional": 198,
+     "chosen": 1,
+     "deleted": 1,
+     "size": 8192,
+     "stock": 1
+    },
+    "ranges": {
+     "additional": 217,
+     "chosen": 0,
+     "deleted": 0,
+     "size": 8175,
+     "stock": 0
+    }
+   }
+  },
+  "plan_bytes": 76,
+  "rounds": 2,
+  "same_patch": false,
+  "stage": "extension",
+  "targets": {
+   "chosen": 1,
+   "deleted": 1,
+   "stock": 1
+  }
+ }
+}

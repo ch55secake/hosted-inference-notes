@@ -1,0 +1,8558 @@
+{
+ "P01": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 2880,
+     "bytes": 6940,
+     "files": 5,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 1,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 2893,
+     "bytes": 6997,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 3,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 2888,
+     "bytes": 6982,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 4,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3626,
+     "bytes": 8766,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 2,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 2880,
+     "bytes": 6940,
+     "files": 5,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 1,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 2893,
+     "bytes": 6997,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 3,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 2888,
+     "bytes": 6982,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 4,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3626,
+     "bytes": 8766,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 2,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 2901,
+     "bytes": 7103,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 5,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 2901,
+     "bytes": 7103,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 5,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 2901,
+     "bytes": 7103,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 5,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3648,
+     "bytes": 8911,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 6,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 2901,
+     "bytes": 7103,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 5,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 2901,
+     "bytes": 7103,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 5,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 2901,
+     "bytes": 7103,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 5,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3648,
+     "bytes": 8911,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 6,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 1819,
+     "bytes": 4116,
+     "files": 4,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 7,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1837,
+     "bytes": 4197,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 9,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1825,
+     "bytes": 4134,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 10,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 2349,
+     "bytes": 5510,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 8,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1819,
+     "bytes": 4116,
+     "files": 4,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 7,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1837,
+     "bytes": 4197,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 9,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1825,
+     "bytes": 4134,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 10,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 2349,
+     "bytes": 5510,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 8,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 3058,
+     "bytes": 7397,
+     "files": 5,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 11,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 3074,
+     "bytes": 7423,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 13,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 3064,
+     "bytes": 7410,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 14,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3702,
+     "bytes": 8954,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 12,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 3058,
+     "bytes": 7397,
+     "files": 5,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 11,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 3074,
+     "bytes": 7423,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 13,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 3064,
+     "bytes": 7410,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 14,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3702,
+     "bytes": 8954,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 12,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 3332,
+     "bytes": 8218,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 15,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 3332,
+     "bytes": 8218,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 15,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 3332,
+     "bytes": 8218,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 15,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 4267,
+     "bytes": 10348,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 16,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 3332,
+     "bytes": 8218,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 15,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 3332,
+     "bytes": 8218,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 15,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 3332,
+     "bytes": 8218,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 15,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 4267,
+     "bytes": 10348,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 16,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 2921,
+     "bytes": 7157,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 17,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 2921,
+     "bytes": 7157,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 17,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 2921,
+     "bytes": 7157,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 17,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3668,
+     "bytes": 8965,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 18,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 2921,
+     "bytes": 7157,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 17,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 2921,
+     "bytes": 7157,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 17,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 2921,
+     "bytes": 7157,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 17,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 3668,
+     "bytes": 8965,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 18,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P02": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 347,
+     "bytes": 1168,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 19,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 347,
+     "bytes": 1168,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 19,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1168,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 19,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 684,
+     "bytes": 2111,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 20,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 347,
+     "bytes": 1168,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 19,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 347,
+     "bytes": 1168,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 19,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1168,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 19,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 684,
+     "bytes": 2111,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 20,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 347,
+     "bytes": 1150,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 21,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 347,
+     "bytes": 1150,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 21,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1150,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 21,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 684,
+     "bytes": 2093,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 22,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 347,
+     "bytes": 1150,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 21,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 347,
+     "bytes": 1150,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 21,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1150,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 21,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 684,
+     "bytes": 2093,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 22,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 368,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 23,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 368,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 23,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 368,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 23,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 604,
+     "bytes": 1792,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 24,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 368,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 23,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 368,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 23,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 368,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 23,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 604,
+     "bytes": 1792,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 24,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 347,
+     "bytes": 1160,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 25,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 347,
+     "bytes": 1160,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 25,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1160,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 25,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 684,
+     "bytes": 2103,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 26,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 347,
+     "bytes": 1160,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 25,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 347,
+     "bytes": 1160,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 25,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1160,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 25,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 684,
+     "bytes": 2103,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 26,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 385,
+     "bytes": 1250,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 27,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 385,
+     "bytes": 1250,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 27,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 385,
+     "bytes": 1250,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 27,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 621,
+     "bytes": 1866,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 28,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 385,
+     "bytes": 1250,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 27,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 385,
+     "bytes": 1250,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 27,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 385,
+     "bytes": 1250,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 27,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 621,
+     "bytes": 1866,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 28,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P03": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 253,
+     "bytes": 622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 29,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 253,
+     "bytes": 622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 29,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 253,
+     "bytes": 622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 29,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 679,
+     "bytes": 1655,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 30,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 253,
+     "bytes": 622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 29,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 253,
+     "bytes": 622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 29,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 253,
+     "bytes": 622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 29,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 679,
+     "bytes": 1655,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 30,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 250,
+     "bytes": 607,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 31,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 250,
+     "bytes": 607,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 31,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 250,
+     "bytes": 607,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 31,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 676,
+     "bytes": 1640,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 32,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 250,
+     "bytes": 607,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 31,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 250,
+     "bytes": 607,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 31,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 250,
+     "bytes": 607,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 31,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 676,
+     "bytes": 1640,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 32,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P04": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 125,
+     "bytes": 354,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 33,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 125,
+     "bytes": 354,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 33,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 125,
+     "bytes": 354,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 33,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 211,
+     "bytes": 538,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 34,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 125,
+     "bytes": 354,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 33,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 125,
+     "bytes": 354,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 33,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 125,
+     "bytes": 354,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 33,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 211,
+     "bytes": 538,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 34,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 64,
+     "bytes": 162,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 35,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 80,
+     "bytes": 210,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 37,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 71,
+     "bytes": 178,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 38,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 122,
+     "bytes": 315,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 36,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 64,
+     "bytes": 162,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 35,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 80,
+     "bytes": 210,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 37,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 71,
+     "bytes": 178,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 38,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 122,
+     "bytes": 315,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 36,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 142,
+     "bytes": 418,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 39,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 142,
+     "bytes": 418,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 39,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 142,
+     "bytes": 418,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 39,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 235,
+     "bytes": 630,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 40,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 142,
+     "bytes": 418,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 39,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 142,
+     "bytes": 418,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 39,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 142,
+     "bytes": 418,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 39,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 235,
+     "bytes": 630,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 40,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 112,
+     "bytes": 318,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 41,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 112,
+     "bytes": 318,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 41,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 112,
+     "bytes": 318,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 41,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 181,
+     "bytes": 491,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 42,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 112,
+     "bytes": 318,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 41,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 112,
+     "bytes": 318,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 41,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 112,
+     "bytes": 318,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 41,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 181,
+     "bytes": 491,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 42,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 156,
+     "bytes": 482,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 43,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 156,
+     "bytes": 482,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 43,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 156,
+     "bytes": 482,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 43,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 249,
+     "bytes": 694,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 44,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 156,
+     "bytes": 482,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 43,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 156,
+     "bytes": 482,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 43,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 156,
+     "bytes": 482,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 43,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 249,
+     "bytes": 694,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 44,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 114,
+     "bytes": 305,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 45,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 114,
+     "bytes": 305,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 45,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 114,
+     "bytes": 305,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 45,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 200,
+     "bytes": 489,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 46,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 114,
+     "bytes": 305,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 45,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 114,
+     "bytes": 305,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 45,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 114,
+     "bytes": 305,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 45,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 200,
+     "bytes": 489,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 46,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P05": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 255,
+     "bytes": 641,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 47,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 274,
+     "bytes": 689,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 49,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 264,
+     "bytes": 673,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 50,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 515,
+     "bytes": 1369,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 48,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 255,
+     "bytes": 641,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 47,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 274,
+     "bytes": 689,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 49,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 264,
+     "bytes": 673,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 50,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 515,
+     "bytes": 1369,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 48,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 434,
+     "bytes": 1167,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 51,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 434,
+     "bytes": 1167,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 51,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 434,
+     "bytes": 1167,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 51,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 689,
+     "bytes": 1834,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 52,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 434,
+     "bytes": 1167,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 51,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 434,
+     "bytes": 1167,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 51,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 434,
+     "bytes": 1167,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 51,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 689,
+     "bytes": 1834,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 52,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 417,
+     "bytes": 1126,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 53,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 417,
+     "bytes": 1126,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 53,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 417,
+     "bytes": 1126,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 53,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 691,
+     "bytes": 1895,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 54,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 417,
+     "bytes": 1126,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 53,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 417,
+     "bytes": 1126,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 53,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 417,
+     "bytes": 1126,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 53,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 691,
+     "bytes": 1895,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 54,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 459,
+     "bytes": 1246,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 55,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 459,
+     "bytes": 1246,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 55,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 459,
+     "bytes": 1246,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 55,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 697,
+     "bytes": 1946,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 56,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 459,
+     "bytes": 1246,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 55,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 459,
+     "bytes": 1246,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 55,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 459,
+     "bytes": 1246,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 55,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 697,
+     "bytes": 1946,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 56,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 500,
+     "bytes": 1372,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 57,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 500,
+     "bytes": 1372,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 57,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 500,
+     "bytes": 1372,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 57,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 749,
+     "bytes": 2103,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 58,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 500,
+     "bytes": 1372,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 57,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 500,
+     "bytes": 1372,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 57,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 500,
+     "bytes": 1372,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 57,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 749,
+     "bytes": 2103,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 58,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 497,
+     "bytes": 1313,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 59,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 497,
+     "bytes": 1313,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 59,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 497,
+     "bytes": 1313,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 59,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 728,
+     "bytes": 1926,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 60,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 497,
+     "bytes": 1313,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 59,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 497,
+     "bytes": 1313,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 59,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 497,
+     "bytes": 1313,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 59,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 728,
+     "bytes": 1926,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 60,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P06": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 334,
+     "bytes": 1018,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 61,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 373,
+     "bytes": 1120,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 63,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 340,
+     "bytes": 1025,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 64,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 528,
+     "bytes": 1565,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 62,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 334,
+     "bytes": 1018,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 61,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 373,
+     "bytes": 1120,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 63,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 340,
+     "bytes": 1025,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 64,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 528,
+     "bytes": 1565,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 62,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 329,
+     "bytes": 969,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 65,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 329,
+     "bytes": 969,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 65,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 329,
+     "bytes": 969,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 65,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 545,
+     "bytes": 1622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 66,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 329,
+     "bytes": 969,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 65,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 329,
+     "bytes": 969,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 65,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 329,
+     "bytes": 969,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 65,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 545,
+     "bytes": 1622,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 66,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 341,
+     "bytes": 1005,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 67,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 380,
+     "bytes": 1107,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 69,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1012,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 70,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 535,
+     "bytes": 1552,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 68,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 341,
+     "bytes": 1005,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 67,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 380,
+     "bytes": 1107,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 69,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 347,
+     "bytes": 1012,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 70,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 535,
+     "bytes": 1552,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 68,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 315,
+     "bytes": 922,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 71,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 315,
+     "bytes": 922,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 71,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 315,
+     "bytes": 922,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 71,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 531,
+     "bytes": 1575,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 72,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 315,
+     "bytes": 922,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 71,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 315,
+     "bytes": 922,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 71,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 315,
+     "bytes": 922,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 71,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 531,
+     "bytes": 1575,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 72,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 327,
+     "bytes": 980,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 73,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 327,
+     "bytes": 980,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 73,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 327,
+     "bytes": 980,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 73,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 543,
+     "bytes": 1633,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 74,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 327,
+     "bytes": 980,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 73,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 327,
+     "bytes": 980,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 73,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 327,
+     "bytes": 980,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 73,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 543,
+     "bytes": 1633,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 74,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 344,
+     "bytes": 1037,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 75,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 383,
+     "bytes": 1139,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 77,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 350,
+     "bytes": 1044,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 78,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 538,
+     "bytes": 1584,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 76,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 344,
+     "bytes": 1037,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 75,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 383,
+     "bytes": 1139,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 77,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 350,
+     "bytes": 1044,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 78,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 538,
+     "bytes": 1584,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 76,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P07": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 86,
+     "bytes": 231,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 79,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 86,
+     "bytes": 231,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 79,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 86,
+     "bytes": 231,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 79,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 178,
+     "bytes": 485,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 80,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 86,
+     "bytes": 231,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 79,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 86,
+     "bytes": 231,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 79,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 86,
+     "bytes": 231,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 79,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 178,
+     "bytes": 485,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 80,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P08": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 111,
+     "bytes": 390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 81,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 111,
+     "bytes": 390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 81,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 111,
+     "bytes": 390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 81,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 216,
+     "bytes": 819,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 82,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 111,
+     "bytes": 390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 81,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 111,
+     "bytes": 390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 81,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 111,
+     "bytes": 390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 81,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 216,
+     "bytes": 819,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 82,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 111,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 83,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 111,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 83,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 111,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 83,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 216,
+     "bytes": 817,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 84,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 111,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 83,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 111,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 83,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 111,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 83,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 216,
+     "bytes": 817,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 84,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P09": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 112,
+     "bytes": 243,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 85,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 112,
+     "bytes": 243,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 85,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 112,
+     "bytes": 243,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 85,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 196,
+     "bytes": 456,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 86,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 112,
+     "bytes": 243,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 85,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 112,
+     "bytes": 243,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 85,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 112,
+     "bytes": 243,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 85,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 196,
+     "bytes": 456,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 86,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P10": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 283,
+     "bytes": 814,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 87,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 283,
+     "bytes": 814,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 87,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 283,
+     "bytes": 814,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 87,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 405,
+     "bytes": 1194,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 88,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 283,
+     "bytes": 814,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 87,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 283,
+     "bytes": 814,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 87,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 283,
+     "bytes": 814,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 87,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 405,
+     "bytes": 1194,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 88,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P11": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 821,
+     "bytes": 2720,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 89,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 821,
+     "bytes": 2720,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 89,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 821,
+     "bytes": 2720,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 89,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1428,
+     "bytes": 4932,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 90,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 821,
+     "bytes": 2720,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 89,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 821,
+     "bytes": 2720,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 89,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 821,
+     "bytes": 2720,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 89,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1428,
+     "bytes": 4932,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 90,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 866,
+     "bytes": 2903,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 91,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 866,
+     "bytes": 2903,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 91,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 866,
+     "bytes": 2903,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 91,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1450,
+     "bytes": 5036,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 92,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 866,
+     "bytes": 2903,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 91,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 866,
+     "bytes": 2903,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 91,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 866,
+     "bytes": 2903,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 91,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1450,
+     "bytes": 5036,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 92,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 927,
+     "bytes": 3104,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 93,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 927,
+     "bytes": 3104,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 93,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 927,
+     "bytes": 3104,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 93,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1504,
+     "bytes": 5203,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 94,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 927,
+     "bytes": 3104,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 93,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 927,
+     "bytes": 3104,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 93,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 927,
+     "bytes": 3104,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 93,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1504,
+     "bytes": 5203,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 94,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 960,
+     "bytes": 3291,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 95,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 960,
+     "bytes": 3291,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 95,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 960,
+     "bytes": 3291,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 95,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1590,
+     "bytes": 5548,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 96,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 960,
+     "bytes": 3291,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 95,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 960,
+     "bytes": 3291,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 95,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 960,
+     "bytes": 3291,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 95,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1590,
+     "bytes": 5548,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 96,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 495,
+     "bytes": 1772,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 97,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 495,
+     "bytes": 1772,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 97,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 495,
+     "bytes": 1772,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 97,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 645,
+     "bytes": 2224,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 98,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 495,
+     "bytes": 1772,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 97,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 495,
+     "bytes": 1772,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 97,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 495,
+     "bytes": 1772,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 97,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 645,
+     "bytes": 2224,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 98,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P12": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 56,
+     "bytes": 128,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 99,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 56,
+     "bytes": 128,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 99,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 56,
+     "bytes": 128,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 99,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 145,
+     "bytes": 360,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 100,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 56,
+     "bytes": 128,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 99,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 56,
+     "bytes": 128,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 99,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 56,
+     "bytes": 128,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 99,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 145,
+     "bytes": 360,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 100,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P13": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 336,
+     "bytes": 1263,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 101,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 336,
+     "bytes": 1263,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 101,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 336,
+     "bytes": 1263,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 101,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 457,
+     "bytes": 1679,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 102,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 336,
+     "bytes": 1263,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 101,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 336,
+     "bytes": 1263,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 101,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 336,
+     "bytes": 1263,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 101,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 457,
+     "bytes": 1679,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 102,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 375,
+     "bytes": 1397,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 103,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 375,
+     "bytes": 1397,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 103,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 375,
+     "bytes": 1397,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 103,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 496,
+     "bytes": 1813,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 104,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 375,
+     "bytes": 1397,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 103,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 375,
+     "bytes": 1397,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 103,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 375,
+     "bytes": 1397,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 103,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 496,
+     "bytes": 1813,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 104,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 435,
+     "bytes": 1631,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 105,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 435,
+     "bytes": 1631,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 105,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 435,
+     "bytes": 1631,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 105,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 532,
+     "bytes": 1956,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 106,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 435,
+     "bytes": 1631,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 105,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 435,
+     "bytes": 1631,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 105,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 435,
+     "bytes": 1631,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 105,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 532,
+     "bytes": 1956,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 106,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 372,
+     "bytes": 1406,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 107,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 372,
+     "bytes": 1406,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 107,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 372,
+     "bytes": 1406,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 107,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 493,
+     "bytes": 1822,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 108,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 372,
+     "bytes": 1406,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 107,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 372,
+     "bytes": 1406,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 107,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 372,
+     "bytes": 1406,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 107,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 493,
+     "bytes": 1822,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 108,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 431,
+     "bytes": 1609,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 109,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 431,
+     "bytes": 1609,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 109,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 431,
+     "bytes": 1609,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 109,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 528,
+     "bytes": 1934,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 110,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 431,
+     "bytes": 1609,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 109,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 431,
+     "bytes": 1609,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 109,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 431,
+     "bytes": 1609,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 109,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 528,
+     "bytes": 1934,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 110,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 447,
+     "bytes": 1610,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 111,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 447,
+     "bytes": 1610,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 111,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 447,
+     "bytes": 1610,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 111,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 550,
+     "bytes": 1957,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 112,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 447,
+     "bytes": 1610,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 111,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 447,
+     "bytes": 1610,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 111,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 447,
+     "bytes": 1610,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 111,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 550,
+     "bytes": 1957,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 112,
+     "unchanged": false
+    }
+   }
+  },
+  "7": {
+   "complete": {
+    "bare": {
+     "argument_units": 374,
+     "bytes": 1390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 113,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 374,
+     "bytes": 1390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 113,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 374,
+     "bytes": 1390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 113,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 495,
+     "bytes": 1806,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 114,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 374,
+     "bytes": 1390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 113,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 374,
+     "bytes": 1390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 113,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 374,
+     "bytes": 1390,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 113,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 495,
+     "bytes": 1806,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 114,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P14": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 168,
+     "bytes": 515,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 115,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 168,
+     "bytes": 515,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 115,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 168,
+     "bytes": 515,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 115,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 322,
+     "bytes": 1043,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 116,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 168,
+     "bytes": 515,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 115,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 168,
+     "bytes": 515,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 115,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 168,
+     "bytes": 515,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 115,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 322,
+     "bytes": 1043,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 116,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P15": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 624,
+     "bytes": 1793,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 117,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 624,
+     "bytes": 1793,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 117,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 624,
+     "bytes": 1793,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 117,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 913,
+     "bytes": 2775,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 118,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 624,
+     "bytes": 1793,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 117,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 624,
+     "bytes": 1793,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 117,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 624,
+     "bytes": 1793,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 117,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 913,
+     "bytes": 2775,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 118,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 927,
+     "bytes": 2587,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 119,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 927,
+     "bytes": 2587,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 119,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 927,
+     "bytes": 2587,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 119,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1518,
+     "bytes": 4559,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 120,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 927,
+     "bytes": 2587,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 119,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 927,
+     "bytes": 2587,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 119,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 927,
+     "bytes": 2587,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 119,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1518,
+     "bytes": 4559,
+     "files": 5,
+     "identical": 5,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 120,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 622,
+     "bytes": 1766,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 121,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 622,
+     "bytes": 1766,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 121,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 622,
+     "bytes": 1766,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 121,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 918,
+     "bytes": 2778,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 122,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 622,
+     "bytes": 1766,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 121,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 622,
+     "bytes": 1766,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 121,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 622,
+     "bytes": 1766,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 121,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 918,
+     "bytes": 2778,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 122,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 628,
+     "bytes": 1874,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 123,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 628,
+     "bytes": 1874,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 123,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 628,
+     "bytes": 1874,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 123,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 988,
+     "bytes": 3124,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 124,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 628,
+     "bytes": 1874,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 123,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 628,
+     "bytes": 1874,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 123,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 628,
+     "bytes": 1874,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 123,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 988,
+     "bytes": 3124,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 124,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 591,
+     "bytes": 1808,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 125,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 591,
+     "bytes": 1808,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 125,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 591,
+     "bytes": 1808,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 125,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1078,
+     "bytes": 3451,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 126,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 591,
+     "bytes": 1808,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 125,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 591,
+     "bytes": 1808,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 125,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 591,
+     "bytes": 1808,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 125,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1078,
+     "bytes": 3451,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 126,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 620,
+     "bytes": 1776,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 127,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 620,
+     "bytes": 1776,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 127,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 620,
+     "bytes": 1776,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 127,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 916,
+     "bytes": 2788,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 128,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 620,
+     "bytes": 1776,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 127,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 620,
+     "bytes": 1776,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 127,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 620,
+     "bytes": 1776,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 127,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 916,
+     "bytes": 2788,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 128,
+     "unchanged": false
+    }
+   }
+  },
+  "7": {
+   "complete": {
+    "bare": {
+     "argument_units": 641,
+     "bytes": 1871,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 129,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 641,
+     "bytes": 1871,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 129,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 641,
+     "bytes": 1871,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 129,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1001,
+     "bytes": 3121,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 130,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 641,
+     "bytes": 1871,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 129,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 641,
+     "bytes": 1871,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 129,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 641,
+     "bytes": 1871,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 129,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1001,
+     "bytes": 3121,
+     "files": 4,
+     "identical": 4,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 130,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P16": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 1347,
+     "bytes": 4117,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 131,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1351,
+     "bytes": 4123,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 133,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1349,
+     "bytes": 4122,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 134,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1735,
+     "bytes": 5340,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 132,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1347,
+     "bytes": 4117,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 131,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1351,
+     "bytes": 4123,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 133,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1349,
+     "bytes": 4122,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 134,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1735,
+     "bytes": 5340,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 132,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 1295,
+     "bytes": 4013,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 135,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1303,
+     "bytes": 4025,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 137,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1299,
+     "bytes": 4023,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 138,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1674,
+     "bytes": 5236,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 136,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1295,
+     "bytes": 4013,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 135,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1303,
+     "bytes": 4025,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 137,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1299,
+     "bytes": 4023,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 138,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1674,
+     "bytes": 5236,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 136,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 1264,
+     "bytes": 3966,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 139,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1268,
+     "bytes": 3972,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 141,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1266,
+     "bytes": 3971,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 142,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1623,
+     "bytes": 5134,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 140,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1264,
+     "bytes": 3966,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 139,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1268,
+     "bytes": 3972,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 141,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1266,
+     "bytes": 3971,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 142,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1623,
+     "bytes": 5134,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 140,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 1345,
+     "bytes": 4153,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 143,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1349,
+     "bytes": 4159,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 145,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1347,
+     "bytes": 4158,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 146,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1692,
+     "bytes": 5278,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 144,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1345,
+     "bytes": 4153,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 143,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1349,
+     "bytes": 4159,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 145,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1347,
+     "bytes": 4158,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 146,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1692,
+     "bytes": 5278,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 144,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 1345,
+     "bytes": 4132,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 147,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1349,
+     "bytes": 4138,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 149,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1347,
+     "bytes": 4137,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 150,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1733,
+     "bytes": 5355,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 148,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1345,
+     "bytes": 4132,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 147,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1349,
+     "bytes": 4138,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 149,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1347,
+     "bytes": 4137,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 150,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1733,
+     "bytes": 5355,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 148,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 1380,
+     "bytes": 4259,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 151,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1384,
+     "bytes": 4265,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 153,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1382,
+     "bytes": 4264,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 154,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1764,
+     "bytes": 5461,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 152,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1380,
+     "bytes": 4259,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 151,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1384,
+     "bytes": 4265,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 153,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1382,
+     "bytes": 4264,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 154,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1764,
+     "bytes": 5461,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 152,
+     "unchanged": false
+    }
+   }
+  },
+  "7": {
+   "complete": {
+    "bare": {
+     "argument_units": 1148,
+     "bytes": 3660,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 155,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1152,
+     "bytes": 3666,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 157,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1150,
+     "bytes": 3665,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 158,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1491,
+     "bytes": 4776,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 156,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 1148,
+     "bytes": 3660,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 155,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 1152,
+     "bytes": 3666,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 157,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 1150,
+     "bytes": 3665,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 158,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1491,
+     "bytes": 4776,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 156,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P17": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 135,
+     "bytes": 392,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 159,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 135,
+     "bytes": 392,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 159,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 135,
+     "bytes": 392,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 159,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 212,
+     "bytes": 579,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 160,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 135,
+     "bytes": 392,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 159,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 135,
+     "bytes": 392,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 159,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 135,
+     "bytes": 392,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 159,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 212,
+     "bytes": 579,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 160,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 218,
+     "bytes": 612,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 161,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 218,
+     "bytes": 612,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 161,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 218,
+     "bytes": 612,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 161,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 369,
+     "bytes": 978,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 162,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 218,
+     "bytes": 612,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 161,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 218,
+     "bytes": 612,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 161,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 218,
+     "bytes": 612,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 161,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 369,
+     "bytes": 978,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 162,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 142,
+     "bytes": 398,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 163,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 142,
+     "bytes": 398,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 163,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 142,
+     "bytes": 398,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 163,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 219,
+     "bytes": 585,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 164,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 142,
+     "bytes": 398,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 163,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 142,
+     "bytes": 398,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 163,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 142,
+     "bytes": 398,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 163,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 219,
+     "bytes": 585,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 164,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 225,
+     "bytes": 618,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 165,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 225,
+     "bytes": 618,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 165,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 225,
+     "bytes": 618,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 165,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 376,
+     "bytes": 984,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 166,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 225,
+     "bytes": 618,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 165,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 225,
+     "bytes": 618,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 165,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 225,
+     "bytes": 618,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 165,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 376,
+     "bytes": 984,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 166,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P18": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 167,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 167,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 167,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 238,
+     "bytes": 885,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 169,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 167,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 167,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 167,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 123,
+     "bytes": 378,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 168,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 91,
+     "bytes": 259,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 170,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 91,
+     "bytes": 259,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 170,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 91,
+     "bytes": 259,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 170,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 230,
+     "bytes": 882,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 172,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 91,
+     "bytes": 259,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 170,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 91,
+     "bytes": 259,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 170,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 91,
+     "bytes": 259,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 170,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 115,
+     "bytes": 375,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 171,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 173,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 173,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 173,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 238,
+     "bytes": 885,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 175,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 173,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 173,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 99,
+     "bytes": 262,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 173,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 123,
+     "bytes": 378,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 174,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P19": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 511,
+     "bytes": 1447,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 176,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 511,
+     "bytes": 1447,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 176,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 511,
+     "bytes": 1447,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 176,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1168,
+     "bytes": 4002,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 177,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 511,
+     "bytes": 1447,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 176,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 511,
+     "bytes": 1447,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 176,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 511,
+     "bytes": 1447,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 176,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 1168,
+     "bytes": 4002,
+     "files": 3,
+     "identical": 3,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 177,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P20": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 373,
+     "bytes": 1370,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 178,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 393,
+     "bytes": 1438,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 180,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 525,
+     "bytes": 2004,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 179,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 373,
+     "bytes": 1370,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 178,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 393,
+     "bytes": 1438,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 180,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 525,
+     "bytes": 2004,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 179,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 267,
+     "bytes": 1018,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 181,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 287,
+     "bytes": 1086,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 183,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 419,
+     "bytes": 1652,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 182,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 267,
+     "bytes": 1018,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 181,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 287,
+     "bytes": 1086,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 183,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 419,
+     "bytes": 1652,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 182,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 272,
+     "bytes": 1006,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 184,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 292,
+     "bytes": 1074,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 186,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 424,
+     "bytes": 1640,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 185,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 272,
+     "bytes": 1006,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 184,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 292,
+     "bytes": 1074,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 186,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 424,
+     "bytes": 1640,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 185,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 299,
+     "bytes": 1108,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 187,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 319,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 189,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 450,
+     "bytes": 1742,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 188,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 299,
+     "bytes": 1108,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 187,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 319,
+     "bytes": 1176,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 189,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 450,
+     "bytes": 1742,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 188,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 286,
+     "bytes": 1070,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 190,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 306,
+     "bytes": 1138,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 192,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 437,
+     "bytes": 1704,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 191,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 286,
+     "bytes": 1070,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 190,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 306,
+     "bytes": 1138,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 192,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 437,
+     "bytes": 1704,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 191,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 303,
+     "bytes": 1104,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 193,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 323,
+     "bytes": 1172,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 195,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 454,
+     "bytes": 1738,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 194,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 303,
+     "bytes": 1104,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 193,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 323,
+     "bytes": 1172,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 195,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 454,
+     "bytes": 1738,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 194,
+     "unchanged": false
+    }
+   }
+  },
+  "7": {
+   "complete": {
+    "bare": {
+     "argument_units": 406,
+     "bytes": 1472,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 196,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 426,
+     "bytes": 1540,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 198,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 557,
+     "bytes": 2106,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 197,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 406,
+     "bytes": 1472,
+     "files": 1,
+     "identical": 0,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 196,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 426,
+     "bytes": 1540,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 198,
+     "unchanged": false
+    },
+    "marker": null,
+    "three": {
+     "argument_units": 557,
+     "bytes": 2106,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 197,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P21": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 127,
+     "bytes": 222,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 199,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 127,
+     "bytes": 222,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 199,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 127,
+     "bytes": 222,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 199,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 247,
+     "bytes": 416,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 200,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 127,
+     "bytes": 222,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 199,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 127,
+     "bytes": 222,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 199,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 127,
+     "bytes": 222,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 199,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 247,
+     "bytes": 416,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 200,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P22": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 427,
+     "bytes": 1329,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 201,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 438,
+     "bytes": 1386,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 203,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 436,
+     "bytes": 1385,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 204,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 705,
+     "bytes": 2332,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 202,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 427,
+     "bytes": 1329,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 201,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 438,
+     "bytes": 1386,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 203,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 436,
+     "bytes": 1385,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 204,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 705,
+     "bytes": 2332,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 202,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 469,
+     "bytes": 1464,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 205,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 480,
+     "bytes": 1521,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 207,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 478,
+     "bytes": 1520,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 208,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 747,
+     "bytes": 2467,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 206,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 469,
+     "bytes": 1464,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 205,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 480,
+     "bytes": 1521,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 207,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 478,
+     "bytes": 1520,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 208,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 747,
+     "bytes": 2467,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 206,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 512,
+     "bytes": 1652,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 209,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 528,
+     "bytes": 1728,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 211,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 515,
+     "bytes": 1660,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 212,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 797,
+     "bytes": 2717,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 210,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 512,
+     "bytes": 1652,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 209,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 528,
+     "bytes": 1728,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 211,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 515,
+     "bytes": 1660,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 212,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 797,
+     "bytes": 2717,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 210,
+     "unchanged": false
+    }
+   }
+  },
+  "4": {
+   "complete": {
+    "bare": {
+     "argument_units": 401,
+     "bytes": 1215,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 213,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 412,
+     "bytes": 1272,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 215,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 410,
+     "bytes": 1271,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 216,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 640,
+     "bytes": 2100,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 214,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 401,
+     "bytes": 1215,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 213,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 412,
+     "bytes": 1272,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 215,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 410,
+     "bytes": 1271,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 216,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 640,
+     "bytes": 2100,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 214,
+     "unchanged": false
+    }
+   }
+  },
+  "5": {
+   "complete": {
+    "bare": {
+     "argument_units": 497,
+     "bytes": 1551,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 217,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 508,
+     "bytes": 1608,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 219,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 506,
+     "bytes": 1607,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 220,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 775,
+     "bytes": 2554,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 218,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 497,
+     "bytes": 1551,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 217,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 508,
+     "bytes": 1608,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 219,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 506,
+     "bytes": 1607,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 220,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 775,
+     "bytes": 2554,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 218,
+     "unchanged": false
+    }
+   }
+  },
+  "6": {
+   "complete": {
+    "bare": {
+     "argument_units": 503,
+     "bytes": 1556,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 221,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 514,
+     "bytes": 1613,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 223,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 512,
+     "bytes": 1612,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 224,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 781,
+     "bytes": 2559,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 222,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 503,
+     "bytes": 1556,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 221,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 514,
+     "bytes": 1613,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 223,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 512,
+     "bytes": 1612,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 224,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 781,
+     "bytes": 2559,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 222,
+     "unchanged": false
+    }
+   }
+  },
+  "7": {
+   "complete": {
+    "bare": {
+     "argument_units": 444,
+     "bytes": 1380,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 225,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 455,
+     "bytes": 1437,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 227,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 453,
+     "bytes": 1436,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 228,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 683,
+     "bytes": 2265,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 226,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 444,
+     "bytes": 1380,
+     "files": 2,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": false,
+     "trial": 225,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 455,
+     "bytes": 1437,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 227,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 453,
+     "bytes": 1436,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 228,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 683,
+     "bytes": 2265,
+     "files": 2,
+     "identical": 2,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 226,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P23": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 104,
+     "bytes": 371,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 229,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 104,
+     "bytes": 371,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 229,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 104,
+     "bytes": 371,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 229,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 140,
+     "bytes": 500,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 230,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 104,
+     "bytes": 371,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 229,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 104,
+     "bytes": 371,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 229,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 104,
+     "bytes": 371,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 229,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 140,
+     "bytes": 500,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 230,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 71,
+     "bytes": 228,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 231,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 71,
+     "bytes": 228,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 231,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 71,
+     "bytes": 228,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 231,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 119,
+     "bytes": 415,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 232,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 71,
+     "bytes": 228,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 231,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 71,
+     "bytes": 228,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 231,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 71,
+     "bytes": 228,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 231,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 119,
+     "bytes": 415,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 232,
+     "unchanged": false
+    }
+   }
+  }
+ },
+ "P24": {
+  "1": {
+   "complete": {
+    "bare": {
+     "argument_units": 91,
+     "bytes": 192,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 233,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 91,
+     "bytes": 192,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 233,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 91,
+     "bytes": 192,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 233,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 176,
+     "bytes": 491,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 234,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 91,
+     "bytes": 192,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 233,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 91,
+     "bytes": 192,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 233,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 91,
+     "bytes": 192,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 233,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 176,
+     "bytes": 491,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 234,
+     "unchanged": false
+    }
+   }
+  },
+  "2": {
+   "complete": {
+    "bare": {
+     "argument_units": 140,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 235,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 140,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 235,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 140,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 235,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 226,
+     "bytes": 620,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 236,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 140,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 235,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 140,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 235,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 140,
+     "bytes": 388,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 235,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 226,
+     "bytes": 620,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 236,
+     "unchanged": false
+    }
+   }
+  },
+  "3": {
+   "complete": {
+    "bare": {
+     "argument_units": 117,
+     "bytes": 304,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 237,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 117,
+     "bytes": 304,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 237,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 117,
+     "bytes": 304,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 237,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 194,
+     "bytes": 555,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 238,
+     "unchanged": false
+    }
+   },
+   "earliest": {
+    "bare": {
+     "argument_units": 117,
+     "bytes": 304,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 237,
+     "unchanged": false
+    },
+    "grow": {
+     "argument_units": 117,
+     "bytes": 304,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 237,
+     "unchanged": false
+    },
+    "marker": {
+     "argument_units": 117,
+     "bytes": 304,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 237,
+     "unchanged": false
+    },
+    "three": {
+     "argument_units": 194,
+     "bytes": 555,
+     "files": 1,
+     "identical": 1,
+     "ok": true,
+     "predicted": true,
+     "same": true,
+     "trial": 238,
+     "unchanged": false
+    }
+   }
+  }
+ }
+}

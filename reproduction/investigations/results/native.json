@@ -1,0 +1,439 @@
+{
+ "P01": {
+  "bare": {
+   "files": 3,
+   "matched": 3,
+   "ok": true,
+   "same": true,
+   "size": 1542,
+   "unchanged": false
+  },
+  "context": {
+   "files": 3,
+   "matched": 3,
+   "ok": true,
+   "same": true,
+   "size": 2031,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P02": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 534,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 534,
+   "unchanged": false
+  },
+  "reused": true
+ },
+ "P03": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 707,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 707,
+   "unchanged": false
+  },
+  "reused": true
+ },
+ "P04": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 188,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 353,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P05": {
+  "bare": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 441,
+   "unchanged": false
+  },
+  "context": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 818,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P06": {
+  "bare": {
+   "files": 1,
+   "matched": 0,
+   "ok": true,
+   "same": false,
+   "size": 407,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 0,
+   "ok": true,
+   "same": false,
+   "size": 608,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P07": {
+  "bare": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 231,
+   "unchanged": false
+  },
+  "context": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 485,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P08": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 262,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 262,
+   "unchanged": false
+  },
+  "reused": true
+ },
+ "P09": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 243,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 456,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P10": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 862,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 862,
+   "unchanged": false
+  },
+  "reused": true
+ },
+ "P11": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 1610,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 2200,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P12": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 128,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 360,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P13": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 515,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 699,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P14": {
+  "bare": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 441,
+   "unchanged": false
+  },
+  "context": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 441,
+   "unchanged": false
+  },
+  "reused": true
+ },
+ "P15": {
+  "bare": {
+   "files": 3,
+   "matched": 3,
+   "ok": true,
+   "same": true,
+   "size": 831,
+   "unchanged": false
+  },
+  "context": {
+   "files": 3,
+   "matched": 3,
+   "ok": true,
+   "same": true,
+   "size": 1653,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P16": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 2876,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 3507,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P17": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 392,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 579,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P18": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 222,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 338,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P19": {
+  "bare": {
+   "files": 3,
+   "matched": 3,
+   "ok": true,
+   "same": true,
+   "size": 1335,
+   "unchanged": false
+  },
+  "context": {
+   "files": 3,
+   "matched": 3,
+   "ok": true,
+   "same": true,
+   "size": 3742,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P21": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 175,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 372,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P22": {
+  "bare": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 399,
+   "unchanged": false
+  },
+  "context": {
+   "files": 2,
+   "matched": 2,
+   "ok": true,
+   "same": true,
+   "size": 799,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P23": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 228,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 415,
+   "unchanged": false
+  },
+  "reused": false
+ },
+ "P24": {
+  "bare": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 181,
+   "unchanged": false
+  },
+  "context": {
+   "files": 1,
+   "matched": 1,
+   "ok": true,
+   "same": true,
+   "size": 480,
+   "unchanged": false
+  },
+  "reused": false
+ }
+}

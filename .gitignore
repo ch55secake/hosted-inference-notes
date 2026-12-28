@@ -50,4 +50,8 @@
 !/reproduction/agent-actions/public/changes.json.gz
 !/reproduction/agent-actions/waits/*example.jsonl
 !/reproduction/agent-actions/waits/export.json
+!/reproduction/investigations/study/plans.json
+!/reproduction/investigations/results/*.json
+!/reproduction/investigations/challenge/*.go
+!/reproduction/investigations/challenge/*.rs
 !/reproduction/agent-actions/grouping/preview-example.json

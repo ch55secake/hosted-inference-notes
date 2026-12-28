@@ -1,0 +1,5469 @@
+{
+ "P01": {
+  "1": {
+   "arms": [
+    "locations"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 6940
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 6997
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 1,
+     "size": 6982
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8766
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 6940
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 6997
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 1,
+     "size": 6982
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8766
+    }
+   },
+   "files": 5
+  },
+  "2": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7103
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7103
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7103
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8911
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7103
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7103
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7103
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8911
+    }
+   },
+   "files": 5
+  },
+  "3": {
+   "arms": [
+    "cg"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 4116
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 4197
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 1,
+     "size": 4134
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 5510
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 4116
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 4197
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 1,
+     "size": 4134
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 5510
+    }
+   },
+   "files": 4
+  },
+  "4": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 7397
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7423
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 2,
+     "size": 7410
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8954
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 7397
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7423
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 2,
+     "size": 7410
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8954
+    }
+   },
+   "files": 5
+  },
+  "5": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8218
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8218
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8218
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 10348
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8218
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8218
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8218
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 10348
+    }
+   },
+   "files": 5
+  },
+  "6": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7157
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7157
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7157
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8965
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7157
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7157
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 7157
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 8965
+    }
+   },
+   "files": 5
+  }
+ },
+ "P02": {
+  "1": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1168
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1168
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1168
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2111
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1168
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1168
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1168
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2111
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "locations"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1150
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1150
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1150
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2093
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1150
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1150
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1150
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2093
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "cg",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1792
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1792
+    }
+   },
+   "files": 1
+  },
+  "4": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1160
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1160
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1160
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2103
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1160
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1160
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1160
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2103
+    }
+   },
+   "files": 1
+  },
+  "5": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1250
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1250
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1250
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1866
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1250
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1250
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1250
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1866
+    }
+   },
+   "files": 1
+  }
+ },
+ "P03": {
+  "1": {
+   "arms": [
+    "stock",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 622
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 622
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 622
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1655
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 622
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 622
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 622
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1655
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "cg",
+    "locations",
+    "resume-anchored",
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 607
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 607
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 607
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1640
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 607
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 607
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 607
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1640
+    }
+   },
+   "files": 1
+  }
+ },
+ "P04": {
+  "1": {
+   "arms": [
+    "cg"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 354
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 354
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 354
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 538
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 354
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 354
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 354
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 538
+    }
+   },
+   "files": 2
+  },
+  "2": {
+   "arms": [
+    "locations"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 162
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 210
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 178
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 315
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 162
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 210
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 178
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 315
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 418
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 418
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 418
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 630
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 418
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 418
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 418
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 630
+    }
+   },
+   "files": 2
+  },
+  "4": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 318
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 318
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 318
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 491
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 318
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 318
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 318
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 491
+    }
+   },
+   "files": 1
+  },
+  "5": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 482
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 482
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 482
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 694
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 482
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 482
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 482
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 694
+    }
+   },
+   "files": 2
+  },
+  "6": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 305
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 305
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 305
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 489
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 305
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 305
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 305
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 489
+    }
+   },
+   "files": 2
+  }
+ },
+ "P05": {
+  "1": {
+   "arms": [
+    "cg"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 641
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 689
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 673
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1369
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 641
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 689
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 673
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1369
+    }
+   },
+   "files": 2
+  },
+  "2": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1167
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1167
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1167
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1834
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1167
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1167
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1167
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1834
+    }
+   },
+   "files": 2
+  },
+  "3": {
+   "arms": [
+    "locations"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1126
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1126
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1126
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1895
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1126
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1126
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1126
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1895
+    }
+   },
+   "files": 2
+  },
+  "4": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1246
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1246
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1246
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1946
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1246
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1246
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1246
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1946
+    }
+   },
+   "files": 2
+  },
+  "5": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1372
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1372
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1372
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2103
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1372
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1372
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1372
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2103
+    }
+   },
+   "files": 2
+  },
+  "6": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1313
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1313
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1313
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1926
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1313
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1313
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1313
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1926
+    }
+   },
+   "files": 2
+  }
+ },
+ "P06": {
+  "1": {
+   "arms": [
+    "locations"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1018
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1120
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 1025
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1565
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1018
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1120
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 1025
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1565
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "cg"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 969
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 969
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 969
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1622
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 969
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 969
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 969
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1622
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1005
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1107
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 1012
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1552
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1005
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1107
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 1012
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1552
+    }
+   },
+   "files": 1
+  },
+  "4": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 922
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 922
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 922
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1575
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 922
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 922
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 922
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1575
+    }
+   },
+   "files": 1
+  },
+  "5": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 980
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 980
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 980
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1633
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 980
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 980
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 980
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1633
+    }
+   },
+   "files": 1
+  },
+  "6": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1037
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1139
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 1044
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1584
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1037
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1139
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 1044
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1584
+    }
+   },
+   "files": 1
+  }
+ },
+ "P07": {
+  "1": {
+   "arms": [
+    "cg",
+    "stock",
+    "locations",
+    "resume-last",
+    "resume-stock",
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 231
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 231
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 231
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 485
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 231
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 231
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 231
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 485
+    }
+   },
+   "files": 2
+  }
+ },
+ "P08": {
+  "1": {
+   "arms": [
+    "locations",
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 390
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 390
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 390
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 819
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 390
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 390
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 390
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 819
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "cg",
+    "stock",
+    "resume-last",
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 817
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 817
+    }
+   },
+   "files": 1
+  }
+ },
+ "P09": {
+  "1": {
+   "arms": [
+    "stock",
+    "cg",
+    "locations",
+    "resume-stock",
+    "resume-anchored",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 243
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 243
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 243
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 456
+    }
+   },
+   "cut": 1,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 243
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 243
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 243
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 456
+    }
+   },
+   "files": 1
+  }
+ },
+ "P10": {
+  "1": {
+   "arms": [
+    "locations",
+    "stock",
+    "cg",
+    "resume-last",
+    "resume-stock",
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 814
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 814
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 814
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1194
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 814
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 814
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 814
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1194
+    }
+   },
+   "files": 1
+  }
+ },
+ "P11": {
+  "1": {
+   "arms": [
+    "cg"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2720
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2720
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2720
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 4932
+    }
+   },
+   "cut": 3,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2720
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2720
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2720
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 4932
+    }
+   },
+   "files": 3
+  },
+  "2": {
+   "arms": [
+    "locations",
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2903
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2903
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2903
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 5036
+    }
+   },
+   "cut": 3,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2903
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2903
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 2903
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 5036
+    }
+   },
+   "files": 3
+  },
+  "3": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3104
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3104
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3104
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 5203
+    }
+   },
+   "cut": 3,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3104
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3104
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3104
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 5203
+    }
+   },
+   "files": 3
+  },
+  "4": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3291
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3291
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3291
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 5548
+    }
+   },
+   "cut": 3,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3291
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3291
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 3291
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 5548
+    }
+   },
+   "files": 3
+  },
+  "5": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1772
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1772
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1772
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2224
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1772
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1772
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1772
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2224
+    }
+   },
+   "files": 1
+  }
+ },
+ "P12": {
+  "1": {
+   "arms": [
+    "stock",
+    "locations",
+    "cg",
+    "resume-stock",
+    "resume-last",
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 128
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 128
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 128
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 360
+    }
+   },
+   "cut": 1,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 128
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 128
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 128
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 360
+    }
+   },
+   "files": 1
+  }
+ },
+ "P13": {
+  "1": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1263
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1263
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1263
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1679
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1263
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1263
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1263
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1679
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "addresses"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1397
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1397
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1397
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1813
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1397
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1397
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1397
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1813
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1631
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1631
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1631
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1956
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1631
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1631
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1631
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1956
+    }
+   },
+   "files": 1
+  },
+  "4": {
+   "arms": [
+    "bridge"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1406
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1406
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1406
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1822
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1406
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1406
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1406
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1822
+    }
+   },
+   "files": 1
+  },
+  "5": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1609
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1609
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1609
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1934
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1609
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1609
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1609
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1934
+    }
+   },
+   "files": 1
+  },
+  "6": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1610
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1610
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1610
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1957
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1610
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1610
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1610
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1957
+    }
+   },
+   "files": 1
+  },
+  "7": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1390
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1390
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1390
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1806
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1390
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1390
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1390
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1806
+    }
+   },
+   "files": 1
+  }
+ },
+ "P14": {
+  "1": {
+   "arms": [
+    "excerpts",
+    "stock",
+    "bridge",
+    "addresses"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 515
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 515
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 515
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1043
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 515
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 515
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 515
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1043
+    }
+   },
+   "files": 2
+  }
+ },
+ "P15": {
+  "1": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1793
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1793
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1793
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 2775
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1793
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1793
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1793
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 2775
+    }
+   },
+   "files": 4
+  },
+  "2": {
+   "arms": [
+    "bridge"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 2587
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 2587
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 2587
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 4559
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 2587
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 2587
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 2587
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 5,
+     "markers": 0,
+     "size": 4559
+    }
+   },
+   "files": 5
+  },
+  "3": {
+   "arms": [
+    "addresses"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1766
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1766
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1766
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 2778
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1766
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1766
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1766
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 2778
+    }
+   },
+   "files": 4
+  },
+  "4": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1874
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1874
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1874
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 3124
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1874
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1874
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1874
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 3124
+    }
+   },
+   "files": 4
+  },
+  "5": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1808
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1808
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1808
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 3451
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1808
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1808
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1808
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 3451
+    }
+   },
+   "files": 4
+  },
+  "6": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1776
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1776
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1776
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 2788
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1776
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1776
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1776
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 2788
+    }
+   },
+   "files": 4
+  },
+  "7": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1871
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1871
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1871
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 3121
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1871
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1871
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 1871
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 4,
+     "markers": 0,
+     "size": 3121
+    }
+   },
+   "files": 4
+  }
+ },
+ "P16": {
+  "1": {
+   "arms": [
+    "bridge"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4117
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4123
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4122
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5340
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4117
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4123
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4122
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5340
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4013
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4025
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 2,
+     "size": 4023
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5236
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4013
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4025
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 2,
+     "size": 4023
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5236
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 3966
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 3972
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 3971
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5134
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 3966
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 3972
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 3971
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5134
+    }
+   },
+   "files": 1
+  },
+  "4": {
+   "arms": [
+    "addresses"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4153
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4159
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4158
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5278
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4153
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4159
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4158
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5278
+    }
+   },
+   "files": 1
+  },
+  "5": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4132
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4138
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4137
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5355
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4132
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4138
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4137
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5355
+    }
+   },
+   "files": 1
+  },
+  "6": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4259
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4265
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4264
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5461
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 4259
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4265
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 4264
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 5461
+    }
+   },
+   "files": 1
+  },
+  "7": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 3660
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 3666
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 3665
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4776
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 3660
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 3666
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 1,
+     "size": 3665
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 4776
+    }
+   },
+   "files": 1
+  }
+ },
+ "P17": {
+  "1": {
+   "arms": [
+    "addresses",
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 392
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 392
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 392
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 579
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 392
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 392
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 392
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 579
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "bridge",
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 612
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 612
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 612
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 978
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 612
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 612
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 612
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 978
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "resume-anchored",
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 398
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 398
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 398
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 585
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 398
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 398
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 398
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 585
+    }
+   },
+   "files": 1
+  },
+  "4": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 618
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 618
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 618
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 984
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 618
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 618
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 618
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 984
+    }
+   },
+   "files": 1
+  }
+ },
+ "P18": {
+  "1": {
+   "arms": [
+    "addresses",
+    "bridge",
+    "stock",
+    "resume-anchored",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 885
+    }
+   },
+   "cut": 1,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 378
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 259
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 259
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 259
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 882
+    }
+   },
+   "cut": 1,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 259
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 259
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 259
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 375
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 885
+    }
+   },
+   "cut": 1,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 262
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 378
+    }
+   },
+   "files": 1
+  }
+ },
+ "P19": {
+  "1": {
+   "arms": [
+    "excerpts",
+    "stock",
+    "addresses",
+    "bridge",
+    "resume-stock",
+    "resume-anchored",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 1447
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 1447
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 1447
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 4002
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 1447
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 1447
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 1447
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 3,
+     "markers": 0,
+     "size": 4002
+    }
+   },
+   "files": 3
+  }
+ },
+ "P20": {
+  "1": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1370
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1438
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2004
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1370
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1438
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2004
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "addresses"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1018
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1086
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1652
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1018
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1086
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1652
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "bridge"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1006
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1074
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1640
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1006
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1074
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1640
+    }
+   },
+   "files": 1
+  },
+  "4": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1108
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1742
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1108
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1176
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1742
+    }
+   },
+   "files": 1
+  },
+  "5": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1070
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1138
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1704
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1070
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1138
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1704
+    }
+   },
+   "files": 1
+  },
+  "6": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1104
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1172
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1738
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1104
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1172
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1738
+    }
+   },
+   "files": 1
+  },
+  "7": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1472
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1540
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2106
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 0,
+     "markers": 0,
+     "size": 1472
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1540
+    },
+    "marker": null,
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 2106
+    }
+   },
+   "files": 1
+  }
+ },
+ "P21": {
+  "1": {
+   "arms": [
+    "stock",
+    "bridge",
+    "excerpts",
+    "addresses",
+    "resume-last",
+    "resume-anchored",
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 222
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 222
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 222
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 416
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 222
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 222
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 222
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 416
+    }
+   },
+   "files": 1
+  }
+ },
+ "P22": {
+  "1": {
+   "arms": [
+    "bridge"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1329
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1386
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1385
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2332
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1329
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1386
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1385
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2332
+    }
+   },
+   "files": 2
+  },
+  "2": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1464
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1521
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1520
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2467
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1464
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1521
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1520
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2467
+    }
+   },
+   "files": 2
+  },
+  "3": {
+   "arms": [
+    "addresses"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1652
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1728
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1660
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2717
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1652
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1728
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1660
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2717
+    }
+   },
+   "files": 2
+  },
+  "4": {
+   "arms": [
+    "stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1215
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1272
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1271
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2100
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1215
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1272
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1271
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2100
+    }
+   },
+   "files": 2
+  },
+  "5": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1551
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1608
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1607
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2554
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1551
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1608
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1607
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2554
+    }
+   },
+   "files": 2
+  },
+  "6": {
+   "arms": [
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1556
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1613
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1612
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2559
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1556
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1613
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1612
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2559
+    }
+   },
+   "files": 2
+  },
+  "7": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1380
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1437
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1436
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2265
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": false,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 1380
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 1437
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 1,
+     "size": 1436
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 2,
+     "markers": 0,
+     "size": 2265
+    }
+   },
+   "files": 2
+  }
+ },
+ "P23": {
+  "1": {
+   "arms": [
+    "bridge",
+    "addresses",
+    "stock",
+    "resume-stock",
+    "resume-anchored",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 371
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 371
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 371
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 500
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 371
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 371
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 371
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 500
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "excerpts"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 228
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 228
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 228
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 415
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 228
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 228
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 228
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 415
+    }
+   },
+   "files": 1
+  }
+ },
+ "P24": {
+  "1": {
+   "arms": [
+    "addresses",
+    "excerpts",
+    "stock",
+    "bridge",
+    "resume-last"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 192
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 192
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 192
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 491
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 192
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 192
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 192
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 491
+    }
+   },
+   "files": 1
+  },
+  "2": {
+   "arms": [
+    "resume-anchored"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 620
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 388
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 620
+    }
+   },
+   "files": 1
+  },
+  "3": {
+   "arms": [
+    "resume-stock"
+   ],
+   "complete": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 304
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 304
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 304
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 555
+    }
+   },
+   "cut": 2,
+   "earliest": {
+    "bare": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 304
+    },
+    "grow": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 304
+    },
+    "marker": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 304
+    },
+    "three": {
+     "correct": true,
+     "files_correct": 1,
+     "markers": 0,
+     "size": 555
+    }
+   },
+   "files": 1
+  }
+ }
+}

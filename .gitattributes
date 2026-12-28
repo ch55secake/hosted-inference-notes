@@ -4,4 +4,5 @@ reproduction/agent-actions/public/changes.json.gz -text -diff
 reproduction/*/aggregate/*.json linguist-generated=true
 reproduction/*/independent/*/*.json linguist-generated=true
 reproduction/*/explore.html linguist-generated=true
+reproduction/investigations/results/*.json linguist-generated=true
 reproduction/**/SHA256SUMS linguist-generated=true
