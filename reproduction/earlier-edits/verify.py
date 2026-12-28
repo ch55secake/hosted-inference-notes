@@ -54,11 +54,13 @@ def calculate():
         [sys.executable, "-ISB", str(ROOT / "reuse/scripts/test_results.py")],
         check=True,
     )
+    for rel in ("preview/test_preview.py", "phase/test_phase.py"):
+        subprocess.run([sys.executable, "-ISB", str(ROOT / rel)], check=True)
     for name, target in [("report.py", "RESULTS.md"), ("explorer.py", "explore.html")]:
         data = subprocess.check_output([sys.executable, "-ISB", str(ROOT / name)])
         assert data.replace(b"\r\n", b"\n") == (ROOT / target).read_bytes(), target
         print("Regenerated", target, "from the recorded measurements.")
-    print("Offline checks for papers 82–86 passed.")
+    print("Offline checks for papers 82–88 passed.")
 
 
 def main():

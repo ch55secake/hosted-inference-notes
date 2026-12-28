@@ -15,6 +15,8 @@
     <a href="../../pdf/earlier-edits.pdf">Volume PDF</a>&ensp; <a href="RESULTS.md">Tables</a>&ensp; <a href="README.md">Reproduce</a></div>
 </div></header>
 <nav aria-label="Study"><div class="wrap tabs">
+  <a href="#phase"><small>88</small> Answer phase</a>
+  <a href="#preview"><small>87</small> Patch preview</a>
   <a href="#checks"><small>85</small> Streamed checks</a>
   <a href="#reuse"><small>86</small> Incremental checks</a>
   <a href="#work"><small>82</small> Before the edit</a>
@@ -140,6 +142,48 @@
   <aside><strong>No treatment was assigned.</strong> Positive percentages mean less work per success for the earlier label. Costs and outcomes can change together. Selecting a pair or a position after the run finishes cannot establish a causal effect.</aside>
   <details><summary>Sources and weighting</summary><p>Opus 5.5 and Sol use Longtail-SWE, with model calls and wall time. The other systems use main decisions and agent phase time from screened Terminal-Bench trials. In the all-pairs view, each represented issue has equal weight.</p>
     <a href="outcomes/paired.json">Matched pairs</a> · <a href="outcomes/order.json">Controls</a> · <a href="outcomes/transfer_pairs.json">Terminal-Bench pairs</a></details>
+</section>
+<section id="preview" hidden>
+  <div class="eyebrow"><span>Public attempts and linked engineering sessions</span><a href="../../pdf/87-patch-previews.pdf">Paper 87 ↗</a></div>
+  <h2>Was the final patch already visible?</h2>
+  <p class="lede">A client can recognise a diff before it knows the outcome. Test a rule against the exact submitted bytes, then count the proposals that would need their own check.</p>
+  <div class="controls two">
+    <label>Longtail-SWE attempts<select id="patch-arm"><option value="both">Both systems</option><option value="opus">Claude Opus 5.5</option><option value="sol">GPT-6.1 Sol</option></select></label>
+    <label>Which proposals to try<select id="patch-rule"><option value="first">First complete group</option><option value="two">First two distinct groups</option><option value="all">All distinct groups</option><option value="merged">Combine latest changes by path</option><option value="repeat">First repeated group</option><option value="whole">Whole outputs only</option></select></label>
+  </div>
+  <div class="stats" id="patch-stats" aria-live="polite"></div>
+  <div class="grid">
+    <article><h3>How many checks pay off?</h3><p id="patch-counts" class="small"></p><div class="bars" id="patch-bars"></div><p class="note" id="patch-insight"></p><p id="patch-cover" class="small"></p></article>
+    <article><h3>When can a user start reviewing?</h3><p class="small">Separate sample of 45 engineering sessions. Offer at most one preview per uninterrupted stretch after an accepted patch.</p>
+    <label>When to offer the preview<select id="offer"><option value="check">After a successful check</option><option value="review">After a Git review</option><option value="patch">After the first patch</option><option value="one">One unchanged step</option><option value="two">Two unchanged steps</option><option value="three">Three unchanged steps</option><option value="five">Five unchanged steps</option></select></label>
+    <div class="bars" id="offer-bars"></div><p class="note" id="offer-detail"></p></article>
+  </div>
+  <aside><strong>Two different endpoints.</strong> Matching a submitted patch lets us identify a candidate for the same evaluation. An unchanged tracked revision tells us only that no change was observed before the reply. Neither implies the code passes.</aside>
+  <details><summary>Counting choices</summary><p>Work left counts nonterminal decisions after the matching observation. A job is one distinct proposal per attempt under the selected policy. The public comparison keeps all attempts in scope and reports unassessed proposals separately. Local notices use the strict boundary rule. Time before the reply excludes the final decision.</p>
+    <a href="preview/README.md">Methods</a> · <a href="preview/test.json">Public counts</a> · <a href="preview/host.json">Version counts</a></details>
+</section>
+<section id="phase" hidden>
+  <div class="eyebrow"><span>Answer labels and delivery</span><a href="../../pdf/88-answer-phase.pdf">Paper 88 ↗</a></div>
+  <h2>Is the agent answering or still working?</h2>
+  <p class="lede">Ordinary text can be a progress update before another tool call. Compare three ways of detecting an answer, then inspect what reaches each client interface.</p>
+  <div class="controls two">
+    <label>Astra decisions<select id="phase-set"><option value="reserved">45 comparison sessions</option><option value="mixed" selected>6 mixed sessions, Astra only</option><option value="child">33 child sessions</option><option value="dev">25 development sessions</option><option value="new">3 later additions</option></select></label>
+    <label>When to signal<select id="phase-rule"><option value="scan">Any final label before a tool</option><option value="phase">First text has a final label</option><option value="text">Any first text before a tool</option></select></label>
+  </div>
+  <div id="phase-stats" class="stats" aria-live="polite"></div>
+  <div class="grid">
+    <article><h3>What did the host record?</h3><p id="phase-summary" class="small"></p>
+      <div class="bars" id="phase-bars"></div><p id="phase-explain" class="note"></p>
+      <p class="small">Scanning later parts followed the initial analysis. The two transfer groups used that rule unchanged. Session families can share projects.</p>
+    </article>
+    <article><h3>Follow a scripted response</h3>
+      <label>Local stream<select id="phase-trial"><option value="early">Final label at item start</option><option value="late">Final label only at item end</option><option value="first_only">Final label only at item start</option><option value="transition">Commentary then answer</option><option value="false_end" selected>Final label then a tool</option><option value="revision">Final revised to commentary</option><option value="promotion">Commentary revised to final</option><option value="comment">Commentary only</option><option value="absent">No label</option><option value="with_tool">Commentary then a tool</option><option value="fast">No deliberate wait</option></select></label>
+      <ol id="phase-track" aria-live="polite"></ol><p id="phase-clock" class="note"></p>
+    </article>
+  </div>
+  <aside><strong>Keep the normal stop.</strong> A provisional hint may be withdrawn. A labelled message can precede a tool, a correction or an error. The controlled stream measures event delivery. It cannot establish how early a live provider sends a label.</aside>
+  <details><summary>Evidence and controls</summary><p>All live client exercises used scripted local responses, a generated edit and a disposable profile. The CLI text event omitted the label. The test server read parsed events on the same stream. It did not change the requests or answer text.</p>
+    <a href="phase/README.md">Observer and examples</a> · <a href="phase/extra.json">Counts</a> · <a href="phase/results.json">Timing</a></details>
 </section>
 </main>
 <footer class="wrap"><span>ch55secake &nbsp;·&nbsp; Codex assisted with research, analysis and writing.</span><a href="EVIDENCE.md">Evidence and limits ↗</a></footer>

@@ -152,4 +152,63 @@ Primed and Full compare earlier checks with starting at the final argument withi
 
 Across 424 clients, 416 accepted edits received a matching verdict and 8 rejected edits received none. All 436 compiler jobs agreed with independent references, including 20 discarded results. [Reproduction and setup costs](reuse/README.md).
 
+## 87 · How early was the submitted patch visible?
+
+The comparison contains 864 attempts. Submission identity and evaluation can be assessed on 777. The same candidate can match a passing or failing submission. Available calls count later nonterminal decisions and do not imply any eliminated inference.
+
+| Rule | Jobs | Assessed jobs | Matches | Passing | With lead | Passing with lead | Available calls |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| First group | 721 | 653 | 87 | 73 | 60 | 52 | 350 |
+| Two distinct | 1137 | 1029 | 123 | 104 | 75 | 64 | 404 |
+| All distinct | 1456 | 1312 | 136 | 113 | 82 | 68 | 443 |
+| Latest by path | 1449 | 1305 | 164 | 138 | 102 | 86 | 508 |
+| First repeat | 14 | 14 | 11 | 11 | 5 | 5 | 69 |
+| Complete outputs | 249 | 214 | 21 | 15 | 11 | 8 | 87 |
+
+Among 774 submitted patches in the text grammar, every section of 166 was available in the recognised displays. Taking the latest section per path reconstructed 164. Just 26 of 504 new file sections appeared verbatim. [Independent replay](preview/README.md).
+
+### Tracked revisions in 45 engineering sessions
+
+| First notice | Notices | Still current | Changed | Interrupted | ≥10 s before reply | Median s before reply |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| First patch | 402 | 32 | 287 | 83 | 32 | 60.070 |
+| One stable step | 286 | 49 | 178 | 59 | 44 | 42.266 |
+| Two | 227 | 60 | 120 | 47 | 54 | 31.845 |
+| Three | 167 | 69 | 69 | 29 | 53 | 25.676 |
+| Five | 99 | 62 | 26 | 11 | 35 | 20.499 |
+| Successful check | 71 | 32 | 29 | 10 | 27 | 22.447 |
+| Git review | 193 | 44 | 103 | 46 | 34 | 28.022 |
+
+Stability requires identical observed endpoints through a normal report. Median times use only stable, timed outcomes. They exclude the last decision. A matching snapshot does not certify the correctness of a repair.
+
+## 88 · Can a client distinguish commentary from an answer?
+
+| Records | Decisions | Reports | Text false alarms | First phase hits | Scan hits | Scan false alarms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Development | 3479 | 260 | 221 | 255 | 260 | 0 |
+| Comparison | 9970 | 458 | 712 | 449 | 458 | 0 |
+| Later additions | 325 | 3 | 22 | 3 | 3 | 0 |
+| Mixed roots, Astra only | 8258 | 283 | 469 | 283 | 283 | 1 |
+| Child sessions | 714 | 47 | 71 | 42 | 47 | 0 |
+
+Reading successive text labels before the first tool was a follow-up to the comparison misses. The last two groups were scored separately after fixing that rule. The extra alert occurred in a decision with a recorded error. A phase is a provisional hint. The host still determines completion.
+
+### Scripted local Responses streams
+
+| Condition | Preview at | Stored field | Confirmed | Withdrawn | Median ms to CLI text |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| early | Text | Final | 3 | 0 | 328.072 |
+| late | Item end | Final | 3 | 0 | 5.040 |
+| first_only | Text | Final | 3 | 0 | 326.772 |
+| absent | None | Absent | 0 | 0 | — |
+| comment | None | Comment | 0 | 0 | — |
+| revision | Text | Comment | 0 | 3 | 324.716 |
+| promotion | Item end | Final | 3 | 0 | 5.410 |
+| transition | Text | Final | 3 | 0 | 324.071 |
+| with_tool | None | Comment | 0 | 0 | — |
+| false_end | Text | Final | 0 | 3 | 324.814 |
+| fast | Text | Final | 3 | 0 | 13.628 |
+
+Three matched pairs per condition. Each trial retained the native patch, title and terminal reply. Paced inputs introduced waits before and after text. Only the fast condition has no scheduled wait. CLI text is the completed JSON text part. [Event definitions and observer](phase/README.md).
+
 See [Evidence and limits](EVIDENCE.md) for coverage and [the papers](../../pdf/earlier-edits.pdf) for definitions. Codex assisted with research, analysis and writing.

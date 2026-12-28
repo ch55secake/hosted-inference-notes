@@ -1,10 +1,10 @@
 # Earlier edits
 
-**ch55secake** · Hosted Inference Notes · Papers 82–86 · 28 December 2026
+**ch55secake** · Hosted Inference Notes · Papers 82–88 · 28 December 2026
 
-[Explore the results](explore.html) · [Read the five papers](../../pdf/earlier-edits.pdf) · [Browse the tables](RESULTS.md) · [Evidence and limits](EVIDENCE.md)
+[Explore the results](explore.html) · [Read the seven papers](../../pdf/earlier-edits.pdf) · [Browse the tables](RESULTS.md) · [Evidence and limits](EVIDENCE.md)
 
-A checker can start on a complete file while the rest of an edit arrives. It can return a useful result if the final inputs match. Starting a second model to guess the edit had a much weaker case in these samples.
+A client can sometimes recognise that an answer has begun. A [small reversible observer](phase/README.md) can prepare a review while the host continues to determine when the work is complete. A checker can start on a complete file while the rest of an edit arrives. It can return a useful result if the final inputs match. Starting a second model to guess the edit had a much weaker case in these samples.
 
 | Study | What we measured | Decision |
 | --- | --- | --- |
@@ -13,6 +13,8 @@ A checker can start on a complete file while the rest of an edit arrives. It can
 | [84 · First-write bias](../../pdf/84-first-write.pdf) | Sorting unchanged runs by random positions produced apparent median savings of 3.74% and 6.10% in calls per success. | Randomise the intervention before measuring its effect. |
 | [85 · Streamed checks](../../pdf/85-streamed-checks.pdf) | Across two local OpenCode trials with a controlled 500 ms gap, the primary setup saved 2.57% and 1.86% of the interval to the next request. A heavier check saved 18.71% and 19.98%. | Test a fixed, isolated check only when its inputs arrive early and the check is already required. Recheck on any mismatch. |
 | [86 · Reusing compiler work](../../pdf/86-incremental-checks.pdf) | In a two-file project, 24 of 144 incremental checks on TypeScript 7.0.2 disagreed with a fresh check. All 288 comparisons on 7.1.2 matched. | Check the compiler’s invalidation behaviour with known pass-to-fail and fail-to-pass transitions before trusting reused results. |
+| [87 · Patch previews](../../pdf/87-patch-previews.pdf) | Of 774 supported submissions, 166 had every file section available in earlier observations. Combining the latest changes per path matched 164. | Count the cost of 1,305 assessable checks for those 164 matches. An earlier view of a file can be incomplete or stale. |
+| [88 · Answer phase](../../pdf/88-answer-phase.pdf) | In 8,972 additional Astra decisions, scanning successive labels before a tool found 330 of 330 reports with one extra signal on an error. Text alone produced 540 false signals. | Use the [observer](phase/observer.py) for a provisional preview only. Wait for the ordinary host stop before treating an answer as complete. |
 
 The timing comparisons used generated files, real local clients and compilers, and scripted replies. They establish scheduling effects in these fixtures. Task-wide savings in ordinary work remain unmeasured. No extra hosted inference was purchased or run for these studies.
 
@@ -24,12 +26,14 @@ Run the following from this directory with Python 3.11 or newer. The default che
 
 ```sh
 python3 -ISB verify.py
+python3 -ISB phase/demo.py
+python3 -ISB preview/example.py
 python3 -ISB example.py
 python3 -ISB report.py
 python3 -ISB client/summarize.py outcomes/wire.jsonl
 ```
 
-[The verifier](verify.py) checks the published inventory, runs six test files, independently checks the timing comparisons and regenerates the Markdown tables and HTML. It starts no client, compiler, network service or model. In an intentionally edited copy, `--no-manifest` omits the inventory check. The [four-decision example](example.py) demonstrates how the same milliseconds can be counted twice.
+[The verifier](verify.py) checks the published inventory, runs eight test files, independently checks the timing comparisons and regenerates the Markdown tables and HTML. It starts no client, compiler, network service or model. In an intentionally edited copy, `--no-manifest` omits the inventory check. The [four-decision example](example.py) demonstrates how the same milliseconds can be counted twice.
 
 | Material | Included | Additional input for a new run |
 | --- | --- | --- |
@@ -38,6 +42,8 @@ python3 -ISB client/summarize.py outcomes/wire.jsonl
 | [Terminal-Bench replay](terminal/replay.py) | Task filters, input fingerprints, observation reader and aggregation | Local public job and phase metadata and the pinned trajectory archive |
 | [Client comparison](client/experiment.py) | Fixture, checker, trial server, replay and 420 measured client records | For new timings, the same two binaries on macOS and the sibling host controls |
 | [Incremental check comparison](reuse/README.md) | 480 compiler comparisons, 48 service blocks, 424 client records and a [small reproduction](reuse/minimal.py) | An installed TypeScript compiler for the small example. The complete comparison uses the pinned builds and client. |
+| [Patch previews](preview/README.md) | Exact and combined candidate checks, a raw-position audit and tracked revision analysis | The two pinned public inputs or local ordered exports for the separate version analysis |
+| [Answer phase](phase/README.md) | Aggregate phase counts, observer and 86 controlled clients including the independent row check | Local category-only projections or the pinned OpenCode build for new client exercises |
 
 [Source instructions](EVIDENCE.md) give the exact inputs, hashes, schemas and exclusions. Private session exports, downloaded third-party histories and account files are absent.
 

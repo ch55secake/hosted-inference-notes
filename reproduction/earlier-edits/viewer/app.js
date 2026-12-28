@@ -194,8 +194,44 @@ function reuse(){
   set("reuse-note","In the separate compiler-only test, the median full check took "+ms(med.fresh,2)+" and a primed check took "+ms(med.ready,2)+". Priming "+(service.reuse.ppm<0?"increased":"reduced")+" total service time by "+pct(Math.abs(service.reuse.ppm))+".");
   set("setup-note","The saved file used "+fmt(service.seed_size[0])+" bytes. Creating it took "+ms(med.seed,2)+" at the median. "+(service.breakeven?"At these mean costs, "+service.breakeven+" uses of one base would cover setup.":"At these mean costs, reuse does not recover setup."));
 }
+function preview(){
+  const r=data.candidates.test[value("patch-arm")],v=r[value("patch-rule")],s=r.scope;
+  const files=r.files,g=r.merged;
+  stats("patch-stats",[
+    ["Assessed checks",fmt(v.known_jobs),fmt(v.jobs)+" proposed in total"],
+    ["Exact matches",fmt(v.hit||0),fmt(v.pass_hit||0)+" passing submissions"],
+    ["With work left",fmt(v.lead||0),"Before final submission"],
+    ["Passing with lead",fmt(v.pass_lead||0),"At least one decision left"]
+  ]);
+  set("patch-counts","Across "+fmt(s.attempts)+" attempts, "+fmt(s.known)+" have known grades and verified patch identity. "+fmt(v.unknown_jobs||0)+" proposed checks are unassessed.");
+  bars("patch-bars",[["Checks with known targets",v.known_jobs,"muted"],["Different bytes",v.known_jobs-(v.hit||0),"loss"],["Matching bytes",v.hit||0],["Matches with lead",v.lead||0]]);
+  set("patch-insight",fmt(v.hit||0)+" of "+fmt(v.known_jobs)+" checks matched the submission. The hits left "+fmt(v.extra||0)+" nonterminal model calls in total. The agent still makes those calls.");
+  set("patch-cover","Of "+fmt(files.standard)+" patches in the text format, "+fmt(files.all_seen)+" had every file change visible. Combining the latest change per path recovered "+fmt(g.hit)+".");
+  const a=data.versions.reserved.strict[value("offer")],n=a.notices;
+  bars("offer-bars",[["Notices",n,"muted"],["Unchanged through reply",a.stable],["Revision changed",a.changed+(a.reverted||0),"loss"],["Interrupted",a.interrupt,"muted"]]);
+  set("offer-detail",fmt(a.prior_ten)+" of "+fmt(n)+" notices stayed current with at least 10 seconds of work before the last decision. Median remaining time among stable notices was "+fmt(a.before.p50/1000,1)+" seconds, excluding the reply.");
+}
+function phase(){
+  const k=value("phase-set"),t=data.stops[k],s=t.scope,c=t[value("phase-rule")];
+  stats("phase-stats",[
+    ["Reports found",fmt(c.hit),fmt(s.reports)+" normal stops"],
+    ["Missed",fmt(c.miss),"No signal before stop",c.miss>0],
+    ["False alerts",fmt(c.false),"No normal report",c.false>0],
+    ["Precision",pct(c.hit,c.predicted),fmt(c.predicted)+" signals"]
+  ]);
+  set("phase-summary",fmt(s.calls)+" decisions across "+fmt(s.sessions)+" sessions in "+fmt(s.projects)+(s.projects===1?" project.":" projects.")+" The archive records the phase after delivery.");
+  bars("phase-bars",[["Normal reports",s.reports,"muted"],["Correct alerts",c.hit],["Reports missed",c.miss,"loss"],["Alerts before a tool",c.later_tool,"loss"]]);
+  set("phase-explain",c.false===0?"Every alert in this group coincided with a normal report. The phase field can also be absent or revised.":c.false===1 && k==="mixed"?"The only false alert came from a labelled response that ended in an error. No tool followed it.":fmt(c.later_tool)+" of "+fmt(c.false)+" false alerts preceded a tool. A progress update can look like an answer.");
+  const key=value("phase-trial"),tr=data.deliveries.cases[key],shown=tr.preview;
+  const title={early:"The opening item carries a final label.",late:"The opening item has no label.",first_only:"Only the opening item has a final label.",absent:"Neither item event carries a label.",comment:"The assistant sends commentary.",transition:"Commentary is followed by an answer.",with_tool:"The assistant sends commentary.",false_end:"The opening item carries a final label.",revision:"The opening item carries a final label.",promotion:"The opening label says commentary.",fast:"The final label arrives without scheduled waits."};
+  const result=tr.retracted?(key==="revision"?"The label changes to commentary. Withdraw the preview.":"A tool follows. Withdraw the preview."):(tr.closed?"The host confirms a normal stop.":(key==="with_tool"?"The host continues with a tool.":"The host stops with no preview."));
+  const at=shown===1?"The first text opens a preview.":shown===3?"The preview waits for the item to close.":"The observer gives no preview.";
+  const stored="The CLI omits the label. "+(tr.stored?"The saved text carries "+(tr.stored===1?"a final label.":"a commentary label."):"The saved text has no phase.");
+  put("phase-track",[[title[key],""],[at,shown?"yes":""],[stored,""],[result,tr.retracted?"no":tr.closed?"yes":""]].map(([message,tone])=>'<li class="'+tone+'">'+message+'</li>').join(""));
+  set("phase-clock",(shown?"Median lead over CLI text was "+ms(tr.output[1],3)+" across three observed trials. ":"No signal time to compare. ")+(key==="fast"?"No waits were introduced.":"These were paced local responses.")+(tr.forward===-1?"":" OpenCode carried the label into the next request."));
+}
 function tab(){
-  const key=location.hash.slice(1), chosen=["checks","work","evidence","order","reuse"].includes(key)?key:"checks";
+  const key=location.hash.slice(1), chosen=["checks","work","evidence","order","reuse","preview","phase"].includes(key)?key:"phase";
   document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==chosen);
   document.querySelectorAll("nav a").forEach(a=>{if(a.hash==="#"+chosen)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   if(key!=="content")window.scrollTo(0,0);
@@ -222,6 +258,9 @@ function init(){
   listen("pair",order);
   listen("short long",bias,"input");
   window.addEventListener("hashchange",tab);
+  listen("patch-arm patch-rule offer",preview);
+  listen("phase-set phase-rule phase-trial",phase);
+  preview();phase();
   showTimings();showWork();schedule();evidence();choosePair();bias();reuse();matrix();tab();
 }
 init();

@@ -79,6 +79,50 @@ with sync_playwright() as p:
                     )
             page.set_viewport_size({"width": 1300, "height": 1060})
 
+        def metrics(k):
+            return [
+                s.replace(",", "")
+                for s in page.locator("#" + k + " .metric").all_text_contents()
+            ]
+
+        assert page.locator("#phase").is_visible(), errors
+        layout("phase")
+        groups = json.loads((R / "phase/extra.json").read_bytes())
+        for sample, t in groups.items():
+            select("phase-set", sample)
+            for label in ("scan", "phase", "text"):
+                select("phase-rule", label)
+                c = t[label]
+                assert metrics("phase-stats")[:3] == [
+                    str(c[g]) for g in ("hit", "miss", "false")
+                ]
+        for case, x in json.loads((R / "phase/results.json").read_bytes())[
+            "cases"
+        ].items():
+            select("phase-trial", case)
+            assert page.locator("#phase-track li").count() == 4
+            assert ("Withdraw" in val("phase-track")) == bool(x["retracted"])
+            assert ("Median lead" in val("phase-clock")) == bool(x["preview"])
+        tab("preview")
+        layout("preview")
+        for arm, t in json.loads((R / "preview/test.json").read_bytes()).items():
+            select("patch-arm", arm)
+            for rule in ("first", "two", "all", "merged", "whole", "repeat"):
+                select("patch-rule", rule)
+                assert metrics("patch-stats") == [
+                    str(t[rule].get(g, 0))
+                    for g in ("known_jobs", "hit", "lead", "pass_lead")
+                ]
+        for k, v in json.loads((R / "preview/host.json").read_bytes())["reserved"][
+            "strict"
+        ].items():
+            if k == "scope":
+                continue
+            select("offer", k)
+            assert val("offer-detail").startswith(
+                str(v["prior_ten"]) + " of " + str(v["notices"]) + " notices"
+            )
+        tab("checks")
         assert "2.57%" in val("timing"), errors
         layout("checks")
         page.locator(".delta").nth(3).click()
@@ -223,7 +267,7 @@ with sync_playwright() as p:
         print(
             args.engine,
             cells + extra,
-            "timing cells, 55 layouts, all alarm rules, compiler grids and pair contrasts passed offline",
+            "timing cells, 77 layouts, all alarm rules, compiler grids and pair contrasts passed offline",
         )
     finally:
         browser.close()

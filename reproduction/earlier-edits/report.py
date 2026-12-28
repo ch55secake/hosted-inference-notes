@@ -195,6 +195,189 @@ def checked():
     return runs
 
 
+def followups():
+    def read(name):
+        return json.loads((ROOT / (name + ".json")).read_bytes())
+
+    return dict(
+        candidates={k: read("preview/" + k) for k in ("dev", "test")},
+        versions=read("preview/host"),
+        stops=read("phase/extra"),
+        phases=read("phase/decisions"),
+        deliveries=read("phase/results"),
+    )
+
+
+def latest_tables(add):
+    d = followups()
+    add("## 87 · How early was the submitted patch visible?")
+    add(
+        "The comparison contains 864 attempts. Submission identity and evaluation can be assessed on 777. The same candidate can match a passing or failing submission. Available calls count later nonterminal decisions and do not imply any eliminated inference."
+    )
+    rows = []
+    for k, label in (
+        ("first", "First group"),
+        ("two", "Two distinct"),
+        ("all", "All distinct"),
+        ("merged", "Latest by path"),
+        ("repeat", "First repeat"),
+        ("whole", "Complete outputs"),
+    ):
+        x = d["candidates"]["test"]["both"][k]
+        rows.append(
+            (
+                label,
+                x["jobs"],
+                x["known_jobs"],
+                x["hit"],
+                x["pass_hit"],
+                x["lead"],
+                x["pass_lead"],
+                x["extra"],
+            )
+        )
+    add(
+        table(
+            (
+                "Rule",
+                "Jobs",
+                "Assessed jobs",
+                "Matches",
+                "Passing",
+                "With lead",
+                "Passing with lead",
+                "Available calls",
+            ),
+            rows,
+        )
+    )
+    x = d["candidates"]["test"]["both"]
+    f = x["files"]
+    add(
+        f"Among {f['standard']} submitted patches in the text grammar, every section of {f['all_seen']} was available in the recognised displays. Taking the latest section per path reconstructed {x['merged']['hit']}. Just {f['seen_new']} of {f['new_files']} new file sections appeared verbatim. [Independent replay](preview/README.md)."
+    )
+    rows = []
+    for k, label in (
+        ("patch", "First patch"),
+        ("one", "One stable step"),
+        ("two", "Two"),
+        ("three", "Three"),
+        ("five", "Five"),
+        ("check", "Successful check"),
+        ("review", "Git review"),
+    ):
+        x = d["versions"]["reserved"]["strict"][k]
+        rows.append(
+            (
+                label,
+                x["notices"],
+                x["stable"],
+                x["changed"] + x.get("reverted", 0),
+                x["interrupt"],
+                x["prior_ten"],
+                f"{x['before']['p50'] / 1000:.3f}",
+            )
+        )
+    add("### Tracked revisions in 45 engineering sessions")
+    add(
+        table(
+            (
+                "First notice",
+                "Notices",
+                "Still current",
+                "Changed",
+                "Interrupted",
+                "≥10 s before reply",
+                "Median s before reply",
+            ),
+            rows,
+        )
+    )
+    add(
+        "Stability requires identical observed endpoints through a normal report. Median times use only stable, timed outcomes. They exclude the last decision. A matching snapshot does not certify the correctness of a repair."
+    )
+    add("## 88 · Can a client distinguish commentary from an answer?")
+    rows = []
+    for k, label in (
+        ("dev", "Development"),
+        ("reserved", "Comparison"),
+        ("new", "Later additions"),
+        ("mixed", "Mixed roots, Astra only"),
+        ("child", "Child sessions"),
+    ):
+        x = d["stops"][k]
+        rows.append(
+            (
+                label,
+                x["scope"]["calls"],
+                x["scope"]["reports"],
+                x["text"]["false"],
+                x["phase"]["hit"],
+                x["scan"]["hit"],
+                x["scan"]["false"],
+            )
+        )
+    add(
+        table(
+            (
+                "Records",
+                "Decisions",
+                "Reports",
+                "Text false alarms",
+                "First phase hits",
+                "Scan hits",
+                "Scan false alarms",
+            ),
+            rows,
+        )
+    )
+    add(
+        "Reading successive text labels before the first tool was a follow-up to the comparison misses. The last two groups were scored separately after fixing that rule. The extra alert occurred in a decision with a recorded error. A phase is a provisional hint. The host still determines completion."
+    )
+    rows = []
+    for k in (
+        "early",
+        "late",
+        "first_only",
+        "absent",
+        "comment",
+        "revision",
+        "promotion",
+        "transition",
+        "with_tool",
+        "false_end",
+        "fast",
+    ):
+        x = d["deliveries"]["cases"][k]
+        rows.append(
+            (
+                k,
+                {0: "None", 1: "Text", 3: "Item end"}[x["preview"]],
+                {0: "Absent", 1: "Final", 2: "Comment"}[x["stored"]],
+                x["closed"],
+                x["retracted"],
+                f"{x['output'][1] / 1000:.3f}" if x["output"] else "—",
+            )
+        )
+    add("### Scripted local Responses streams")
+    add(
+        table(
+            (
+                "Condition",
+                "Preview at",
+                "Stored field",
+                "Confirmed",
+                "Withdrawn",
+                "Median ms to CLI text",
+            ),
+            rows,
+        )
+    )
+    add(
+        "Three matched pairs per condition. Each trial retained the native patch, title and terminal reply. Paced inputs introduced waits before and after text. Only the fast condition has no scheduled wait. CLI text is the completed JSON text part. [Event definitions and observer](phase/README.md)."
+    )
+
+
 def table(headers, rows):
     lines = [headers, ("---",) + ("---:",) * (len(headers) - 1)]
     lines.extend(rows)
@@ -594,6 +777,7 @@ def report():
     add(
         f"Across {s['sessions']} clients, {s['reports']} accepted edits received a matching verdict and {s['refused']} rejected edits received none. All {s['jobs']} compiler jobs agreed with independent references, including {s['discarded']} discarded results. [Reproduction and setup costs](reuse/README.md)."
     )
+    latest_tables(add)
     add(
         "See [Evidence and limits](EVIDENCE.md) for coverage and [the papers](../../pdf/earlier-edits.pdf) for definitions. Codex assisted with research, analysis and writing."
     )

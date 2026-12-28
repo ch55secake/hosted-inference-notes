@@ -2,7 +2,7 @@
 
 [Earlier edits](README.md) · [Numbers](RESULTS.md) · [Full volume](../../pdf/earlier-edits.pdf)
 
-The five studies use different units. A position that could be removed, an opportunity to overlap two operations, and a measured reduction in the interval between requests can refer to the same work. Do not add them. A recorded model label does not independently identify the serving weights.
+The seven studies use different units. A position that could be removed, an opportunity to overlap two operations, and a measured reduction in the interval between requests can refer to the same work. Do not add them. A recorded model label does not independently identify the serving weights.
 
 | Paper | Method | What can be reproduced from this directory |
 | --- | --- | --- |
@@ -11,6 +11,8 @@ The five studies use different units. A position that could be removed, an oppor
 | [84](../../pdf/84-first-write.pdf) | Within-issue first writes | Exact enumeration of the selection example, pairing and cost checks. Rebuilding the bootstrap and random-position results needs the source attempts. |
 | [85](../../pdf/85-streamed-checks.pdf) | Three timings of the same check | The full 420-row timing analysis, stream tests and validity checks. A new timing capture needs the pinned macOS binaries. |
 | [86](../../pdf/86-incremental-checks.pdf) | Reusing compiler state before the edit finishes | [Transition grid, service costs and 424 additional client records](reuse/README.md). The small [one-digit example](reuse/minimal.py) needs only Python and a trusted compiler. |
+| [87](../../pdf/87-patch-previews.pdf) | Submitted artifacts and tracked versions | [Reader, secondary audit, section tests and local notice replay](preview/README.md). The public replays use the same two pinned objects as study 83. |
+| [88](../../pdf/88-answer-phase.pdf) | Commentary and final replies | [Three phase rules and local delivery controls](phase/README.md). Includes projected aggregate records, 66 paired-arm runs and 20 separate checks of partial rows. |
 
 ## Engineering records
 
@@ -116,5 +118,28 @@ The 420 client sessions produced 840 requests, 408 attached reports, 12 refusals
 ## Incremental follow-up
 
 Paper 86 reuses the client fixture with a choice of global declarations or an explicit import. It measures timing on TypeScript 7.1.2 after comparing incremental and full checks across 288 transitions on that build. The [procedure](reuse/README.md) separates the compiler issue from the scheduling experiment and documents all input packages. The [upstream invalidation change](https://github.com/microsoft/typescript-go/pull/4665) predates this study.
+
+## Candidate and reply measurements
+
+The [candidate replay](preview/README.md) uses the Longtail-SWE split, evaluation source and handling rules above. It matches the whole submitted patch, including file order, versions in headers, row context and final newlines. The result differs from study 83, which looked at the original side of a passing edit from a different attempt. No task, patch or command from either archive was executed.
+
+We chose the six proposal rules on development. The first candidate is primary. The budget of two, complete output, repetition, per-path assembly and all distinct groups are comparisons on the same observations. Among 777 assessable comparison attempts, 774 have a supported decomposition. The observed-section bound assumes selection and ordering of whole sections. It allows unrestricted search, but does not cover other patch formats, reconstructing sections from source files or a host inspecting the actual working directory.
+
+For the engineering comparison we selected a successful foreground check after a patch on development. A normal report is a nonempty text stop without tools, retry or error. Any other message boundary closes the strict stretch. Count notices on all eligible stretches, even those without a subsequent normal report. Treat changes followed by a return as changes. The three new sessions have no qualifying check notice.
+
+### Reply labels
+
+The response phase question followed the version study. The first-text and first-phase comparisons preceded the comparison phase counts. Scanning later parts for a final label was added after seeing nine missed reports there. We froze this new rule before looking at two additional populations through the same 16:30 UTC cutoff. We retained only GPT-6.3 Astra decisions, ranking parts in stored order. The archive cannot establish what phase was available during generation.
+
+1. Six linked mixed-model roots in five projects provided 8,258 Astra decisions. The only false phase signal occurred on a message with a recorded error and no normal stop.
+2. Thirty-three child sessions with the same project and directory as an included parent provided 714 decisions in one project. They can share tasks with the earlier groups.
+
+Forks, later activity and the research project remain excluded. The additional message identifiers were disjoint from the 13,774 original ones. The phase-only reader reproduced all text, first-phase and scan confusion counts in the original groups. Its category-only format is specified in the [study 88 guide](phase/README.md). Private history is absent. Scanning the archived field is a retrospective classification. A useful live cue also requires timely delivery.
+
+### Local phase trials
+
+The loopback server uses a controlled Responses stream and a generated price change. Initial development found a fixture argument-name collision, then the wrong field name for the read control. Both were corrected before measurements. No development or smoke timings enter the measured data. The [paired exercise](phase/client.py) compares request bytes after masking two trial-specific values, the prompt cache key and temporary directory. Three blocks each contain ten paced pairs and one unpaced pair. Every paired trial keeps both the scripted message and the actual terminal stop. A label followed by a read or revised to commentary requires withdrawal.
+
+After the paired run, we noticed that the database query selected only complete rows. The [second exercise](phase/unfinished.py) samples every text row in 20 further controlled clients. Empty rows held no phase at either sampled text boundary. The two experiments are separate. Nobody sampled a live provider or the user's active streams. The paced experiment cannot estimate production latency.
 
 Codex assisted with research, analysis and writing.

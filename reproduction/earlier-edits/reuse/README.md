@@ -2,7 +2,7 @@
 
 **ch55secake** · Paper 86 · 28 December 2026
 
-[Read the paper](../../../pdf/86-incremental-checks.pdf) · [Explore the comparison](../explore.html#reuse) · [Tables](../RESULTS.md) · [All five studies](../README.md)
+[Read the paper](../../../pdf/86-incremental-checks.pdf) · [Explore the comparison](../explore.html#reuse) · [Tables](../RESULTS.md) · [All seven studies](../README.md)
 
 A file comparison can show that a check ran on the accepted inputs. A compiler can still return an old diagnostic for an unchanged file that depends on the edited one. We reproduced a known global-scope invalidation problem in TypeScript 7.0.2, checked the same transitions on other builds, then measured earlier checking and incremental reuse on 7.1.2.
 

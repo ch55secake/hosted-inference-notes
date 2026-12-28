@@ -1,0 +1,1273 @@
+{
+ "dev": {
+  "all": {
+   "comment": 226,
+   "count": 3479,
+   "envelope": {
+    "max": 93344,
+    "n": 260,
+    "p25": 1073,
+    "p50": 2677,
+    "p75": 6731,
+    "total": 1575194
+   },
+   "final": 255,
+   "maximum": 3479,
+   "mixed": 5,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 260,
+   "stream": {
+    "max": 93312,
+    "n": 260,
+    "p25": 1049,
+    "p50": 2654,
+    "p75": 6707,
+    "total": 1568160
+   },
+   "tool": 3207,
+   "unknown": 0
+  },
+  "any": {
+   "comment": 5,
+   "count": 260,
+   "envelope": {
+    "max": 93344,
+    "n": 260,
+    "p25": 1073,
+    "p50": 2677,
+    "p75": 6731,
+    "total": 1575194
+   },
+   "final": 255,
+   "maximum": 260,
+   "mixed": 5,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 260,
+   "stream": {
+    "max": 93312,
+    "n": 260,
+    "p25": 1049,
+    "p50": 2654,
+    "p75": 6707,
+    "total": 1568160
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "comment": {
+   "comment": 226,
+   "count": 226,
+   "envelope": {
+    "max": 19901,
+    "n": 5,
+    "p25": 6535,
+    "p50": 9079,
+    "p75": 9179,
+    "total": 50034
+   },
+   "final": 0,
+   "maximum": 226,
+   "mixed": 5,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 5,
+   "stream": {
+    "max": 19886,
+    "n": 5,
+    "p25": 6502,
+    "p50": 9047,
+    "p75": 9159,
+    "total": 49906
+   },
+   "tool": 220,
+   "unknown": 0
+  },
+  "patch_phase": {
+   "comment": 0,
+   "count": 39,
+   "current_stop": 39,
+   "envelope": {
+    "max": 44087,
+    "n": 39,
+    "p25": 1667,
+    "p50": 2242,
+    "p75": 3311,
+    "total": 181529
+   },
+   "final": 39,
+   "maximum": 39,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 39,
+   "stable": 39,
+   "stream": {
+    "max": 44063,
+    "n": 39,
+    "p25": 1638,
+    "p50": 2218,
+    "p75": 3281,
+    "total": 180438
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_scan": {
+   "comment": 1,
+   "count": 40,
+   "current_stop": 40,
+   "envelope": {
+    "max": 44087,
+    "n": 40,
+    "p25": 1667,
+    "p50": 2242,
+    "p75": 3311,
+    "total": 190708
+   },
+   "final": 39,
+   "maximum": 40,
+   "mixed": 1,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 40,
+   "stable": 40,
+   "stream": {
+    "max": 44063,
+    "n": 40,
+    "p25": 1638,
+    "p50": 2218,
+    "p75": 3281,
+    "total": 189597
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_text": {
+   "changed": 17,
+   "comment": 34,
+   "count": 50,
+   "current_stop": 17,
+   "envelope": {
+    "max": 32195,
+    "n": 17,
+    "p25": 1742,
+    "p50": 2403,
+    "p75": 4272,
+    "total": 86408
+   },
+   "final": 16,
+   "interrupt": 1,
+   "maximum": 50,
+   "mixed": 1,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 17,
+   "stable": 32,
+   "stream": {
+    "max": 32162,
+    "n": 17,
+    "p25": 1717,
+    "p50": 2366,
+    "p75": 4246,
+    "total": 85935
+   },
+   "tool": 33,
+   "unknown": 0
+  },
+  "phase": {
+   "comment": 0,
+   "count": 255,
+   "envelope": {
+    "max": 93344,
+    "n": 255,
+    "p25": 1063,
+    "p50": 2469,
+    "p75": 6524,
+    "total": 1525160
+   },
+   "final": 255,
+   "maximum": 255,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 255,
+   "stream": {
+    "max": 93312,
+    "n": 255,
+    "p25": 1036,
+    "p50": 2439,
+    "p75": 6505,
+    "total": 1518254
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scan": {
+   "comment": 5,
+   "count": 260,
+   "envelope": {
+    "max": 93344,
+    "n": 260,
+    "p25": 1073,
+    "p50": 2677,
+    "p75": 6731,
+    "total": 1575194
+   },
+   "final": 255,
+   "maximum": 260,
+   "mixed": 5,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 260,
+   "stream": {
+    "max": 93312,
+    "n": 260,
+    "p25": 1049,
+    "p50": 2654,
+    "p75": 6707,
+    "total": 1568160
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scope": {
+   "projects": 1,
+   "sessions": 25
+  },
+  "text": {
+   "comment": 226,
+   "count": 481,
+   "envelope": {
+    "max": 93344,
+    "n": 260,
+    "p25": 1073,
+    "p50": 2677,
+    "p75": 6731,
+    "total": 1575194
+   },
+   "final": 255,
+   "maximum": 481,
+   "mixed": 5,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 260,
+   "stream": {
+    "max": 93312,
+    "n": 260,
+    "p25": 1049,
+    "p50": 2654,
+    "p75": 6707,
+    "total": 1568160
+   },
+   "tool": 220,
+   "unknown": 0
+  }
+ },
+ "later": {
+  "all": {
+   "comment": 176,
+   "count": 2817,
+   "envelope": {
+    "max": 59015,
+    "n": 56,
+    "p25": 3000,
+    "p50": 5175,
+    "p75": 9204,
+    "total": 490946
+   },
+   "final": 54,
+   "maximum": 2817,
+   "mixed": 2,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 56,
+   "stream": {
+    "max": 58584,
+    "n": 56,
+    "p25": 2964,
+    "p50": 5152,
+    "p75": 9177,
+    "total": 489118
+   },
+   "tool": 2733,
+   "unknown": 0
+  },
+  "any": {
+   "comment": 2,
+   "count": 56,
+   "envelope": {
+    "max": 59015,
+    "n": 56,
+    "p25": 3000,
+    "p50": 5175,
+    "p75": 9204,
+    "total": 490946
+   },
+   "final": 54,
+   "maximum": 56,
+   "mixed": 2,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 56,
+   "stream": {
+    "max": 58584,
+    "n": 56,
+    "p25": 2964,
+    "p50": 5152,
+    "p75": 9177,
+    "total": 489118
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "comment": {
+   "comment": 176,
+   "count": 176,
+   "envelope": {
+    "max": 41381,
+    "n": 2,
+    "p25": 12346,
+    "p50": 12346,
+    "p75": 41381,
+    "total": 53727
+   },
+   "final": 0,
+   "maximum": 176,
+   "mixed": 2,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 2,
+   "stream": {
+    "max": 41361,
+    "n": 2,
+    "p25": 12320,
+    "p50": 12320,
+    "p75": 41361,
+    "total": 53681
+   },
+   "tool": 174,
+   "unknown": 0
+  },
+  "patch_phase": {
+   "comment": 0,
+   "count": 9,
+   "current_stop": 9,
+   "envelope": {
+    "max": 32996,
+    "n": 9,
+    "p25": 3047,
+    "p50": 4069,
+    "p75": 5622,
+    "total": 78711
+   },
+   "final": 9,
+   "maximum": 9,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 9,
+   "stable": 9,
+   "stream": {
+    "max": 32958,
+    "n": 9,
+    "p25": 3026,
+    "p50": 4046,
+    "p75": 5592,
+    "total": 78470
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_scan": {
+   "comment": 2,
+   "count": 11,
+   "current_stop": 11,
+   "envelope": {
+    "max": 41381,
+    "n": 11,
+    "p25": 3047,
+    "p50": 4975,
+    "p75": 20931,
+    "total": 132438
+   },
+   "final": 9,
+   "maximum": 11,
+   "mixed": 2,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 11,
+   "stable": 11,
+   "stream": {
+    "max": 41361,
+    "n": 11,
+    "p25": 3026,
+    "p50": 4950,
+    "p75": 20902,
+    "total": 132151
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_text": {
+   "changed": 7,
+   "comment": 18,
+   "count": 20,
+   "current_stop": 4,
+   "envelope": {
+    "max": 41381,
+    "n": 4,
+    "p25": 2239,
+    "p50": 12346,
+    "p75": 20931,
+    "total": 76897
+   },
+   "final": 2,
+   "interrupt": 2,
+   "maximum": 20,
+   "mixed": 2,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 4,
+   "stable": 11,
+   "stream": {
+    "max": 41361,
+    "n": 4,
+    "p25": 2214,
+    "p50": 12320,
+    "p75": 20902,
+    "total": 76797
+   },
+   "tool": 16,
+   "unknown": 0
+  },
+  "phase": {
+   "comment": 0,
+   "count": 54,
+   "envelope": {
+    "max": 59015,
+    "n": 54,
+    "p25": 3000,
+    "p50": 5078,
+    "p75": 9199,
+    "total": 437219
+   },
+   "final": 54,
+   "maximum": 54,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 54,
+   "stream": {
+    "max": 58584,
+    "n": 54,
+    "p25": 2964,
+    "p50": 5041,
+    "p75": 9176,
+    "total": 435437
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scan": {
+   "comment": 2,
+   "count": 56,
+   "envelope": {
+    "max": 59015,
+    "n": 56,
+    "p25": 3000,
+    "p50": 5175,
+    "p75": 9204,
+    "total": 490946
+   },
+   "final": 54,
+   "maximum": 56,
+   "mixed": 2,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 56,
+   "stream": {
+    "max": 58584,
+    "n": 56,
+    "p25": 2964,
+    "p50": 5152,
+    "p75": 9177,
+    "total": 489118
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scope": {
+   "projects": 1,
+   "sessions": 26
+  },
+  "text": {
+   "comment": 176,
+   "count": 230,
+   "envelope": {
+    "max": 59015,
+    "n": 56,
+    "p25": 3000,
+    "p50": 5175,
+    "p75": 9204,
+    "total": 490946
+   },
+   "final": 54,
+   "maximum": 230,
+   "mixed": 2,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 56,
+   "stream": {
+    "max": 58584,
+    "n": 56,
+    "p25": 2964,
+    "p50": 5152,
+    "p75": 9177,
+    "total": 489118
+   },
+   "tool": 174,
+   "unknown": 0
+  }
+ },
+ "new": {
+  "all": {
+   "comment": 22,
+   "count": 325,
+   "envelope": {
+    "max": 4411,
+    "n": 3,
+    "p25": 3190,
+    "p50": 4036,
+    "p75": 4411,
+    "total": 11637
+   },
+   "final": 3,
+   "maximum": 325,
+   "mixed": 0,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 3,
+   "stream": {
+    "max": 4383,
+    "n": 3,
+    "p25": 3165,
+    "p50": 4006,
+    "p75": 4383,
+    "total": 11554
+   },
+   "tool": 322,
+   "unknown": 0
+  },
+  "any": {
+   "comment": 0,
+   "count": 3,
+   "envelope": {
+    "max": 4411,
+    "n": 3,
+    "p25": 3190,
+    "p50": 4036,
+    "p75": 4411,
+    "total": 11637
+   },
+   "final": 3,
+   "maximum": 3,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 3,
+   "stream": {
+    "max": 4383,
+    "n": 3,
+    "p25": 3165,
+    "p50": 4006,
+    "p75": 4383,
+    "total": 11554
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "comment": {
+   "comment": 22,
+   "count": 22,
+   "envelope": {
+    "n": 0
+   },
+   "final": 0,
+   "maximum": 22,
+   "mixed": 0,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 0,
+   "stream": {
+    "n": 0
+   },
+   "tool": 22,
+   "unknown": 0
+  },
+  "patch_phase": {
+   "envelope": {
+    "n": 0
+   },
+   "maximum": 0,
+   "project_errors": 0,
+   "projects": 0,
+   "stream": {
+    "n": 0
+   }
+  },
+  "patch_scan": {
+   "envelope": {
+    "n": 0
+   },
+   "maximum": 0,
+   "project_errors": 0,
+   "projects": 0,
+   "stream": {
+    "n": 0
+   }
+  },
+  "patch_text": {
+   "changed": 3,
+   "comment": 4,
+   "count": 4,
+   "current_stop": 0,
+   "envelope": {
+    "n": 0
+   },
+   "final": 0,
+   "interrupt": 1,
+   "maximum": 4,
+   "mixed": 0,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 0,
+   "stream": {
+    "n": 0
+   },
+   "tool": 4,
+   "unknown": 0
+  },
+  "phase": {
+   "comment": 0,
+   "count": 3,
+   "envelope": {
+    "max": 4411,
+    "n": 3,
+    "p25": 3190,
+    "p50": 4036,
+    "p75": 4411,
+    "total": 11637
+   },
+   "final": 3,
+   "maximum": 3,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 3,
+   "stream": {
+    "max": 4383,
+    "n": 3,
+    "p25": 3165,
+    "p50": 4006,
+    "p75": 4383,
+    "total": 11554
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scan": {
+   "comment": 0,
+   "count": 3,
+   "envelope": {
+    "max": 4411,
+    "n": 3,
+    "p25": 3190,
+    "p50": 4036,
+    "p75": 4411,
+    "total": 11637
+   },
+   "final": 3,
+   "maximum": 3,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 1,
+   "report": 3,
+   "stream": {
+    "max": 4383,
+    "n": 3,
+    "p25": 3165,
+    "p50": 4006,
+    "p75": 4383,
+    "total": 11554
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scope": {
+   "projects": 1,
+   "sessions": 3
+  },
+  "text": {
+   "comment": 22,
+   "count": 25,
+   "envelope": {
+    "max": 4411,
+    "n": 3,
+    "p25": 3190,
+    "p50": 4036,
+    "p75": 4411,
+    "total": 11637
+   },
+   "final": 3,
+   "maximum": 25,
+   "mixed": 0,
+   "project_errors": 1,
+   "projects": 1,
+   "report": 3,
+   "stream": {
+    "max": 4383,
+    "n": 3,
+    "p25": 3165,
+    "p50": 4006,
+    "p75": 4383,
+    "total": 11554
+   },
+   "tool": 22,
+   "unknown": 0
+  }
+ },
+ "other": {
+  "all": {
+   "comment": 545,
+   "count": 7153,
+   "envelope": {
+    "max": 198877,
+    "n": 402,
+    "p25": 2609,
+    "p50": 4221,
+    "p75": 7718,
+    "total": 3466741
+   },
+   "final": 395,
+   "maximum": 3145,
+   "mixed": 7,
+   "project_errors": 12,
+   "projects": 12,
+   "report": 402,
+   "stream": {
+    "max": 198861,
+    "n": 402,
+    "p25": 2583,
+    "p50": 4201,
+    "p75": 7693,
+    "total": 3458282
+   },
+   "tool": 6736,
+   "unknown": 0
+  },
+  "any": {
+   "comment": 7,
+   "count": 402,
+   "envelope": {
+    "max": 198877,
+    "n": 402,
+    "p25": 2609,
+    "p50": 4221,
+    "p75": 7718,
+    "total": 3466741
+   },
+   "final": 395,
+   "maximum": 156,
+   "mixed": 7,
+   "project_errors": 0,
+   "projects": 12,
+   "report": 402,
+   "stream": {
+    "max": 198861,
+    "n": 402,
+    "p25": 2583,
+    "p50": 4201,
+    "p75": 7693,
+    "total": 3458282
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "comment": {
+   "comment": 545,
+   "count": 545,
+   "envelope": {
+    "max": 26547,
+    "n": 7,
+    "p25": 5429,
+    "p50": 12909,
+    "p75": 16661,
+    "total": 91283
+   },
+   "final": 0,
+   "maximum": 238,
+   "mixed": 7,
+   "project_errors": 11,
+   "projects": 11,
+   "report": 7,
+   "stream": {
+    "max": 26529,
+    "n": 7,
+    "p25": 5398,
+    "p50": 12884,
+    "p75": 16629,
+    "total": 91109
+   },
+   "tool": 538,
+   "unknown": 0
+  },
+  "patch_phase": {
+   "comment": 0,
+   "count": 80,
+   "current_stop": 80,
+   "envelope": {
+    "max": 22548,
+    "n": 80,
+    "p25": 2373,
+    "p50": 3317,
+    "p75": 4592,
+    "total": 324717
+   },
+   "final": 80,
+   "maximum": 23,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 10,
+   "report": 80,
+   "stable": 80,
+   "stream": {
+    "max": 22537,
+    "n": 80,
+    "p25": 2357,
+    "p50": 3292,
+    "p75": 4577,
+    "total": 323112
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_scan": {
+   "comment": 2,
+   "count": 82,
+   "current_stop": 82,
+   "envelope": {
+    "max": 22548,
+    "n": 82,
+    "p25": 2391,
+    "p50": 3443,
+    "p75": 4744,
+    "total": 339292
+   },
+   "final": 80,
+   "maximum": 23,
+   "mixed": 2,
+   "project_errors": 0,
+   "projects": 10,
+   "report": 82,
+   "stable": 82,
+   "stream": {
+    "max": 22537,
+    "n": 82,
+    "p25": 2375,
+    "p50": 3427,
+    "p75": 4732,
+    "total": 337639
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_text": {
+   "changed": 30,
+   "comment": 58,
+   "count": 99,
+   "current_stop": 42,
+   "envelope": {
+    "max": 10330,
+    "n": 42,
+    "p25": 2221,
+    "p50": 3268,
+    "p75": 4744,
+    "total": 158263
+   },
+   "final": 41,
+   "interrupt": 4,
+   "maximum": 23,
+   "mixed": 1,
+   "project_errors": 9,
+   "projects": 10,
+   "report": 42,
+   "stable": 65,
+   "stream": {
+    "max": 10311,
+    "n": 42,
+    "p25": 2201,
+    "p50": 3254,
+    "p75": 4732,
+    "total": 157399
+   },
+   "tool": 57,
+   "unknown": 0
+  },
+  "phase": {
+   "comment": 0,
+   "count": 395,
+   "envelope": {
+    "max": 198877,
+    "n": 395,
+    "p25": 2547,
+    "p50": 4160,
+    "p75": 7542,
+    "total": 3375458
+   },
+   "final": 395,
+   "maximum": 152,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 12,
+   "report": 395,
+   "stream": {
+    "max": 198861,
+    "n": 395,
+    "p25": 2535,
+    "p50": 4136,
+    "p75": 7519,
+    "total": 3367173
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scan": {
+   "comment": 7,
+   "count": 402,
+   "envelope": {
+    "max": 198877,
+    "n": 402,
+    "p25": 2609,
+    "p50": 4221,
+    "p75": 7718,
+    "total": 3466741
+   },
+   "final": 395,
+   "maximum": 156,
+   "mixed": 7,
+   "project_errors": 0,
+   "projects": 12,
+   "report": 402,
+   "stream": {
+    "max": 198861,
+    "n": 402,
+    "p25": 2583,
+    "p50": 4201,
+    "p75": 7693,
+    "total": 3458282
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scope": {
+   "projects": 12,
+   "sessions": 19
+  },
+  "text": {
+   "comment": 545,
+   "count": 940,
+   "envelope": {
+    "max": 198877,
+    "n": 402,
+    "p25": 2609,
+    "p50": 4221,
+    "p75": 7718,
+    "total": 3466741
+   },
+   "final": 395,
+   "maximum": 390,
+   "mixed": 7,
+   "project_errors": 11,
+   "projects": 12,
+   "report": 402,
+   "stream": {
+    "max": 198861,
+    "n": 402,
+    "p25": 2583,
+    "p50": 4201,
+    "p75": 7693,
+    "total": 3458282
+   },
+   "tool": 538,
+   "unknown": 0
+  }
+ },
+ "reserved": {
+  "all": {
+   "comment": 721,
+   "count": 9970,
+   "envelope": {
+    "max": 198877,
+    "n": 458,
+    "p25": 2635,
+    "p50": 4263,
+    "p75": 8173,
+    "total": 3957687
+   },
+   "final": 449,
+   "maximum": 3145,
+   "mixed": 9,
+   "project_errors": 13,
+   "projects": 13,
+   "report": 458,
+   "stream": {
+    "max": 198861,
+    "n": 458,
+    "p25": 2623,
+    "p50": 4244,
+    "p75": 8160,
+    "total": 3947400
+   },
+   "tool": 9469,
+   "unknown": 0
+  },
+  "any": {
+   "comment": 9,
+   "count": 458,
+   "envelope": {
+    "max": 198877,
+    "n": 458,
+    "p25": 2635,
+    "p50": 4263,
+    "p75": 8173,
+    "total": 3957687
+   },
+   "final": 449,
+   "maximum": 156,
+   "mixed": 9,
+   "project_errors": 0,
+   "projects": 13,
+   "report": 458,
+   "stream": {
+    "max": 198861,
+    "n": 458,
+    "p25": 2623,
+    "p50": 4244,
+    "p75": 8160,
+    "total": 3947400
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "comment": {
+   "comment": 721,
+   "count": 721,
+   "envelope": {
+    "max": 41381,
+    "n": 9,
+    "p25": 9146,
+    "p50": 12909,
+    "p75": 16661,
+    "total": 145010
+   },
+   "final": 0,
+   "maximum": 238,
+   "mixed": 9,
+   "project_errors": 12,
+   "projects": 12,
+   "report": 9,
+   "stream": {
+    "max": 41361,
+    "n": 9,
+    "p25": 9129,
+    "p50": 12884,
+    "p75": 16629,
+    "total": 144790
+   },
+   "tool": 712,
+   "unknown": 0
+  },
+  "patch_phase": {
+   "comment": 0,
+   "count": 89,
+   "current_stop": 89,
+   "envelope": {
+    "max": 32996,
+    "n": 89,
+    "p25": 2391,
+    "p50": 3516,
+    "p75": 4744,
+    "total": 403428
+   },
+   "final": 89,
+   "maximum": 23,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 11,
+   "report": 89,
+   "stable": 89,
+   "stream": {
+    "max": 32958,
+    "n": 89,
+    "p25": 2375,
+    "p50": 3488,
+    "p75": 4732,
+    "total": 401582
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_scan": {
+   "comment": 4,
+   "count": 93,
+   "current_stop": 93,
+   "envelope": {
+    "max": 41381,
+    "n": 93,
+    "p25": 2438,
+    "p50": 3572,
+    "p75": 4975,
+    "total": 471730
+   },
+   "final": 89,
+   "maximum": 23,
+   "mixed": 4,
+   "project_errors": 0,
+   "projects": 11,
+   "report": 93,
+   "stable": 93,
+   "stream": {
+    "max": 41361,
+    "n": 93,
+    "p25": 2414,
+    "p50": 3548,
+    "p75": 4950,
+    "total": 469790
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "patch_text": {
+   "changed": 37,
+   "comment": 76,
+   "count": 119,
+   "current_stop": 46,
+   "envelope": {
+    "max": 41381,
+    "n": 46,
+    "p25": 2239,
+    "p50": 3317,
+    "p75": 5467,
+    "total": 235160
+   },
+   "final": 43,
+   "interrupt": 6,
+   "maximum": 23,
+   "mixed": 3,
+   "project_errors": 10,
+   "projects": 11,
+   "report": 46,
+   "stable": 76,
+   "stream": {
+    "max": 41361,
+    "n": 46,
+    "p25": 2214,
+    "p50": 3292,
+    "p75": 5444,
+    "total": 234196
+   },
+   "tool": 73,
+   "unknown": 0
+  },
+  "phase": {
+   "comment": 0,
+   "count": 449,
+   "envelope": {
+    "max": 198877,
+    "n": 449,
+    "p25": 2616,
+    "p50": 4247,
+    "p75": 7718,
+    "total": 3812677
+   },
+   "final": 449,
+   "maximum": 152,
+   "mixed": 0,
+   "project_errors": 0,
+   "projects": 13,
+   "report": 449,
+   "stream": {
+    "max": 198861,
+    "n": 449,
+    "p25": 2583,
+    "p50": 4223,
+    "p75": 7693,
+    "total": 3802610
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scan": {
+   "comment": 9,
+   "count": 458,
+   "envelope": {
+    "max": 198877,
+    "n": 458,
+    "p25": 2635,
+    "p50": 4263,
+    "p75": 8173,
+    "total": 3957687
+   },
+   "final": 449,
+   "maximum": 156,
+   "mixed": 9,
+   "project_errors": 0,
+   "projects": 13,
+   "report": 458,
+   "stream": {
+    "max": 198861,
+    "n": 458,
+    "p25": 2623,
+    "p50": 4244,
+    "p75": 8160,
+    "total": 3947400
+   },
+   "tool": 0,
+   "unknown": 0
+  },
+  "scope": {
+   "projects": 13,
+   "sessions": 45
+  },
+  "text": {
+   "comment": 721,
+   "count": 1170,
+   "envelope": {
+    "max": 198877,
+    "n": 458,
+    "p25": 2635,
+    "p50": 4263,
+    "p75": 8173,
+    "total": 3957687
+   },
+   "final": 449,
+   "maximum": 390,
+   "mixed": 9,
+   "project_errors": 12,
+   "projects": 13,
+   "report": 458,
+   "stream": {
+    "max": 198861,
+    "n": 458,
+    "p25": 2623,
+    "p50": 4244,
+    "p75": 8160,
+    "total": 3947400
+   },
+   "tool": 712,
+   "unknown": 0
+  }
+ }
+}

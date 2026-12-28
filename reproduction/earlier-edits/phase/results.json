@@ -1,0 +1,234 @@
+{
+ "cases": {
+  "absent": {
+   "closed": 0,
+   "forward": -1,
+   "n": 3,
+   "notice": [],
+   "output": [],
+   "preview": 0,
+   "remaining": [],
+   "retracted": 0,
+   "stored": 0
+  },
+  "comment": {
+   "closed": 0,
+   "forward": -1,
+   "n": 3,
+   "notice": [],
+   "output": [],
+   "preview": 0,
+   "remaining": [],
+   "retracted": 0,
+   "stored": 2
+  },
+  "early": {
+   "closed": 3,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    495903,
+    499228,
+    503398
+   ],
+   "output": [
+    325545,
+    328072,
+    329749
+   ],
+   "preview": 1,
+   "remaining": [
+    159407,
+    161529,
+    161561
+   ],
+   "retracted": 0,
+   "stored": 1
+  },
+  "false_end": {
+   "closed": 0,
+   "forward": 1,
+   "n": 3,
+   "notice": [
+    506429,
+    507485,
+    509894
+   ],
+   "output": [
+    323221,
+    324814,
+    328908
+   ],
+   "preview": 1,
+   "remaining": [
+    156881,
+    160289,
+    161483
+   ],
+   "retracted": 3,
+   "stored": 1
+  },
+  "fast": {
+   "closed": 3,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    13670,
+    13677,
+    13949
+   ],
+   "output": [
+    13513,
+    13628,
+    13908
+   ],
+   "preview": 1,
+   "remaining": [
+    0,
+    0,
+    0
+   ],
+   "retracted": 0,
+   "stored": 1
+  },
+  "first_only": {
+   "closed": 3,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    495752,
+    502324,
+    502788
+   ],
+   "output": [
+    319790,
+    326772,
+    328218
+   ],
+   "preview": 1,
+   "remaining": [
+    156983,
+    158568,
+    161618
+   ],
+   "retracted": 0,
+   "stored": 1
+  },
+  "late": {
+   "closed": 3,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    168508,
+    175080,
+    178846
+   ],
+   "output": [
+    2449,
+    5040,
+    5839
+   ],
+   "preview": 3,
+   "remaining": [
+    -163204,
+    -162948,
+    -151133
+   ],
+   "retracted": 0,
+   "stored": 1
+  },
+  "promotion": {
+   "closed": 3,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    172994,
+    179485,
+    182364
+   ],
+   "output": [
+    5027,
+    5410,
+    6103
+   ],
+   "preview": 3,
+   "remaining": [
+    -162971,
+    -162439,
+    -157945
+   ],
+   "retracted": 0,
+   "stored": 1
+  },
+  "revision": {
+   "closed": 0,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    487566,
+    498352,
+    499072
+   ],
+   "output": [
+    316992,
+    324716,
+    327566
+   ],
+   "preview": 1,
+   "remaining": [
+    158427,
+    160406,
+    161455
+   ],
+   "retracted": 3,
+   "stored": 2
+  },
+  "transition": {
+   "closed": 3,
+   "forward": -1,
+   "n": 3,
+   "notice": [
+    494828,
+    498978,
+    501797
+   ],
+   "output": [
+    323275,
+    324071,
+    329521
+   ],
+   "preview": 1,
+   "remaining": [
+    161460,
+    161486,
+    161519
+   ],
+   "retracted": 0,
+   "stored": 1
+  },
+  "with_tool": {
+   "closed": 0,
+   "forward": 2,
+   "n": 3,
+   "notice": [],
+   "output": [],
+   "preview": 0,
+   "remaining": [],
+   "retracted": 0,
+   "stored": 2
+  }
+ },
+ "totals": {
+  "cli_label": 0,
+  "clients": 66,
+  "confirmed": 18,
+  "controls": 33,
+  "forwarded": 12,
+  "late_record": 60,
+  "preview": 24,
+  "requests": 144,
+  "tools": 78,
+  "unlabeled": 6,
+  "withdraw": 6
+ }
+}

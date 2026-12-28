@@ -60,4 +60,12 @@
 !/reproduction/earlier-edits/reuse/scripts/packages.json
 !/reproduction/earlier-edits/reuse/outcomes/*.json
 !/reproduction/earlier-edits/reuse/outcomes/*.jsonl
+!/reproduction/earlier-edits/phase/calls.jsonl
+!/reproduction/earlier-edits/phase/decisions.json
+!/reproduction/earlier-edits/phase/extra.json
+!/reproduction/earlier-edits/phase/results.json
+!/reproduction/earlier-edits/phase/unfinished.jsonl
+!/reproduction/earlier-edits/preview/dev.json
+!/reproduction/earlier-edits/preview/host.json
+!/reproduction/earlier-edits/preview/test.json
 !/reproduction/agent-actions/grouping/preview-example.json

@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from report import ARMS, EXTERNAL, GATES, POLICIES, SCENES, checked
+from report import ARMS, EXTERNAL, GATES, POLICIES, SCENES, checked, followups
 
 
 def traces(name, report):
@@ -40,6 +40,7 @@ def traces(name, report):
 
 def build():
     d = checked()
+    d.update(followups())
     for name in ("development", "external", "audit"):
         del d[name]
     d["paired"] = d["paired"]["test"]

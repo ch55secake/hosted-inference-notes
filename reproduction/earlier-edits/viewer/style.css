@@ -140,3 +140,11 @@ footer.wrap{padding:17px 0 25px;border-top:1px solid var(--line);font-size:.82re
 @media(min-width:746px) and (max-width:825px){.tabs a{font-size:.77rem}.tabs small{font-size:.64rem}}
 @media(max-width:745px){.tabs a:last-child{grid-column:span 2}.tabs a:nth-child(n+3):not([aria-current]){border-bottom:1px solid var(--line)}}
 @media(max-width:390px){.tabs a{letter-spacing:-.012em}.matrix button{padding:7px 0}}
+#phase-track{padding:0;list-style:none;counter-reset:stage}
+#phase-track li{display:flex;align-items:baseline;gap:.65rem;border-bottom:1px solid var(--line);padding:.55rem 0;font-size:.94rem}
+#phase-track li::before{counter-increment:stage;content:counter(stage,decimal-leading-zero);color:var(--muted);font:600 .78rem ui-monospace,monospace}
+#phase-track .yes{color:var(--teal);font-weight:600}
+#phase-track .no{color:var(--warm);font-weight:600}
+@media(min-width:746px){.tabs{gap:.65rem;justify-content:space-between}.tabs a{font-size:clamp(.8rem,1.17vw,.95rem)}}
+@media(min-width:746px) and (max-width:1060px){.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 .8rem}.tabs a{font-size:.9rem;padding:9px 0 7px}.tabs a:nth-child(-n+4):not([aria-current]){border-bottom:1px solid var(--line)}}
+#phase article h3+label{margin-top:.8rem}
