@@ -64,5 +64,5 @@ def main():
         for test in ('opencode/local-title/test_policy','opencode/prototype/test_selector',
                     'opencode/prototype/test_preview','opencode/pointers/test_gate','engineering/retainer/checks/test'):
             run('.', [test+'.mjs'],js=str(Path(exe).resolve()))
-    print('Earlier checks passed. The agent-actions and investigations directories have separate verifiers.')
+    print('Earlier checks passed. The agent-actions, investigations and earlier-edits directories have separate verifiers.')
 if __name__=='__main__':main()

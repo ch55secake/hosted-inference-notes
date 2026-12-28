@@ -54,4 +54,7 @@
 !/reproduction/investigations/results/*.json
 !/reproduction/investigations/challenge/*.go
 !/reproduction/investigations/challenge/*.rs
+!/reproduction/earlier-edits/outcomes/*.json
+!/reproduction/earlier-edits/outcomes/*.jsonl
+!/reproduction/earlier-edits/client/types.sb
 !/reproduction/agent-actions/grouping/preview-example.json

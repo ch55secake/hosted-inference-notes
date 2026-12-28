@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Earlier edits · Hosted Inference Notes</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to results</a>
+<header><div class="wrap top">
+  <div><div class="over">Hosted Inference Notes &nbsp; / &nbsp; VIII</div><h1>Earlier edits</h1></div>
+  <div class="meta"><div>28 DEC 2026 &nbsp;·&nbsp; ch55secake</div>
+    <a href="../../pdf/earlier-edits.pdf">Volume PDF</a>&ensp; <a href="RESULTS.md">Tables</a>&ensp; <a href="README.md">Reproduce</a></div>
+</div></header>
+<nav aria-label="Study"><div class="wrap tabs">
+  <a href="#checks"><small>85</small> Streamed checks</a>
+  <a href="#work"><small>82</small> Before the edit</a>
+  <a href="#evidence"><small>83</small> Visible evidence</a>
+  <a href="#order"><small>84</small> First-write bias</a>
+</div></nav>
+<main class="wrap" id="content">
+<noscript>Enable JavaScript for the offline charts, or open the <a href="../../pdf/earlier-edits.pdf">combined papers</a>.</noscript>
+<section id="checks" hidden>
+  <div class="eyebrow"><span>Controlled experiment</span><a href="../../pdf/85-streamed-checks.pdf">Paper 85 ↗</a></div>
+  <h2>Can a check start while the edit is arriving?</h2>
+  <p class="lede">A local server sends a patch in two fragments. OpenCode applies it. A separate TypeScript process checks a disposable copy, and the client receives a result only after the final inputs match.</p>
+  <div class="controls">
+    <label>Compiler libraries<select id="lib"><option value="minimal">ES2022 only</option><option value="default">Default libraries</option></select></label>
+    <label>Patch order &amp; gap<select id="scene"></select></label>
+    <label>Series<select id="series"><option value="0">First run</option><option value="1">Repeat</option></select></label>
+    <label>Compare early with<select id="baseline"><option value="final">Last fragment</option><option value="post">After applying</option></select></label>
+  </div>
+  <div class="stats" id="timing" aria-live="polite"></div>
+  <div class="grid">
+    <article>
+      <div class="row"><h3>One measured pair</h3><label class="inline">Block <select id="block"></select></label></div>
+      <p class="small">Both rows start with the scripted tool response. The line ends when the next request arrives.</p>
+      <div id="timeline"></div>
+      <div class="legend"><span class="stream">Patch stream</span><span class="job">Type check</span><span class="end">Next request</span></div>
+      <p id="trace-note" class="note"></p>
+    </article>
+    <article>
+      <h3>Time saved in each pair</h3>
+      <p class="small">Choose a bar to inspect that block. Negative values mean the early schedule took longer.</p>
+      <div id="deltas" class="deltas"></div>
+      <p class="small" id="timing-note"></p>
+    </article>
+  </div>
+  <aside><strong>Scale matters.</strong> The interval runs from the start of the tool response to the next request. The process includes startup and exit. The experiment uses scripted replies, a generated project and a controlled gap. No hosted model ran.</aside>
+  <details><summary>Correctness and historical coverage</summary><p id="controls-note"></p><p id="field-note"></p>
+    <p><a href="outcomes/wire.jsonl">Run 1</a> · <a href="outcomes/replication.jsonl">Run 2</a> · <a href="outcomes/input_clocks.json">Historical timing totals</a></p>
+  </details>
+</section>
+<section id="work" hidden>
+  <div class="eyebrow"><span>Engineering sessions</span><a href="../../pdf/82-earlier-edits.pdf">Paper 82 ↗</a></div>
+  <h2>How much work comes before an edit?</h2>
+  <p class="lede">Keep the first inspection and count eligible later decisions before a patch. Each screen changes what qualifies. The recorded times include client activity.</p>
+  <div class="controls two">
+    <label>Session group<select id="cohort"><option value="reserved">45 comparison sessions</option><option value="later">26 later sessions</option><option value="other">19 other-project sessions</option><option value="dev">25 development sessions</option><option value="new">3 newer sessions</option></select></label>
+    <label>Inspection rule<select id="policy"></select></label>
+  </div>
+  <div id="mass" class="stats" aria-live="polite"></div>
+  <div class="grid">
+    <article><h3>Opportunity and cost</h3><p id="work-text" class="small"></p><div class="bars" id="cost"></div><p id="net" class="note"></p><p class="small">One duplicate proposal per target, priced at the recorded edit length. This sensitivity holds later work fixed.</p></article>
+    <article><h3>When savings overlap</h3>
+      <p class="small">Fictional example. A check takes 740 ms. Its request starts 130 ms into the next decision, whose stream lasts 140 ms.</p>
+      <label class="range">Removable inspections <output for="lookups" id="lookup-value"></output><input type="range" id="lookups" value="220" min="0" max="900" step="10"></label>
+      <label class="range">Edit duration <output for="patch" id="patch-value"></output><input type="range" id="patch" value="510" min="0" max="900" step="10"></label>
+      <div class="bars" id="schedule"></div><p class="note" id="double"></p>
+    </article>
+  </div>
+  <aside><strong>Optimistic accounting.</strong> This comparison assumes later inspection decisions disappear without changing anything else. The broad shell rule includes checks and mutations. Reading a command here never authorises executing or deleting it.</aside>
+  <details><summary>Coverage and data</summary><p>Two original sessions could no longer be matched. The 45 comparison sessions use a single operator’s OpenCode history. One project contributes most native positions. Development and newer sessions are separate.</p><a href="outcomes/field.json">Timing</a> · <a href="outcomes/broader.json">Wider rules</a> · <a href="outcomes/external.json">Terminal-Bench</a></details>
+</section>
+<section id="evidence" hidden>
+  <div class="eyebrow"><span>Forecast on held-out repositories</span><a href="../../pdf/83-enough-code.pdf">Paper 83 ↗</a></div>
+  <h2>Could the agent tell it had seen enough?</h2>
+  <p class="lede">After an inspection, a rule may trigger one early attempt. For scoring, look for the paths and original text of a passing edit from a different run on the same issue. Only later inspections can earn credit.</p>
+  <div class="controls two">
+    <label>Comparison sample<select id="model"><option value="pooled">Both models</option><option value="opus">Claude Opus 5.5</option><option value="sol">GPT-6.1 Sol</option></select></label>
+    <label>Trigger rule<select id="gate"></select></label>
+  </div>
+  <div id="alarms" class="stats" aria-live="polite"></div>
+  <div class="grid">
+    <article><h3>What happened at the trigger?</h3><p class="small" id="alarm-note"></p><div id="alarm-bars" class="bars"></div><p class="note" id="alarm-gain"></p></article>
+    <article><h3>What could the model predict?</h3><p class="small">A smaller Brier score means less squared prediction error. The constant uses the development rate. A lower score on one target need not transfer to the other.</p><div id="brier"></div><p class="small" id="examples"></p></article>
+  </div>
+  <aside><strong>Evidence has limits.</strong> A text match cannot certify a passing solution. Missing alternatives leave some attempts unassessed. The perfect-foresight option uses future information and cannot trigger a live request.</aside>
+  <details><summary>Definitions and data</summary><p>The position rule uses progress features. The full model adds information available through the latest inspection. Both are trained on 37 repositories and compared on 92 others. The numbered inspection rules act without a model.</p><a href="outcomes/comparison.json">Evaluation</a> · <a href="outcomes/development.json">Development</a> · <a href="outcomes/coefficients.json">Model fits</a></details>
+</section>
+<section id="order" hidden>
+  <div class="eyebrow"><span>Observational comparison</span><a href="../../pdf/84-first-write.pdf">Paper 84 ↗</a></div>
+  <h2>Does an earlier first write mean less work?</h2>
+  <p class="lede">Take two completed attempts on the same issue. The attempt with fewer calls before its first write receives the earlier label. Include the costs of failures, then divide each side’s totals by its recorded successes.</p>
+  <div class="controls two"><label>System<select id="author"></select></label><label>Attempts compared<select id="pair"></select></label></div>
+  <div class="stats" id="contrasts" aria-live="polite"></div>
+  <div class="grid">
+    <article><h3>Where the calls went</h3><p class="small" id="pair-note"></p>
+    <div id="distribution"></div>
+    <div class="legend"><span class="stream">Before write</span><span class="job">From write onwards</span></div><p class="note" id="selection"></p>
+    </article>
+    <article><h3>Give each run a random marker</h3><p class="small">Keep both runs unchanged. Put a marker uniformly at random on each run before its last call. Break ties by a fair coin.</p>
+      <label class="range">Run A <output id="length-a" for="short"></output><input type="range" min="2" max="100" step="1" value="11" id="short"></label>
+      <label class="range">Run B <output id="length-b" for="long"></output><input type="range" min="2" max="100" step="1" value="21" id="long"></label>
+      <div id="bias" class="note" aria-live="polite"></div><p class="small">This example demonstrates a selection effect. It cannot tell us how much bias to subtract from real writes.</p>
+    </article>
+  </div>
+  <aside><strong>No treatment was assigned.</strong> Positive percentages mean less work per success for the earlier label. Costs and outcomes can change together. Selecting a pair or a position after the run finishes cannot establish a causal effect.</aside>
+  <details><summary>Sources and weighting</summary><p>Opus 5.5 and Sol use Longtail-SWE, with model calls and wall time. The other systems use main decisions and agent phase time from screened Terminal-Bench trials. In the all-pairs view, each represented issue has equal weight.</p>
+    <a href="outcomes/paired.json">Matched pairs</a> · <a href="outcomes/order.json">Controls</a> · <a href="outcomes/transfer_pairs.json">Terminal-Bench pairs</a></details>
+</section>
+</main>
+<footer class="wrap"><span>ch55secake &nbsp;·&nbsp; Codex assisted with research, analysis and writing.</span><a href="EVIDENCE.md">Evidence and limits ↗</a></footer>
+<script id="numbers" type="application/json">__NUMBERS__</script>
+<script>/*APP*/</script>
+</body></html>

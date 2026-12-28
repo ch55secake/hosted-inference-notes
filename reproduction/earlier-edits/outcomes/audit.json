@@ -1,0 +1,34 @@
+{
+ "opus": {
+  "different_alarm": 35,
+  "different_complete": 65,
+  "different_early": 36,
+  "different_gain": 72,
+  "different_later": 85,
+  "different_n": 235,
+  "eligible": 235,
+  "primary_alarm": 35,
+  "primary_complete": 65,
+  "primary_early": 36,
+  "primary_gain": 72,
+  "primary_later": 85,
+  "primary_n": 235,
+  "targets": 219
+ },
+ "sol": {
+  "different_alarm": 10,
+  "different_complete": 59,
+  "different_early": 13,
+  "different_gain": 11,
+  "different_later": 16,
+  "different_n": 247,
+  "eligible": 247,
+  "primary_alarm": 10,
+  "primary_complete": 59,
+  "primary_early": 13,
+  "primary_gain": 11,
+  "primary_later": 16,
+  "primary_n": 247,
+  "targets": 228
+ }
+}

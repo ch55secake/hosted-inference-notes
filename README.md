@@ -2,12 +2,13 @@
 
 **[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 74 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 78 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
+| [Earlier edits](pdf/earlier-edits.pdf) | 4 | 28 |
 | [Coding investigations](pdf/investigations.pdf) | 3 | 34 |
 | [Agent actions](pdf/agent-actions.pdf) | 14 | 94 |
 | [Engineering sessions](pdf/engineering-sessions.pdf) | 14 | 119 |
@@ -16,14 +17,16 @@ When does another model call help a coding agent produce a better patch? These 7
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The seven volumes contain 579 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The eight volumes contain 607 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
-[Reproduction guide](reproduction/README.md) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html)
+[Reproduction guide](reproduction/README.md) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html) · [Earlier edits explorer](reproduction/earlier-edits/explore.html)
 
 Open the HTML files from a downloaded checkout to use the interactive comparisons offline.
 
 ## Where to start
 
+- [Checking a file while the rest of an edit arrives](pdf/85-streamed-checks.pdf) — In 420 local OpenCode trials, every attached verdict matched a fresh check. Rejected edits returned none. [Inspect the paired timings](reproduction/earlier-edits/explore.html#checks) for different file orders, checking costs and gaps.
+- [How apparent savings arise](pdf/84-first-write.pdf) — With unchanged runs of 11 and 21 calls, random nonterminal markers give the earlier label a five-call advantage on average. [Try other lengths](reproduction/earlier-edits/explore.html#order).
 - [Trying a repair after one search](pdf/79-early-repairs.pdf) — On six of 22 tasks where the agent kept looking, a second solver produced a passing change from numbered search hits alone. [Explore the 24 issues](reproduction/investigations/explore.html) and switch between the original and wider grades.
 - [Keeping the intended line](pdf/81-patch-placement.pdf) — Two successful patch calls produced Go programs that failed to compile. Two short location hints restored both intended sites for 17 additional bytes. Try the [offline example](reproduction/investigations/example.py).
 - [Small OpenCode observer](pdf/78-light-warnings.pdf) — A client can flag a likely large request before it leaves. The six source modules total 13,403 bytes and can run without a tokenizer vocabulary. Try the [local replay](reproduction/agent-actions/grouping/README.md) on a fictional example or a compatible export.
@@ -37,6 +40,25 @@ Open the HTML files from a downloaded checkout to use the interactive comparison
 - [Finding the right code](pdf/43-location-transfer.pdf) — Across 72 Python repair attempts, a short list of likely source locations reduced host operations per passing repair by 14.44%. Reply bytes rose 3.25%.
 - [Keeping line numbers accurate](pdf/14-addresses.pdf) — When a tool hid the middle of a file, counting the omitted line breaks raised correctly placed insertions from 96 to 192 out of 192 probes.
 - [Deciding when to retry](pdf/34-retry-signals.pdf) — Retrying after a recent shell failure added one success across two replay studies and increased time per success by 10–11%.
+
+## Earlier edits
+
+These four studies ask when a coding agent has enough evidence to propose a repair, whether acting sooner reduces the cost of a verified result and how much checking can run while the proposed edit is still arriving.
+
+In 45 engineering sessions, 177 of 9,970 decisions were later native inspections immediately before a successful patch. Removing all 177 while keeping the first inspection would save 1.00% of summed decision time and 1.89% of generation. One project supplies 160 positions. Duplicating each corresponding edit at its recorded output length would cost more generation than these inspections.
+
+On 144 comparison issues from Longtail-SWE, a rule trained on separate repositories triggered 61 times. One trigger had both the original text of a passing alternative and a later inspection left. Even an unrelated random marker can make shorter attempts appear to write earlier. The paired comparisons include all recorded failures and a control that leaves the runs unchanged.
+
+The timing experiment used a real OpenCode client and TypeScript compiler with scripted local responses. Across two series, starting on the first complete source file saved 2.57% and 1.86% of the interval to the next request with a 500 ms gap. With the more expensive default library check, the savings were 18.71% and 19.98%. For the whole client process the corresponding savings were 0.47% and 0.51%, then 8.97% and 8.89%. These are controlled timings on generated files. General task-level gains remain unmeasured.
+
+[Explore the measurements](reproduction/earlier-edits/explore.html) · [Tables](reproduction/earlier-edits/RESULTS.md) · [Reproduction tools](reproduction/earlier-edits/README.md) · [Evidence and limits](reproduction/earlier-edits/EVIDENCE.md)
+
+| No. | Paper | Pages |
+| ---: | --- | ---: |
+| 82 | [How Much Time Could an Earlier Edit Save?](pdf/82-earlier-edits.pdf) | 7 |
+| 83 | [Can a Coding Agent Tell When It Has Seen Enough Code?](pdf/83-enough-code.pdf) | 7 |
+| 84 | [Does Starting an Edit Earlier Mean Less Work?](pdf/84-first-write.pdf) | 7 |
+| 85 | [Checking the First File Before a Patch Finishes](pdf/85-streamed-checks.pdf) | 7 |
 
 ## Coding investigations
 

@@ -1,0 +1,7 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write*)
+(deny file-read-data (subpath (param "USERHOME")))
+(allow file-read-data (subpath (param "COPY")))
+(allow file-write* (subpath (param "COPY")) (literal "/dev/null"))

@@ -9,6 +9,7 @@ The main library keeps each article in [PDF](../pdf/). This directory restores s
 | 51–64 | [Engineering sessions, timing, verification and edit reconstruction](engineering/README.md) | [Engineering sessions](engineering/explore.html) |
 | 65–78 | [File versions, actions, input forecasts and timing bounds](agent-actions/README.md) | [Agent actions](agent-actions/explore.html) |
 | 79–81 | [Early repairs, conditional reads and patch placement](investigations/README.md) | [Coding investigations](investigations/explore.html) |
+| 82–85 | [Timing, visible code, first writes and streamed checks](earlier-edits/README.md) | [Earlier edits](earlier-edits/explore.html) |
 
 ## Running the offline suite
 
@@ -18,11 +19,12 @@ From the repository root use Python 3.11 or later with assertions enabled. No pa
 python3 -ISB reproduction/verify.py
 python3 -ISB reproduction/agent-actions/verify.py
 python3 -ISB reproduction/investigations/verify.py
+python3 -ISB reproduction/earlier-edits/verify.py
 ```
 
-Each command checks its own file inventory, calculations and functional behavior. The first covers selected studies through 64. The second includes the public edit reconstruction, exhaustive alignment tests and timing algorithms. The third recomputes the investigation tables, regenerates the interactive viewer and checks 828 symbolic placement comparisons. None of these default commands launches a coding client, uses credentials or sends data to a service.
+Each command checks its own file inventory, calculations and functional behavior. The first covers selected studies through 64. The second includes the public edit reconstruction, exhaustive alignment tests and timing algorithms. The third recomputes the investigation tables, regenerates the interactive viewer and checks 828 symbolic placement comparisons. The fourth replays 420 timed client records, tests the selection calculation and regenerates the earlier edits tables and viewer. None of these default commands launches a coding client, uses credentials or sends data to a service.
 
-Pass `--node node` to the first or second command for additional JavaScript cases. The [agent actions guide](agent-actions/README.md) covers optional Git, tokenizer, compression and browser checks. The [investigations guide](investigations/README.md) describes the five-line example and optional isolated OpenCode comparisons.
+Pass `--node node` to the first or second command for additional JavaScript cases. The [agent actions guide](agent-actions/README.md) covers optional Git, tokenizer, compression and browser checks. The [investigations guide](investigations/README.md) describes the five-line example and optional isolated OpenCode comparisons. The [earlier edits guide](earlier-edits/EVIDENCE.md) gives the optional source replays for Longtail-SWE and Terminal-Bench.
 
 These are research tools. Some accept source text on standard input and can return excerpts or proposed edits. Run only on material you are allowed to inspect. The controls use generated data. Some numerical tables summarize earlier experiments and public submissions. Recomputing a summary is a different test from repeating the original inference. No personal transcripts, account databases or live inference launchers are included.
 
