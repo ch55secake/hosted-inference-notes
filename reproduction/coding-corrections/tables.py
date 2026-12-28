@@ -13,6 +13,9 @@ RESULTS = ROOT / "results"
 sys.path.insert(0, str(ROOT / "editions"))
 import score as edition_score
 
+sys.path.insert(0, str(ROOT / "returns"))
+import report as delivery
+
 TERMINAL = dict(
     astra_63="Codex · GPT-6.3 Astra",
     opus_56="Claude Code · Opus 5.6",
@@ -117,6 +120,7 @@ def screens(d, panel, mode):
 
 
 def verify(d):
+    delivery.verify(d)
     c = d["cycles"]
     p = d["progress"]
     assert set(PANELS) == set(c["notices"]) == set(p["strict"])
@@ -865,6 +869,9 @@ def render():
     out += [
         "A trusted comparison at delivery withheld three current jobs without evidence of complete inputs. The recorded exit stays intact. These constructed schedules test attribution and provide no estimate of the prevalence of stale results.",
         "",
+    ]
+    delivery.render(d, out, PANELS, table)
+    out += [
         "Codex assisted with research, analysis and writing.",
         "",
     ]

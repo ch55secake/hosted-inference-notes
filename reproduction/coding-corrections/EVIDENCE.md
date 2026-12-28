@@ -1,6 +1,6 @@
 # Evidence and limits
 
-[Coding corrections](README.md) · [Measured results](RESULTS.md) · [Offline explorer](explore.html) · [Papers 89–95](../../pdf/coding-corrections.pdf)
+[Coding corrections](README.md) · [Measured results](RESULTS.md) · [Offline explorer](explore.html) · [Papers 89–98](../../pdf/coding-corrections.pdf)
 
 These studies use three kinds of evidence. A recorded model name identifies the label in a source. The experiments made no new requests to a hosted model.
 
@@ -8,7 +8,7 @@ These studies use three kinds of evidence. A recorded model name identifies the 
 | --- | --- | --- |
 | Existing public trajectories | Issues, attempts and recorded calls | Signed differences, selection example and workload checks. An optional comparison against pinned local source files regenerates five aggregate files. |
 | Linked engineering sessions | Decisions, tool results, version changes, notices and reports | Reconciliation of aggregate counters and independent algorithms on supplied events. Private observations cannot be recreated from the totals. |
-| Scripted client trials | 317 isolated OpenCode runs | Full projected records of the constructed cases, expected outcomes, order and arithmetic. Fresh runs need a compatible macOS host and the pinned client. |
+| Scripted client trials | 509 isolated client runs | Full projected records of the constructed cases, expected outcomes, order and arithmetic. Fresh runs need a compatible macOS host and the pinned client. |
 
 ## 89 and 93 · Existing trajectories
 
@@ -31,7 +31,7 @@ python3 -IB reproduce.py --terminal /path/to/jobs /path/to/details /path/to/atif
 
 [reproduce.py](reproduce.py) requires exact agreement for [development](results/long-dev.json), [comparison](results/long-test.json), [selection](results/landmark.json), [Longtail diagnostics](results/diagnostics.json) and [Terminal-Bench diagnostics](results/terminal.json). The [status screen](checks/signs.py) distinguishes a whole command, the candidate producer and their union. A printed failure summary can be historical, quoted or intentionally handled. A missing diagnostic can reflect clipping or a different result field.
 
-## 90–95 · Engineering sessions
+## 90–97 · Engineering sessions
 
 The previous census ended on 27 December 2026 at 02:39:09 UTC. Eligible roots were linked to an engineering project, used the recorded GPT-6.3 Astra model throughout and excluded children, forks and research sessions. We matched the previous panel, membership fingerprint and ordinal, decision count, timing and usage. The 25 development roots matched. Four of 26 later roots and two of 21 other-project roots did not. The comparison is conditional on the remaining 41 roots across 13 projects. Missing membership has no inferred cause. [Paper 90](../../pdf/90-correction-loops.pdf) and [the bounds in the numerical tables](RESULTS.md) give the consequences of allocating none or all of the missing mass to the exact windows.
 
@@ -84,6 +84,35 @@ For a separate local evaluation prepare one ordered JSONL file per session. Keep
 
 **Attribution.** Five of the 13 closing launches in paper 90 had an edit before their result. We then examined [all matched asynchronous checks](results/exposure.json). The warning in [pending.py](editions/pending.py) is checked against explicit position searches in [exposure.py](editions/exposure.py). A later qualifying success can be unrelated to the original check. The historical data have no complete read set or process finish clock for these jobs. We did not classify final statements as correct or incorrect.
 
+### Build clocks and repeat evidence
+
+Paper 96 retains the earlier text-stop boundary. [ledger.py](returns/ledger.py) expects the same event projection with an absolute working directory `wd` on each assistant event and the returned shell text `body` on each notice. Each separate build row supplies a positive integer `id`, argument array `argv`, root directory `root`, integer `started_ns` and `total_ns` and an integer `exit_code` or null. Optional fields include the process ID, phase durations in nanoseconds and equality labels for builder, revision and workspace. Command text remains inert. The private projection was read-only. The public sample invents every value.
+
+```sh
+d=$(mktemp -d)
+python3 -ISB returns/demonstrate.py
+python3 -ISB returns/demonstrate.py events > "$d/events.jsonl"
+python3 -ISB returns/demonstrate.py builds > "$d/builds.jsonl"
+python3 -ISB returns/timing.py "$d/builds.jsonl" "demo=$d/events.jsonl"
+python3 -ISB returns/timing.py --analysis evidence "$d/builds.jsonl" "demo=$d/events.jsonl"
+python3 -ISB returns/timing.py --analysis extra "$d/builds.jsonl" "demo=$d/events.jsonl"
+python3 -ISB returns/resume.py "demo=$d/events.jsonl"
+```
+
+Require one match by time and arguments before looking at directory, exit or history references. The primary interval extends from one millisecond before tool dispatch to 500 ms after. [The build counts](results/builds.json) retain 100, 200 and 2,000 ms alternatives and two 30-second displacements. A job number in text corroborates the match. It grants no authority to access another job. The candidate must agree on directory and integer status and have a feasible end. Reject ambiguous candidates, reused builds and conflicting references. Confirmation requires a matching reference. Keys absent from an aggregate count as zero. Publication excludes per-job records, the lookups and any historical command text.
+
+[The timing reducer](returns/timing.py) compares start plus total duration with each patch and decision clock using 0, 100, 1,000 and 2,000 ms margins. The clock sources can diverge during suspension. The first recorded assistant time can precede visibility to a subscriber or transmission of the request. The observed gap does not measure recoverable time. [The contrast reducer](returns/contrasts.py) compares later attempts with the same complete task input and separately with the same command and supplied directory. The [two exact repeats](results/contrasts.json) and the stricter diagnostic checks arose from exploratory analysis. The one disagreement was selected by outcome. Its source-line test requires a valid diff, a trimmed added line of at least 12 characters absent among removals and absent in the first display, and a whole-row match after an optional line marker. The same-line and six-line neighbourhood tests preserve only counts.
+
+### When the caller stops
+
+[The extended reducer](returns/resume.py) crosses a clean report but never a user message or other original break. [The report totals](results/reports.json) count all pending shells separately from the narrower checks. Follow-up decisions run through the next report or break. [The extended build totals](results/extended.json) recover the original notice count and separately report the checks spanning a report. The archive contains no retained live queue stream for these sessions, so the API observation below uses new fixtures only.
+
+[The standalone reader](returns/finalize.py) expects ordered JSON records from one OpenCode command. Feed every parsed record, preserve the text as it arrives and invalidate the reader on any missing or malformed data. Call `close` only after draining the output and collecting the real exit code. Unexpected event types or session changes cause abstention. The pilot exposed an explicit wait after a stopped step. The revised reader withdraws its provisional marker while the command waits.
+
+[The server observer](returns/inbox.py) expects structured host events. A tool name at input start and a successful launch identify a shell. A synthetic result carries the same shell ID and an inbox ID. The observer records delivery only when that inbox item is delivered. A status of `launched` means that no matched completed entry has been seen yet. It cannot establish that the underlying process is still running. Reset on disconnection. Repeated job or inbox IDs make the association uncertain. A delivery can report a failing test. The separate edit flag requires an edit called after enqueue and completed before delivery. The memo control shows why this cannot establish that a test has become invalid.
+
+The controlled task declares a single required test. [The direct API comparison](returns/direct_trial.py) observes whether the first execution success already includes the delivered result, then compares against selecting the first success after that delivery. In the pending condition the test is released only after the first execution success or a bounded timeout. All 12 reached success first. The subsequent execution and follow-up request were observed without submitting another prompt. This intervention distinguishes one execution from a whole task. It does not estimate a natural timing distribution.
+
 ## Optional client runs
 
 The following drivers start a specific macOS OpenCode 2.6.7 executable on `PATH`. The expected SHA-256 is `c9590fb67689521185e5f7d640c34ac40a7bde4a4cd5bc11aefb5c73d78e2edc`. The drivers depend on the [host controls](../agent-actions/host/), including `sandbox-exec`, the loopback policy, a temporary project and an isolated profile. The Python checks use `/opt/homebrew/bin/python3`. Keep the sibling directories intact. The drivers abort on missing controls. Use the archived records on other systems. Run from this directory with assertions enabled and a compatible local setup.
@@ -95,7 +124,14 @@ python3 -ISB checks/filtered.py smoke
 python3 -ISB answers/barrier.py smoke
 python3 -ISB answers/live.py smoke
 python3 -ISB editions/client.py smoke
+python3 -ISB returns/client_trial.py smoke
+python3 -ISB returns/server_trial.py smoke
+python3 -ISB returns/pending_run.py smoke
+python3 -ISB returns/direct_trial.py smoke
+python3 -ISB returns/host_trial.py smoke
 ```
+
+The last driver also requires Caelum CLI 0.1.380 with digest `d4abe6656c9290cd4871c39e0f186305f1c6c93c093df50fc0093489b8a4b99b` on `PATH`. The server drivers use a fresh loopback service and a one-use password. They never attach to an existing server. The Caelum comparison starts the terminal command with the OpenCode provider and an invented prompt. It preserves automatic naming. None of the drivers requires a provider key. On incompatible hosts the recorded results and offline tests remain usable.
 
 Omit `smoke` for the measured designs and redirect each JSONL capture to a separate file outside the supplement. Do not overwrite the archived results. New timings, byte counts and process behaviour can vary. The receiver scripts the next tool calls and normal stop. All fixtures are invented. The host commands supplied to the client are fixed by the drivers. Real engineering sessions are never replayed into the client.
 
@@ -107,9 +143,18 @@ Omit `smoke` for the measured designs and redirect each JSONL capture to a separ
 | [Visibility barriers](results/barrier.jsonl) | 20 | Two blocks of ten response schedules. Read the temporary profile before and after each scripted event. The earlier timestamp can precede a visible label. |
 | [Live review](results/live.jsonl) | 36 | Three blocks of six pairs with and without a private diff observer. Compare the prepared diff with the end state and retain withdrawals and negative leads. |
 | [Background results](results/editions.jsonl) | 45 | Fifteen schedules in original, reverse and rotated order. Capture the actual reads, verify the original request bytes and compare attribution rules on every row. |
+| [Standalone stops](results/stops.jsonl) | 42 | Three blocks of 14 runs. Hold the reply or send initial text. Use a read, a price edit, a report and a no-job control. |
+| [Managed servers](results/server.jsonl) | 66 | Repeat those 42 schedules and add 12 unrelated edits and 12 tests allowed to read only after the edit. |
+| [Delayed attached jobs](results/pending.jsonl) | 12 | The gate can open after command exit or on a bounded delay. All 12 commands remained open until the delay elapsed. |
+| [Direct prompts](results/direct.jsonl) | 24 | One prompt per server, no CLI consumer. Vary two verdicts, two response modes, two release orders and three delays. |
+| [Terminal caller](results/host.jsonl) | 48 | Two blocks, two verdicts, three delays and four conditions. Compare the foreground, earlier and later background results in Caelum and a later result in native OpenCode. |
 
 The first three series use the producer’s exit and completion as ground truth. [Bash pipeline status](https://man7.org/linux/man-pages/man1/bash.1.html) and [grep exit status](https://www.man7.org/linux/man-pages/man1/grep.1.html) explain why a filter can change the interpretation. [The display tests](tests/test_display.py) also exercise the bounded reader across byte and line boundaries.
 
-The last series extends a pilot with a split read where a different intermediate version also passed. We retained it and added the stronger case in which every complete state fails before running the three blocks. [The schedule table](editions/plan.py) specifies the order independently of [the isolated driver](editions/client.py). The receipt is trusted only within this controlled checker. A job writing its own claims into a working directory would supply insufficient evidence in a real project. Relevant precedents include [atomic snapshots](https://doi.org/10.1145/153724.153741) and [Bazel’s discussion of changing build inputs](https://bazel.build/versions/7.3.0/remote/caching?hl=en).
+The two-file series extends a pilot with a split read where a different intermediate version also passed. We retained it and added the stronger case in which every complete state fails before running the three blocks. [The schedule table](editions/plan.py) specifies the order independently of [the isolated driver](editions/client.py). The receipt is trusted only within this controlled checker. A job writing its own claims into a working directory would supply insufficient evidence in a real project. Relevant precedents include [atomic snapshots](https://doi.org/10.1145/153724.153741) and [Bazel’s discussion of changing build inputs](https://bazel.build/versions/7.3.0/remote/caching?hl=en).
+
+[The terminal experiment](returns/host_trial.py) makes a real Python child exit with the test outcome. The receiver reads an explicit status marker from the tool return before reporting the verdict. It never predicts the answer from the opening read. The signal `submitted` represents an acknowledgement with a stop reason. The runner announces readiness before waiting for the gate. In the early condition the delay holds the reply after test completion. In the other three arms it holds the test after readiness. Signed time is command exit observed after draining output minus gate release, in microseconds. The driver records the presence of the child return at exit and a second time one second after joining the gate thread. Missing results by this deadline remain unresolved. The comparison covers the installed terminal CLI only. It cannot establish a desktop defect or identify the exact process shutdown path.
+
+[The offline scorer](returns/score_delivery.py) checks all stored schedules, record counts, identities of shared conditions, outcomes and arithmetic. [Tests](tests/test_delivery.py) cover absent and contradictory evidence, repeated job identities, clock sensitivity, the timing union, report boundaries, intervening edits, provisional stops and explicit waits. The drivers print only projected records of invented cases. No prompt, private build identifier or job record from an engineering session is distributed.
 
 Codex assisted with research, analysis and writing.

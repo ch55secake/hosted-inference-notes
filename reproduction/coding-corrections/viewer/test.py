@@ -128,6 +128,74 @@ def run(page, folder):
     for key, a in d["exposure"].items():
         choose("field-panel", key)
         assert text("cross").startswith(f"{a['overlap_zero']['n']} of {a['zero']['n']}")
+    tab("verdict")
+    layout("verdict")
+    actual = t.rows("host")
+    for n, timing in (("pending", 0), ("queued", 12)):
+        choose("api-order", n)
+        assert text("api-results").startswith(str(timing) + " of 12")
+        assert "12 of 12" in text("api-results")
+        assert ("execution 2" in text("api-flow")) == (n == "pending")
+    for a, b, c in itertools.product(
+        t.delivery.ARMS, ("any", "0", "1"), ("any", "150", "650", "2000")
+    ):
+        choose("caller", a)
+        choose("truth", b)
+        choose("hold", c)
+        rows = [
+            z
+            for z in actual
+            if (b == "any" or z["exit"] == int(b))
+            and (c == "any" or z["delay"] == int(c))
+        ]
+        for name, numbers in grid("host-table").items():
+            group = [z for z in rows if z["mode"] == name]
+            assert list(map(int, numbers)) == [len(group)] + [
+                sum(z[k] for z in group)
+                for k in ("requests", "titles", "done_at_exit", "shown")
+            ]
+        assert page.locator("#host-table tr.strong").get_attribute("data-key") == a
+        description = text("host-output")
+        assert ("no verdict" in description) == (a == "pending")
+        assert ("check submitted" in description) == (a != "foreground")
+        assert ("before gate release" in text("host-time")) == (a == "pending")
+        if b != "any" and a != "pending":
+            assert (
+                "the test passed." if b == "0" else "the test failed."
+            ) in description
+    tab("delivery")
+    layout("delivery")
+    for p, mode, m in itertools.product(
+        t.PANELS, ("confirmed", "linked"), (0, 100, 1000, 2000)
+    ):
+        choose("build-panel", p)
+        choose("strength", mode)
+        choose("buffer-ms", m)
+        f = d["builds"][p]
+        y = f[mode + "_cross_zero"]
+        assert list(map(int, stats("build-result"))) == [
+            f["join_cross_zero"]["n"],
+            y["n"],
+            y["before_last_" + str(m)],
+            y["later_than_last_" + str(m)],
+        ]
+        q = f[mode + "_async"]
+        assert text("build-window").startswith(
+            str(q["another_" + str(m)]) + " of " + str(q["n"])
+        )
+        r = d["reports"][p]["reports"]
+        assert text("build-resume").startswith(str(r["resumed"]) + " of " + str(r["n"]))
+        for field, suffix in [
+            ("message", "message"),
+            ("token", "token"),
+            ("created", "tool"),
+            ("dispatch", ""),
+        ]:
+            v = y[("last_" + suffix if suffix else "before_last") + "_" + str(m)]
+            n = page.locator(
+                '#build-result .bar[data-key="' + field + '"] b'
+            ).inner_text()
+            assert abs(float(n[:-1]) - v * 100 / y["n"]) < 0.006
     tab("checks")
     layout("checks")
     views = 0
@@ -256,7 +324,7 @@ def run(page, folder):
         "e=>!/NaN|undefined|Infinity/.test(e.textContent.split('\"use strict\"')[0])"
     )
     print(
-        f"{reads} read orders, {views} trial filters, 60 window views, 14 clock settings, 64 review settings, 6 attempt pairs and 15 widths on each of 6 pages."
+        f"{reads} read orders, {views} trial filters, 60 window views, 14 clock settings, 64 review settings, 6 attempt pairs, 48 terminal filters, 2 server schedules, 48 build filters and 15 widths on each of 8 pages."
     )
 
 

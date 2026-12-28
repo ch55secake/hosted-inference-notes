@@ -246,3 +246,85 @@ awake();
 review();
 writing();
 route();
+function middle(items) {
+  const ns=items.slice().sort((a,b)=>a-b);
+  const n=ns.length;
+  return (ns[Math.floor((n-1)/2)]+ns[Math.floor(n/2)])/2;
+}
+
+function verdict(){
+  const chosen=value("caller"), truth=value("truth"), hold=value("hold");
+  const all=D.delivery.host.filter(z=>(truth==="any"||z.exit===Number(truth))&&(hold==="any"||z.delay===Number(hold)));
+  const runs=all.filter(z=>z.mode===chosen);
+  const miss=chosen==="pending", early=chosen==="early", native=chosen==="native";
+  const begin="The runner reaches its gate.";
+  const run="The gate opens and the test runs.";
+  const stop="The assistant acknowledges submission.";
+  const end="The command exits with code zero.";
+  const sequence=miss?[begin,stop,end,"The gate opens after exit."]:
+                 early?[begin,run,stop,"The verdict arrives in a second reply.",end]:
+                 native?[begin,stop,"OpenCode waits for the background job.",run,"A second reply reports the verdict.",end]:
+                 [begin,run,"The next reply reports the verdict.",end];
+  write("host-order",sequence.map((s,i)=>`<li class="${miss&&i===2?"gap":""}">${s}</li>`).join(""));
+  const offset=middle(runs.map(z=>z.release_to_exit_us))/1000;
+  say("host-time",`Across ${runs.length} trials the command exited a median ${num(Math.abs(offset).toFixed(1))} ms ${offset<0?"before":"after"} gate release.`);
+  const quote=truth==="1"?"The test failed.":"The test passed.";
+  const line=truth==="any"?"A verdict matching the test.":quote;
+  const output=(runs[0].submitted?"Check submitted.":"")+
+    (miss?"":(runs[0].submitted?"<br>":"")+`<span class="answer">${line}</span>`);
+  const row=(s,k)=>`<div class="pair"><span>${s}</span><strong>${k}</strong></div>`;
+  write("host-output",`<div class="eyebrow">${truth==="any"?"Reply summary":"Terminal text"}</div><div class="term">${output}</div>`+
+    (miss?'<p class="omitted">No verdict reached the terminal.</p>':"")+
+    row("Verdicts printed",amount(runs,"shown")+" / "+runs.length)+
+    row("Task requests",amount(runs,"requests"))+row("Title requests",amount(runs,"titles")));
+  const cells=entries(D.delivery.arms).map(([k,n])=>{
+    const a=all.filter(t=>t.mode===k);
+    return [k,n,a.length,amount(a,"requests"), amount(a,"titles"),amount(a,"done_at_exit"),amount(a,"shown")];
+  });
+  write("host-table",table("The same outcome requirement across four schedules",
+    ["Command","Trials","Task requests","Title requests","Test finished by exit","Verdicts"],cells,chosen));
+}
+
+function api(){
+  const pending=value("api-order")==="pending";
+  const a=D.delivery.direct.filter(t=>t.pending===pending);
+  const order=pending?["First reply stops.","Execution 1 succeeds before the test runs.","The result is queued and execution 2 starts.","The second reply stops and execution 2 succeeds."]:
+     ["The result enters the queue.","First reply stops.","The same execution receives the result.","The second reply stops and execution 1 succeeds."];
+  write("api-flow",`<ol class="timeline">${order.map((s,i)=>`<li class="${pending&&i===1?"gap":""}">${s}</li>`).join("")}</ol>`);
+  const ready=amount(a,"first_ready"),last=amount(a,"last_ready");
+  write("api-results",`<p class="big">${ready} of ${a.length}</p><p>First execution successes after delivery of the required result</p>`+
+     meter(ready/a.length)+`<p class="big">${last} of ${a.length}</p><p>Final execution successes after delivery</p>`+
+     meter(last/a.length)+`<p class="note">${amount(a,"requests")} requests · ${amount(a,"stops")} stopped steps · ${amount(a,"success")} execution successes</p>`);
+}
+
+function delivery(){
+  const g=D.delivery.ledger[value("build-panel")];
+  const q=g.data[value("strength")], ms=value("buffer-ms"), c=q.thresholds[ms];
+  const count=(n,subject)=>`<p class="big">${n}</p><p>${subject}</p>`;
+  write("build-result",stats([["Passes across a patch",g.passes],["With this evidence",q.n],
+    ["Before last patch",c.last],["After last patch",c.after]])+
+    `<div class="sheet experiment"><div class="ledger"><h2>When was the build already over?</h2>
+    <p class="note">Share of ${q.n} passing results that finished more than ${num(ms)} ms before each stage of the last patch.</p>`+
+    chart({message:c.message,token:c.token,created:c.tool,dispatch:c.last},{message:"Reply created",token:"First token",created:"Tool created",dispatch:"Tool dispatched"},q.n)+
+    `</div><div class="readout"><div class="eyebrow">Event order</div><h2>${c.first} before the first patch</h2>
+     <p>${c.last} finished before the last patch began. For ${c.local} of those, the last patch named a file inside the build root after resolving relative paths.</p>
+     <p>${q.n-c.last-c.after} fell within the final patch interval or the chosen margin.</p></div></div>`);
+  write("build-window",count(c.another+" of "+q.all,
+    `Linked results of either status with an intervening reply created after estimated finish plus the margin. These cover ${c.calls} distinct decisions.`));
+  write("build-resume",count(g.resumed+" of "+g.reports,
+    `Reports followed by more assistant work before a break. ${g.matched} had a matched background completion immediately afterwards. Their continuations include ${g.tools} tool calls.`));
+}
+
+options("caller",D.delivery.arms,"pending");
+options("truth",{any:"Pass and fail","0":"Pass","1":"Fail"},"any");
+options("hold",{any:"All delays","150":"150 ms","650":"650 ms","2000":"2,000 ms"},"any");
+options("api-order",{pending:"Finishes after execution 1",queued:"Queued before the first stop"},"pending");
+options("build-panel",D.panels,"reserved");
+options("strength",{confirmed:"Matching history number",linked:"Number optional"},"confirmed");
+options("buffer-ms",Object.fromEntries([0,100,1000,2000].map(x=>[x,num(x)+" ms"])),"1000");
+change("caller truth hold",verdict);
+change("api-order",api);
+change("strength build-panel buffer-ms",delivery);
+verdict();
+api();
+delivery();

@@ -50,7 +50,7 @@ def calculate():
     if not sys.flags.isolated or not sys.dont_write_bytecode:
         raise SystemExit("Run with python3 -ISB")
     tests = sorted((ROOT / "tests").glob("test_*.py"))
-    assert len(tests) == 6
+    assert len(tests) == 7
     for test in tests:
         print(test.stem, flush=True)
         subprocess.run([sys.executable, "-ISB", str(test)], check=True)
@@ -58,7 +58,7 @@ def calculate():
         data = subprocess.check_output([sys.executable, "-ISB", str(ROOT / name)])
         assert data.replace(b"\r\n", b"\n") == (ROOT / target).read_bytes(), target
         print("Regenerated", target, "from the recorded measurements.")
-    print("Offline checks for papers 89–95 passed.")
+    print("Offline checks for papers 89–98 passed.")
 
 
 def main():

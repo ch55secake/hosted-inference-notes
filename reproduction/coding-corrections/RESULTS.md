@@ -203,4 +203,88 @@ The controlled study has 45 jobs in three blocks of 15 schedules. Of these, 24 r
 
 A trusted comparison at delivery withheld three current jobs without evidence of complete inputs. The recorded exit stays intact. These constructed schedules test attribution and provide no estimate of the prevalence of stale results.
 
+## 96 · Did the build finish before the edit?
+
+Start with all matched background checks. Clean text stops still break the sequence. Direct means a recognised Nova invocation. A usable link requires unique arguments and time, directory, exit and feasible duration, with no contradictory history number. Confirmation also requires an explicit matching number in the returned text.
+
+| Group | Checks | Direct | One candidate | Missing exit | Usable | Confirmed |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Comparison | 169 | 159 | 159 | 5 | 154 | 150 |
+| Later | 47 | 47 | 47 | 4 | 43 | 43 |
+| Other projects | 122 | 112 | 112 | 1 | 111 | 107 |
+| Development | 66 | 63 | 63 | 1 | 62 | 62 |
+| Mixed roots | 204 | 30 | 30 | 0 | 30 | 27 |
+| New | 6 | 6 | 6 | 0 | 6 | 6 |
+
+In the comparison, candidate counts were 152, 159, 159 and 157 at upper offsets of 100, 200, 500 and 2,000 ms. Both 30-second displacements gave zero background candidates. Of 387 foreground checks, 167 had unique candidates, 166 usable links and 153 confirmed links.
+
+The next table starts with the 67 passing results that arrived after at least one further patch. Before and after refer to the last such patch, using one second of margin. The first patch is a separate comparison. In root uses the recorded working directory to resolve relative paths.
+
+| Group | Passing crossings | Confirmed | Before first | Before last | After last | In root |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Comparison | 67 | 61 | 25 | 36 | 23 | 26 |
+| Later | 12 | 12 | 4 | 5 | 6 | 3 |
+| Other projects | 55 | 49 | 21 | 31 | 17 | 23 |
+| Development | 22 | 20 | 5 | 9 | 10 | 6 |
+| Mixed roots | 65 | 12 | 10 | 11 | 0 | 11 |
+| New | 2 | 2 | 1 | 1 | 1 | 1 |
+
+| Margin in ms | Before message | Before token | Before tool creation | Before dispatch | After completion | Other decision possible |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 0 | 5 | 18 | 36 | 25 | 1 |
+| 100 | 0 | 5 | 18 | 36 | 25 | 1 |
+| 1000 | 0 | 3 | 17 | 36 | 23 | 1 |
+| 2000 | 0 | 2 | 15 | 36 | 21 | 1 |
+
+The first five counts concern the 61 confirmed passing crossings. The last column counts all confirmed results with a subsequent intervening decision created after estimated finish plus the margin. One of 150 results qualifies throughout. It was a failure. Its three decisions total 48.673 seconds. No evidence of recoverable time follows from that sum.
+
+With a one-second margin, 37 reporting stretches contained a confirmed passing crossing, 23 included a pass before the last patch and eight included such a pass without a newer observed passing check. Only two of the original 67 had an exact repeat before the next patch. One failed. A changed substring occurred near an error. The full source row and its coordinate did not match.
+
+## 97 · Is the first stop the end of a coding run?
+
+Here a normal report can be followed by another assistant decision before the next break. Linked continuations require a completed shell notice between those two positions. A user message always breaks the stretch.
+
+| Group | Reports | With job | Resumed | Linked | Decisions | Tools | Patches |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Comparison | 445 | 33 | 5 | 4 | 30 | 79 | 1 |
+| Later | 43 | 5 | 0 | 0 | 0 | 0 | 0 |
+| Other projects | 402 | 28 | 5 | 4 | 30 | 79 | 1 |
+| Development | 260 | 35 | 5 | 2 | 15 | 35 | 0 |
+| Mixed roots | 283 | 27 | 2 | 2 | 7 | 10 | 0 |
+| New | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+In the comparison, the four linked continuations came from two sessions. The two additional recognised checks both finished within their report decision according to the independent build clock.
+
+The client experiment comprises 144 isolated OpenCode runs using a scripted loopback receiver. The first two rows use the same schedules. The extra attached controls change a memo or delay the test until after the price edit. The last two rows use the direct API without a CLI.
+
+| Schedule | Trials | Requests | Stopped steps | Execution successes | Linked at server |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Standalone | 42 | 162 | 54 | — | — |
+| Attached | 42 | 162 | 54 | 42 | 36 |
+| Extra controls | 24 | 108 | 24 | 24 | 24 |
+| Attached late | 12 | 48 | 24 | 24 | 12 |
+| Direct queued | 12 | 48 | 24 | 12 | 12 |
+| Direct pending | 12 | 48 | 24 | 24 | 12 |
+
+The standalone reader that waited for drained output and successful process exit found the required reply in all 42 runs. The first stop worked in 30. The median interval from final stop to exit confirmation was 24.71 ms.
+
+In the 66 attached runs with a result already queued, the observer matched 60 jobs and detected 24 edits after enqueue. Twelve changed a memo without affecting the test. An edit can be real and irrelevant.
+
+Each of the 12 later attached runs produced an explicit wait and two successful executions. Of 24 direct prompts, first execution success followed delivery in 12. Selecting the first success after delivery of the one required job worked in all 24. Every direct prompt used four requests.
+
+## 98 · A required test in a terminal command
+
+Each condition has 12 runs, including six passing and six failing tests. All terminal commands returned zero. The input asks for a verdict and the scripted receiver responds with a submission acknowledgement if only the background launch is available.
+
+| Condition | Runs | Task requests | Title requests | Submissions | Verdicts | Test ended by exit | Median exit minus release in ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Caelum · pending | 12 | 36 | 12 | 12 | 0 | 0 | -638.9 |
+| Caelum · foreground | 12 | 36 | 12 | 0 | 12 | 12 | 98.4 |
+| Caelum · early result | 12 | 48 | 12 | 12 | 12 | 12 | 755.1 |
+| OpenCode · pending | 12 | 48 | 12 | 12 | 12 | 12 | 118.3 |
+
+Negative time means the command exited before the test could proceed. No child return or result notice was recorded in the 12 pending Caelum runs even after the gate opened and another second elapsed. The records cannot determine the shutdown mechanism. The foreground path delivered every required verdict and kept automatic naming. The native path waited and used another request.
+
+Times in these last two studies follow imposed delays. Results concern the specified versions, protocols and scripted actions. The desktop, autonomous stopping behaviour and general end-to-end performance were not tested.
+
 Codex assisted with research, analysis and writing.

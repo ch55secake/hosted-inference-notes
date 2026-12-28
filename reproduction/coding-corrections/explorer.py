@@ -143,6 +143,7 @@ def calculate():
         for k, v in d["exposure"].items()
     }
     return dict(
+        delivery=t.delivery.compact(d),
         cases=cases,
         scores=scores,
         rules=t.edition_score.LABELS,

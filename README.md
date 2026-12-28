@@ -2,13 +2,13 @@
 
 **[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 88 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 91 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
-| [Coding corrections](pdf/coding-corrections.pdf) | 7 | 40 |
+| [Coding corrections](pdf/coding-corrections.pdf) | 10 | 56 |
 | [Earlier edits](pdf/earlier-edits.pdf) | 7 | 50 |
 | [Coding investigations](pdf/investigations.pdf) | 3 | 34 |
 | [Agent actions](pdf/agent-actions.pdf) | 14 | 94 |
@@ -18,7 +18,7 @@ When does another model call help a coding agent produce a better patch? These 8
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The nine volumes contain 669 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The nine volumes contain 685 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
 [Reproduction guide](reproduction/README.md) · [Coding corrections explorer](reproduction/coding-corrections/explore.html) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html) · [Earlier edits explorer](reproduction/earlier-edits/explore.html)
 
@@ -26,6 +26,7 @@ Open the HTML files from a downloaded checkout to use the interactive comparison
 
 ## Where to start
 
+- [A terminal can return before a required test starts](pdf/98-required-check.pdf) — In scripted Caelum CLI trials, a stop with a pending check returned 0 of 12 verdicts. The foreground path returned 12 of 12 at the same task and title request counts. [Compare the commands](reproduction/coding-corrections/explore.html#verdict).
 - [Which version did a background check test?](pdf/95-background-results.pdf) — A check passed on two values that never coexisted. Every complete version failed. [Move the reads](reproduction/coding-corrections/explore.html#versions) or [run the example](reproduction/coding-corrections/editions/demo.py).
 - [Keeping a test’s exit when shortening its output](pdf/93-check-status.pdf) — In an isolated OpenCode client, an ordinary pipeline finished the suite and returned the correct status on 6 of 16 trials. A [bounded reader](reproduction/coding-corrections/checks/window.py) did so on all 16. [Compare the views](reproduction/coding-corrections/explore.html#checks).
 - [Distinguishing a progress update from a final answer](pdf/88-answer-phase.pdf) — In 8,972 additional Astra decisions, scanning saved text phases caught all 330 reports with one false alert. Text alone gave 540 false alerts. [Try a withdrawal](reproduction/earlier-edits/explore.html#phase) or [run the offline observer](reproduction/earlier-edits/phase/README.md).
@@ -55,7 +56,11 @@ A broad search for apparent inactivity covered 20.24% of time. After separating 
 
 Which result should the agent trust? Of 113 passing background notices, 67 arrived after another patch. The records establish order but cannot establish which files the program read. In 45 controlled jobs a trusted record of the inputs accepted 21 of 24 current results and none of 21 with different inputs. Three current jobs lacked sufficient evidence. An ordinary observer can [flag an intervening edit](reproduction/coding-corrections/editions/pending.py) without changing the exit.
 
-The seven studies use existing OpenCode, Longtail-SWE and Terminal-Bench records and 317 isolated client runs with scripted responses. The [review timing experiment](reproduction/coding-corrections/explore.html#review) also considers when to prepare a reversible diff. There is no measured 10% task-level speedup.
+Independent [build timings](reproduction/coding-corrections/explore.html#delivery) corroborate 61 of those 67 passes. For 36, the build finished more than a second before the last patch ran. In all 36 the recorded assistant message containing that patch had already started.
+
+One prompt can end a step, finish an execution and still have a required result outstanding. In 24 direct OpenCode prompts the first execution success followed the required result in 12. [Tracking the job through delivery](reproduction/coding-corrections/returns/inbox.py) located the intended completion in all 24. A separate [terminal comparison](pdf/98-required-check.pdf) tests the installed Caelum CLI 0.1.380 and OpenCode 2.6.7 with a real Python test. It covers a deliberately scripted stop and leaves the frequency of that behaviour in live work open.
+
+The ten studies use existing OpenCode, Longtail-SWE and Terminal-Bench records and 509 isolated client runs with scripted responses. The [review timing experiment](reproduction/coding-corrections/explore.html#review) also considers when to prepare a reversible diff. There is no measured 10% task-level speedup.
 
 [Explore the measurements](reproduction/coding-corrections/explore.html) · [Tables](reproduction/coding-corrections/RESULTS.md) · [Reproduction tools](reproduction/coding-corrections/README.md) · [Evidence and limits](reproduction/coding-corrections/EVIDENCE.md)
 
@@ -68,6 +73,9 @@ The seven studies use existing OpenCode, Longtail-SWE and Terminal-Bench records
 | 93 | [Preserving the Outcome of a Check in a Short Tool Result](pdf/93-check-status.pdf) | 6 |
 | 94 | [When Should a Coding Agent Prepare a Review?](pdf/94-review-timing.pdf) | 5 |
 | 95 | [Which Version Did the Background Check Test?](pdf/95-background-results.pdf) | 6 |
+| 96 | [Did the Build Finish Before the Edit?](pdf/96-build-delivery.pdf) | 5 |
+| 97 | [Is the First Stop the End of a Coding Run?](pdf/97-first-stop.pdf) | 6 |
+| 98 | [When a Successful Agent Command Leaves a Test Unresolved](pdf/98-required-check.pdf) | 5 |
 
 ## Earlier edits
 

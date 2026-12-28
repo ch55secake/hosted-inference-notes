@@ -16,7 +16,7 @@
   <a class="book" href="../../pdf/coding-corrections.pdf">Volume PDF <span aria-hidden="true">↗</span></a>
  </div>
  <nav aria-label="Studies">
-  <a href="#versions">Background checks</a><a href="#checks">Tool output</a><a href="#loops">Rework</a><a href="#clocks">Sleep</a><a href="#review">Review timing</a><a href="#writing">Earlier edits</a>
+  <a href="#versions">Background checks</a><a href="#verdict">Terminal verdict</a><a href="#delivery">Build timing</a><a href="#checks">Tool output</a><a href="#loops">Rework</a><a href="#clocks">Sleep</a><a href="#review">Review timing</a><a href="#writing">Earlier edits</a>
  </nav>
 </header>
 <main id="study" tabindex="-1">
@@ -60,7 +60,66 @@
     <h2>How often did an edit intervene?</h2>
     <label>Session group<select id="field-panel"></select></label>
     <div id="cross" aria-live="polite"></div>
-    <p class="note">These records establish notice order. They cannot tell us when the process finished, which files it read or whether the report was wrong.</p>
+    <p class="note">Notice order alone cannot tell us when the check finished or which files it read. <a href="#delivery">Compare the independent build clock.</a></p>
+   </article>
+  </div>
+ </section>
+ <section id="verdict" hidden>
+  <div class="kicker"><a href="../../pdf/98-required-check.pdf">Paper 98 ↗</a>48 terminal runs · Caelum 0.1.380 · OpenCode 2.6.7</div>
+  <h1>Did the terminal print the verdict?</h1>
+  <p class="intro">A real Python test waits at a gate. The scripted agent can acknowledge a background launch before the result arrives. See which commands stay open long enough to answer.</p>
+  <div class="filters">
+   <label>Command and launch mode<select id="caller"></select></label>
+   <label>Expected test result<select id="truth"></select></label>
+   <label>Imposed delay<select id="hold"></select></label>
+  </div>
+  <div class="sheet experiment" aria-live="polite">
+   <div class="ledger">
+    <div class="eyebrow">Recorded order</div>
+    <ol id="host-order" class="timeline"></ol>
+    <div class="note" id="host-time"></div>
+   </div>
+   <div class="readout" id="host-output"></div>
+  </div>
+  <div class="stack" id="host-table"></div>
+  <p class="note">All commands returned zero. Correct answers include reported test failures. The early condition holds the reply after the test ends. The other delays hold the runner before the test starts. The study covers one terminal command and scripted replies. It cannot estimate how often an autonomous agent would stop early.</p>
+  <div class="duo">
+   <article>
+    <div class="kicker"><a href="../../pdf/97-first-stop.pdf">Paper 97 ↗</a>24 direct API prompts</div>
+    <h2>Can one prompt start two executions?</h2>
+    <p>No command-line client is attached. The server can continue after the first stopped reply. Each prompt requires a specific test result.</p>
+    <label class="local-choice">Timing of the test<select id="api-order"></select></label>
+    <div id="api-flow" aria-live="polite"></div>
+   </article>
+   <article class="field">
+    <div class="eyebrow">Same outcome requirement</div>
+    <h2>Declaring completion</h2>
+    <div id="api-results" aria-live="polite"></div>
+    <p class="note">Keep the subscription and the required job alive. Match delivery by job identifier and allow the reply to finish. A missing result leaves the task unresolved. Some background jobs are deliberately long-lived.</p>
+   </article>
+  </div>
+ </section>
+ <section id="delivery" hidden>
+  <div class="kicker"><a href="../../pdf/96-build-delivery.pdf">Paper 96 ↗</a><a href="../../pdf/97-first-stop.pdf">Paper 97 ↗</a>OpenCode · GPT-6.3 Astra</div>
+  <h1>Did the build finish before the edit?</h1>
+  <p class="intro">A passing result arrived after another patch. Compare the build’s estimated end with the start of that reply, its first token and the moment the patch ran.</p>
+  <div class="filters">
+   <label>Session group<select id="build-panel"></select></label>
+   <label>Evidence required<select id="strength"></select></label>
+   <label>Clock margin<select id="buffer-ms"></select></label>
+  </div>
+  <div id="build-result" aria-live="polite"></div>
+  <div class="duo">
+   <article>
+    <h2>Was there another request?</h2>
+    <div id="build-window" aria-live="polite"></div>
+    <p class="note">A message creation time is a proxy for request assembly. Earlier delivery may still arrive during a reply already under way. The data cannot establish which inputs the check read.</p>
+   </article>
+   <article class="field">
+    <div class="eyebrow">Across ordinary text stops</div>
+    <h2>Work after an apparent finish</h2>
+    <div id="build-resume" aria-live="polite"></div>
+    <p class="note">The selected group determines these counts. The build filter and margin do not apply. A new user message always ends the stretch.</p>
    </article>
   </div>
  </section>
