@@ -22,18 +22,6 @@ Three rules are worth including in `AGENTS.md`.
 
 The studies tested these failure modes. The effect of adding this wording to `AGENTS.md` remains unmeasured.
 
-## What to raise upstream
-
-[Release checks and minimal examples](reproduction/regressions/README.md) use real clients with scripted local replies. We have not measured how often an autonomous agent triggers these cases.
-
-| Priority | Reproduced behaviour | Suggested change |
-| --- | --- | --- |
-| 1 · OpenCode 2.6.7 | A [patch with no additions or deletions](reproduction/regressions/README.md#patch-context) moved a Python assignment out of an `if` block. | Preserve matched context from the file or reject the mismatch. [Paper 58](pdf/58-patch-context.pdf) |
-| 2 · Caelum CLI 0.1.395 | The [CLI exited with status 0](reproduction/regressions/README.md#required-checks) after “Check submitted.” Neither the pass nor the failure reached the terminal. A long foreground check also outlasted the default wait. | Track each required job through delivery and the reply. Expose incomplete work at a deadline. [Paper 97](pdf/97-first-stop.pdf), [98](pdf/98-required-check.pdf) and [99](pdf/99-two-checks.pdf) |
-| 3 · OpenCode 2.6.7 | The [Agent Client Protocol diff](reproduction/regressions/README.md#completed-acp-diffs) reported identical previous text for two files that differed by four spaces. Both deletions succeeded. | Keep exact text for the client or omit a diff that cannot be verified. [Paper 63](pdf/63-display-diffs.pdf) |
-
-**Already tracked.** [OpenHands PR #6836](https://github.com/OpenHands/software-agent-sdk/pull/6836) covers the clipped line numbers in [paper 14](pdf/14-addresses.pdf). The useful contribution is a regression test for insertions after the cut. [TypeScript issue #4664](https://github.com/microsoft/typescript-go/issues/4664) covers the stale diagnostic in [paper 86](pdf/86-incremental-checks.pdf). The tested 7.1.2 build agreed with all 288 fresh comparisons.
-
 ## Where the savings stop
 
 - **Automatic context.** In 12 OpenCode repairs with GPT-6.3 Astra, attaching excerpts cut tool requests from 127 to 99. All repairs passed in both conditions, but mean time per pass rose from 40.86 to 46.05 seconds. [Paper 47](pdf/47-automatic-context.pdf)
