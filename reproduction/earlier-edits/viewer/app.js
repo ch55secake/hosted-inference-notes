@@ -129,14 +129,83 @@ function bias(){
   set("length-a",a+" calls");set("length-b",b+" calls");
   set("bias",a===b?"Equal lengths create no apparent call advantage.":"The shorter run sorts first "+pct(1-m/(2*n),1,1)+" of the time. The earlier label appears "+fmt((n-m)**2/n,2)+" calls cheaper on average. No work was saved.");
 }
+const arms={
+  fresh_final:"Fresh · final fragment",fresh_early:"Fresh · early",
+  ready_final:"Primed · final fragment",ready_early:"Primed · early"
+};
+const comparisons={
+  early_ready:["ready_final","ready_early"],early_fresh:["fresh_final","fresh_early"],
+  reuse_final:["fresh_final","ready_final"],reuse_early:["fresh_early","ready_early"],
+  early_vs_reuse:["ready_final","fresh_early"],joint:["fresh_final","ready_early"]
+};
+let selected=16;
+const state=i=>"ABC"[Math.floor(i/2)]+String(1+i%2);
+function matrix(){
+  const id=[value("version"),value("form"),value("libs")].join("_");
+  const rows=data.reuse.transitions[id], root=el("matrix");
+  root.replaceChildren();
+  const header=name=>{const v=document.createElement("span");v.textContent=name;root.append(v);};
+  header("↓→");
+  for(let i=0;i<6;i++)header(state(i));
+  function choose(i){
+    selected=i;
+    const [before,used,expected,ok]=rows[i];
+    const status=code=>code?"TS2322":"pass";
+    const label=state(Math.floor(i/6))+" → "+state(i%6);
+    const detail=ok?"The status and diagnostic bytes agree.":(used===expected?"The compiler retained the old error message.":(used?"An old error survived a fix.":"An old pass hid a new error."));
+    set("transition",label+". Original "+status(before)+", incremental "+status(used)+", fresh "+status(expected)+". "+detail);
+    root.querySelectorAll("button").forEach((button,n)=>button.setAttribute("aria-pressed",String(n===i)));
+  }
+  rows.forEach((r,i)=>{
+    if(i%6===0)header(state(Math.floor(i/6)));
+    const b=document.createElement("button");
+    b.type="button";
+    b.className=r[3]?"yes":"no";
+    b.textContent=r[3]?"✓":"×";
+    b.setAttribute("aria-label",state(Math.floor(i/6))+" to "+state(i%6)+(r[3]?", match":", disagreement"));
+    b.addEventListener("click",()=>choose(i));
+    root.append(b);
+  });
+  const misses=rows.filter(r=>!r[3]).length;
+  set("disagree",misses+" of 36 disagree in this setting. "+(misses?"Select a cross to inspect a stale report.":"Choose global scripts and 7.0.2 to see stale reports."));
+  choose(selected);
+}
+function reuse(){
+  const key=value("form")+"_"+value("libs"), name=value("treatment");
+  const group=data.reuse.cells[key+"_"+value("condition")];
+  const service=data.reuse.service[key], contrast=group[name];
+  const q=contrast.interval_us, t=contrast.process_us;
+  stats("reuse-stats",[
+    ["Interval saved",pct(q.ppm),"Across matched blocks",q.ppm<0],
+    ["Median saved",ms(q.median,3),"Within paired intervals",q.median<0],
+    ["Faster pairs",q.wins+" / "+q.pairs,"Earlier next request"],
+    ["Process saved",pct(t.ppm),"Includes startup and exit",t.ppm<0]
+  ]);
+  const [a,b]=comparisons[name];
+  const medians={};
+  for(const k of Object.keys(arms))medians[k]=group[k].interval_us;
+  // The arm fields are medians. The total changes compare paired sums.
+  set("base-note","Median time to the next request. Compare "+arms[b].toLowerCase()+" with "+arms[a].toLowerCase()+" as the baseline.");
+  const colors=k=>k===a?"muted":k===b?"":"muted";
+  const max=Math.max(...Object.values(medians));
+  put("arms",Object.entries(medians).map(([k,u])=>
+    '<div class="mark"><span>'+arms[k]+(k===a?" (base)":k===b?" (selected)":"")+'</span><b>'+ms(u,2)+'</b></div><div class="bar"><div class="'+colors(k)+'" style="width:'+100*u/max+'%"></div></div>').join(""));
+  const med=service.median_us;
+  set("reuse-note","In the separate compiler-only test, the median full check took "+ms(med.fresh,2)+" and a primed check took "+ms(med.ready,2)+". Priming "+(service.reuse.ppm<0?"increased":"reduced")+" total service time by "+pct(Math.abs(service.reuse.ppm))+".");
+  set("setup-note","The saved file used "+fmt(service.seed_size[0])+" bytes. Creating it took "+ms(med.seed,2)+" at the median. "+(service.breakeven?"At these mean costs, "+service.breakeven+" uses of one base would cover setup.":"At these mean costs, reuse does not recover setup."));
+}
 function tab(){
-  const key=location.hash.slice(1), chosen=["checks","work","evidence","order"].includes(key)?key:"checks";
+  const key=location.hash.slice(1), chosen=["checks","work","evidence","order","reuse"].includes(key)?key:"checks";
   document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==chosen);
   document.querySelectorAll("nav a").forEach(a=>{if(a.hash==="#"+chosen)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   if(key!=="content")window.scrollTo(0,0);
 }
 function init(){
   options("scene",data.scenes);
+  options("condition",data.scenes);
+  listen("form libs",()=>{reuse();matrix();});
+  listen("treatment condition",reuse);
+  listen("version",matrix);
   options("policy",data.policies);
   options("gate",data.gates,"full50");
   options("author",data.systems);
@@ -153,6 +222,6 @@ function init(){
   listen("pair",order);
   listen("short long",bias,"input");
   window.addEventListener("hashchange",tab);
-  showTimings();showWork();schedule();evidence();choosePair();bias();tab();
+  showTimings();showWork();schedule();evidence();choosePair();bias();reuse();matrix();tab();
 }
 init();

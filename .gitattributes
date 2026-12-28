@@ -7,4 +7,6 @@ reproduction/*/explore.html linguist-generated=true
 reproduction/investigations/results/*.json linguist-generated=true
 reproduction/earlier-edits/outcomes/*.json linguist-generated=true
 reproduction/earlier-edits/outcomes/*.jsonl linguist-generated=true
+reproduction/earlier-edits/reuse/outcomes/*.json linguist-generated=true
+reproduction/earlier-edits/reuse/outcomes/*.jsonl linguist-generated=true
 reproduction/**/SHA256SUMS linguist-generated=true

@@ -1,0 +1,22 @@
+{
+  "6.0.3": {
+    "sha512": "y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==",
+    "size": 4515854,
+    "url": "https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz"
+  },
+  "7.0.2": {
+    "sha512": "gowzar9MwS/aRWp6f3a4KUqzRjAZjOsmGNCM6LcTgXum+dBfgsBVMN+AgvOCCbguXyick6LJhpBszxMebJ8syA==",
+    "size": 9270373,
+    "url": "https://registry.npmjs.org/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.0.2.tgz"
+  },
+  "7.1.2": {
+    "sha512": "ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==",
+    "size": 10658185,
+    "url": "https://registry.npmjs.org/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.1.2.tgz"
+  },
+  "7.2.0-dev.20261217.1": {
+    "sha512": "f/Wdq7plU6Nb8ZFclAanGV5pcyXqq1riToJdVQoxH3nwPXhBQymuvnKdlFP0SD3bP1kpqo6uADmYUWLCf2nZ0A==",
+    "size": 10657087,
+    "url": "https://registry.npmjs.org/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.2.0-dev.20261217.1.tgz"
+  }
+}

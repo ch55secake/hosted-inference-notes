@@ -16,6 +16,7 @@
 </div></header>
 <nav aria-label="Study"><div class="wrap tabs">
   <a href="#checks"><small>85</small> Streamed checks</a>
+  <a href="#reuse"><small>86</small> Incremental checks</a>
   <a href="#work"><small>82</small> Before the edit</a>
   <a href="#evidence"><small>83</small> Visible evidence</a>
   <a href="#order"><small>84</small> First-write bias</a>
@@ -52,6 +53,35 @@
   <details><summary>Correctness and historical coverage</summary><p id="controls-note"></p><p id="field-note"></p>
     <p><a href="outcomes/wire.jsonl">Run 1</a> · <a href="outcomes/replication.jsonl">Run 2</a> · <a href="outcomes/input_clocks.json">Historical timing totals</a></p>
   </details>
+</section>
+<section id="reuse" hidden>
+  <div class="eyebrow"><span>Compiler state and timing</span><a href="../../pdf/86-incremental-checks.pdf">Paper 86 ↗</a></div>
+  <h2>Does an earlier check still help after reuse?</h2>
+  <p class="lede">The same patch reaches OpenCode under four schedules. A fresh job starts without compiler state. A primed job copies build information from a check on the original, failing version. Timing uses TypeScript 7.1.2 throughout.</p>
+  <div class="controls">
+    <label>File relationship<select id="form"><option value="module">Explicit import</option><option value="global">Global scripts</option></select></label>
+    <label>Compiler libraries<select id="libs"><option value="default">Default libraries</option><option value="minimal">ES2022 only</option></select></label>
+    <label>Order &amp; gap<select id="condition"></select></label>
+    <label>Change to measure<select id="treatment"><option value="early_ready">Start early, primed</option><option value="early_fresh">Start early, fresh</option><option value="reuse_final">Prime at final fragment</option><option value="reuse_early">Prime at early start</option><option value="early_vs_reuse">Fresh early vs primed final</option><option value="joint">Both changes</option></select></label>
+  </div>
+  <div id="reuse-stats" class="stats" aria-live="polite"></div>
+  <div class="grid">
+    <article>
+      <h3>Four ways to check the edit</h3>
+      <p id="base-note" class="small"></p>
+      <div id="arms" class="bars"></div>
+      <p class="note" id="reuse-note"></p><p id="setup-note" class="small"></p>
+    </article>
+    <article>
+      <div class="row"><h3>Can we trust the result?</h3><label class="inline">Build <select id="version"><option>7.0.2</option><option>7.1.2</option></select></label></div>
+      <p class="small">Compare a saved check with a fresh one. Rows give the original state and columns the final state. Select a cell to inspect its diagnostics.</p>
+      <div id="matrix" class="matrix"></div>
+      <p id="disagree" class="small"></p>
+      <div id="transition" class="note" aria-live="polite"></div>
+    </article>
+  </div>
+  <aside><strong>Two separate experiments.</strong> The selector inside the grid changes the compiler version for correctness only. The timing comparison always uses 7.1.2. Saved state is local to the fixture. The client still checks the accepted inputs before reporting.</aside>
+  <details><summary>Understanding the six states</summary><p>Each letter selects a price vector. A is (19, 32, 55), B is (20, 35, 60) and C is (20, 35, 65). Contract 1 requires B and contract 2 requires C. Only B1 and C2 pass. The timing trials start at A1 and edit to B1.</p><a href="reuse/minimal.py">One-digit reproduction</a> · <a href="reuse/README.md">Full procedure</a> · <a href="reuse/outcomes/results.json">All measurements</a></details>
 </section>
 <section id="work" hidden>
   <div class="eyebrow"><span>Engineering sessions</span><a href="../../pdf/82-earlier-edits.pdf">Paper 82 ↗</a></div>

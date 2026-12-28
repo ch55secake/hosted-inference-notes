@@ -164,6 +164,57 @@ with sync_playwright() as p:
                 assert page.locator("#contrasts .metric").all_text_contents()[1:] == [
                     percent(change[k]) for k in ("calls", "out", "ms")
                 ]
+        tab("reuse")
+        layout("reuse")
+        assert page.locator("#matrix button").count() == 36
+        new = load("../reuse/outcomes/results")["client"]["cells"]
+        assert len(new) == 16
+        extra = 0
+        for form in ("global", "module"):
+            select("form", form)
+            for lib in ("default", "minimal"):
+                select("libs", lib)
+                for version in ("7.0.2", "7.1.2"):
+                    select("version", version)
+                    n = 12 if version == "7.0.2" and form == "global" else 0
+                    assert page.locator("#matrix .no").count() == n
+                    for idx, detail in [
+                        (16, "hid a new error"),
+                        (2, "survived a fix"),
+                        (4, "old error message"),
+                    ]:
+                        page.locator("#matrix button").nth(idx).click()
+                        assert (detail if n else "diagnostic bytes agree") in val(
+                            "transition"
+                        )
+                for condition in (
+                    "direct_500",
+                    "direct_100",
+                    "direct_0",
+                    "reverse_500",
+                ):
+                    select("condition", condition)
+                    cell = new[form + "_" + lib + "_" + condition]
+                    for policy in (
+                        "early_ready",
+                        "early_fresh",
+                        "reuse_final",
+                        "reuse_early",
+                        "joint",
+                        "early_vs_reuse",
+                    ):
+                        select("treatment", policy)
+                        x = cell[policy]["interval_us"]
+                        p1 = cell[policy]["process_us"]
+                        stats = page.locator("#reuse-stats .metric").all_text_contents()
+                        assert stats == [
+                            percent(x["ppm"]),
+                            roundto(x["median"] / 1000, 3) + " ms",
+                            f"{x['wins']} / {x['pairs']}",
+                            percent(p1["ppm"]),
+                        ], (form, lib, policy, stats)
+                        extra += 1
+        tab("order")
         page.evaluate("location.hash='evidence'")
         page.locator("#evidence").wait_for(state="visible")
         page.go_back()
@@ -171,8 +222,8 @@ with sync_playwright() as p:
         assert not errors, errors
         print(
             args.engine,
-            cells,
-            "timing cells, 44 layouts, all alarm rules and pair contrasts passed offline",
+            cells + extra,
+            "timing cells, 55 layouts, all alarm rules, compiler grids and pair contrasts passed offline",
         )
     finally:
         browser.close()

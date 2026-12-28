@@ -57,4 +57,7 @@
 !/reproduction/earlier-edits/outcomes/*.json
 !/reproduction/earlier-edits/outcomes/*.jsonl
 !/reproduction/earlier-edits/client/types.sb
+!/reproduction/earlier-edits/reuse/scripts/packages.json
+!/reproduction/earlier-edits/reuse/outcomes/*.json
+!/reproduction/earlier-edits/reuse/outcomes/*.jsonl
 !/reproduction/agent-actions/grouping/preview-example.json

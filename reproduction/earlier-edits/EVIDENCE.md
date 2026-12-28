@@ -2,7 +2,7 @@
 
 [Earlier edits](README.md) · [Numbers](RESULTS.md) · [Full volume](../../pdf/earlier-edits.pdf)
 
-The four studies use different units. A position that could be removed, an opportunity to overlap two operations, and a measured reduction in the interval between requests can refer to the same work. Do not add them. A recorded model label does not independently identify the serving weights.
+The five studies use different units. A position that could be removed, an opportunity to overlap two operations, and a measured reduction in the interval between requests can refer to the same work. Do not add them. A recorded model label does not independently identify the serving weights.
 
 | Paper | Method | What can be reproduced from this directory |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ The four studies use different units. A position that could be removed, an oppor
 | [83](../../pdf/83-enough-code.pdf) | Evidence from other passing attempts | The forecast and matching tests, aggregate checks and control tables. The complete public-source calculation also needs two Parquet files. |
 | [84](../../pdf/84-first-write.pdf) | Within-issue first writes | Exact enumeration of the selection example, pairing and cost checks. Rebuilding the bootstrap and random-position results needs the source attempts. |
 | [85](../../pdf/85-streamed-checks.pdf) | Three timings of the same check | The full 420-row timing analysis, stream tests and validity checks. A new timing capture needs the pinned macOS binaries. |
+| [86](../../pdf/86-incremental-checks.pdf) | Reusing compiler state before the edit finishes | [Transition grid, service costs and 424 additional client records](reuse/README.md). The small [one-digit example](reuse/minimal.py) needs only Python and a trusted compiler. |
 
 ## Engineering records
 
@@ -97,7 +98,7 @@ python3 -ISB terminal/replay.py /path/to/jobs /path/to/details /path/to/atif
 
 ## Local client and compiler
 
-The fixture uses a pinned OpenCode 2.6.7 binary (SHA-256 `c9590fb67689521185e5f7d640c34ac40a7bde4a4cd5bc11aefb5c73d78e2edc`) and a native macOS TypeScript 7.0.2 compiler (`2fcf9d85ba6bc78eac71afc2d008efceace6fef15d4b812c5cf625bf825935d1`). The [checker](client/checker.py) also pins the library declaration inventory. [The loopback driver](client/wire.py) verifies three older host controls in the sibling folder. Matching version names alone are insufficient for a new run. The recorded timing analysis works without either binary.
+For paper 85 the fixture uses a pinned OpenCode 2.6.7 binary (SHA-256 `c9590fb67689521185e5f7d640c34ac40a7bde4a4cd5bc11aefb5c73d78e2edc`) and a native macOS TypeScript 7.0.2 compiler (`2fcf9d85ba6bc78eac71afc2d008efceace6fef15d4b812c5cf625bf825935d1`). The [checker](client/checker.py) also pins the library declaration inventory. [The loopback driver](client/wire.py) verifies three older host controls in the sibling folder. Matching version names alone are insufficient for a new run. The recorded timing analysis works without either binary.
 
 [The fixture](client/fixture.py) contains two small source inputs, configuration and an independent guide. The checker consumes only the fixed sources and compiler configuration. The guide may change separately. An [isolated hook](client/server.ts) appends a verdict after successful application. The controller validates the accepted content again when selecting a finished result. A changed contract can turn a pass into a failure or a failure into a pass. Rejected edits have no attached report. A production service would also need a coherent snapshot, input closure, explicit command authority, a resource budget and a strategy for side effects.
 
@@ -111,5 +112,9 @@ The fixture uses a pinned OpenCode 2.6.7 binary (SHA-256 `c9590fb67689521185e5f7
 Timing fields use microseconds unless marked otherwise. `interval_us` spans the beginning of the scripted tool response through arrival of the next request. `process_us` includes client setup and exit. `gain` compares final arguments with the early start. `dispatch` compares after-application with final arguments. `vs_post` compares after-application with the early start. Positive differences favour the earlier action. Percentages in the JSON use parts per million. Median paired differences need not equal differences of arm medians.
 
 The 420 client sessions produced 840 requests, 408 attached reports, 12 refusals and 428 checker jobs. Twenty completed jobs were discarded. A result may finish outside the request interval. The primary analysis measures waiting. Total resource consumption remains unknown. These sessions have no independently sampled model output or task-success measure.
+
+## Incremental follow-up
+
+Paper 86 reuses the client fixture with a choice of global declarations or an explicit import. It measures timing on TypeScript 7.1.2 after comparing incremental and full checks across 288 transitions on that build. The [procedure](reuse/README.md) separates the compiler issue from the scheduling experiment and documents all input packages. The [upstream invalidation change](https://github.com/microsoft/typescript-go/pull/4665) predates this study.
 
 Codex assisted with research, analysis and writing.

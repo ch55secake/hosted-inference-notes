@@ -49,6 +49,35 @@ def build():
     for source, report in [("wire", "timing"), ("replication", "repeat_timing")]:
         q = d.pop(report)
         d["runs"].append(q | dict(blocks=traces(source, q)))
+    folder = ROOT / "reuse" / "outcomes"
+    reuse = json.loads((folder / "results.json").read_bytes())
+    transitions = {}
+    for line in (folder / "matrix.jsonl").read_bytes().splitlines():
+        r = json.loads(line)
+        if r["build"] not in ("7.0.2", "7.1.2") or r["context"] != "inplace":
+            continue
+        key = "_".join(r[k] for k in ("build", "form", "library"))
+        rows = transitions.setdefault(key, [])
+        assert len(rows) == r["start"] * 6 + r["end"]
+        rows.append([r["prior"], r["status"], r["reference"], int(r["matches"])])
+    assert len(transitions) == 8 and all(len(t) == 36 for t in transitions.values())
+    d["reuse"] = dict(
+        transitions=transitions,
+        service=reuse["service"],
+        cells={
+            k: {
+                field: (
+                    x
+                    if type(x) is int
+                    or "interval_us" in x
+                    and type(x["interval_us"]) is not dict
+                    else {m: x[m] for m in ("interval_us", "process_us")}
+                )
+                for field, x in group.items()
+            }
+            for k, group in reuse["client"]["cells"].items()
+        },
+    )
     src = ROOT / "viewer"
     doc = (src / "page.html").read_text(encoding="utf8")
     data = json.dumps(

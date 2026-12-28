@@ -1,19 +1,20 @@
 # Earlier edits
 
-**ch55secake** · Hosted Inference Notes · Papers 82–85 · 28 December 2026
+**ch55secake** · Hosted Inference Notes · Papers 82–86 · 28 December 2026
 
-[Explore the results](explore.html) · [Read the four papers](../../pdf/earlier-edits.pdf) · [Browse the tables](RESULTS.md) · [Evidence and limits](EVIDENCE.md)
+[Explore the results](explore.html) · [Read the five papers](../../pdf/earlier-edits.pdf) · [Browse the tables](RESULTS.md) · [Evidence and limits](EVIDENCE.md)
 
 A checker can start on a complete file while the rest of an edit arrives. It can return a useful result if the final inputs match. Starting a second model to guess the edit had a much weaker case in these samples.
 
 | Study | What we measured | Decision |
 | --- | --- | --- |
 | [82 · Before the edit](../../pdf/82-earlier-edits.pdf) | Across 45 engineering sessions, deleting later native inspections before patches would remove 1.00% of recorded decision time. One project supplies 160 of 177 positions. | Measure whole decisions and keep the first inspection. Count a duplicate edit against any savings. |
-| [83 · Visible evidence](../../pdf/83-enough-code.pdf) | A rule based on the conversation so far triggered 61 times. One trigger had both a fully visible alternative and another inspection left. | Forecasting the next write and recognising sufficient evidence require separate tests. |
+| [83 · Visible evidence](../../pdf/83-enough-code.pdf) | A rule based on the conversation so far triggered 61 times. One trigger had both the original text of a passing alternative and another inspection left. | Forecasting the next write and recognising sufficient evidence require separate tests. |
 | [84 · First-write bias](../../pdf/84-first-write.pdf) | Sorting unchanged runs by random positions produced apparent median savings of 3.74% and 6.10% in calls per success. | Randomise the intervention before measuring its effect. |
 | [85 · Streamed checks](../../pdf/85-streamed-checks.pdf) | Across two local OpenCode trials with a controlled 500 ms gap, the primary setup saved 2.57% and 1.86% of the interval to the next request. A heavier check saved 18.71% and 19.98%. | Test a fixed, isolated check only when its inputs arrive early and the check is already required. Recheck on any mismatch. |
+| [86 · Reusing compiler work](../../pdf/86-incremental-checks.pdf) | In a two-file project, 24 of 144 incremental checks on TypeScript 7.0.2 disagreed with a fresh check. All 288 comparisons on 7.1.2 matched. | Check the compiler’s invalidation behaviour with known pass-to-fail and fail-to-pass transitions before trusting reused results. |
 
-The timing comparison used generated files, real local clients and compilers, and scripted replies. It establishes a scheduling effect in this fixture. Task-wide savings in ordinary work remain unmeasured. No extra hosted inference was purchased or run for these studies.
+The timing comparisons used generated files, real local clients and compilers, and scripted replies. They establish scheduling effects in these fixtures. Task-wide savings in ordinary work remain unmeasured. No extra hosted inference was purchased or run for these studies.
 
 ## Start here
 
@@ -28,7 +29,7 @@ python3 -ISB report.py
 python3 -ISB client/summarize.py outcomes/wire.jsonl
 ```
 
-[The verifier](verify.py) checks the published inventory, runs five test files, independently checks both timing series and regenerates the Markdown tables and HTML. It starts no client, compiler, network service or model. In an intentionally edited copy, `--no-manifest` omits the inventory check. The [four-decision example](example.py) demonstrates how the same milliseconds can be counted twice.
+[The verifier](verify.py) checks the published inventory, runs six test files, independently checks the timing comparisons and regenerates the Markdown tables and HTML. It starts no client, compiler, network service or model. In an intentionally edited copy, `--no-manifest` omits the inventory check. The [four-decision example](example.py) demonstrates how the same milliseconds can be counted twice.
 
 | Material | Included | Additional input for a new run |
 | --- | --- | --- |
@@ -36,6 +37,7 @@ python3 -ISB client/summarize.py outcomes/wire.jsonl
 | [Longtail-SWE replay](transfer/reproduce.py) | Event reader, checker, model fit, pairing and alternative parser | Two pinned public Parquet files and PyArrow |
 | [Terminal-Bench replay](terminal/replay.py) | Task filters, input fingerprints, observation reader and aggregation | Local public job and phase metadata and the pinned trajectory archive |
 | [Client comparison](client/experiment.py) | Fixture, checker, trial server, replay and 420 measured client records | For new timings, the same two binaries on macOS and the sibling host controls |
+| [Incremental check comparison](reuse/README.md) | 480 compiler comparisons, 48 service blocks, 424 client records and a [small reproduction](reuse/minimal.py) | An installed TypeScript compiler for the small example. The complete comparison uses the pinned builds and client. |
 
 [Source instructions](EVIDENCE.md) give the exact inputs, hashes, schemas and exclusions. Private session exports, downloaded third-party histories and account files are absent.
 

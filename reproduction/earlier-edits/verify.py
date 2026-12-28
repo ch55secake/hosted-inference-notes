@@ -50,11 +50,15 @@ def calculate():
         subprocess.run(
             [sys.executable, "-ISB", str(ROOT / ("test_" + name + ".py"))], check=True
         )
+    subprocess.run(
+        [sys.executable, "-ISB", str(ROOT / "reuse/scripts/test_results.py")],
+        check=True,
+    )
     for name, target in [("report.py", "RESULTS.md"), ("explorer.py", "explore.html")]:
         data = subprocess.check_output([sys.executable, "-ISB", str(ROOT / name)])
         assert data.replace(b"\r\n", b"\n") == (ROOT / target).read_bytes(), target
         print("Regenerated", target, "from the recorded measurements.")
-    print("Offline checks for papers 82–85 passed.")
+    print("Offline checks for papers 82–86 passed.")
 
 
 def main():
