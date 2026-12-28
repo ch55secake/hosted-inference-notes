@@ -1,0 +1,18 @@
+{
+  "info":{"id":"constructed"},
+  "messages":[
+    {"type":"user","id":"question","content":[]},
+    {"type":"assistant","id":"a","time":{"created":100,"firstToken":300,"streamed":2100,"completed":11200},
+     "content":[
+       {"type":"tool","name":"shell","time":{"created":450,"ran":1100,"completed":11100},
+        "state":{"status":"completed","input":{"command":"gh run watch 42 -i3"},"metadata":{"status":"completed","exit":0}}},
+       {"type":"tool","name":"read","time":{"created":1400,"ran":1750,"completed":9800},"state":{"status":"completed"}}
+     ]},
+    {"type":"assistant","id":"b","time":{"created":11300,"firstToken":11500,"streamed":13600,"completed":18800},
+     "content":[
+       {"type":"tool","name":"shell","time":{"created":11700,"ran":12700,"completed":18600},
+        "state":{"status":"completed","input":{"command":"gh pr checks --watch","background":true},"metadata":{"status":"completed","exit":0}}}
+     ]},
+    {"type":"assistant","id":"c","time":{"created":19000,"firstToken":19400,"streamed":20000,"completed":20400},"content":[]}
+  ]
+}

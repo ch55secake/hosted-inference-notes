@@ -44,7 +44,22 @@ def numbers():
             term[k][n]=take(r,'convert forfeit writes better switch')|take(obj['sensitivity'][n],'equal leave bounds')
     addr=read('address')['reserved']['totals']
     buffers=read('buffers')['reserved']['totals']
-    return dict(actions=actions,risk=risk,models=models,term=term,
+    watch=read('watch-inspect')
+    speed=read('speed-field')
+    price=read('compensation')
+    clocks={}
+    for k in ('reserved','later','other','dev'):
+        a=watch[k]
+        b=speed[k]
+        clocks[k]=dict(
+            clock=take(a,'decisions timed duration_ms incomplete'),
+            caps=a['scenarios'],
+            stages=b['scenarios'],
+            generated=b['totals']['scope']['generated'],
+            edit={n:take(z,'turns delta amount gain visible visible_batch half batch delay_group neg_batch')
+                for n,z in b['totals'].items()if n!='scope'},
+            price=price[k]['scenarios'])
+    return dict(actions=actions,risk=risk,models=models,term=term,clocks=clocks,
       versions=take(addr['reads'],'items native_full coordinate_full moved_full')|
           take(addr['counts'],'native_whole moved_whole all_read_eligible'),
       buffers={n:take(v,'calls bytes upper_ms')for n,v in buffers.items() if n=='all'or n in
@@ -68,7 +83,7 @@ def render():
         page=page.replace('@@'+row['file'][:2]+'@@',pdf+row['file'])
     page=page.replace('@@CSS@@',(D/'styles.css').read_text()).replace('@@JS@@',(D/'app.js').read_text())
     page=page.replace('@@DATA@@',data).replace('@@PDF@@',pdf)
-    assert '@@' not in page and sum(p['pages']for p in library)==70
+    assert '@@' not in page and sum(p['pages']for p in library)==85
     return page.encode()
 if __name__=='__main__':
     out=ROOT/'explore.html'

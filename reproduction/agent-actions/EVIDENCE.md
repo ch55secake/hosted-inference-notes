@@ -6,7 +6,7 @@ Open [the interactive explorer](explore.html) from a local checkout or extracted
 
 The field comparison uses one previously studied workstation and OpenCode 2.5.1. The first 25 parent sessions in the main project supplied exploratory data. The comparison combines 26 later sessions in that project and 21 in 13 other projects. In the JSON, `reserved` combines `later` and `other`. Earlier articles used the same records. Counts of adjacent decisions provide descriptive precision within this history. They cannot give that many independent replications. The broader alert rules followed inspection of the misses.
 
-The 255 earlier OpenCode 2.6.7 repairs have their own records. They test whether the counter calculations transfer. Those trials did not use the new warning tool. The OpenCode timing and request comparisons use disposable local fixtures with scripted completions. Scripted successes cannot establish an effect on model behavior.
+The 255 earlier OpenCode 2.6.7 repairs have their own records. They test whether the counter calculations transfer. Those trials did not use the new warning tool. The in-client observer timing and request comparisons use disposable local fixtures with scripted completions. Scripted successes cannot establish an effect on model behavior.
 
 The other agent comparison draws on existing public Terminal-Bench 4.1.0 submissions. The 587 screened attempts comprise 200 Sonnet 5.6, 187 Opus 5.6 and 200 GPT-6.3 Astra attempts. Only the two Claude Code submissions enter the duration calculation. The check study selects 658 completed shell calls within the same 47 comparison sessions. See the articles for filters, version pins and exclusions. These observations require no new hosted experiments.
 
@@ -27,6 +27,8 @@ Filenames below omit the `aggregate/` prefix and the `.json` extension. A file e
 | 73 | `flow`, `risk`, `notification`, `early`, `history-cost`, `observer-initial`, `observer`, `threshold`, `tokens-other` | [Pre-request rules](grouping/risk.py), [guarded observer](grouping/observer.mjs), [count bounds](grouping/threshold.mjs) and browser comparison. Only the immediate tool rule was timed in the client. |
 | 74 | `public-alert`, `scale-public`, `scale-field` | [Transfer](grouping/port.py) and [calibration](grouping/scale.py). The same threshold can have very different error in volume. |
 | 75 | `retention`, `gap-dev`, `change-field`, `test-window`, `test-choices` | [Feasible schedules](retention/window.py), [one switch](retention/choices.py) and a [numerical calculator](retention/window_cost.py). The clock ranges describe feasible timings under the stated assumptions. |
+| 76 | `latency`, `timer-field`, `waitwords`, `watch-field`, `watch-inspect`, `test-budget`, `test-export` | [Clock tools](waits/README.md), [capped gains and dependence bounds](waits/budget.py) and the [export reader](waits/inspect_export.py). |
+| 77 | `speed-field`, `compensation`, `test-phases`, `test-changes` | [Phase changes](waits/phases.py) and [time per deletion](waits/changes.py). The comparison uses the same representation changes as paper 68. |
 
 ## Interpreting the explorer
 
@@ -39,5 +41,9 @@ Filenames below omit the `aggregate/` prefix and the `.json` extension. A file e
 **File versions.** A forced match is a pair of exact rows in every optimal alignment under whole-row deletion and insertion. It does not certify semantic equivalence or which edit was performed. The interactive example uses a quadratic reference implementation. The research code includes other algorithms and refusal conditions. File buffer results assume an authoritative version.
 
 **Cache duration.** All weights are relative to ordinary input at each model's own rate. The switch calculation counts the cost of losing reads on the first changed request, the premium on suffix writes and the selected fraction of later possible conversions. The range below it fixes that fraction at 100% while varying start times. It is a conditional calculation, with no measurement of actual reusable content or subscription savings.
+
+**Tool timing.** The 11,068 timed comparison decisions sum to 280,292.307 seconds. They include 173 with incomplete schedules, credited with zero change. Each eligible finish can advance only as far as its dispatch. The direct-watch scenario also caps the gain at one nominal interval. All other calls, the stream and the residual after completion remain fixed. The data in `watch-inspect` apply both limits together. The `cap` columns of `watch-field` apply only the common time limit, for a separate full-service comparison.
+
+**Stream timing.** In the same sessions a proportional shortening after first token buys 4.13% in the free-form projection. The visible-only allocation changes this to 6.50%. In both cases the primary denominator is summed decision time. For a separate uniform reduction, the post-first target is 19.79%. These calculations neither establish a measured speedup nor say that generating a particular unit caused a particular wait.
 
 The publication does not include private sessions, model inputs, historical source files, command bodies, raw trajectories or tokenizer ranks. Some tests regenerate the underlying result from public or artificial inputs. Others check arithmetic, identities and implementation behavior against released summaries. They cannot independently reconstruct private field measurements.

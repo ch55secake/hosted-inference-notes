@@ -116,9 +116,67 @@ def arithmetic():
             if policy.endswith('_always'):
                 assert row['convert']==counts['clock_'+policy.split('_')[0]]['point']
                 assert row['writes']==m['write']
-    print('Aggregate comparisons for 65–75 agree')
+    clocks=aggregate('watch-inspect')
+    assert clocks['independent_integrals']==1830
+    watches=aggregate('watch-field')
+    speed=aggregate('speed-field')
+    costs=aggregate('compensation')
+    for key in ('reserved','later','other','dev'):
+        w=clocks[key]
+        b=w['duration_ms']
+        v=watches[key]['totals']
+        q=speed[key]
+        s=q['totals']['scope']
+        h=costs[key]
+        assert h['checked_sums']==30 and h['worst_difference_us']<1
+        assert b==s['duration']==h['duration_ms']==v['scope']['message']
+        assert b==s['first']+s['after']+s['post']
+        assert s['post']==s['lost_post']+s['tail']+s['residual']
+        assert s['fitted']+w['incomplete']==w['timed']==h['decisions']
+        assert w['scenarios']['all_tools']['maximum_ms']==s['tail']
+        for name,c in w['scenarios'].items():
+            assert c['maximum_ms']<=min(c['budget_ms'],s['tail'])
+            bycap=sorted((int(i),a)for i,a in c['gain_by_cap_ms'].items())
+            px=py=0
+            u,vv=c['positive'],1
+            for x,y in bycap:
+                assert py<=y<=c['maximum_ms']
+                assert (y-py)*vv<=u*(x-px)
+                u,vv=y-py,x-px
+                px,py=x,y
+                threshold=c['minimum_integer_ms']
+                assert (10*y>=b)==(threshold is not None and x>=threshold)
+            if name not in ('watch_word','direct_interval'):continue
+            row=v.get('watch' if name=='watch_word'else 'plain',Counter())
+            assert c['maximum_ms']==row['gain_ms'] and c['calls']==row['calls']
+            assert 0<=row['low']<=row['ind']<=row['high']<=c['maximum_ms']
+        for name,d in q['scenarios'].items():
+            for pct in (10,20,100):
+                assert abs(d['gain_ms'][str(pct)]-s[name+'_'+str(pct)])<.001
+            assert d['target_ppm']-1 < d['target_fraction']*1e6 <= d['target_ppm']
+        prev=aggregate('quotes')[key]['totals']
+        units=prev['scope']['grouping']+prev['any_read']['raw_net']
+        both=q['totals']['free']
+        assert s['generated']==prev['scope']['generated'] and units==both['delta']==h['units']==h['changed_units']
+        assert abs(both['amount']-both['lag']-both['batch'])<.001
+        assert both['batch']<=both['late']<=both['gain']<=both['early']<=both['amount']
+        for k,entry in [('all','gain'),('visible','visible'),('all_batch','batch'),('visible_batch','visible_batch')]:
+            assert abs(h['scenarios'][k]['gain_ms']['1000000']-both[entry])<.001
+        for row in h['scenarios'].values():
+            for x,delta in row['gain_ms'].items():
+                assert (delta*10>=b)==(int(x)>=row['minimum'])
+    w=clocks['reserved']['scenarios']
+    values(w['all_tools'],calls=37190,maximum_ms=86442334,minimum_integer_ms=40289)
+    assert w['all_tools']['gain_by_cap_ms']['30000']==23578738
+    values(w['direct_interval'],calls=115,maximum_ms=2578233,minimum_integer_ms=None)
+    values(costs['reserved']['scenarios']['all'],minimum=2457956)
+    values(costs['reserved']['scenarios']['us'],minimum=55524)
+    values(speed['reserved']['concentration']['free']['gain'],fraction=.04128698)
+    print('Aggregate comparisons for 65–77 agree')
 
 SUITES={
+    'waits/test_budget':'test-budget','waits/test_export':'test-export',
+    'waits/test_phases':'test-phases','waits/test_changes':'test-changes',
     'public/test_numeric':'test-numeric',
     'lineage/test_align':'line-tests','lineage/extremes':'extreme-tests',
     'lineage/test_bounds':'test-bounds','lineage/test_frontier':'test-frontier',
@@ -155,6 +213,11 @@ def main():
     for path,expected in SUITES.items():
         assert json.loads(py(path))==aggregate(expected),path
         print('OK',path,flush=True)
+    for script,fixture in [('budget','example.jsonl'),('changes','change-example.jsonl'),
+                           ('phases','phase-example.jsonl'),('inspect_export','export.json')]:
+        report=json.loads(py('waits/'+script,stdin=(ROOT/'waits'/fixture).read_bytes()))
+        assert report['duration_ms']==20000
+    print('Four timing examples agree')
     episode=b'[[0,10000,0,10000,100],[330000,12000,0,12000,200]]\n'
     values(json.loads(py('retention/window_cost',stdin=episode)),base20=580000,lo=0,point=10000,hi=10000,point_difference20=60000)
     if o.git:

@@ -149,6 +149,63 @@
     }).join("");
     write("lagResult", "With full conversion, " + ranges.join(". ") + ". These intervals vary request start times and hold conversion at 100% regardless of the slider above.");
   }
+  const capLabels = {all_tools:"All tools",shell:"Shell only",watch_word:"Watch word",direct_interval:"Direct watches"};
+  const sample = data.clocks.reserved;
+  const caps = Object.keys(sample.caps.all_tools.gain_by_cap_ms).map(Number).sort((a,b) => a-b);
+  id("waitCap").max = caps.length;
+  const seconds = ms => (ms / 1000).toLocaleString("en-GB", {maximumFractionDigits:3});
+  const phaseNames = {first:"Before first token",after:"After first token",stream:"Both stream phases",service:"All tool service"};
+  for (const rate of Object.keys(sample.stages.first.gain_ms).map(Number).sort((a,b) => a-b)) {
+    id("uniform").add(new Option(rate + "% shorter",String(rate),rate === 20,rate === 20));
+  }
+  const bar = (title,note,m,den) =>
+    `<div class="trackhead"><strong>${title}</strong><span>${note}</span></div>${graph(m / den)}`;
+  function waiting() {
+    const d = data.clocks[field("waitCohort")];
+    const t = d.clock.duration_ms, selected = d.caps[field("waitMode")];
+    const cap = caps[+field("waitCap")];
+    const value = entry => cap ? entry.gain_by_cap_ms[cap] : entry.maximum_ms;
+    const shown = cap ? seconds(cap) + " s" : "Full allowance";
+    write("waitSeconds",shown);
+    id("waitCap").setAttribute("aria-valuetext",shown);
+    write("waitShare",pct(value(selected) / t));
+    const stats = [[number(selected.calls),"Eligible calls"],[number(selected.positive),"Batches with a gain"],
+      [number(value(selected)/1000),"Seconds removed"],[number(t/1000),"Timed seconds"]];
+    id("waitStats").innerHTML = stats.map(([v,s]) => `<div class="stat"><b>${v}</b><span>${s}</span></div>`).join("");
+    const target = selected.minimum_integer_ms;
+    write("waitNeed",target ? `Reaching 10% requires at least ${seconds(target)} seconds of allowance per selected call.` :
+      (selected.calls ? "Even the full allowance falls short of 10%." : "No calls in these sessions match this screen."));
+    write("waitDetail",`${number(d.clock.timed)} of ${number(d.clock.decisions)} decisions have a clock. ${number(d.clock.incomplete)} timed decisions with incomplete tool records receive no credit. Counts of seconds are rounded.`);
+    id("waitComparison").innerHTML = Object.entries(capLabels).map(([k,label]) =>
+      bar(label,number(d.caps[k].calls) + " calls",value(d.caps[k]),t)).join("");
+  }
+  function generation() {
+    const d = data.clocks[field("genCohort")], t = d.clock.duration_ms;
+    const name = field("genMode"), key = field("genBase"), timing = field("genLaunch");
+    const q = d.edit[name], g = d.edit.group;
+    // Putting every launch at stream end subtracts a fixed overlap from time removed.
+    const delayed = r => key === "half" ? r.batch - r.amount / 2 :
+      key === "visible" ? r.visible_batch : r.batch;
+    let saved = q[key];
+    if (timing === "batch") saved = delayed(q);
+    else if (timing === "delay_group" && name !== "patch") saved += delayed(g) - g[key];
+    write("genShare",pct(q.delta/d.generated)); write("genTime",pct(saved/t));
+    id("genTime").classList.toggle("negative",saved < 0);
+    write("genUnits",`${number(q.delta)} fewer units out of ${number(d.generated)}.`);
+    write("genSeconds",`${number(Math.abs(saved)/1000)} seconds ${saved<0 ? "added" : "removed"} out of ${number(t/1000)}.`);
+    write("genNote",`${number(q.turns)} changed decisions. Full adoption is assumed. The stream starts at the recorded time and each tool keeps its original service duration.`);
+    const x = field("uniform");
+    id("phaseComparison").innerHTML = Object.entries(phaseNames).map(([k,title]) => {
+      const z = d.stages[k];
+      const label = z.target_fraction === null ? "Target unreachable" : "Target " + pct(z.target_fraction);
+      return bar(title,label,z.gain_ms[x],t);
+    }).join("");
+    const price = d.price;
+    write("priceInfo",`For these sessions, with free-form quotes, grouped calls and proportionally moved launches, 10% less time requires ${(price.all.minimum/1e6).toFixed(3)} times the local proportional reduction. Charging a fixed time per deleted unit instead requires ${(price.us.minimum/1000).toFixed(3)} ms per unit.`);
+  }
+  on("waitCohort waitMode waitCap", waiting);
+  on("genCohort genMode genBase genLaunch uniform", generation);
+  waiting(); generation();
   on("sample threshold rule", warning);
   on("prior visible reason texts tools grep", compute);
   on("est otherLimit", transfer);

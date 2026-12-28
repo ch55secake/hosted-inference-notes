@@ -2,20 +2,20 @@
 
 **[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 68 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 70 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
-| [Agent actions](pdf/agent-actions.pdf) | 11 | 70 |
+| [Agent actions](pdf/agent-actions.pdf) | 13 | 85 |
 | [Engineering sessions](pdf/engineering-sessions.pdf) | 14 | 119 |
 | [OpenCode and agent context](pdf/opencode-repairs.pdf) | 6 | 47 |
 | [Frontier coding agents](pdf/frontier-coding-agents.pdf) | 15 | 113 |
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The six volumes contain 521 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The six volumes contain 536 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
 [Reproduction guide](reproduction/README.md) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html)
 
@@ -26,6 +26,7 @@ Open the HTML files from a downloaded checkout to use the interactive comparison
 - [Predicting the next prompt](pdf/72-next-prompt.pdf) — A count using the previous output, reasoning and completed tool results matched prompt growth exactly on 7,922 of 7,925 eligible pairs. [The timing experiment](pdf/73-early-warning.pdf) shows where an observer can deliver the estimate in time. [Other clients](pdf/74-alert-transfer.pdf) have different failure modes.
 - [Checking an edit in the same turn](pdf/56-checking-edits.pdf) — On 12 repairs requiring a specific check, separate verification took 61 assistant decisions. Attaching it after each successful edit took 49. Letting the model choose took 48. Fresh input increased by 15% and 27%, respectively. On [six Python tasks with optional inspection](pdf/57-optional-inspection.pdf), automatic inspection saved only 0.37 seconds in total.
 - [Replaying an earlier edit](pdf/64-session-replay.pdf) — In a simulation, 300 of 305 incorrect file pairs still showed the correct changed lines. A reader with additional version evidence recovered 1,360 exact pairs out of 2,607, up from 766 using the last checkout alone. It withheld unverified comparisons.
+- [When shorter output saves time](pdf/77-generation-time.pdf) — The same action changes project 11.11% less generation and 4.13% less summed decision time. [The tool timing study](pdf/76-tool-latency.pdf) finds an 8.41% upper bound even if every eligible tool finishes up to 30 seconds earlier.
 - [Measuring tool latency](pdf/62-tool-clocks.pdf) — Across 1,969 patch calls, the median interval to completion was 11,149 ms from the first input and 11 ms from dispatch. These clocks measure different phases of the same call.
 - [Keeping a descriptive session title](pdf/50-session-titles.pdf) — Supplying a title at creation with `opencode run --title` removed one request in each of 16 paired tests with a scripted local provider. All coding request bodies matched. The experiment did not measure billing or speed.
 - [Choosing what to attach](pdf/47-automatic-context.pdf) — On 12 JavaScript and Python repairs, automatic excerpts cut tool requests from 127 to 99. Time per verified repair rose from 40.86 to 46.05 seconds.
@@ -39,9 +40,9 @@ The comparison reuses 47 of the engineering sessions below. Another 25 sessions 
 
 The strongest result is a warning a client can deliver before dispatch. At 8,192 fresh input units the tool estimate caught 418 of 420 large inputs in 7,925 eligible pairs, with six false alarms. On all 11,077 decisions it caught 418 of 734 with eleven false alarms. Adding recent compaction and returns after eight hours raised that to 544 of 734 with 13 false alarms. The broader rule is retrospective. In separate scripted OpenCode 2.6.7 tests the guarded observer left all 88 paired request bodies unchanged.
 
-The studies establish no general 10% reduction in task time or inference. Shorter actions project 11.11% less generation with full adoption of a free-form representation. The narrower working implementation covers about 0.19%. Moving source lines added 70 fully covered file reads and no additional whole decisions. A longer cache has opposite modeled effects in two public Claude Code submissions.
+The studies establish no general 10% reduction in task time or inference. Shorter actions project 11.11% less generation with full adoption of a free-form representation. Under proportional timing the same changes project 4.13% less summed decision time. The narrower working implementation covers about 0.19% of generation. Moving source lines added 70 fully covered file reads and no additional whole decisions. A longer cache has opposite modeled effects in two public Claude Code submissions.
 
-[Interactive comparisons](reproduction/agent-actions/explore.html) · [Evidence and limitations](reproduction/agent-actions/EVIDENCE.md) · [Reproduction tools](reproduction/README.md)
+[Interactive comparisons](reproduction/agent-actions/explore.html) · [Local timing tools](reproduction/agent-actions/waits/README.md) · [Evidence and limitations](reproduction/agent-actions/EVIDENCE.md) · [Reproduction tools](reproduction/README.md)
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -56,6 +57,8 @@ The studies establish no general 10% reduction in task time or inference. Shorte
 | 73 | [Can a Coding Agent Warn Before the Next Request?](pdf/73-early-warning.pdf) | 8 |
 | 74 | [Do Large Input Warnings Transfer Across Coding Agents?](pdf/74-alert-transfer.pdf) | 6 |
 | 75 | [What Can Agent Logs Tell Us About Longer Prompt Caching?](pdf/75-cache-duration.pdf) | 8 |
+| 76 | [How Much Faster Must a Coding Tool Be?](pdf/76-tool-latency.pdf) | 7 |
+| 77 | [When Does Shorter Output Save Time?](pdf/77-generation-time.pdf) | 8 |
 
 ## Engineering sessions
 

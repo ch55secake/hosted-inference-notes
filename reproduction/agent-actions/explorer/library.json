@@ -64,5 +64,17 @@
     "title": "What Can Agent Logs Tell Us About Longer Prompt Caching?",
     "pages": 8,
     "note": "Calculate how uncertain request times affect a longer cache."
+  },
+  {
+    "file": "76-tool-latency.pdf",
+    "title": "How Much Faster Must a Coding Tool Be?",
+    "pages": 7,
+    "note": "Bound the effect of earlier finishes while keeping parallel calls in view."
+  },
+  {
+    "file": "77-generation-time.pdf",
+    "title": "When Does Shorter Output Save Time?",
+    "pages": 8,
+    "note": "Apply per-turn length changes to the recorded client clock."
   }
 ]

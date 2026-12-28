@@ -48,3 +48,5 @@
 !/reproduction/agent-actions/pages/sample.txt
 !/reproduction/agent-actions/public/example.jsonl
 !/reproduction/agent-actions/public/changes.json.gz
+!/reproduction/agent-actions/waits/*example.jsonl
+!/reproduction/agent-actions/waits/export.json

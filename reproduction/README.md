@@ -7,7 +7,7 @@ The main library keeps each article in [PDF](../pdf/). This directory restores s
 | Earlier studies through 44 | [Row addresses, location hints and stream counters](earlier/README.md) | [Full historical supplement](https://github.com/ch55secake/hosted-inference-notes/tree/93fb6ffa2924501d3a2c99cf6a277e577c03bde6/supplement) |
 | 45–50 | [OpenCode repair analyses and naming controls](opencode/README.md) | [Repair comparisons](opencode/explore.html) |
 | 51–64 | [Engineering sessions, timing, verification and edit reconstruction](engineering/README.md) | [Engineering sessions](engineering/explore.html) |
-| 65–75 | [File versions, actions, input forecasts and timing bounds](agent-actions/README.md) | [Agent actions](agent-actions/explore.html) |
+| 65–77 | [File versions, actions, input forecasts and timing bounds](agent-actions/README.md) | [Agent actions](agent-actions/explore.html) |
 
 ## Running the offline suite
 

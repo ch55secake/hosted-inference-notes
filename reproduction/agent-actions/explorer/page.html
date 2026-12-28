@@ -12,11 +12,11 @@
 <header><div class="wrap mast">
  <div class="brand"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true"><path d="M1 5h25v4H1zm7 10h25v4H8zM1 25h25v4H1z"/></svg>
  <div><strong>Hosted Inference Notes</strong><span>ch55secake &nbsp; / &nbsp; 28 Dec 2026</span></div></div>
- <a class="pdf" href="@@PDF@@agent-actions.pdf">Collected PDF <span>70 pages</span> ↗</a></div>
+ <a class="pdf" href="@@PDF@@agent-actions.pdf">Collected PDF <span>85 pages</span> ↗</a></div>
 </header>
 <div class="wrap bodygrid">
  <aside>
-  <div class="kicker">Studies 65–75</div>
+  <div class="kicker">Studies 65–77</div>
   <p class="series">Agent actions</p>
   <nav aria-label="Study views">
    <a href="#warning"><i>01</i>Input warnings</a>
@@ -24,7 +24,9 @@
    <a href="#calls"><i>03</i>Shorter calls</a>
    <a href="#versions"><i>04</i>File versions</a>
    <a href="#duration"><i>05</i>Cache duration</a>
-   <a href="#papers"><i>06</i>All 11 papers</a>
+   <a href="#waiting"><i>06</i>Tool timing</a>
+   <a href="#generation"><i>07</i>Stream timing</a>
+   <a href="#papers"><i>08</i>All 13 papers</a>
   </nav>
   <div class="rail"><b>Study guide</b>
    <p>Use the controls to change a comparison. All calculations run locally.</p>
@@ -104,6 +106,7 @@
    </div>
    <div id="target"></div>
    <div class="note" id="assumptions"></div>
+   <p class="fine"><a href="#generation">See how these counts change the projected time ↗</a></p>
   </div>
   <h2>What the replay holds fixed</h2>
   <p>The denominator includes reasoning and every unaffected decision. The sliders scale the measured differences uniformly. No model generated this alternative syntax. Adoption, approval behavior, retries and repair quality could all change the result.</p>
@@ -151,10 +154,58 @@
   <p id="lagResult"></p>
   <details><summary>Read the assumptions</summary><p>A shortfall means that the next recorded cache read fell at least 8,192 below the preceding prompt while the prompt size held or grew. The clock window is longer than 5 minutes and at most an hour. A timer requires a preceding prompt of at least 8,192. The confirmed rule needs a shortfall already in the record before using that timer.</p><p>Ordinary input, short writes, long writes, reads and output have relative weights of 1, 1.25, 2, 0.05 and 5 in this illustration. These are public direct API ratios for the studied Claude models. There is no account or subscription estimate. The timing range assumes all possible conversions work. Neither the actual request starts nor the reusable text are known.</p></details>
  </section>
+ <section id="waiting" aria-labelledby="waitTitle" hidden>
+  <div class="over"><span>Fixed schedule · upper bound</span><a href="@@76@@">76 ↗</a></div>
+  <h1 id="waitTitle">How much could faster tools save?</h1>
+  <p class="lead">Move each selected finish earlier. The next decision still waits for the stream and every other tool to finish.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Sessions<select id="waitCohort"><option value="reserved">All 47 comparison sessions</option><option value="later">26 in the main project</option><option value="other">21 in 13 other projects</option><option value="dev">25 development sessions</option></select></label>
+    <label>Calls that can finish earlier<select id="waitMode"><option value="all_tools">All tools</option><option value="shell">Shell only</option><option value="watch_word">Shell containing “watch”</option><option value="direct_interval">Direct watches · one interval</option></select></label>
+   </div>
+   <label class="slider">Maximum advance per call <output for="waitCap" id="waitSeconds"></output><input type="range" min="0" max="14" step="1" id="waitCap" value="5"></label>
+   <div class="warnstats" aria-live="polite">
+    <div><div class="metric" id="waitShare"></div><h2>Maximum time reduction</h2></div>
+    <div class="sideStats" id="waitStats"></div>
+   </div>
+   <p id="waitNeed"></p>
+   <p id="waitDetail" class="fine"></p>
+  </div>
+  <h2>How much does the selection matter?</h2>
+  <div id="waitComparison"></div>
+  <p class="fine">Each row uses the same cap and denominator. A direct watch has a second limit of one refresh interval. The four rows overlap and their percentages cannot be added.</p>
+  <details><summary>Why a long watch can save so little</summary><p>The word “watch” can appear anywhere in a command. The direct screen requires a plain foreground GitHub CLI watch, completed metadata and an integer exit. Even that screen cannot tell when a job actually finished. Removing a whole refresh interval is a favorable scenario.</p><p>Only decisions with complete clocks for every tool are eligible. Other timed decisions stay in the denominator. The clock sums decision durations. Concurrent sessions can overlap, and time between decisions is excluded.</p></details>
+ </section>
+ <section id="generation" aria-labelledby="genTitle" hidden>
+  <div class="over"><span>Fixed schedule · projection</span><a href="@@68@@">68 ↗</a><a href="@@77@@">77 ↗</a></div>
+  <h1 id="genTitle">Would shorter output finish sooner?</h1>
+  <p class="lead">Each response has its own pace. Apply its projected reduction to the time after the first token, then replay the tool launches.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Sessions<select id="genCohort"><option value="reserved">All 47 comparison sessions</option><option value="later">26 in the main project</option><option value="other">21 in 13 other projects</option><option value="dev">25 development sessions</option></select></label>
+    <label>Representation<select id="genMode"><option value="free">Groups + free-form quotes</option><option value="best">Groups + optional JSON</option><option value="forced">Groups + required JSON</option><option value="group">Groups only</option><option value="patch">Quotes only</option></select></label>
+    <label>Time allocated to<select id="genBase"><option value="gain">All generation</option><option value="visible">Visible output only</option><option value="half">Half the proportional change</option></select></label>
+    <label>Dispatch<select id="genLaunch"><option value="normal">Move each launch</option><option value="delay_group">Wait for grouped calls</option><option value="batch">At end of changed stream</option></select></label>
+   </div>
+   <div class="dual clockFaces" aria-live="polite">
+    <article><h3>Generation</h3><b id="genShare"></b><p id="genUnits"></p></article>
+    <article><h3>Decision time</h3><b id="genTime"></b><p id="genSeconds"></p></article>
+   </div>
+   <p class="fine" id="genNote"></p>
+  </div>
+  <h2>Which phase would have to change?</h2>
+  <p>Try a uniform reduction across eligible decisions. Each row changes only the named duration. This comparison uses the same sessions and is independent of the notation above.</p>
+  <div class="panel">
+   <label>Duration removed<select id="uniform"></select></label>
+   <div id="phaseComparison"></div>
+   <p class="fine">The percentages on the right are projected reductions in total decision time. Each target gives the required reduction in that phase to reach 10% overall.</p>
+  </div>
+  <details><summary>What if the removed units are unusually slow?</summary><p id="priceInfo"></p><p>The calculation caps the reduction at each response’s entire post-first interval. It assumes full adoption, unchanged reasoning and identical tool outcomes. No client emitted the proposed notation in the recorded sessions.</p></details>
+ </section>
  <section id="papers" aria-labelledby="papersTitle" hidden>
   <div class="over"><span>Collected studies</span><a href="@@PDF@@agent-actions.pdf">Full volume ↗</a></div>
-  <h1 id="papersTitle">The eleven papers</h1>
-  <p class="lead">Estimates describe recorded work. Timing tests use a scripted local receiver. The new experiments establish no general 10% reduction in inference or task time.</p>
+  <h1 id="papersTitle">The thirteen papers</h1>
+  <p class="lead">Estimates use recorded work. Client delivery tests use a scripted local receiver. The new experiments establish no general 10% reduction in inference or task time.</p>
   <ol class="library">@@LIST@@</ol>
   <p class="fine">Field records come from one workstation, with 25 development sessions and 47 comparison sessions across 14 projects. The earlier 255 repair attempts and 587 public trajectories are different sources of evidence. The same records can contribute to several papers.</p>
  </section>

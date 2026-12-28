@@ -1,0 +1,4234 @@
+{
+  "dev": {
+    "concentration": {
+      "best": {
+        "amount": {
+          "fraction": 0.03017345,
+          "leave": [
+            0.02697207,
+            0.03493784
+          ],
+          "leave_group": [],
+          "mean": 0.0374572,
+          "median": 0.0217952,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.02920451,
+          "leave": [
+            0.02605231,
+            0.03388197
+          ],
+          "leave_group": [],
+          "mean": 0.03643765,
+          "median": 0.02118374,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.02922757,
+          "leave": [
+            0.02607415,
+            0.03390714
+          ],
+          "leave_group": [],
+          "mean": 0.0364632,
+          "median": 0.02121322,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.02998533,
+          "leave": [
+            0.02679045,
+            0.03473842
+          ],
+          "leave_group": [],
+          "mean": 0.03725461,
+          "median": 0.02164014,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.01499611,
+          "leave": [
+            0.01339839,
+            0.01737307
+          ],
+          "leave_group": [],
+          "mean": 0.01863107,
+          "median": 0.01083323,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.15870362,
+          "leave": [
+            0.14267514,
+            0.18831624
+          ],
+          "leave_group": [],
+          "mean": 0.20145198,
+          "median": 0.10117617,
+          "negative": 0,
+          "over10": 13,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.03961521,
+          "leave": [
+            0.03492384,
+            0.04669568
+          ],
+          "leave_group": [],
+          "mean": 0.05086187,
+          "median": 0.02872202,
+          "negative": 0,
+          "over10": 6,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.03885736,
+          "leave": [
+            0.03420594,
+            0.04586523
+          ],
+          "leave_group": [],
+          "mean": 0.05007141,
+          "median": 0.02835234,
+          "negative": 0,
+          "over10": 5,
+          "positive": 25
+        }
+      },
+      "forced": {
+        "amount": {
+          "fraction": 0.02281448,
+          "leave": [
+            0.02011419,
+            0.02662958
+          ],
+          "leave_group": [],
+          "mean": 0.03010666,
+          "median": 0.0198177,
+          "negative": 1,
+          "over10": 2,
+          "positive": 24
+        },
+        "batch": {
+          "fraction": 0.02180195,
+          "leave": [
+            0.01915394,
+            0.02552537
+          ],
+          "leave_group": [],
+          "mean": 0.02904099,
+          "median": 0.0193257,
+          "negative": 3,
+          "over10": 2,
+          "positive": 22
+        },
+        "delay_group": {
+          "fraction": 0.02186888,
+          "leave": [
+            0.01921653,
+            0.02559912
+          ],
+          "leave_group": [],
+          "mean": 0.02911299,
+          "median": 0.01933281,
+          "negative": 3,
+          "over10": 2,
+          "positive": 22
+        },
+        "gain": {
+          "fraction": 0.02262664,
+          "leave": [
+            0.01993283,
+            0.0264304
+          ],
+          "leave_group": [],
+          "mean": 0.0299044,
+          "median": 0.0197154,
+          "negative": 1,
+          "over10": 2,
+          "positive": 24
+        },
+        "half": {
+          "fraction": 0.01131676,
+          "leave": [
+            0.00996959,
+            0.01321906
+          ],
+          "leave_group": [],
+          "mean": 0.01495596,
+          "median": 0.00986025,
+          "negative": 1,
+          "over10": 0,
+          "positive": 24
+        },
+        "max_after": {
+          "fraction": 0.23170004,
+          "leave": [
+            0.21075129,
+            0.27154897
+          ],
+          "leave_group": [],
+          "mean": 0.26954852,
+          "median": 0.17972159,
+          "negative": 0,
+          "over10": 20,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.03162868,
+          "leave": [
+            0.0275457,
+            0.03762062
+          ],
+          "leave_group": [],
+          "mean": 0.04277764,
+          "median": 0.02416136,
+          "negative": 1,
+          "over10": 4,
+          "positive": 24
+        },
+        "visible_batch": {
+          "fraction": 0.03082694,
+          "leave": [
+            0.02678701,
+            0.03674155
+          ],
+          "leave_group": [],
+          "mean": 0.04194068,
+          "median": 0.02370547,
+          "negative": 2,
+          "over10": 4,
+          "positive": 23
+        }
+      },
+      "free": {
+        "amount": {
+          "fraction": 0.03354289,
+          "leave": [
+            0.03012447,
+            0.03882447
+          ],
+          "leave_group": [],
+          "mean": 0.04153166,
+          "median": 0.02370033,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.03256089,
+          "leave": [
+            0.02919284,
+            0.03775335
+          ],
+          "leave_group": [],
+          "mean": 0.04049662,
+          "median": 0.02307795,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.03259673,
+          "leave": [
+            0.0292263,
+            0.03779348
+          ],
+          "leave_group": [],
+          "mean": 0.04053734,
+          "median": 0.02311835,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.03335449,
+          "leave": [
+            0.0299426,
+            0.03862475
+          ],
+          "leave_group": [],
+          "mean": 0.04132875,
+          "median": 0.02354526,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.01668073,
+          "leave": [
+            0.01497451,
+            0.01931629
+          ],
+          "leave_group": [],
+          "mean": 0.0206682,
+          "median": 0.01178579,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.17501545,
+          "leave": [
+            0.1569964,
+            0.20780423
+          ],
+          "leave_group": [],
+          "mean": 0.22098896,
+          "median": 0.13139427,
+          "negative": 0,
+          "over10": 15,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.04369139,
+          "leave": [
+            0.03877321,
+            0.05149604
+          ],
+          "leave_group": [],
+          "mean": 0.05610785,
+          "median": 0.03158694,
+          "negative": 0,
+          "over10": 6,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.04292081,
+          "leave": [
+            0.03804373,
+            0.05065069
+          ],
+          "leave_group": [],
+          "mean": 0.05530229,
+          "median": 0.03121442,
+          "negative": 0,
+          "over10": 6,
+          "positive": 25
+        }
+      },
+      "group": {
+        "amount": {
+          "fraction": 0.02486824,
+          "leave": [
+            0.02187031,
+            0.02871037
+          ],
+          "leave_group": [],
+          "mean": 0.03004518,
+          "median": 0.01995988,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.02392273,
+          "leave": [
+            0.02097272,
+            0.02768012
+          ],
+          "leave_group": [],
+          "mean": 0.02905171,
+          "median": 0.01947499,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.02392273,
+          "leave": [
+            0.02097272,
+            0.02768012
+          ],
+          "leave_group": [],
+          "mean": 0.02905171,
+          "median": 0.01947499,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.02468049,
+          "leave": [
+            0.02168902,
+            0.0285114
+          ],
+          "leave_group": [],
+          "mean": 0.02984312,
+          "median": 0.01985758,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.01234364,
+          "leave": [
+            0.01084763,
+            0.0142595
+          ],
+          "leave_group": [],
+          "mean": 0.01492522,
+          "median": 0.00993134,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.12134552,
+          "leave": [
+            0.10686636,
+            0.14435712
+          ],
+          "leave_group": [],
+          "mean": 0.15160774,
+          "median": 0.08419554,
+          "negative": 0,
+          "over10": 12,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.03309402,
+          "leave": [
+            0.02859177,
+            0.03888293
+          ],
+          "leave_group": [],
+          "mean": 0.0411547,
+          "median": 0.02870523,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.03235916,
+          "leave": [
+            0.02789563,
+            0.03807756
+          ],
+          "leave_group": [],
+          "mean": 0.04038966,
+          "median": 0.02833981,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        }
+      },
+      "patch": {
+        "amount": {
+          "fraction": 0.00867465,
+          "leave": [
+            0.00765111,
+            0.0101141
+          ],
+          "leave_group": [],
+          "mean": 0.01148649,
+          "median": 0.00474266,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "batch": {
+          "fraction": 0.00863816,
+          "leave": [
+            0.00761565,
+            0.01007323
+          ],
+          "leave_group": [],
+          "mean": 0.01144491,
+          "median": 0.00471447,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "delay_group": {
+          "fraction": 0.008674,
+          "leave": [
+            0.00765057,
+            0.01011335
+          ],
+          "leave_group": [],
+          "mean": 0.01148563,
+          "median": 0.00474261,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "gain": {
+          "fraction": 0.008674,
+          "leave": [
+            0.00765057,
+            0.01011335
+          ],
+          "leave_group": [],
+          "mean": 0.01148563,
+          "median": 0.00474261,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "half": {
+          "fraction": 0.00433709,
+          "leave": [
+            0.00382532,
+            0.00505679
+          ],
+          "leave_group": [],
+          "mean": 0.00574299,
+          "median": 0.0023713,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "max_after": {
+          "fraction": 0.05366994,
+          "leave": [
+            0.05013003,
+            0.06344711
+          ],
+          "leave_group": [],
+          "mean": 0.06938122,
+          "median": 0.03899516,
+          "negative": 0,
+          "over10": 8,
+          "positive": 21
+        },
+        "visible": {
+          "fraction": 0.01059737,
+          "leave": [
+            0.00940854,
+            0.01261311
+          ],
+          "leave_group": [],
+          "mean": 0.01495314,
+          "median": 0.0052778,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "visible_batch": {
+          "fraction": 0.01056165,
+          "leave": [
+            0.00937372,
+            0.01257314
+          ],
+          "leave_group": [],
+          "mean": 0.01491262,
+          "median": 0.00525398,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        }
+      },
+      "scope": {
+        "after_10": {
+          "fraction": 0.0308203,
+          "leave": [
+            0.02893877,
+            0.03223893
+          ],
+          "leave_group": [],
+          "mean": 0.03203846,
+          "median": 0.02610507,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "after_100": {
+          "fraction": 0.30787408,
+          "leave": [
+            0.28908826,
+            0.3220446
+          ],
+          "leave_group": [],
+          "mean": 0.32004479,
+          "median": 0.26083531,
+          "negative": 0,
+          "over10": 21,
+          "positive": 25
+        },
+        "after_20": {
+          "fraction": 0.06163696,
+          "leave": [
+            0.05787447,
+            0.06447408
+          ],
+          "leave_group": [],
+          "mean": 0.0640737,
+          "median": 0.05220824,
+          "negative": 0,
+          "over10": 6,
+          "positive": 25
+        },
+        "first_10": {
+          "fraction": 0.01721433,
+          "leave": [
+            0.01683565,
+            0.01794662
+          ],
+          "leave_group": [],
+          "mean": 0.01922961,
+          "median": 0.0207324,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "first_100": {
+          "fraction": 0.1721433,
+          "leave": [
+            0.16835645,
+            0.17946625
+          ],
+          "leave_group": [],
+          "mean": 0.19229608,
+          "median": 0.20732401,
+          "negative": 0,
+          "over10": 23,
+          "positive": 25
+        },
+        "first_20": {
+          "fraction": 0.03442866,
+          "leave": [
+            0.03367129,
+            0.03589325
+          ],
+          "leave_group": [],
+          "mean": 0.03845922,
+          "median": 0.0414648,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "service_10": {
+          "fraction": 0.04721651,
+          "leave": [
+            0.04470115,
+            0.04911125
+          ],
+          "leave_group": [],
+          "mean": 0.04566833,
+          "median": 0.04970181,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "service_100": {
+          "fraction": 0.47123382,
+          "leave": [
+            0.44604911,
+            0.4901998
+          ],
+          "leave_group": [],
+          "mean": 0.45567605,
+          "median": 0.49616429,
+          "negative": 0,
+          "over10": 22,
+          "positive": 25
+        },
+        "service_20": {
+          "fraction": 0.09442824,
+          "leave": [
+            0.08939721,
+            0.09821779
+          ],
+          "leave_group": [],
+          "mean": 0.09133062,
+          "median": 0.0994031,
+          "negative": 0,
+          "over10": 12,
+          "positive": 25
+        },
+        "stream_10": {
+          "fraction": 0.04803463,
+          "leave": [
+            0.04586542,
+            0.04988279
+          ],
+          "leave_group": [],
+          "mean": 0.05126807,
+          "median": 0.04405656,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "stream_100": {
+          "fraction": 0.48001738,
+          "leave": [
+            0.45835474,
+            0.4984924
+          ],
+          "leave_group": [],
+          "mean": 0.51234086,
+          "median": 0.44037283,
+          "negative": 0,
+          "over10": 25,
+          "positive": 25
+        },
+        "stream_20": {
+          "fraction": 0.09606562,
+          "leave": [
+            0.09172777,
+            0.09976206
+          ],
+          "leave_group": [],
+          "mean": 0.10253292,
+          "median": 0.08811194,
+          "negative": 0,
+          "over10": 11,
+          "positive": 25
+        }
+      }
+    },
+    "scenarios": {
+      "after": {
+        "breaks": 700,
+        "gain_ms": {
+          "1": 239129.36,
+          "10": 2391209.9,
+          "100": 23886583.0,
+          "15": 3586708.75,
+          "20": 4782138.4,
+          "25": 5977444.5,
+          "30": 7172604.8,
+          "40": 9562582.4,
+          "5": 1195635.5,
+          "50": 11952067.0,
+          "75": 17922970.5
+        },
+        "initial_slope_ms": 23912936,
+        "maximum_fraction": 0.30787408,
+        "maximum_ms": 23886583,
+        "target_fraction": 0.3245152315,
+        "target_ppm": 324516
+      },
+      "first": {
+        "breaks": 0,
+        "gain_ms": {
+          "1": 133558.34,
+          "10": 1335583.4,
+          "100": 13355834.0,
+          "15": 2003375.1,
+          "20": 2671166.8,
+          "25": 3338958.5,
+          "30": 4006750.2,
+          "40": 5342333.6,
+          "5": 667791.7,
+          "50": 6677917.0,
+          "75": 10016875.5
+        },
+        "initial_slope_ms": 13355834,
+        "maximum_fraction": 0.1721433,
+        "maximum_ms": 13355834,
+        "target_fraction": 0.580911383,
+        "target_ppm": 580912
+      },
+      "service": {
+        "breaks": 1883,
+        "gain_ms": {
+          "1": 366345.29,
+          "10": 3663319.7,
+          "100": 36560940.0,
+          "15": 5494843.05,
+          "20": 7326268.2,
+          "25": 9157576.75,
+          "30": 10988759.9,
+          "40": 14650721.8,
+          "5": 1831706.1,
+          "50": 18312011.0,
+          "75": 27461085.0
+        },
+        "initial_slope_ms": 36634529,
+        "maximum_fraction": 0.47123382,
+        "maximum_ms": 36560940,
+        "target_fraction": 0.2118023737,
+        "target_ppm": 211803
+      },
+      "stream": {
+        "breaks": 700,
+        "gain_ms": {
+          "1": 372687.7,
+          "10": 3726793.3,
+          "100": 37242417.0,
+          "15": 5590083.85,
+          "20": 7453305.2,
+          "25": 9316403.0,
+          "30": 11179355.0,
+          "40": 14904916.0,
+          "5": 1863427.2,
+          "50": 18629984.0,
+          "75": 27939846.0
+        },
+        "initial_slope_ms": 37268770,
+        "maximum_fraction": 0.48001738,
+        "maximum_ms": 37242417,
+        "target_fraction": 0.2081917617,
+        "target_ppm": 208192
+      }
+    },
+    "totals": {
+      "best": {
+        "active_first": 2341,
+        "after": 12388285,
+        "amount": 2341024.158343,
+        "batch": 2265848.158343,
+        "clip": 0,
+        "delay_group": 2267637.752231,
+        "delta": 140826,
+        "early": 2337168.043154,
+        "equal_to_cut": 355,
+        "first": 9382393,
+        "gain": 2326428.888185,
+        "gen": 684258,
+        "half": 1163481.654434,
+        "lag": 75176,
+        "late": 2281661.55581,
+        "max_after": 12313109.0,
+        "neg": 0,
+        "neg_batch": 639,
+        "neg_turns": 0,
+        "profitable": 2341,
+        "stalled": 0,
+        "total": 51068755,
+        "turns": 2341,
+        "unchanged": 0,
+        "vis": 561903,
+        "visible": 3073567.938175,
+        "visible_amount": 3089946.075258,
+        "visible_batch": 3014770.075258,
+        "visible_clip": 0
+      },
+      "forced": {
+        "active_first": 2678,
+        "after": 18055135,
+        "amount": 1770074.594438,
+        "batch": 1691516.594438,
+        "clip": 0,
+        "delay_group": 1696709.349703,
+        "delta": 112582,
+        "early": 1766218.479248,
+        "equal_to_cut": 659,
+        "first": 10972402,
+        "gain": 1755500.485657,
+        "gen": 964349,
+        "half": 878017.45317,
+        "lag": 78558,
+        "late": 1710982.926504,
+        "max_after": 17976577.0,
+        "neg": 337,
+        "neg_batch": 976,
+        "neg_turns": 337,
+        "profitable": 2341,
+        "stalled": 0,
+        "total": 58344481,
+        "turns": 2678,
+        "unchanged": 0,
+        "vis": 821296,
+        "visible": 2453929.012152,
+        "visible_amount": 2470283.131478,
+        "visible_batch": 2391725.131478,
+        "visible_clip": 0
+      },
+      "free": {
+        "active_first": 2428,
+        "after": 13654861,
+        "amount": 2602443.838898,
+        "batch": 2526254.838898,
+        "clip": 0,
+        "delay_group": 2529035.800479,
+        "delta": 153747,
+        "early": 2598587.723708,
+        "equal_to_cut": 430,
+        "first": 9621338,
+        "gain": 2587826.936433,
+        "gen": 747068,
+        "half": 1294183.751217,
+        "lag": 76189,
+        "late": 2542044.236364,
+        "max_after": 13578672.0,
+        "neg": 0,
+        "neg_batch": 639,
+        "neg_turns": 0,
+        "profitable": 2428,
+        "stalled": 0,
+        "total": 52580160,
+        "turns": 2428,
+        "unchanged": 0,
+        "vis": 620911,
+        "visible": 3389821.042992,
+        "visible_amount": 3406224.321423,
+        "visible_batch": 3330035.321423,
+        "visible_clip": 0
+      },
+      "group": {
+        "active_first": 2187,
+        "after": 9488018,
+        "amount": 1929416.407369,
+        "batch": 1856058.407369,
+        "clip": 0,
+        "delay_group": 1856058.407369,
+        "delta": 120350,
+        "early": 1925560.292179,
+        "equal_to_cut": 225,
+        "first": 8932283,
+        "gain": 1914849.543323,
+        "gen": 543009,
+        "half": 957688.529057,
+        "lag": 73358,
+        "late": 1871828.804835,
+        "max_after": 9414660.0,
+        "neg": 0,
+        "neg_batch": 639,
+        "neg_turns": 0,
+        "profitable": 2187,
+        "stalled": 0,
+        "total": 47707792,
+        "turns": 2187,
+        "unchanged": 0,
+        "vis": 446885,
+        "visible": 2567617.876914,
+        "visible_amount": 2583961.824128,
+        "visible_batch": 2510603.824128,
+        "visible_clip": 0
+      },
+      "patch": {
+        "active_first": 241,
+        "after": 4166843,
+        "amount": 673027.431529,
+        "batch": 670196.431529,
+        "clip": 0,
+        "delay_group": 672977.39311,
+        "delta": 33397,
+        "early": 673027.431529,
+        "equal_to_cut": 205,
+        "first": 689055,
+        "gain": 672977.39311,
+        "gen": 204059,
+        "half": 336495.22216,
+        "lag": 2831,
+        "late": 670215.431529,
+        "max_after": 4164012.0,
+        "neg": 0,
+        "neg_batch": 0,
+        "neg_turns": 0,
+        "profitable": 241,
+        "stalled": 0,
+        "total": 4872368,
+        "turns": 241,
+        "unchanged": 0,
+        "vis": 174026,
+        "visible": 822203.166078,
+        "visible_amount": 822262.497295,
+        "visible_batch": 819431.497295,
+        "visible_clip": 0
+      },
+      "scope": {
+        "after": 25965712,
+        "after_10": 2391209.9,
+        "after_100": 23886583,
+        "after_20": 4782138.4,
+        "before_first": 0,
+        "best_units": 20476,
+        "decisions": 3479,
+        "duration": 77585560,
+        "early_launch": 0,
+        "first": 13481891,
+        "first_10": 1335583.4,
+        "first_100": 13355834,
+        "first_20": 2671166.8,
+        "fitted": 3438,
+        "full_generated": 1083184,
+        "generated": 1093796,
+        "group": 2187,
+        "group_units": 120350,
+        "incomplete": 35,
+        "lost_after": 1979021,
+        "lost_duration": 3587390,
+        "lost_first": 126057,
+        "lost_post": 1482312,
+        "lost_units": 0,
+        "patch": 492,
+        "patch_units": 33397,
+        "post": 38137957,
+        "reason": 160081,
+        "residual": 94705,
+        "service": 44829164,
+        "service_10": 3663319.7,
+        "service_100": 36560940,
+        "service_20": 7326268.2,
+        "signed_units": -7768,
+        "stream_10": 3726793.3,
+        "stream_100": 37242417,
+        "stream_20": 7453305.2,
+        "tail": 36560940,
+        "timed": 3473,
+        "untimed": 6,
+        "untimed_units": 0,
+        "visible": 933715,
+        "zero_time": 0
+      }
+    }
+  },
+  "later": {
+    "concentration": {
+      "best": {
+        "amount": {
+          "fraction": 0.05209053,
+          "leave": [
+            0.04929942,
+            0.08718356
+          ],
+          "leave_group": [],
+          "mean": 0.08227425,
+          "median": 0.07917861,
+          "negative": 0,
+          "over10": 9,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.05137236,
+          "leave": [
+            0.04863169,
+            0.08593745
+          ],
+          "leave_group": [],
+          "mean": 0.0811109,
+          "median": 0.07786817,
+          "negative": 0,
+          "over10": 9,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.0514139,
+          "leave": [
+            0.04867138,
+            0.08601132
+          ],
+          "leave_group": [],
+          "mean": 0.08118258,
+          "median": 0.0779236,
+          "negative": 0,
+          "over10": 9,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.05197819,
+          "leave": [
+            0.04919409,
+            0.08698686
+          ],
+          "leave_group": [],
+          "mean": 0.08209072,
+          "median": 0.07895609,
+          "negative": 0,
+          "over10": 9,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.02599219,
+          "leave": [
+            0.02459998,
+            0.04349878
+          ],
+          "leave_group": [],
+          "mean": 0.04105036,
+          "median": 0.03948058,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.30090079,
+          "leave": [
+            0.28736625,
+            0.50473602
+          ],
+          "leave_group": [],
+          "mean": 0.48380025,
+          "median": 0.49623072,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.08452815,
+          "leave": [
+            0.08127181,
+            0.14248626
+          ],
+          "leave_group": [],
+          "mean": 0.13639078,
+          "median": 0.14551707,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.08395413,
+          "leave": [
+            0.08073712,
+            0.1414917
+          ],
+          "leave_group": [],
+          "mean": 0.13546507,
+          "median": 0.1445032,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        }
+      },
+      "forced": {
+        "amount": {
+          "fraction": 0.04700698,
+          "leave": [
+            0.04425318,
+            0.07798403
+          ],
+          "leave_group": [],
+          "mean": 0.07388263,
+          "median": 0.07049817,
+          "negative": 0,
+          "over10": 5,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.04626679,
+          "leave": [
+            0.04356332,
+            0.07670086
+          ],
+          "leave_group": [],
+          "mean": 0.07268544,
+          "median": 0.06892328,
+          "negative": 0,
+          "over10": 5,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.04633048,
+          "leave": [
+            0.04362527,
+            0.07681192
+          ],
+          "leave_group": [],
+          "mean": 0.07279107,
+          "median": 0.06903174,
+          "negative": 0,
+          "over10": 5,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.04689477,
+          "leave": [
+            0.04414797,
+            0.07778746
+          ],
+          "leave_group": [],
+          "mean": 0.07369921,
+          "median": 0.07025563,
+          "negative": 0,
+          "over10": 5,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.02345048,
+          "leave": [
+            0.02207692,
+            0.03889908
+          ],
+          "leave_group": [],
+          "mean": 0.03685461,
+          "median": 0.03513076,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.35820965,
+          "leave": [
+            0.34196087,
+            0.60793547
+          ],
+          "leave_group": [],
+          "mean": 0.57753489,
+          "median": 0.61600193,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.07804702,
+          "leave": [
+            0.07494947,
+            0.13077346
+          ],
+          "leave_group": [],
+          "mean": 0.12550302,
+          "median": 0.13395044,
+          "negative": 0,
+          "over10": 22,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.07745083,
+          "leave": [
+            0.07439505,
+            0.12974168
+          ],
+          "leave_group": [],
+          "mean": 0.12454333,
+          "median": 0.13296781,
+          "negative": 0,
+          "over10": 22,
+          "positive": 25
+        }
+      },
+      "free": {
+        "amount": {
+          "fraction": 0.05882229,
+          "leave": [
+            0.05573866,
+            0.09889213
+          ],
+          "leave_group": [],
+          "mean": 0.09347311,
+          "median": 0.09107369,
+          "negative": 0,
+          "over10": 11,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.0580939,
+          "leave": [
+            0.05506073,
+            0.09762833
+          ],
+          "leave_group": [],
+          "mean": 0.09229276,
+          "median": 0.09016919,
+          "negative": 0,
+          "over10": 11,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.05814501,
+          "leave": [
+            0.05510999,
+            0.09771892
+          ],
+          "leave_group": [],
+          "mean": 0.09238058,
+          "median": 0.09024166,
+          "negative": 0,
+          "over10": 11,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.0587093,
+          "leave": [
+            0.05563269,
+            0.09869446
+          ],
+          "leave_group": [],
+          "mean": 0.09328872,
+          "median": 0.09091808,
+          "negative": 0,
+          "over10": 11,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.02935781,
+          "leave": [
+            0.02781934,
+            0.04935268
+          ],
+          "leave_group": [],
+          "mean": 0.04664948,
+          "median": 0.04546192,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.32732595,
+          "leave": [
+            0.31260595,
+            0.55307556
+          ],
+          "leave_group": [],
+          "mean": 0.53068397,
+          "median": 0.55430494,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.09413843,
+          "leave": [
+            0.09064097,
+            0.15940078
+          ],
+          "leave_group": [],
+          "mean": 0.15278842,
+          "median": 0.16476548,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.0935551,
+          "leave": [
+            0.09009695,
+            0.15838995
+          ],
+          "leave_group": [],
+          "mean": 0.15184692,
+          "median": 0.16393358,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        }
+      },
+      "group": {
+        "amount": {
+          "fraction": 0.03294827,
+          "leave": [
+            0.03146335,
+            0.05445114
+          ],
+          "leave_group": [],
+          "mean": 0.05142871,
+          "median": 0.05582655,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.03227278,
+          "leave": [
+            0.03083635,
+            0.05328078
+          ],
+          "leave_group": [],
+          "mean": 0.05033895,
+          "median": 0.05445548,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.03227278,
+          "leave": [
+            0.03083635,
+            0.05328078
+          ],
+          "leave_group": [],
+          "mean": 0.05033895,
+          "median": 0.05445548,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.03283707,
+          "leave": [
+            0.03135905,
+            0.05425632
+          ],
+          "leave_group": [],
+          "mean": 0.05124709,
+          "median": 0.05561115,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.01642151,
+          "leave": [
+            0.01568236,
+            0.02713331
+          ],
+          "leave_group": [],
+          "mean": 0.02562832,
+          "median": 0.02781091,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.19703764,
+          "leave": [
+            0.18662641,
+            0.32343323
+          ],
+          "leave_group": [],
+          "mean": 0.31018012,
+          "median": 0.30933799,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.05897382,
+          "leave": [
+            0.05668821,
+            0.0984743
+          ],
+          "leave_group": [],
+          "mean": 0.09465545,
+          "median": 0.10327955,
+          "negative": 0,
+          "over10": 14,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.05844092,
+          "leave": [
+            0.05619369,
+            0.09755283
+          ],
+          "leave_group": [],
+          "mean": 0.09380059,
+          "median": 0.10231615,
+          "negative": 0,
+          "over10": 14,
+          "positive": 25
+        }
+      },
+      "patch": {
+        "amount": {
+          "fraction": 0.02587401,
+          "leave": [
+            0.02427532,
+            0.04444099
+          ],
+          "leave_group": [],
+          "mean": 0.0420444,
+          "median": 0.04158587,
+          "negative": 0,
+          "over10": 1,
+          "positive": 25
+        },
+        "batch": {
+          "fraction": 0.02582113,
+          "leave": [
+            0.02422439,
+            0.04434755
+          ],
+          "leave_group": [],
+          "mean": 0.04195381,
+          "median": 0.04151921,
+          "negative": 0,
+          "over10": 1,
+          "positive": 25
+        },
+        "delay_group": {
+          "fraction": 0.02587223,
+          "leave": [
+            0.02427364,
+            0.04443814
+          ],
+          "leave_group": [],
+          "mean": 0.04204163,
+          "median": 0.04158483,
+          "negative": 0,
+          "over10": 1,
+          "positive": 25
+        },
+        "gain": {
+          "fraction": 0.02587223,
+          "leave": [
+            0.02427364,
+            0.04443814
+          ],
+          "leave_group": [],
+          "mean": 0.04204163,
+          "median": 0.04158483,
+          "negative": 0,
+          "over10": 1,
+          "positive": 25
+        },
+        "half": {
+          "fraction": 0.01293629,
+          "leave": [
+            0.01213698,
+            0.02221937
+          ],
+          "leave_group": [],
+          "mean": 0.02102115,
+          "median": 0.0207928,
+          "negative": 0,
+          "over10": 0,
+          "positive": 25
+        },
+        "max_after": {
+          "fraction": 0.13028831,
+          "leave": [
+            0.12597954,
+            0.22964232
+          ],
+          "leave_group": [],
+          "mean": 0.22050385,
+          "median": 0.23226759,
+          "negative": 0,
+          "over10": 24,
+          "positive": 25
+        },
+        "visible": {
+          "fraction": 0.0351646,
+          "leave": [
+            0.0334604,
+            0.06092648
+          ],
+          "leave_group": [],
+          "mean": 0.05813297,
+          "median": 0.05914388,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        },
+        "visible_batch": {
+          "fraction": 0.03511418,
+          "leave": [
+            0.03341183,
+            0.06083712
+          ],
+          "leave_group": [],
+          "mean": 0.05804633,
+          "median": 0.05907885,
+          "negative": 0,
+          "over10": 2,
+          "positive": 25
+        }
+      },
+      "scope": {
+        "after_10": {
+          "fraction": 0.0685577,
+          "leave": [
+            0.06376343,
+            0.06961591
+          ],
+          "leave_group": [],
+          "mean": 0.06371426,
+          "median": 0.06611803,
+          "negative": 0,
+          "over10": 0,
+          "positive": 26
+        },
+        "after_100": {
+          "fraction": 0.68529216,
+          "leave": [
+            0.63714236,
+            0.69588833
+          ],
+          "leave_group": [],
+          "mean": 0.63667425,
+          "median": 0.66047301,
+          "negative": 0,
+          "over10": 26,
+          "positive": 26
+        },
+        "after_20": {
+          "fraction": 0.13711163,
+          "leave": [
+            0.12752066,
+            0.13922812
+          ],
+          "leave_group": [],
+          "mean": 0.12742269,
+          "median": 0.13222922,
+          "negative": 0,
+          "over10": 24,
+          "positive": 26
+        },
+        "first_10": {
+          "fraction": 0.01027069,
+          "leave": [
+            0.0097203,
+            0.01723893
+          ],
+          "leave_group": [],
+          "mean": 0.01906832,
+          "median": 0.01731984,
+          "negative": 0,
+          "over10": 0,
+          "positive": 26
+        },
+        "first_100": {
+          "fraction": 0.10270691,
+          "leave": [
+            0.09720304,
+            0.17238933
+          ],
+          "leave_group": [],
+          "mean": 0.19068319,
+          "median": 0.17319841,
+          "negative": 0,
+          "over10": 23,
+          "positive": 26
+        },
+        "first_20": {
+          "fraction": 0.02054138,
+          "leave": [
+            0.01944061,
+            0.03447787
+          ],
+          "leave_group": [],
+          "mean": 0.03813664,
+          "median": 0.03463968,
+          "negative": 0,
+          "over10": 1,
+          "positive": 26
+        },
+        "service_10": {
+          "fraction": 0.01284617,
+          "leave": [
+            0.01198706,
+            0.01699875
+          ],
+          "leave_group": [],
+          "mean": 0.01446233,
+          "median": 0.01359304,
+          "negative": 0,
+          "over10": 0,
+          "positive": 26
+        },
+        "service_100": {
+          "fraction": 0.12795493,
+          "leave": [
+            0.11938032,
+            0.16909775
+          ],
+          "leave_group": [],
+          "mean": 0.14375392,
+          "median": 0.13518343,
+          "negative": 0,
+          "over10": 16,
+          "positive": 26
+        },
+        "service_20": {
+          "fraction": 0.02568903,
+          "leave": [
+            0.02397092,
+            0.03399162
+          ],
+          "leave_group": [],
+          "mean": 0.02891939,
+          "median": 0.02718126,
+          "negative": 0,
+          "over10": 0,
+          "positive": 26
+        },
+        "stream_10": {
+          "fraction": 0.07882839,
+          "leave": [
+            0.07806317,
+            0.08100236
+          ],
+          "leave_group": [],
+          "mean": 0.08278258,
+          "median": 0.08405042,
+          "negative": 0,
+          "over10": 0,
+          "positive": 26
+        },
+        "stream_100": {
+          "fraction": 0.78799907,
+          "leave": [
+            0.78035488,
+            0.80953168
+          ],
+          "leave_group": [],
+          "mean": 0.82735744,
+          "median": 0.83994433,
+          "negative": 0,
+          "over10": 26,
+          "positive": 26
+        },
+        "stream_20": {
+          "fraction": 0.15765301,
+          "leave": [
+            0.15612271,
+            0.16199853
+          ],
+          "leave_group": [],
+          "mean": 0.16555932,
+          "median": 0.1680984,
+          "negative": 0,
+          "over10": 26,
+          "positive": 26
+        }
+      }
+    },
+    "scenarios": {
+      "after": {
+        "breaks": 719,
+        "gain_ms": {
+          "1": 622892.05,
+          "10": 6228801.9,
+          "100": 62262137.0,
+          "15": 9343073.55,
+          "20": 12457260.8,
+          "25": 15571319.0,
+          "30": 18685287.1,
+          "40": 24912932.2,
+          "5": 3114442.0,
+          "50": 31140094.0,
+          "75": 46704846.5
+        },
+        "initial_slope_ms": 62289205,
+        "maximum_fraction": 0.68529216,
+        "maximum_ms": 62262137,
+        "target_fraction": 0.1458643879,
+        "target_ppm": 145865
+      },
+      "first": {
+        "breaks": 0,
+        "gain_ms": {
+          "1": 93314.24,
+          "10": 933142.4,
+          "100": 9331424.0,
+          "15": 1399713.6,
+          "20": 1866284.8,
+          "25": 2332856.0,
+          "30": 2799427.2,
+          "40": 3732569.6,
+          "5": 466571.2,
+          "50": 4665712.0,
+          "75": 6998568.0
+        },
+        "initial_slope_ms": 9331424,
+        "maximum_fraction": 0.10270691,
+        "maximum_ms": 9331424,
+        "target_fraction": 0.9736443227,
+        "target_ppm": 973645
+      },
+      "service": {
+        "breaks": 1231,
+        "gain_ms": {
+          "1": 116723.19,
+          "10": 1167137.2,
+          "100": 11625330.0,
+          "15": 1750596.15,
+          "20": 2333973.8,
+          "25": 2917241.25,
+          "30": 3500425.2,
+          "40": 4666485.8,
+          "5": 583606.75,
+          "50": 5831931.0,
+          "75": 8741345.0
+        },
+        "initial_slope_ms": 11672319,
+        "maximum_fraction": 0.12795493,
+        "maximum_ms": 11625330,
+        "target_fraction": 0.7796247526,
+        "target_ppm": 779625
+      },
+      "stream": {
+        "breaks": 719,
+        "gain_ms": {
+          "1": 716206.29,
+          "10": 7161944.3,
+          "100": 71593561.0,
+          "15": 10742787.15,
+          "20": 14323545.6,
+          "25": 17904175.0,
+          "30": 21484714.3,
+          "40": 28645501.8,
+          "5": 3581013.2,
+          "50": 35805806.0,
+          "75": 53703414.5
+        },
+        "initial_slope_ms": 71620629,
+        "maximum_fraction": 0.78799907,
+        "maximum_ms": 71593561,
+        "target_fraction": 0.1268586573,
+        "target_ppm": 126859
+      }
+    },
+    "totals": {
+      "best": {
+        "active_first": 2291,
+        "after": 27403554,
+        "amount": 4732678.712477,
+        "batch": 4667429.712477,
+        "clip": 0,
+        "delay_group": 4671204.073185,
+        "delta": 231412,
+        "early": 4731587.171867,
+        "equal_to_cut": 540,
+        "first": 7991322,
+        "gain": 4722472.603901,
+        "gen": 1254547,
+        "half": 2361517.744059,
+        "lag": 65249,
+        "late": 4671689.442258,
+        "max_after": 27338305.0,
+        "neg": 0,
+        "neg_batch": 207,
+        "neg_turns": 0,
+        "profitable": 2291,
+        "stalled": 0,
+        "total": 44562892,
+        "turns": 2291,
+        "unchanged": 0,
+        "vis": 828551,
+        "visible": 7679794.861406,
+        "visible_amount": 7692891.139077,
+        "visible_batch": 7627642.139077,
+        "visible_clip": 0
+      },
+      "forced": {
+        "active_first": 2503,
+        "after": 32612345,
+        "amount": 4270813.39998,
+        "batch": 4203563.39998,
+        "clip": 0,
+        "delay_group": 4209349.992295,
+        "delta": 208712,
+        "early": 4269721.85937,
+        "equal_to_cut": 733,
+        "first": 8553075,
+        "gain": 4260618.52301,
+        "gen": 1508326,
+        "half": 2130590.703613,
+        "lag": 67250,
+        "late": 4209988.129761,
+        "max_after": 32545095.0,
+        "neg": 212,
+        "neg_batch": 419,
+        "neg_turns": 212,
+        "profitable": 2291,
+        "stalled": 0,
+        "total": 50345021,
+        "turns": 2503,
+        "unchanged": 0,
+        "vis": 1028829,
+        "visible": 7090952.832604,
+        "visible_amount": 7104035.419507,
+        "visible_batch": 7036785.419507,
+        "visible_clip": 0
+      },
+      "free": {
+        "active_first": 2385,
+        "after": 29805337,
+        "amount": 5344291.64595,
+        "batch": 5278114.64595,
+        "clip": 0,
+        "delay_group": 5282757.953758,
+        "delta": 261041,
+        "early": 5343200.105341,
+        "equal_to_cut": 617,
+        "first": 8231755,
+        "gain": 5334026.484473,
+        "gen": 1371750,
+        "half": 2667300.05424,
+        "lag": 66177,
+        "late": 5282372.892978,
+        "max_after": 29739160.0,
+        "neg": 0,
+        "neg_batch": 207,
+        "neg_turns": 0,
+        "profitable": 2385,
+        "stalled": 0,
+        "total": 47211432,
+        "turns": 2385,
+        "unchanged": 0,
+        "vis": 911009,
+        "visible": 8552935.356209,
+        "visible_amount": 8566114.532995,
+        "visible_batch": 8499937.532995,
+        "visible_clip": 0
+      },
+      "group": {
+        "active_first": 1980,
+        "after": 17963203,
+        "amount": 2993511.299517,
+        "batch": 2932139.299517,
+        "clip": 0,
+        "delay_group": 2932139.299517,
+        "delta": 147532,
+        "early": 2992419.758908,
+        "equal_to_cut": 279,
+        "first": 7154619,
+        "gain": 2983407.830233,
+        "gen": 802799,
+        "half": 1491974.538647,
+        "lag": 61372,
+        "late": 2936378.546545,
+        "max_after": 17901831.0,
+        "neg": 0,
+        "neg_batch": 207,
+        "neg_turns": 0,
+        "profitable": 1980,
+        "stalled": 0,
+        "total": 34264122,
+        "turns": 1980,
+        "unchanged": 0,
+        "vis": 503784,
+        "visible": 5358059.461995,
+        "visible_amount": 5371014.524504,
+        "visible_batch": 5309642.524504,
+        "visible_clip": 0
+      },
+      "patch": {
+        "active_first": 405,
+        "after": 11842134,
+        "amount": 2350780.346433,
+        "batch": 2345975.346433,
+        "clip": 0,
+        "delay_group": 2350618.654241,
+        "delta": 113509,
+        "early": 2350780.346433,
+        "equal_to_cut": 338,
+        "first": 1077136,
+        "gain": 2350618.654241,
+        "gen": 568951,
+        "half": 1175325.515594,
+        "lag": 4805,
+        "late": 2345994.346433,
+        "max_after": 11837329.0,
+        "neg": 0,
+        "neg_batch": 0,
+        "neg_turns": 0,
+        "profitable": 405,
+        "stalled": 0,
+        "total": 12947310,
+        "turns": 405,
+        "unchanged": 0,
+        "vis": 407225,
+        "visible": 3194875.894215,
+        "visible_amount": 3195100.00849,
+        "visible_batch": 3190295.00849,
+        "visible_clip": 0
+      },
+      "scope": {
+        "after": 68675078,
+        "after_10": 6228801.9,
+        "after_100": 62262137,
+        "after_20": 12457260.8,
+        "before_first": 0,
+        "best_units": 83880,
+        "decisions": 2817,
+        "duration": 90854880,
+        "early_launch": 0,
+        "first": 9545213,
+        "first_10": 933142.4,
+        "first_100": 9331424,
+        "first_20": 1866284.8,
+        "fitted": 2751,
+        "full_generated": 1563610,
+        "generated": 1599513,
+        "group": 1980,
+        "group_units": 147532,
+        "incomplete": 65,
+        "lost_after": 6338801,
+        "lost_duration": 7478815,
+        "lost_first": 213789,
+        "lost_post": 926225,
+        "lost_units": 0,
+        "patch": 525,
+        "patch_units": 113509,
+        "post": 12634589,
+        "reason": 511976,
+        "residual": 83034,
+        "service": 12817232,
+        "service_10": 1167137.2,
+        "service_100": 11625330,
+        "service_20": 2333973.8,
+        "signed_units": 61180,
+        "stream_10": 7161944.3,
+        "stream_100": 71593561,
+        "stream_20": 14323545.6,
+        "tail": 11625330,
+        "timed": 2816,
+        "untimed": 1,
+        "untimed_units": 0,
+        "visible": 1087537,
+        "zero_time": 0
+      }
+    }
+  },
+  "other": {
+    "concentration": {
+      "best": {
+        "amount": {
+          "fraction": 0.02968281,
+          "leave": [
+            0.0276411,
+            0.03157867
+          ],
+          "leave_group": [
+            0.02757651,
+            0.03157867
+          ],
+          "mean": 0.02499211,
+          "median": 0.02507444,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "batch": {
+          "fraction": 0.02858121,
+          "leave": [
+            0.02654977,
+            0.03042295
+          ],
+          "leave_group": [
+            0.02648619,
+            0.03042295
+          ],
+          "mean": 0.02390909,
+          "median": 0.02371887,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "delay_group": {
+          "fraction": 0.02859748,
+          "leave": [
+            0.0265647,
+            0.03044052
+          ],
+          "leave_group": [
+            0.0265011,
+            0.03044052
+          ],
+          "mean": 0.02392883,
+          "median": 0.02372692,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "gain": {
+          "fraction": 0.02947684,
+          "leave": [
+            0.02743659,
+            0.0313666
+          ],
+          "leave_group": [
+            0.02737224,
+            0.0313666
+          ],
+          "mean": 0.02477541,
+          "median": 0.02469987,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "half": {
+          "fraction": 0.01473981,
+          "leave": [
+            0.01371955,
+            0.0156848
+          ],
+          "leave_group": [
+            0.01368738,
+            0.0156848
+          ],
+          "mean": 0.0123897,
+          "median": 0.01235224,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "max_after": {
+          "fraction": 0.20523684,
+          "leave": [
+            0.18876395,
+            0.2320033
+          ],
+          "leave_group": [
+            0.18279475,
+            0.23969313
+          ],
+          "mean": 0.17256454,
+          "median": 0.15583312,
+          "negative": 0,
+          "over10": 14,
+          "positive": 21
+        },
+        "visible": {
+          "fraction": 0.04636429,
+          "leave": [
+            0.04064078,
+            0.05069281
+          ],
+          "leave_group": [
+            0.04058297,
+            0.05232132
+          ],
+          "mean": 0.03709845,
+          "median": 0.03161287,
+          "negative": 0,
+          "over10": 1,
+          "positive": 21
+        },
+        "visible_batch": {
+          "fraction": 0.04551005,
+          "leave": [
+            0.03979204,
+            0.04977983
+          ],
+          "leave_group": [
+            0.03973502,
+            0.05139161
+          ],
+          "mean": 0.03626395,
+          "median": 0.03000487,
+          "negative": 0,
+          "over10": 1,
+          "positive": 21
+        }
+      },
+      "forced": {
+        "amount": {
+          "fraction": 0.01599283,
+          "leave": [
+            0.01249049,
+            0.01806496
+          ],
+          "leave_group": [
+            0.01295952,
+            0.01806496
+          ],
+          "mean": 0.01052033,
+          "median": 0.01038798,
+          "negative": 3,
+          "over10": 0,
+          "positive": 18
+        },
+        "batch": {
+          "fraction": 0.01482292,
+          "leave": [
+            0.01122716,
+            0.0168395
+          ],
+          "leave_group": [
+            0.0116774,
+            0.0168395
+          ],
+          "mean": 0.00936194,
+          "median": 0.00883549,
+          "negative": 5,
+          "over10": 0,
+          "positive": 16
+        },
+        "delay_group": {
+          "fraction": 0.01490804,
+          "leave": [
+            0.01132007,
+            0.01692733
+          ],
+          "leave_group": [
+            0.01177053,
+            0.01692733
+          ],
+          "mean": 0.00945755,
+          "median": 0.00892752,
+          "negative": 5,
+          "over10": 0,
+          "positive": 16
+        },
+        "gain": {
+          "fraction": 0.01578739,
+          "leave": [
+            0.01226437,
+            0.0178534
+          ],
+          "leave_group": [
+            0.0127331,
+            0.0178534
+          ],
+          "mean": 0.01030412,
+          "median": 0.01018128,
+          "negative": 4,
+          "over10": 0,
+          "positive": 17
+        },
+        "half": {
+          "fraction": 0.00789509,
+          "leave": [
+            0.00613382,
+            0.0089282
+          ],
+          "leave_group": [
+            0.00636819,
+            0.0089282
+          ],
+          "mean": 0.00515406,
+          "median": 0.0050912,
+          "negative": 4,
+          "over10": 0,
+          "positive": 17
+        },
+        "max_after": {
+          "fraction": 0.35491014,
+          "leave": [
+            0.33486509,
+            0.41513681
+          ],
+          "leave_group": [
+            0.3249706,
+            0.42585439
+          ],
+          "mean": 0.32556521,
+          "median": 0.28785797,
+          "negative": 0,
+          "over10": 18,
+          "positive": 21
+        },
+        "visible": {
+          "fraction": 0.03056724,
+          "leave": [
+            0.02546294,
+            0.03405264
+          ],
+          "leave_group": [
+            0.02536848,
+            0.03405264
+          ],
+          "mean": 0.02086373,
+          "median": 0.01429601,
+          "negative": 3,
+          "over10": 1,
+          "positive": 18
+        },
+        "visible_batch": {
+          "fraction": 0.02964411,
+          "leave": [
+            0.02454497,
+            0.033083
+          ],
+          "leave_group": [
+            0.0244512,
+            0.033083
+          ],
+          "mean": 0.01995332,
+          "median": 0.01304074,
+          "negative": 3,
+          "over10": 1,
+          "positive": 18
+        }
+      },
+      "free": {
+        "amount": {
+          "fraction": 0.03313734,
+          "leave": [
+            0.03043592,
+            0.03524753
+          ],
+          "leave_group": [
+            0.03037149,
+            0.03541673
+          ],
+          "mean": 0.0284824,
+          "median": 0.02914489,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "batch": {
+          "fraction": 0.03202176,
+          "leave": [
+            0.02933239,
+            0.0340783
+          ],
+          "leave_group": [
+            0.02926894,
+            0.03418693
+          ],
+          "mean": 0.02738291,
+          "median": 0.02775012,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "delay_group": {
+          "fraction": 0.03205182,
+          "leave": [
+            0.02935935,
+            0.03410918
+          ],
+          "leave_group": [
+            0.02929591,
+            0.03422708
+          ],
+          "mean": 0.02741893,
+          "median": 0.02779736,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "gain": {
+          "fraction": 0.03293118,
+          "leave": [
+            0.03023124,
+            0.03503525
+          ],
+          "leave_group": [
+            0.03016706,
+            0.03518964
+          ],
+          "mean": 0.02826551,
+          "median": 0.02877032,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "half": {
+          "fraction": 0.016467,
+          "leave": [
+            0.01511689,
+            0.01751914
+          ],
+          "leave_group": [
+            0.01508479,
+            0.01759646
+          ],
+          "mean": 0.01413475,
+          "median": 0.01438746,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "max_after": {
+          "fraction": 0.24155862,
+          "leave": [
+            0.21960177,
+            0.29211218
+          ],
+          "leave_group": [
+            0.21556183,
+            0.30057909
+          ],
+          "mean": 0.21116791,
+          "median": 0.17728149,
+          "negative": 0,
+          "over10": 16,
+          "positive": 21
+        },
+        "visible": {
+          "fraction": 0.0510741,
+          "leave": [
+            0.04439234,
+            0.05735929
+          ],
+          "leave_group": [
+            0.04433587,
+            0.05918787
+          ],
+          "mean": 0.04148382,
+          "median": 0.03397845,
+          "negative": 0,
+          "over10": 2,
+          "positive": 21
+        },
+        "visible_batch": {
+          "fraction": 0.05020614,
+          "leave": [
+            0.04353163,
+            0.05642471
+          ],
+          "leave_group": [
+            0.04347592,
+            0.0582365
+          ],
+          "mean": 0.04063307,
+          "median": 0.03271632,
+          "negative": 0,
+          "over10": 2,
+          "positive": 21
+        }
+      },
+      "group": {
+        "amount": {
+          "fraction": 0.02413137,
+          "leave": [
+            0.02263381,
+            0.02551258
+          ],
+          "leave_group": [
+            0.02256245,
+            0.02551258
+          ],
+          "mean": 0.02094056,
+          "median": 0.02194288,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "batch": {
+          "fraction": 0.02304623,
+          "leave": [
+            0.02155755,
+            0.02437463
+          ],
+          "leave_group": [
+            0.02148718,
+            0.02437463
+          ],
+          "mean": 0.01987738,
+          "median": 0.02087091,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "delay_group": {
+          "fraction": 0.02304623,
+          "leave": [
+            0.02155755,
+            0.02437463
+          ],
+          "leave_group": [
+            0.02148718,
+            0.02437463
+          ],
+          "mean": 0.01987738,
+          "median": 0.02087091,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "gain": {
+          "fraction": 0.02392558,
+          "leave": [
+            0.02242943,
+            0.02530071
+          ],
+          "leave_group": [
+            0.02235832,
+            0.02530071
+          ],
+          "mean": 0.02072396,
+          "median": 0.02165538,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "half": {
+          "fraction": 0.01196414,
+          "leave": [
+            0.01121596,
+            0.0126518
+          ],
+          "leave_group": [
+            0.01118039,
+            0.0126518
+          ],
+          "mean": 0.01036396,
+          "median": 0.01082991,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "max_after": {
+          "fraction": 0.16463408,
+          "leave": [
+            0.15339095,
+            0.18773858
+          ],
+          "leave_group": [
+            0.14412564,
+            0.19404066
+          ],
+          "mean": 0.14152037,
+          "median": 0.11956164,
+          "negative": 0,
+          "over10": 12,
+          "positive": 21
+        },
+        "visible": {
+          "fraction": 0.03893912,
+          "leave": [
+            0.03404279,
+            0.04369928
+          ],
+          "leave_group": [
+            0.03397522,
+            0.04511369
+          ],
+          "mean": 0.03205787,
+          "median": 0.02599634,
+          "negative": 0,
+          "over10": 1,
+          "positive": 21
+        },
+        "visible_batch": {
+          "fraction": 0.03810109,
+          "leave": [
+            0.03320893,
+            0.04280446
+          ],
+          "leave_group": [
+            0.03314213,
+            0.04420235
+          ],
+          "mean": 0.03124309,
+          "median": 0.0254683,
+          "negative": 0,
+          "over10": 1,
+          "positive": 21
+        }
+      },
+      "patch": {
+        "amount": {
+          "fraction": 0.00900597,
+          "leave": [
+            0.00780211,
+            0.00998207
+          ],
+          "leave_group": [
+            0.00780904,
+            0.01023985
+          ],
+          "mean": 0.00754184,
+          "median": 0.00516754,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        },
+        "batch": {
+          "fraction": 0.00897554,
+          "leave": [
+            0.00777484,
+            0.0099418
+          ],
+          "leave_group": [
+            0.00778176,
+            0.01019932
+          ],
+          "mean": 0.00750553,
+          "median": 0.00514393,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        },
+        "delay_group": {
+          "fraction": 0.00900559,
+          "leave": [
+            0.0078018,
+            0.00998167
+          ],
+          "leave_group": [
+            0.00780873,
+            0.01023946
+          ],
+          "mean": 0.00754155,
+          "median": 0.00516754,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        },
+        "gain": {
+          "fraction": 0.00900559,
+          "leave": [
+            0.0078018,
+            0.00998167
+          ],
+          "leave_group": [
+            0.00780873,
+            0.01023946
+          ],
+          "mean": 0.00754155,
+          "median": 0.00516754,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        },
+        "half": {
+          "fraction": 0.00450285,
+          "leave": [
+            0.00390093,
+            0.00499088
+          ],
+          "leave_group": [
+            0.0039044,
+            0.00511978
+          ],
+          "mean": 0.0037708,
+          "median": 0.00258377,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        },
+        "max_after": {
+          "fraction": 0.07692454,
+          "leave": [
+            0.06620076,
+            0.1043736
+          ],
+          "leave_group": [
+            0.06627768,
+            0.10653842
+          ],
+          "mean": 0.06964754,
+          "median": 0.04620246,
+          "negative": 0,
+          "over10": 4,
+          "positive": 18
+        },
+        "visible": {
+          "fraction": 0.01213498,
+          "leave": [
+            0.01034954,
+            0.01366001
+          ],
+          "leave_group": [
+            0.01036064,
+            0.01407419
+          ],
+          "mean": 0.00942594,
+          "median": 0.0059351,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        },
+        "visible_batch": {
+          "fraction": 0.01210505,
+          "leave": [
+            0.0103227,
+            0.01362025
+          ],
+          "leave_group": [
+            0.01033379,
+            0.01403415
+          ],
+          "mean": 0.00938998,
+          "median": 0.00588786,
+          "negative": 0,
+          "over10": 0,
+          "positive": 18
+        }
+      },
+      "scope": {
+        "after_10": {
+          "fraction": 0.04190042,
+          "leave": [
+            0.03985431,
+            0.04980364
+          ],
+          "leave_group": [
+            0.03873073,
+            0.0509637
+          ],
+          "mean": 0.05014623,
+          "median": 0.05409364,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "after_100": {
+          "fraction": 0.41877529,
+          "leave": [
+            0.39832391,
+            0.49776215
+          ],
+          "leave_group": [
+            0.38707853,
+            0.50936241
+          ],
+          "mean": 0.50112479,
+          "median": 0.5404813,
+          "negative": 0,
+          "over10": 21,
+          "positive": 21
+        },
+        "after_20": {
+          "fraction": 0.08379863,
+          "leave": [
+            0.07970642,
+            0.0996042
+          ],
+          "leave_group": [
+            0.07745957,
+            0.10192435
+          ],
+          "mean": 0.10028824,
+          "median": 0.10818385,
+          "negative": 0,
+          "over10": 12,
+          "positive": 21
+        },
+        "first_10": {
+          "fraction": 0.01457317,
+          "leave": [
+            0.01418969,
+            0.01676931
+          ],
+          "leave_group": [
+            0.01418969,
+            0.016699
+          ],
+          "mean": 0.02270962,
+          "median": 0.02174088,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "first_100": {
+          "fraction": 0.14573173,
+          "leave": [
+            0.14189695,
+            0.16769314
+          ],
+          "leave_group": [
+            0.14189695,
+            0.16699
+          ],
+          "mean": 0.22709619,
+          "median": 0.2174088,
+          "negative": 0,
+          "over10": 20,
+          "positive": 21
+        },
+        "first_20": {
+          "fraction": 0.02914635,
+          "leave": [
+            0.02837939,
+            0.03353863
+          ],
+          "leave_group": [
+            0.02837939,
+            0.033398
+          ],
+          "mean": 0.04541924,
+          "median": 0.04348176,
+          "negative": 0,
+          "over10": 1,
+          "positive": 21
+        },
+        "service_10": {
+          "fraction": 0.03962607,
+          "leave": [
+            0.02709299,
+            0.04179183
+          ],
+          "leave_group": [
+            0.02589121,
+            0.04228082
+          ],
+          "mean": 0.02336113,
+          "median": 0.01631639,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "service_100": {
+          "fraction": 0.3949431,
+          "leave": [
+            0.26942922,
+            0.41659467
+          ],
+          "leave_group": [
+            0.2573983,
+            0.42151505
+          ],
+          "mean": 0.2321169,
+          "median": 0.16148432,
+          "negative": 0,
+          "over10": 13,
+          "positive": 21
+        },
+        "service_20": {
+          "fraction": 0.0792495,
+          "leave": [
+            0.05418284,
+            0.08358123
+          ],
+          "leave_group": [
+            0.05177923,
+            0.08455912
+          ],
+          "mean": 0.0467183,
+          "median": 0.03262944,
+          "negative": 0,
+          "over10": 3,
+          "positive": 21
+        },
+        "stream_10": {
+          "fraction": 0.05647359,
+          "leave": [
+            0.05428265,
+            0.06657295
+          ],
+          "leave_group": [
+            0.05354033,
+            0.0676627
+          ],
+          "mean": 0.07285585,
+          "median": 0.08253672,
+          "negative": 0,
+          "over10": 0,
+          "positive": 21
+        },
+        "stream_100": {
+          "fraction": 0.56450702,
+          "leave": [
+            0.5426074,
+            0.66545529
+          ],
+          "leave_group": [
+            0.53517451,
+            0.6763524
+          ],
+          "mean": 0.72822098,
+          "median": 0.8251375,
+          "negative": 0,
+          "over10": 21,
+          "positive": 21
+        },
+        "stream_20": {
+          "fraction": 0.11294497,
+          "leave": [
+            0.10856312,
+            0.13314283
+          ],
+          "leave_group": [
+            0.10707876,
+            0.13532235
+          ],
+          "mean": 0.14570748,
+          "median": 0.16506941,
+          "negative": 0,
+          "over10": 16,
+          "positive": 21
+        }
+      }
+    },
+    "scenarios": {
+      "after": {
+        "breaks": 1081,
+        "gain_ms": {
+          "1": 793766.33,
+          "10": 7937507.3,
+          "100": 79331714.0,
+          "15": 11906113.6,
+          "20": 15874596.0,
+          "25": 19842950.0,
+          "30": 23811106.9,
+          "40": 31746781.0,
+          "5": 3968803.1,
+          "50": 39681617.0,
+          "75": 59513936.5
+        },
+        "initial_slope_ms": 79376633,
+        "maximum_fraction": 0.41877529,
+        "maximum_ms": 79331714,
+        "target_fraction": 0.2386700745,
+        "target_ppm": 238671
+      },
+      "first": {
+        "breaks": 0,
+        "gain_ms": {
+          "1": 276070.44,
+          "10": 2760704.4,
+          "100": 27607044.0,
+          "15": 4141056.6,
+          "20": 5521408.8,
+          "25": 6901761.0,
+          "30": 8282113.2,
+          "40": 11042817.6,
+          "5": 1380352.2,
+          "50": 13803522.0,
+          "75": 20705283.0
+        },
+        "initial_slope_ms": 27607044,
+        "maximum_fraction": 0.14573173,
+        "maximum_ms": 27607044,
+        "target_fraction": 0.6861923609,
+        "target_ppm": 686193
+      },
+      "service": {
+        "breaks": 5391,
+        "gain_ms": {
+          "1": 750685.08,
+          "10": 7506660.9,
+          "100": 74817004.0,
+          "15": 11259810.75,
+          "20": 15012822.0,
+          "25": 18765678.25,
+          "30": 22518314.6,
+          "40": 30022890.0,
+          "5": 3753393.4,
+          "50": 37525934.5,
+          "75": 56273492.25
+        },
+        "initial_slope_ms": 75068581,
+        "maximum_fraction": 0.3949431,
+        "maximum_ms": 74817004,
+        "target_fraction": 0.2523724796,
+        "target_ppm": 252373
+      },
+      "stream": {
+        "breaks": 1081,
+        "gain_ms": {
+          "1": 1069836.77,
+          "10": 10698211.7,
+          "100": 106938758.0,
+          "15": 16047170.2,
+          "20": 21396004.8,
+          "25": 26744711.0,
+          "30": 32093220.1,
+          "40": 42789598.6,
+          "5": 5349155.3,
+          "50": 53485139.0,
+          "75": 80219219.5
+        },
+        "initial_slope_ms": 106983677,
+        "maximum_fraction": 0.56450702,
+        "maximum_ms": 106938758,
+        "target_fraction": 0.1770765156,
+        "target_ppm": 177077
+      }
+    },
+    "totals": {
+      "best": {
+        "active_first": 4939,
+        "after": 39088222,
+        "amount": 5623035.229153,
+        "batch": 5414351.229153,
+        "clip": 0,
+        "delay_group": 5417433.780297,
+        "delta": 302609,
+        "early": 5616259.101779,
+        "equal_to_cut": 447,
+        "first": 18105873,
+        "gain": 5584016.208629,
+        "gen": 1942113,
+        "half": 2792272.15286,
+        "lag": 208684,
+        "late": 5443097.091414,
+        "max_after": 38879538.0,
+        "neg": 0,
+        "neg_batch": 1004,
+        "neg_turns": 0,
+        "profitable": 4939,
+        "stalled": 0,
+        "total": 111587692,
+        "turns": 4939,
+        "unchanged": 0,
+        "vis": 1448153,
+        "visible": 8783132.263802,
+        "visible_amount": 8829991.156095,
+        "visible_batch": 8621307.156095,
+        "visible_clip": 0
+      },
+      "forced": {
+        "active_first": 6119,
+        "after": 67454888,
+        "amount": 3029640.549723,
+        "batch": 2808016.549723,
+        "clip": 0,
+        "delay_group": 2824139.888256,
+        "delta": 175166,
+        "early": 3022864.422349,
+        "equal_to_cut": 1490,
+        "first": 21464086,
+        "gain": 2990722.316588,
+        "gen": 3323276,
+        "half": 1495625.824254,
+        "lag": 221624,
+        "late": 2851203.411984,
+        "max_after": 67233264.0,
+        "neg": 1180,
+        "neg_batch": 2184,
+        "neg_turns": 1180,
+        "profitable": 4939,
+        "stalled": 0,
+        "total": 143360323,
+        "turns": 6119,
+        "unchanged": 0,
+        "vis": 2657045,
+        "visible": 5790579.427265,
+        "visible_amount": 5837328.844269,
+        "visible_batch": 5615704.844269,
+        "visible_clip": 0
+      },
+      "free": {
+        "active_first": 5179,
+        "after": 45971575,
+        "amount": 6277452.63403,
+        "batch": 6066120.63403,
+        "clip": 0,
+        "delay_group": 6071814.706405,
+        "delta": 334935,
+        "early": 6270676.506655,
+        "equal_to_cut": 658,
+        "first": 18767002,
+        "gain": 6238397.134738,
+        "gen": 2279288,
+        "half": 3119465.20588,
+        "lag": 211332,
+        "late": 6094971.49629,
+        "max_after": 45760243.0,
+        "neg": 0,
+        "neg_batch": 1004,
+        "neg_turns": 0,
+        "profitable": 5179,
+        "stalled": 0,
+        "total": 119146568,
+        "turns": 5179,
+        "unchanged": 0,
+        "vis": 1725965,
+        "visible": 9675345.857007,
+        "visible_amount": 9722253.209575,
+        "visible_batch": 9510921.209575,
+        "visible_clip": 0
+      },
+      "group": {
+        "active_first": 4678,
+        "after": 31393423,
+        "amount": 4571385.299699,
+        "batch": 4365818.299699,
+        "clip": 0,
+        "delay_group": 4365818.299699,
+        "delta": 250397,
+        "early": 4564609.172324,
+        "equal_to_cut": 209,
+        "first": 17400754,
+        "gain": 4532400.728031,
+        "gen": 1566468,
+        "half": 2266456.639273,
+        "lag": 205567,
+        "late": 4394516.161959,
+        "max_after": 31187856.0,
+        "neg": 0,
+        "neg_batch": 1004,
+        "neg_turns": 0,
+        "profitable": 4678,
+        "stalled": 0,
+        "total": 103170473,
+        "turns": 4678,
+        "unchanged": 0,
+        "vis": 1175057,
+        "visible": 7376526.550144,
+        "visible_amount": 7423338.90686,
+        "visible_batch": 7217771.90686,
+        "visible_clip": 0
+      },
+      "patch": {
+        "active_first": 501,
+        "after": 14578152,
+        "amount": 1706067.334331,
+        "batch": 1700302.334331,
+        "clip": 0,
+        "delay_group": 1705996.406707,
+        "delta": 84538,
+        "early": 1706067.334331,
+        "equal_to_cut": 449,
+        "first": 1366248,
+        "gain": 1705996.406707,
+        "gen": 712820,
+        "half": 853008.566607,
+        "lag": 5765,
+        "late": 1700455.334331,
+        "max_after": 14572387.0,
+        "neg": 0,
+        "neg_batch": 0,
+        "neg_turns": 0,
+        "profitable": 501,
+        "stalled": 0,
+        "total": 15976095,
+        "turns": 501,
+        "unchanged": 0,
+        "vis": 550908,
+        "visible": 2298819.306863,
+        "visible_amount": 2298914.302715,
+        "visible_batch": 2293149.302715,
+        "visible_clip": 0
+      },
+      "scope": {
+        "after": 86213795,
+        "after_10": 7937507.3,
+        "after_100": 79331714,
+        "after_20": 15874596.0,
+        "before_first": 0,
+        "best_units": 52212,
+        "decisions": 8260,
+        "duration": 189437427,
+        "early_launch": 0,
+        "first": 27950342,
+        "first_10": 2760704.4,
+        "first_100": 27607044,
+        "first_20": 5521408.8,
+        "fitted": 8144,
+        "full_generated": 3716554,
+        "generated": 3763474,
+        "group": 4678,
+        "group_units": 250397,
+        "incomplete": 108,
+        "lost_after": 6585543,
+        "lost_duration": 7196611,
+        "lost_first": 343298,
+        "lost_post": 267770,
+        "lost_units": 0,
+        "patch": 1444,
+        "patch_units": 84538,
+        "post": 75273290,
+        "reason": 742774,
+        "residual": 188516,
+        "service": 81370433,
+        "service_10": 7506660.9,
+        "service_100": 74817004,
+        "service_20": 15012822.0,
+        "signed_units": -75231,
+        "stream_10": 10698211.7,
+        "stream_100": 106938758,
+        "stream_20": 21396004.8,
+        "tail": 74817004,
+        "timed": 8252,
+        "untimed": 8,
+        "untimed_units": 0,
+        "visible": 3020700,
+        "zero_time": 0
+      }
+    }
+  },
+  "reserved": {
+    "concentration": {
+      "best": {
+        "amount": {
+          "fraction": 0.03694612,
+          "leave": [
+            0.03590022,
+            0.04141999
+          ],
+          "leave_group": [
+            0.02968281,
+            0.04065446
+          ],
+          "mean": 0.0566801,
+          "median": 0.04775131,
+          "negative": 0,
+          "over10": 9,
+          "positive": 46
+        },
+        "batch": {
+          "fraction": 0.03596881,
+          "leave": [
+            0.03493613,
+            0.0402889
+          ],
+          "leave_group": [
+            0.02858121,
+            0.03967805
+          ],
+          "mean": 0.05555264,
+          "median": 0.04691824,
+          "negative": 0,
+          "over10": 9,
+          "positive": 46
+        },
+        "delay_group": {
+          "fraction": 0.03599327,
+          "leave": [
+            0.03495983,
+            0.04031692
+          ],
+          "leave_group": [
+            0.02859748,
+            0.03970739
+          ],
+          "mean": 0.05560112,
+          "median": 0.0469406,
+          "negative": 0,
+          "over10": 9,
+          "positive": 46
+        },
+        "gain": {
+          "fraction": 0.0367705,
+          "leave": [
+            0.03572614,
+            0.04121591
+          ],
+          "leave_group": [
+            0.02947684,
+            0.04048173
+          ],
+          "mean": 0.05648175,
+          "median": 0.04761803,
+          "negative": 0,
+          "over10": 9,
+          "positive": 46
+        },
+        "half": {
+          "fraction": 0.0183872,
+          "leave": [
+            0.01786496,
+            0.02061016
+          ],
+          "leave_group": [
+            0.01473981,
+            0.02024319
+          ],
+          "mean": 0.02824453,
+          "median": 0.02381163,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "max_after": {
+          "fraction": 0.23624567,
+          "leave": [
+            0.22672286,
+            0.26637128
+          ],
+          "leave_group": [
+            0.20523684,
+            0.26861979
+          ],
+          "mean": 0.34473749,
+          "median": 0.42328535,
+          "negative": 0,
+          "over10": 38,
+          "positive": 46
+        },
+        "visible": {
+          "fraction": 0.05873485,
+          "leave": [
+            0.05549688,
+            0.06630584
+          ],
+          "leave_group": [
+            0.04636429,
+            0.06754223
+          ],
+          "mean": 0.09202612,
+          "median": 0.10582882,
+          "negative": 0,
+          "over10": 25,
+          "positive": 46
+        },
+        "visible_batch": {
+          "fraction": 0.05797144,
+          "leave": [
+            0.05474114,
+            0.06554927
+          ],
+          "leave_group": [
+            0.04551005,
+            0.06678061
+          ],
+          "mean": 0.09114117,
+          "median": 0.1054034,
+          "negative": 0,
+          "over10": 25,
+          "positive": 46
+        }
+      },
+      "forced": {
+        "amount": {
+          "fraction": 0.02604586,
+          "leave": [
+            0.02494984,
+            0.02864661
+          ],
+          "leave_group": [
+            0.01599283,
+            0.0290503
+          ],
+          "mean": 0.04557182,
+          "median": 0.03427674,
+          "negative": 3,
+          "over10": 5,
+          "positive": 43
+        },
+        "batch": {
+          "fraction": 0.02501524,
+          "leave": [
+            0.02393208,
+            0.02745359
+          ],
+          "leave_group": [
+            0.01482292,
+            0.0280243
+          ],
+          "mean": 0.04439196,
+          "median": 0.03368169,
+          "negative": 5,
+          "over10": 5,
+          "positive": 41
+        },
+        "delay_group": {
+          "fraction": 0.02509341,
+          "leave": [
+            0.02400985,
+            0.02754399
+          ],
+          "leave_group": [
+            0.01490804,
+            0.02810352
+          ],
+          "mean": 0.04449311,
+          "median": 0.03377733,
+          "negative": 5,
+          "over10": 5,
+          "positive": 41
+        },
+        "gain": {
+          "fraction": 0.02587064,
+          "leave": [
+            0.02477617,
+            0.02844298
+          ],
+          "leave_group": [
+            0.01578739,
+            0.02887786
+          ],
+          "mean": 0.04537375,
+          "median": 0.03422164,
+          "negative": 4,
+          "over10": 5,
+          "positive": 42
+        },
+        "half": {
+          "fraction": 0.01293727,
+          "leave": [
+            0.01238997,
+            0.01422369
+          ],
+          "leave_group": [
+            0.00789509,
+            0.01444126
+          ],
+          "mean": 0.02269053,
+          "median": 0.01711125,
+          "negative": 4,
+          "over10": 0,
+          "positive": 42
+        },
+        "max_after": {
+          "fraction": 0.35597966,
+          "leave": [
+            0.34276735,
+            0.40655824
+          ],
+          "leave_group": [
+            0.33646472,
+            0.39388558
+          ],
+          "mean": 0.46495269,
+          "median": 0.54126861,
+          "negative": 0,
+          "over10": 42,
+          "positive": 46
+        },
+        "visible": {
+          "fraction": 0.04595749,
+          "leave": [
+            0.04326293,
+            0.05242541
+          ],
+          "leave_group": [
+            0.03056724,
+            0.05360573
+          ],
+          "mean": 0.07874929,
+          "median": 0.09641939,
+          "negative": 3,
+          "over10": 23,
+          "positive": 43
+        },
+        "visible_batch": {
+          "fraction": 0.04514034,
+          "leave": [
+            0.04245388,
+            0.05161834
+          ],
+          "leave_group": [
+            0.02964411,
+            0.0527942
+          ],
+          "mean": 0.07781162,
+          "median": 0.09541461,
+          "negative": 3,
+          "over10": 23,
+          "positive": 43
+        }
+      },
+      "free": {
+        "amount": {
+          "fraction": 0.04146294,
+          "leave": [
+            0.04004485,
+            0.04655935
+          ],
+          "leave_group": [
+            0.03313734,
+            0.04647817
+          ],
+          "mean": 0.06443471,
+          "median": 0.05467495,
+          "negative": 0,
+          "over10": 11,
+          "positive": 46
+        },
+        "batch": {
+          "fraction": 0.04047287,
+          "leave": [
+            0.03906832,
+            0.04541352
+          ],
+          "leave_group": [
+            0.03202176,
+            0.04548534
+          ],
+          "mean": 0.06329049,
+          "median": 0.05345272,
+          "negative": 0,
+          "over10": 11,
+          "positive": 46
+        },
+        "delay_group": {
+          "fraction": 0.04050975,
+          "leave": [
+            0.03910345,
+            0.04545594
+          ],
+          "leave_group": [
+            0.03205182,
+            0.04553066
+          ],
+          "mean": 0.06335517,
+          "median": 0.05347633,
+          "negative": 0,
+          "over10": 11,
+          "positive": 46
+        },
+        "gain": {
+          "fraction": 0.04128698,
+          "leave": [
+            0.03987121,
+            0.04635492
+          ],
+          "leave_group": [
+            0.03293118,
+            0.046305
+          ],
+          "mean": 0.0642358,
+          "median": 0.0545032,
+          "negative": 0,
+          "over10": 11,
+          "positive": 46
+        },
+        "half": {
+          "fraction": 0.02064547,
+          "leave": [
+            0.01993752,
+            0.02317969
+          ],
+          "leave_group": [
+            0.016467,
+            0.02315486
+          ],
+          "mean": 0.03212162,
+          "median": 0.027256,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "max_after": {
+          "fraction": 0.26935953,
+          "leave": [
+            0.25606698,
+            0.30836128
+          ],
+          "leave_group": [
+            0.24155862,
+            0.31321962
+          ],
+          "mean": 0.38792148,
+          "median": 0.45202841,
+          "negative": 0,
+          "over10": 40,
+          "positive": 46
+        },
+        "visible": {
+          "fraction": 0.06503311,
+          "leave": [
+            0.06123165,
+            0.07433071
+          ],
+          "leave_group": [
+            0.0510741,
+            0.07570546
+          ],
+          "mean": 0.10305657,
+          "median": 0.12848548,
+          "negative": 0,
+          "over10": 26,
+          "positive": 46
+        },
+        "visible_batch": {
+          "fraction": 0.06425741,
+          "leave": [
+            0.06046484,
+            0.07355822
+          ],
+          "leave_group": [
+            0.05020614,
+            0.07492802
+          ],
+          "mean": 0.10215563,
+          "median": 0.12805148,
+          "negative": 0,
+          "over10": 26,
+          "positive": 46
+        }
+      },
+      "group": {
+        "amount": {
+          "fraction": 0.02698931,
+          "leave": [
+            0.02612531,
+            0.03032031
+          ],
+          "leave_group": [
+            0.02413137,
+            0.02884963
+          ],
+          "mean": 0.03780634,
+          "median": 0.03510203,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "batch": {
+          "fraction": 0.02603695,
+          "leave": [
+            0.02518471,
+            0.02921777
+          ],
+          "leave_group": [
+            0.02304623,
+            0.02790317
+          ],
+          "mean": 0.03672846,
+          "median": 0.03425333,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "delay_group": {
+          "fraction": 0.02603695,
+          "leave": [
+            0.02518471,
+            0.02921777
+          ],
+          "leave_group": [
+            0.02304623,
+            0.02790317
+          ],
+          "mean": 0.03672846,
+          "median": 0.03425333,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "gain": {
+          "fraction": 0.02681418,
+          "leave": [
+            0.02595247,
+            0.03011676
+          ],
+          "leave_group": [
+            0.02392558,
+            0.02867751
+          ],
+          "mean": 0.0376091,
+          "median": 0.03494635,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "half": {
+          "fraction": 0.01340897,
+          "leave": [
+            0.01297806,
+            0.01506051
+          ],
+          "leave_group": [
+            0.01196414,
+            0.014341
+          ],
+          "mean": 0.01880807,
+          "median": 0.01747449,
+          "negative": 0,
+          "over10": 0,
+          "positive": 46
+        },
+        "max_after": {
+          "fraction": 0.17513748,
+          "leave": [
+            0.16815638,
+            0.19704851
+          ],
+          "leave_group": [
+            0.1624227,
+            0.19545703
+          ],
+          "mean": 0.23482151,
+          "median": 0.25891223,
+          "negative": 0,
+          "over10": 36,
+          "positive": 46
+        },
+        "visible": {
+          "fraction": 0.04543323,
+          "leave": [
+            0.04248208,
+            0.05109157
+          ],
+          "leave_group": [
+            0.03893912,
+            0.05166397
+          ],
+          "mean": 0.06668632,
+          "median": 0.07993075,
+          "negative": 0,
+          "over10": 15,
+          "positive": 46
+        },
+        "visible_batch": {
+          "fraction": 0.04469411,
+          "leave": [
+            0.04175009,
+            0.05023651
+          ],
+          "leave_group": [
+            0.03810109,
+            0.05093148
+          ],
+          "mean": 0.06584937,
+          "median": 0.07888677,
+          "negative": 0,
+          "over10": 15,
+          "positive": 46
+        }
+      },
+      "patch": {
+        "amount": {
+          "fraction": 0.01447363,
+          "leave": [
+            0.01384553,
+            0.01731527
+          ],
+          "leave_group": [
+            0.00900597,
+            0.01762854
+          ],
+          "mean": 0.02662836,
+          "median": 0.01986869,
+          "negative": 0,
+          "over10": 1,
+          "positive": 43
+        },
+        "batch": {
+          "fraction": 0.01443592,
+          "leave": [
+            0.0138086,
+            0.01726918
+          ],
+          "leave_group": [
+            0.00897554,
+            0.01758216
+          ],
+          "mean": 0.02656202,
+          "median": 0.01977585,
+          "negative": 0,
+          "over10": 1,
+          "positive": 43
+        },
+        "delay_group": {
+          "fraction": 0.0144728,
+          "leave": [
+            0.01384474,
+            0.01731424
+          ],
+          "leave_group": [
+            0.00900559,
+            0.01762749
+          ],
+          "mean": 0.0266267,
+          "median": 0.01986507,
+          "negative": 0,
+          "over10": 1,
+          "positive": 43
+        },
+        "gain": {
+          "fraction": 0.0144728,
+          "leave": [
+            0.01384474,
+            0.01731424
+          ],
+          "leave_group": [
+            0.00900559,
+            0.01762749
+          ],
+          "mean": 0.0266267,
+          "median": 0.01986507,
+          "negative": 0,
+          "over10": 1,
+          "positive": 43
+        },
+        "half": {
+          "fraction": 0.0072365,
+          "leave": [
+            0.00692246,
+            0.00865723
+          ],
+          "leave_group": [
+            0.00450285,
+            0.00881385
+          ],
+          "mean": 0.01331355,
+          "median": 0.00993254,
+          "negative": 0,
+          "over10": 0,
+          "positive": 43
+        },
+        "max_after": {
+          "fraction": 0.09422205,
+          "leave": [
+            0.08789474,
+            0.11633173
+          ],
+          "leave_group": [
+            0.07692454,
+            0.11776259
+          ],
+          "mean": 0.15309997,
+          "median": 0.14954865,
+          "negative": 0,
+          "over10": 28,
+          "positive": 43
+        },
+        "visible": {
+          "fraction": 0.01959988,
+          "leave": [
+            0.01874957,
+            0.02358313
+          ],
+          "leave_group": [
+            0.01213498,
+            0.02404149
+          ],
+          "mean": 0.03637026,
+          "median": 0.0317248,
+          "negative": 0,
+          "over10": 2,
+          "positive": 43
+        },
+        "visible_batch": {
+          "fraction": 0.01956331,
+          "leave": [
+            0.01871475,
+            0.02353845
+          ],
+          "leave_group": [
+            0.01210505,
+            0.02399655
+          ],
+          "mean": 0.03630626,
+          "median": 0.03166227,
+          "negative": 0,
+          "over10": 2,
+          "positive": 43
+        }
+      },
+      "scope": {
+        "after_10": {
+          "fraction": 0.0505412,
+          "leave": [
+            0.04636314,
+            0.05845754
+          ],
+          "leave_group": [
+            0.04190042,
+            0.0592786
+          ],
+          "mean": 0.05765195,
+          "median": 0.06044105,
+          "negative": 0,
+          "over10": 0,
+          "positive": 47
+        },
+        "after_100": {
+          "fraction": 0.50516496,
+          "leave": [
+            0.46334886,
+            0.5842963
+          ],
+          "leave_group": [
+            0.41877529,
+            0.59250658
+          ],
+          "mean": 0.5761096,
+          "median": 0.60362026,
+          "negative": 0,
+          "over10": 47,
+          "positive": 47
+        },
+        "after_20": {
+          "fraction": 0.10107968,
+          "leave": [
+            0.09272327,
+            0.11691169
+          ],
+          "leave_group": [
+            0.08379863,
+            0.11855381
+          ],
+          "mean": 0.11529878,
+          "median": 0.12087617,
+          "negative": 0,
+          "over10": 36,
+          "positive": 47
+        },
+        "first_10": {
+          "fraction": 0.01317855,
+          "leave": [
+            0.01288658,
+            0.01511731
+          ],
+          "leave_group": [
+            0.01288658,
+            0.01457317
+          ],
+          "mean": 0.02069528,
+          "median": 0.01815479,
+          "negative": 0,
+          "over10": 0,
+          "positive": 47
+        },
+        "first_100": {
+          "fraction": 0.13178552,
+          "leave": [
+            0.12886577,
+            0.15117314
+          ],
+          "leave_group": [
+            0.12886577,
+            0.14573173
+          ],
+          "mean": 0.20695283,
+          "median": 0.18154788,
+          "negative": 0,
+          "over10": 43,
+          "positive": 47
+        },
+        "first_20": {
+          "fraction": 0.0263571,
+          "leave": [
+            0.02577315,
+            0.03023463
+          ],
+          "leave_group": [
+            0.02577315,
+            0.02914635
+          ],
+          "mean": 0.04139057,
+          "median": 0.03630958,
+          "negative": 0,
+          "over10": 2,
+          "positive": 47
+        },
+        "service_10": {
+          "fraction": 0.03094554,
+          "leave": [
+            0.02051891,
+            0.03500733
+          ],
+          "leave_group": [
+            0.01972614,
+            0.03962607
+          ],
+          "mean": 0.01843839,
+          "median": 0.01488488,
+          "negative": 0,
+          "over10": 0,
+          "positive": 47
+        },
+        "service_100": {
+          "fraction": 0.30840067,
+          "leave": [
+            0.2041471,
+            0.34884304
+          ],
+          "leave_group": [
+            0.19622354,
+            0.3949431
+          ],
+          "mean": 0.18323525,
+          "median": 0.14619886,
+          "negative": 0,
+          "over10": 29,
+          "positive": 47
+        },
+        "service_20": {
+          "fraction": 0.06188823,
+          "leave": [
+            0.04103461,
+            0.07001136
+          ],
+          "leave_group": [
+            0.03944904,
+            0.0792495
+          ],
+          "mean": 0.03687209,
+          "median": 0.02976372,
+          "negative": 0,
+          "over10": 3,
+          "positive": 47
+        },
+        "stream_10": {
+          "fraction": 0.06371975,
+          "leave": [
+            0.06148046,
+            0.07222812
+          ],
+          "leave_group": [
+            0.05647359,
+            0.07293959
+          ],
+          "mean": 0.07834723,
+          "median": 0.08338758,
+          "negative": 0,
+          "over10": 0,
+          "positive": 47
+        },
+        "stream_100": {
+          "fraction": 0.63695048,
+          "leave": [
+            0.614522,
+            0.72200209
+          ],
+          "leave_group": [
+            0.56450702,
+            0.72911647
+          ],
+          "mean": 0.78306243,
+          "median": 0.8331826,
+          "negative": 0,
+          "over10": 47,
+          "positive": 47
+        },
+        "stream_20": {
+          "fraction": 0.12743678,
+          "leave": [
+            0.12295789,
+            0.14445285
+          ],
+          "leave_group": [
+            0.11294497,
+            0.14587579
+          ],
+          "mean": 0.15668935,
+          "median": 0.16677231,
+          "negative": 0,
+          "over10": 42,
+          "positive": 47
+        }
+      }
+    },
+    "scenarios": {
+      "after": {
+        "breaks": 1421,
+        "gain_ms": {
+          "1": 1416658.38,
+          "10": 14166309.2,
+          "100": 141593851.0,
+          "15": 21249187.15,
+          "20": 28331856.8,
+          "25": 35414269.0,
+          "30": 42496394.0,
+          "40": 56659713.2,
+          "5": 7083245.1,
+          "50": 70821711.0,
+          "75": 106218783.0
+        },
+        "initial_slope_ms": 141665838,
+        "maximum_fraction": 0.50516496,
+        "maximum_ms": 141593851,
+        "target_fraction": 0.1978635818,
+        "target_ppm": 197864
+      },
+      "first": {
+        "breaks": 0,
+        "gain_ms": {
+          "1": 369384.68,
+          "10": 3693846.8,
+          "100": 36938468.0,
+          "15": 5540770.2,
+          "20": 7387693.6,
+          "25": 9234617.0,
+          "30": 11081540.4,
+          "40": 14775387.2,
+          "5": 1846923.4,
+          "50": 18469234.0,
+          "75": 27703851.0
+        },
+        "initial_slope_ms": 36938468,
+        "maximum_fraction": 0.13178552,
+        "maximum_ms": 36938468,
+        "target_fraction": 0.758808695,
+        "target_ppm": 758809
+      },
+      "service": {
+        "breaks": 6139,
+        "gain_ms": {
+          "1": 867408.27,
+          "10": 8673798.1,
+          "100": 86442334.0,
+          "15": 13010406.9,
+          "20": 17346795.8,
+          "25": 21682919.5,
+          "30": 26018739.8,
+          "40": 34689375.8,
+          "5": 4337000.15,
+          "50": 43357865.5,
+          "75": 65014837.25
+        },
+        "initial_slope_ms": 86740900,
+        "maximum_fraction": 0.30840067,
+        "maximum_ms": 86442334,
+        "target_fraction": 0.3231856579,
+        "target_ppm": 323186
+      },
+      "stream": {
+        "breaks": 1421,
+        "gain_ms": {
+          "1": 1786043.06,
+          "10": 17860156.0,
+          "100": 178532319.0,
+          "15": 26789957.35,
+          "20": 35719550.4,
+          "25": 44648886.0,
+          "30": 53577934.4,
+          "40": 71435100.4,
+          "5": 8930168.5,
+          "50": 89290945.0,
+          "75": 133922634.0
+        },
+        "initial_slope_ms": 178604306,
+        "maximum_fraction": 0.63695048,
+        "maximum_ms": 178532319,
+        "target_fraction": 0.1569390689,
+        "target_ppm": 156940
+      }
+    },
+    "totals": {
+      "best": {
+        "active_first": 7230,
+        "after": 66491776,
+        "amount": 10355713.94163,
+        "batch": 10081780.94163,
+        "clip": 0,
+        "delay_group": 10088637.853482,
+        "delta": 534021,
+        "early": 10347846.273646,
+        "equal_to_cut": 987,
+        "first": 26097195,
+        "gain": 10306488.81253,
+        "gen": 3196660,
+        "half": 5153789.896919,
+        "lag": 273933,
+        "late": 10114786.533672,
+        "max_after": 66217843.0,
+        "neg": 0,
+        "neg_batch": 1211,
+        "neg_turns": 0,
+        "profitable": 7230,
+        "stalled": 0,
+        "total": 156150584,
+        "turns": 7230,
+        "unchanged": 0,
+        "vis": 2276704,
+        "visible": 16462927.125209,
+        "visible_amount": 16522882.295172,
+        "visible_batch": 16248949.295172,
+        "visible_clip": 0
+      },
+      "forced": {
+        "active_first": 8622,
+        "after": 100067233,
+        "amount": 7300453.949703,
+        "batch": 7011579.949703,
+        "clip": 0,
+        "delay_group": 7033489.88055,
+        "delta": 383878,
+        "early": 7292586.281719,
+        "equal_to_cut": 2223,
+        "first": 30017161,
+        "gain": 7251340.839598,
+        "gen": 4831602,
+        "half": 3626216.527867,
+        "lag": 288874,
+        "late": 7061191.541745,
+        "max_after": 99778359.0,
+        "neg": 1392,
+        "neg_batch": 2603,
+        "neg_turns": 1392,
+        "profitable": 7230,
+        "stalled": 0,
+        "total": 193705344,
+        "turns": 8622,
+        "unchanged": 0,
+        "vis": 3685874,
+        "visible": 12881532.25987,
+        "visible_amount": 12941364.263776,
+        "visible_batch": 12652490.263776,
+        "visible_clip": 0
+      },
+      "free": {
+        "active_first": 7564,
+        "after": 75776912,
+        "amount": 11621744.27998,
+        "batch": 11344235.27998,
+        "clip": 0,
+        "delay_group": 11354572.660163,
+        "delta": 595976,
+        "early": 11613876.611996,
+        "equal_to_cut": 1275,
+        "first": 26998757,
+        "gain": 11572423.619211,
+        "gen": 3651038,
+        "half": 5786765.26012,
+        "lag": 277509,
+        "late": 11377344.389268,
+        "max_after": 75499403.0,
+        "neg": 0,
+        "neg_batch": 1211,
+        "neg_turns": 0,
+        "profitable": 7564,
+        "stalled": 0,
+        "total": 166358000,
+        "turns": 7564,
+        "unchanged": 0,
+        "vis": 2636974,
+        "visible": 18228281.213216,
+        "visible_amount": 18288367.74257,
+        "visible_batch": 18010858.74257,
+        "visible_clip": 0
+      },
+      "group": {
+        "active_first": 6658,
+        "after": 49356626,
+        "amount": 7564896.599216,
+        "batch": 7297957.599216,
+        "clip": 0,
+        "delay_group": 7297957.599216,
+        "delta": 397929,
+        "early": 7557028.931232,
+        "equal_to_cut": 488,
+        "first": 24555373,
+        "gain": 7515808.558264,
+        "gen": 2369267,
+        "half": 3758431.17792,
+        "lag": 266939,
+        "late": 7330894.708504,
+        "max_after": 49089687.0,
+        "neg": 0,
+        "neg_batch": 1211,
+        "neg_turns": 0,
+        "profitable": 6658,
+        "stalled": 0,
+        "total": 137434595,
+        "turns": 6658,
+        "unchanged": 0,
+        "vis": 1678841,
+        "visible": 12734586.012139,
+        "visible_amount": 12794353.431365,
+        "visible_batch": 12527414.431365,
+        "visible_clip": 0
+      },
+      "patch": {
+        "active_first": 906,
+        "after": 26420286,
+        "amount": 4056847.680764,
+        "batch": 4046277.680764,
+        "clip": 0,
+        "delay_group": 4056615.060947,
+        "delta": 198047,
+        "early": 4056847.680764,
+        "equal_to_cut": 787,
+        "first": 2443384,
+        "gain": 4056615.060947,
+        "gen": 1281771,
+        "half": 2028334.0822,
+        "lag": 10570,
+        "late": 4046449.680764,
+        "max_after": 26409716.0,
+        "neg": 0,
+        "neg_batch": 0,
+        "neg_turns": 0,
+        "profitable": 906,
+        "stalled": 0,
+        "total": 28923405,
+        "turns": 906,
+        "unchanged": 0,
+        "vis": 958133,
+        "visible": 5493695.201078,
+        "visible_amount": 5494014.311205,
+        "visible_batch": 5483444.311205,
+        "visible_clip": 0
+      },
+      "scope": {
+        "after": 154888873,
+        "after_10": 14166309.2,
+        "after_100": 141593851,
+        "after_20": 28331856.8,
+        "before_first": 0,
+        "best_units": 136092,
+        "decisions": 11077,
+        "duration": 280292307,
+        "early_launch": 0,
+        "first": 37495555,
+        "first_10": 3693846.8,
+        "first_100": 36938468,
+        "first_20": 7387693.6,
+        "fitted": 10895,
+        "full_generated": 5280164,
+        "generated": 5362987,
+        "group": 6658,
+        "group_units": 397929,
+        "incomplete": 173,
+        "lost_after": 12924344,
+        "lost_duration": 14675426,
+        "lost_first": 557087,
+        "lost_post": 1193995,
+        "lost_units": 0,
+        "patch": 1969,
+        "patch_units": 198047,
+        "post": 87907879,
+        "reason": 1254750,
+        "residual": 271550,
+        "service": 94187665,
+        "service_10": 8673798.1,
+        "service_100": 86442334,
+        "service_20": 17346795.8,
+        "signed_units": -14051,
+        "stream_10": 17860156.0,
+        "stream_100": 178532319,
+        "stream_20": 35719550.4,
+        "tail": 86442334,
+        "timed": 11068,
+        "untimed": 9,
+        "untimed_units": 0,
+        "visible": 4108237,
+        "zero_time": 0
+      }
+    }
+  }
+}

@@ -53,10 +53,10 @@ def main():
         assert page.evaluate("document.activeElement.className")=='skip'
         page.keyboard.press('Enter')
         assert page.evaluate("document.activeElement.id")=='main'
-        for key in ('warning','transfer','calls','versions','duration','papers'):
+        for key in ('warning','transfer','calls','versions','duration','waiting','generation','papers'):
             nav(key)
-            if key in ('warning','transfer','duration','versions'):snap(key)
-        assert sel('.library li').count()==11
+            if key in ('warning','transfer','duration','versions','waiting','generation'):snap(key)
+        assert sel('.library li').count()==13
         links=set()
         for link in sel('a[href]').all():
             value=link.get_attribute('href')
@@ -66,7 +66,7 @@ def main():
             path=Path(unquote(uri.path))
             assert path.is_file(),path
             links.add(path.name)
-        assert len(links)==13,links
+        assert len(links)==15,links
         nav('warning')
         for sample in data['risk']:
             choose('sample',sample)
@@ -136,16 +136,58 @@ def main():
                         row=model[band+'_'+policy]
                         assert all(rate(v) in content('#lagResult') for v in row['bounds'][lag])
                         assert rate((39*(row['convert']-row['forfeit'])-15*row['writes'])/model['baseline']) in content('#cost')
+        nav('waiting')
+        assert content('#waitShare')=='8.41%' and '40.289' in content('#waitNeed')
+        assert content('#waitSeconds')=='30 s'
+        for cohort, clock in data['clocks'].items():
+            choose('waitCohort',cohort)
+            for mode,q in clock['caps'].items():
+                choose('waitMode',mode)
+                levels=sorted(q['gain_by_cap_ms'],key=int)+[None]
+                for index,cap in enumerate(levels):
+                    slider('waitCap',index)
+                    gain=q['maximum_ms'] if cap is None else q['gain_by_cap_ms'][cap]
+                    assert content('#waitShare')==rate(gain/clock['clock']['duration_ms'])
+                assert bool('No calls' in content('#waitNeed'))==(q['calls']==0)
+        nav('generation')
+        assert content('#genShare')=='11.11%' and content('#genTime')=='4.13%'
+        click('#generation summary')
+        assert '55.524' in content('#priceInfo') and '2.458' in content('#priceInfo')
+        for cohort,clock in data['clocks'].items():
+            choose('genCohort',cohort)
+            total=clock['clock']['duration_ms']
+            for mode,q in clock['edit'].items():
+                choose('genMode',mode)
+                assert content('#genShare')==rate(q['delta']/clock['generated'])
+                for base in ('gain','visible','half'):
+                    choose('genBase',base)
+                    for launch in ('normal','delay_group','batch'):
+                        choose('genLaunch',launch)
+                        value=q[base]
+                        def deferred(x):
+                            return {'gain':x['batch'],'visible':x['visible_batch'],
+                                'half':x['amount']*.5-(x['amount']-x['batch'])}[base]
+                        if launch=='batch':value=deferred(q)
+                        elif launch=='delay_group' and mode!='patch':
+                            g=clock['edit']['group']
+                            value+=deferred(g)-g[base]
+                            if base=='gain':assert abs(value-q['delay_group'])<.001
+                        assert content('#genTime')==rate(value/total),(cohort,mode,base,launch)
+            for pct in clock['stages']['after']['gain_ms']:
+                choose('uniform',pct)
+                bars=sel('#phaseComparison .barline b').all_text_contents()
+                assert bars==[rate(clock['stages'][k]['gain_ms'][pct]/total)
+                              for k in ('first','after','stream','service')]
         page.goto(URI+'#missing')
         sel('#warning').wait_for(state='visible')
         page.reload()
         for width in (320,375,768,1024,1360):
             page.set_viewport_size(dict(width=width,height=860))
-            for key in ('warning','transfer','calls','versions','duration','papers'):
+            for key in ('warning','transfer','calls','versions','duration','waiting','generation','papers'):
                 nav(key)
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),(key,width)
-                if width==375 and key in ('warning','calls','versions'):snap('small-'+key)
+                if width==375 and key in ('warning','calls','versions','waiting','generation'):snap('small-'+key)
         assert not errors and not requests,(errors,requests)
         browser.close()
-        print(o.engine,'offline OK, 6 panels, 13 file links, 5 widths and all comparison cells')
+        print(o.engine,'offline OK, 8 panels, 15 file links, 5 widths and all comparison cells')
 if __name__=='__main__':main()

@@ -121,6 +121,10 @@ output[for] {float:right;font-family:var(--mono);color:var(--teal);font-weight:6
 .lines .uncertain {color:#803810;background:#faecda}
 #evidence {margin:15px 0 22px}
 .slider {margin:23px 0}
+.clockFaces {margin:24px 0 14px}
+#phaseComparison, #waitComparison {margin:22px 0}
+#phaseComparison .trackhead, #waitComparison .trackhead {flex-wrap:wrap;gap:4px 10px}
+#phaseComparison .trackhead span, #waitComparison .trackhead span {color:var(--quiet);font-size:.83rem}
 .dual article {border:1px solid var(--border);background:var(--paper);border-radius:6px}
 .dual b {display:block;margin:7px 0;color:var(--teal);font-size:2.8rem}
 #lagResult {margin-top:17px}
