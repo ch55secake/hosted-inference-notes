@@ -1,10 +1,48 @@
 # Hosted Inference Notes
 
-**[ch55secake](https://github.com/ch55secake)** · 28 December 2026
+**[ch55secake](https://github.com/ch55secake)** · 28 December 2026 · [92 papers in nine volumes](#collected-volumes) · [Reproduction guide](reproduction/README.md)
 
-When does another model call help a coding agent produce a better patch? These 92 papers examine how agents read code, share context, choose edits and verify repairs.
+**What actually helps a coding agent?** The most useful findings concern edits that change the wrong lines and tests that finish without a verdict reaching the user. Across these studies we did not establish a general 10% speedup on complete engineering tasks. Cutting the number of tool calls sometimes made a verified repair slower.
+
+## Where to start
+
+Three rules are worth including in `AGENTS.md`.
+
+> Use enough exact context to identify the edit site. Inspect the resulting diff for changes outside the intended lines.
+>
+> Let required checks finish. Shorten the displayed log while preserving each command’s exit status. Report any result that is still pending.
+>
+> If an input changed while a check was running, verify which version it tested or rerun it on the final version.
+
+**Why these rules matter**
+
+- **A successful patch can land in the wrong place.** On 92 known edit sites, bare replacements reproduced 63. Adding enough adjacent context reproduced all 92. [Paper 81](pdf/81-patch-placement.pdf) · [Five-line example](reproduction/investigations/example.py)
+- **A green pipeline can hide a failed test.** A plain pipeline ending in `tail` can mask the test’s exit. Even with `pipefail`, `head` can stop the producer early. In a generated suite, plain pipelines preserved completion and status in 6 of 24 trials. A reader that drained the output and kept the producer’s exit did so in all 24. [Paper 93](pdf/93-check-status.pdf) · [Bounded log reader](reproduction/coding-corrections/checks/window.py)
+- **A check can pass on files that never existed together.** Three complete versions produced 22, 21 and 19. A check expecting 20 passed by reading one value before an edit and another afterwards. In the session records, 67 of 113 passing notices followed another patch. The logs cannot tell us how many results were stale. [Paper 95](pdf/95-background-results.pdf) · [Run the example](reproduction/coding-corrections/editions/demo.py)
+
+The studies tested these failure modes. The effect of adding this wording to `AGENTS.md` remains unmeasured.
+
+## What to raise upstream
+
+[Release checks and minimal examples](reproduction/regressions/README.md) use real clients with scripted local replies. We have not measured how often an autonomous agent triggers these cases.
+
+| Priority | Reproduced behaviour | Suggested change |
+| --- | --- | --- |
+| 1 · OpenCode 2.6.7 | A [patch with no additions or deletions](reproduction/regressions/README.md#patch-context) moved a Python assignment out of an `if` block. | Preserve matched context from the file or reject the mismatch. [Paper 58](pdf/58-patch-context.pdf) |
+| 2 · Caelum CLI 0.1.395 | The [CLI exited with status 0](reproduction/regressions/README.md#required-checks) after “Check submitted.” Neither the pass nor the failure reached the terminal. A long foreground check also outlasted the default wait. | Track each required job through delivery and the reply. Expose incomplete work at a deadline. [Paper 97](pdf/97-first-stop.pdf), [98](pdf/98-required-check.pdf) and [99](pdf/99-two-checks.pdf) |
+| 3 · OpenCode 2.6.7 | The [Agent Client Protocol diff](reproduction/regressions/README.md#completed-acp-diffs) reported identical previous text for two files that differed by four spaces. Both deletions succeeded. | Keep exact text for the client or omit a diff that cannot be verified. [Paper 63](pdf/63-display-diffs.pdf) |
+
+**Already tracked.** [OpenHands PR #6836](https://github.com/OpenHands/software-agent-sdk/pull/6836) covers the clipped line numbers in [paper 14](pdf/14-addresses.pdf). The useful contribution is a regression test for insertions after the cut. [TypeScript issue #4664](https://github.com/microsoft/typescript-go/issues/4664) covers the stale diagnostic in [paper 86](pdf/86-incremental-checks.pdf). The tested 7.1.2 build agreed with all 288 fresh comparisons.
+
+## Where the savings stop
+
+- **Automatic context.** In 12 OpenCode repairs with GPT-6.3 Astra, attaching excerpts cut tool requests from 127 to 99. All repairs passed in both conditions, but mean time per pass rose from 40.86 to 46.05 seconds. [Paper 47](pdf/47-automatic-context.pdf)
+- **Grouping checks.** In eight scripted pairs, issuing two independent checks together cut task requests from 32 to 24. Only four of 41 archived sessions contained decisions with multiple foreground checks. All 30 such decisions already showed overlap. We found no consecutive turns each devoted to a single foreground check. [Paper 99](pdf/99-two-checks.pdf)
+- **Measuring speed.** Across 1,969 patch calls the median time to completion was 11,149 ms from the first streamed input and 11 ms from tool dispatch. Separate generation from tool execution and compare elapsed time per verified result, including failures. [Paper 62](pdf/62-tool-clocks.pdf) · [Timing tool](reproduction/engineering/clocks/inspect_export.py)
 
 ## Collected volumes
+
+The nine volumes total 691 pages. Each PDF has bookmarks. The paper lists below keep the original numbers for citation. Each HTML explorer works offline in a downloaded checkout. The [reproduction guide](reproduction/README.md) maps the six explorers to the studies.
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
@@ -18,54 +56,14 @@ When does another model call help a coding agent produce a better patch? These 9
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The nine volumes contain 691 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
-
-[Reproduction guide](reproduction/README.md) · [Coding corrections explorer](reproduction/coding-corrections/explore.html) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html) · [Earlier edits explorer](reproduction/earlier-edits/explore.html)
-
-Open the HTML files from a downloaded checkout to use the interactive comparisons offline.
-
-## Where to start
-
-- [When two required checks share a turn](pdf/99-two-checks.pdf) — Requesting two independent tests together saved one task request in each of eight short comparisons. In two longer controls the default foreground wait expired before the second verdict. [Compare the waits](reproduction/coding-corrections/explore.html#paired).
-- [A terminal can return before a required test starts](pdf/98-required-check.pdf) — In scripted Caelum CLI trials, a stop with a pending check returned 0 of 12 verdicts. The foreground path returned 12 of 12 at the same task and title request counts. [Compare the commands](reproduction/coding-corrections/explore.html#verdict).
-- [Which version did a background check test?](pdf/95-background-results.pdf) — A check passed on two values that never coexisted. Every complete version failed. [Move the reads](reproduction/coding-corrections/explore.html#versions) or [run the example](reproduction/coding-corrections/editions/demo.py).
-- [Keeping a test’s exit when shortening its output](pdf/93-check-status.pdf) — In an isolated OpenCode client, an ordinary pipeline finished the suite and returned the correct status on 6 of 16 trials. A [bounded reader](reproduction/coding-corrections/checks/window.py) did so on all 16. [Compare the views](reproduction/coding-corrections/explore.html#checks).
-- [Distinguishing a progress update from a final answer](pdf/88-answer-phase.pdf) — In 8,972 additional Astra decisions, scanning saved text phases caught all 330 reports with one false alert. Text alone gave 540 false alerts. [Try a withdrawal](reproduction/earlier-edits/explore.html#phase) or [run the offline observer](reproduction/earlier-edits/phase/README.md).
-- [Seeing the submitted patch early](pdf/87-patch-previews.pdf) — Of 774 supported submissions, 166 had all their file changes visible. The latest change per path recovered 164, at a cost of 1,305 assessable proposals. [Compare six rules](reproduction/earlier-edits/explore.html#preview).
-- [Can a check report an old result on a new file?](pdf/86-incremental-checks.pdf) — A two-file example on TypeScript 7.0.2 reproduced a known stale diagnostic, including false passes. The tested 7.1.2 build agreed with every fresh check. [Run the one-digit example](reproduction/earlier-edits/reuse/minimal.py) or [inspect the grid](reproduction/earlier-edits/explore.html#reuse).
-- [Checking a file while the rest of an edit arrives](pdf/85-streamed-checks.pdf) — In 420 local OpenCode trials, every attached verdict matched a fresh check. Rejected edits returned none. [Inspect the paired timings](reproduction/earlier-edits/explore.html#checks) for different file orders, checking costs and gaps.
-- [How apparent savings arise](pdf/84-first-write.pdf) — With unchanged runs of 11 and 21 calls, random nonterminal markers give the earlier label a five-call advantage on average. [Try other lengths](reproduction/earlier-edits/explore.html#order).
-- [Trying a repair after one search](pdf/79-early-repairs.pdf) — On six of 22 tasks where the agent kept looking, a second solver produced a passing change from numbered search hits alone. [Explore the 24 issues](reproduction/investigations/explore.html) and switch between the original and wider grades.
-- [Keeping the intended line](pdf/81-patch-placement.pdf) — Two successful patch calls produced Go programs that failed to compile. Two short location hints restored both intended sites for 17 additional bytes. Try the [offline example](reproduction/investigations/example.py).
-- [Small OpenCode observer](pdf/78-light-warnings.pdf) — A client can flag a likely large request before it leaves. The six source modules total 13,403 bytes and can run without a tokenizer vocabulary. Try the [local replay](reproduction/agent-actions/grouping/README.md) on a fictional example or a compatible export.
-- [Predicting the next prompt](pdf/72-next-prompt.pdf) — A count using the previous output, reasoning and completed tool results matched prompt growth exactly on 7,922 of 7,925 eligible pairs. [The timing experiment](pdf/73-early-warning.pdf) shows where an observer can deliver the estimate in time. [Other clients](pdf/74-alert-transfer.pdf) have different failure modes.
-- [Checking an edit in the same turn](pdf/56-checking-edits.pdf) — On 12 repairs requiring a specific check, separate verification took 61 assistant decisions. Attaching it after each successful edit took 49. Letting the model choose took 48. Fresh input increased by 15% and 27%, respectively. On [six Python tasks with optional inspection](pdf/57-optional-inspection.pdf), automatic inspection saved only 0.37 seconds in total.
-- [Replaying an earlier edit](pdf/64-session-replay.pdf) — In a simulation, 300 of 305 incorrect file pairs still showed the correct changed lines. A reader with additional version evidence recovered 1,360 exact pairs out of 2,607, up from 766 using the last checkout alone. It withheld unverified comparisons.
-- [When shorter output saves time](pdf/77-generation-time.pdf) — The same action changes project 11.11% less generation and 4.13% less summed decision time. [The tool timing study](pdf/76-tool-latency.pdf) finds an 8.41% upper bound even if every eligible tool finishes up to 30 seconds earlier.
-- [Measuring tool latency](pdf/62-tool-clocks.pdf) — Across 1,969 patch calls, the median interval to completion was 11,149 ms from the first input and 11 ms from dispatch. These clocks measure different phases of the same call.
-- [Keeping a descriptive session title](pdf/50-session-titles.pdf) — Supplying a title at creation with `opencode run --title` removed one request in each of 16 paired tests with a scripted local provider. All coding request bodies matched. The experiment did not measure billing or speed.
-- [Choosing what to attach](pdf/47-automatic-context.pdf) — On 12 JavaScript and Python repairs, automatic excerpts cut tool requests from 127 to 99. Time per verified repair rose from 40.86 to 46.05 seconds.
-- [Finding the right code](pdf/43-location-transfer.pdf) — Across 72 Python repair attempts, a short list of likely source locations reduced host operations per passing repair by 14.44%. Reply bytes rose 3.25%.
-- [Keeping line numbers accurate](pdf/14-addresses.pdf) — When a tool hid the middle of a file, counting the omitted line breaks raised correctly placed insertions from 96 to 192 out of 192 probes.
-- [Deciding when to retry](pdf/34-retry-signals.pdf) — Retrying after a recent shell failure added one success across two replay studies and increased time per success by 10–11%.
-
 ## Coding corrections
 
-The new comparison links 41 of 47 previous engineering sessions. In 9,545 decisions we found 13 sequences with a failed check, another edit and a successful retry on identical input. The positions after the agent received the failure occupied 0.08% of summed decision time. [Wider definitions](reproduction/coding-corrections/explore.html#loops) admit much more work, including ordinary inspections and intentional experiments.
+A client can return success while a required test is still running. In the [original Caelum CLI 0.1.380 experiment](pdf/98-required-check.pdf), 0 of 12 pending cases printed a verdict. All 12 foreground controls did. [Compare the waits](reproduction/coding-corrections/explore.html#paired) or inspect the [required job observer](reproduction/coding-corrections/returns/required.py).
 
-A broad search for apparent inactivity covered 20.24% of time. After separating empty decisions, all-error decisions and patches with equal tracked endpoints, the remaining reversals and repetitions accounted for 1.88%. A [five-minute alarm](reproduction/coding-corrections/explore.html#clocks) looked promising until we examined machine sleep. All 33 covered transport alarms disappeared on the adjusted clock. Six lacked coverage.
+[Explorer](reproduction/coding-corrections/explore.html) · [Tables](reproduction/coding-corrections/RESULTS.md) · [Reproduction tools](reproduction/coding-corrections/README.md) · [Evidence and limits](reproduction/coding-corrections/EVIDENCE.md)
 
-Which result should the agent trust? Of 113 passing background notices, 67 arrived after another patch. The records establish order but cannot establish which files the program read. In 45 controlled jobs a trusted record of the inputs accepted 21 of 24 current results and none of 21 with different inputs. Three current jobs lacked sufficient evidence. An ordinary observer can [flag an intervening edit](reproduction/coding-corrections/editions/pending.py) without changing the exit.
-
-Independent [build timings](reproduction/coding-corrections/explore.html#delivery) corroborate 61 of those 67 passes. For 36, the build finished more than a second before the last patch ran. In all 36 the recorded assistant message containing that patch had already started.
-
-One prompt can end a step, finish an execution and still have a required result outstanding. In 24 direct OpenCode prompts the first execution success followed the required result in 12. [Tracking the job through delivery](reproduction/coding-corrections/returns/inbox.py) located the intended completion in all 24. A separate [terminal comparison](pdf/98-required-check.pdf) tests the installed Caelum CLI 0.1.380 and OpenCode 2.6.7 with a real Python test. It covers a deliberately scripted stop and leaves the frequency of that behaviour in live work open.
-
-Two independent foreground checks can run concurrently. In eight short comparisons, issuing both together reduced task requests from 32 to 24 while preserving all eight title requests. In [paper 99](pdf/99-two-checks.pdf), one runner waited 124 seconds. The default foreground wait expired in both long controls, leaving the CLI with a running job. The [required result observer](reproduction/coding-corrections/returns/required.py) follows structured returns for an explicit set of checks. Across the 41 sessions, we found no consecutive decisions where each ran just one foreground check and no other tools. This leaves little direct evidence for a general batching speedup.
-
-The eleven studies use existing OpenCode, Longtail-SWE and Terminal-Bench records and 561 isolated client runs with scripted responses. The [review timing experiment](reproduction/coding-corrections/explore.html#review) also considers when to prepare a reversible diff. The experiments have yet to establish a 10% speedup across full engineering tasks.
-
-[Explore the measurements](reproduction/coding-corrections/explore.html) · [Tables](reproduction/coding-corrections/RESULTS.md) · [Reproduction tools](reproduction/coding-corrections/README.md) · [Evidence and limits](reproduction/coding-corrections/EVIDENCE.md)
+<details>
+<summary>Browse 11 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -81,21 +79,16 @@ The eleven studies use existing OpenCode, Longtail-SWE and Terminal-Bench record
 | 98 | [When a Successful Agent Command Leaves a Test Unresolved](pdf/98-required-check.pdf) | 5 |
 | 99 | [When Two Required Checks Share a Turn](pdf/99-two-checks.pdf) | 6 |
 
+</details>
+
 ## Earlier edits
 
-These seven studies ask when a coding agent has enough evidence to propose a repair, whether acting sooner reduces the cost of a verified result and when a client can begin checking or displaying the work.
+Treat early answers as provisional. In 33 paired client trials, six of 24 previews were withdrawn when a later tool or a new message label changed their meaning. [Try a withdrawal](reproduction/earlier-edits/phase/README.md).
 
-In 45 engineering sessions, 177 of 9,970 decisions were later native inspections immediately before a successful patch. Removing all 177 while keeping the first inspection would save 1.00% of summed decision time and 1.89% of generation. One project supplies 160 positions. Duplicating each corresponding edit at its recorded output length would cost more generation than these inspections.
+[Explorer](reproduction/earlier-edits/explore.html) · [Tables](reproduction/earlier-edits/RESULTS.md) · [Reproduction tools](reproduction/earlier-edits/README.md) · [Evidence and limits](reproduction/earlier-edits/EVIDENCE.md)
 
-On 144 comparison issues from Longtail-SWE, a rule trained on separate repositories triggered 61 times. One trigger had both the original text of a passing alternative and a later inspection left. Even an unrelated random marker can make shorter attempts appear to write earlier. The paired comparisons include all recorded failures and a control that leaves the runs unchanged.
-
-The first timing experiment used a real OpenCode client and TypeScript compiler with scripted local responses. Across two series, starting on the first complete source file saved 2.57% and 1.86% of the interval to the next request with a 500 ms gap. With the more expensive default library check, the savings were 18.71% and 19.98%. For the whole client process the corresponding savings were 0.47% and 0.51%, then 8.97% and 8.89%. These are controlled timings on generated files. General task-level gains remain unmeasured.
-
-The follow-up used TypeScript 7.1.2 in 424 further client sessions. With two modules, default libraries and a 500 ms gap, starting early saved 11.49% of the request interval with a fresh check and 4.51% with previous compiler state. In the latter comparison the whole client lifetime fell 2.03%. All 416 accepted edits received a result matching a full check. The [two-file reproduction](reproduction/earlier-edits/reuse/README.md) explains why the earlier compiler version was excluded from incremental timings.
-
-The patch and reply studies separate an early preview from a completed answer. A successful check left the same observed revision through a report in 32 of 71 cases. Scanning the saved message phases after an edit found 93 reports with a continuous revision. In 33 matched pairs of scripted OpenCode trials, a provisional observer preserved the request bodies after accounting for temporary paths and session keys. Six of its 24 previews were withdrawn after the label changed or a tool followed. Only the host confirms completion.
-
-[Explore the measurements](reproduction/earlier-edits/explore.html) · [Tables](reproduction/earlier-edits/RESULTS.md) · [Reproduction tools](reproduction/earlier-edits/README.md) · [Evidence and limits](reproduction/earlier-edits/EVIDENCE.md)
+<details>
+<summary>Browse 7 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -107,19 +100,16 @@ The patch and reply studies separate an early preview from a completed answer. A
 | 87 | [Can a Coding Agent Show the Final Patch Before It Finishes?](pdf/87-patch-previews.pdf) | 7 |
 | 88 | [When Does a Progress Update Become a Final Answer?](pdf/88-answer-phase.pdf) | 7 |
 
+</details>
+
 ## Coding investigations
 
-The same 24 public repairs support two questions. How early can an agent propose a passing change, and when can a tool choose the next file? A third paper follows the proposed changes through the patch tool.
+A conditional read matched the request count of parallel reads in 28 scripted comparisons. Its new tool definition added 553 bytes per request. [Compare the strategies](reproduction/investigations/explore.html).
 
-The study solver submitted eight passing repairs after one round. A bounded search supported 15 more. Wider checks left 22 passes, one missed filename and one decline. Removing the conditional fallback returned identical extra evidence on 14 of the 15 additional successes. These were attempts by the investigator using frozen observations. The historical agent solved all 24.
+[Explorer](reproduction/investigations/explore.html) · [Source-free placement replay](reproduction/investigations/replay.py) · [Evidence and limits](reproduction/investigations/EVIDENCE.md) · [Reproduction tools](reproduction/investigations/README.md)
 
-On 28 scripted OpenCode configurations, conditional reads took 84 requests, matching parallel reads and improving on 112 serial requests. In 29 additional configurations, conditional reading used fewer bytes than parallel reading on 19 when only the conditional client advertised the extra tool. It won all 29 with the same tool available on both clients. The definition added 553 bytes per request.
-
-Across 46 retained engineering sessions, only 382 of 10,468 decisions followed another eligible native lookup in the same run. They accounted for 2.00% of summed decision time. One project contributed 349 of the 382 positions.
-
-A separate placement test started from 92 known destinations. The ordinary client reproduced 63 with bare replacement text and all 92 with adaptive adjacent context. A fixed margin also reproduced all 92. Adaptive context used 31.51% fewer patch bytes than that control. In the engineering replay, the projected reduction against the agent’s issued patches amounted to 0.23% of total generation. No general speedup was measured.
-
-[Interactive comparisons](reproduction/investigations/explore.html) · [Source-free placement replay](reproduction/investigations/replay.py) · [Evidence and limits](reproduction/investigations/EVIDENCE.md) · [Reproduction tools](reproduction/investigations/README.md)
+<details>
+<summary>Browse 3 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -127,17 +117,16 @@ A separate placement test started from 92 known destinations. The ordinary clien
 | 80 | [When Can a Conditional Lookup Save a Model Request?](pdf/80-conditional-lookups.pdf) | 12 |
 | 81 | [Will a Passing Repair Land on the Right Lines?](pdf/81-patch-placement.pdf) | 11 |
 
+</details>
+
 ## Agent actions
 
-The comparison reuses 47 of the engineering sessions below. Another 25 sessions informed development. Papers 72–73 and 78 also check an earlier set of 255 hosted repairs. Papers 74–75 use existing public submissions. No new hosted inference was required for this volume.
+A [small local observer](reproduction/agent-actions/grouping/README.md) identified 519 of 734 large inputs with 13 false alarms in a retrospective evaluation. A warning gives a client time to act. Its effect on spending remains unmeasured.
 
-Paper 78 tests a passive warning at 8,192 fresh input units. Across 11,077 decisions the fitted rule caught 519 of 734 large inputs with 13 false alarms. Full local counting caught 528 with 12. In 12 scripted OpenCode 2.6.7 comparisons all 26 expected warnings arrived before dispatch and all 84 paired request bodies matched.
+[Explorer](reproduction/agent-actions/explore.html) · [Local timing tools](reproduction/agent-actions/waits/README.md) · [Evidence and limits](reproduction/agent-actions/EVIDENCE.md) · [Reproduction tools](reproduction/agent-actions/README.md)
 
-Papers 72–73 measured the original tool estimate and a broader retrospective rule. At the same threshold the tool estimate caught 418 of 420 large inputs in 7,925 eligible pairs, with six false alarms. On all 11,077 decisions it caught 418 of 734 with eleven false alarms. Adding recent compaction and returns after eight hours raised that to 544 of 734 with 13 false alarms. The broader rule is retrospective. In the earlier scripted OpenCode 2.6.7 tests the guarded observer left all 88 paired request bodies unchanged.
-
-The studies establish no general 10% reduction in task time or inference. Shorter actions project 11.11% less generation with full adoption of a free-form representation. Under proportional timing the same changes project 4.13% less summed decision time. The narrower working implementation covers about 0.19% of generation. Moving source lines added 70 fully covered file reads and no additional whole decisions. A longer cache has opposite modeled effects in two public Claude Code submissions.
-
-[Interactive comparisons](reproduction/agent-actions/explore.html) · [Local timing tools](reproduction/agent-actions/waits/README.md) · [Evidence and limitations](reproduction/agent-actions/EVIDENCE.md) · [Reproduction tools](reproduction/README.md)
+<details>
+<summary>Browse 14 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -156,11 +145,16 @@ The studies establish no general 10% reduction in task time or inference. Shorte
 | 77 | [When Does Shorter Output Save Time?](pdf/77-generation-time.pdf) | 8 |
 | 78 | [Can OpenCode Warn Without a Tokenizer Vocabulary?](pdf/78-light-warnings.pdf) | 9 |
 
+</details>
+
 ## Engineering sessions
 
-The field studies draw on 72 Caelum-linked OpenCode 2.5.1 sessions from one workstation. They contain 14,556 assistant decisions across 14 projects. Thirty-nine sessions have at least 100 decisions. Paper 53 separately examines 587 public Claude Code and Codex trajectories. Papers 55–57 report 123 live OpenCode 2.6.7 attempts on 41 public or fictional tasks with GPT-6.3 Astra.
+The field data cover 14,556 decisions in 72 Caelum-linked OpenCode sessions across 14 projects on one workstation. Expanding search previews by 20 lines on each side covered 287 later reads but only three complete follow-up decisions.
 
-A task-level saving can have limited reach. Only 51 of the 14,556 historical decisions met the narrow definition of a separate check immediately after a patch. [Larger search previews](pdf/60-search-expansion.pdf) covered 287 later reads at 20 extra lines per side, but just three whole follow-up decisions. [Changing retained excerpts](pdf/54-retained-lines.pdf) preserved 117 more relevant lines at compaction. The difference fell to three after later lookups.
+[Explorer](reproduction/engineering/explore.html) · [Reproduction tools](reproduction/engineering/README.md) · [Timing example](reproduction/engineering/clocks/example-report.json)
+
+<details>
+<summary>Browse 14 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -179,9 +173,16 @@ A task-level saving can have limited reach. Only 51 of the 14,556 historical dec
 | 63 | [Can a Display Diff Recover the File It Describes?](pdf/63-display-diffs.pdf) | 8 |
 | 64 | [Can an Agent Replay an Earlier Edit from the Final Checkout?](pdf/64-session-replay.pdf) | 14 |
 
+</details>
+
 ## OpenCode and agent context
 
-Papers 45, 47 and 49 cover 132 live OpenCode 2.6.7 attempts, including a 24-attempt pilot. Paper 46 measures source coverage. Paper 48 examines public Claude and GPT trajectories and replays searches from the repair studies. Paper 50 counts HTTP requests using the real client and scripted responses.
+Keep descriptive names. If a launcher already has one, `opencode run --title` avoided one naming request in each of 16 scripted pairs. All coding request bodies matched. The test measured neither billing nor speed.
+
+[Explorer](reproduction/opencode/explore.html) · [Reproduction tools](reproduction/opencode/README.md)
+
+<details>
+<summary>Browse 6 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -192,7 +193,16 @@ Papers 45, 47 and 49 cover 132 live OpenCode 2.6.7 attempts, including a 24-atte
 | 49 | [How Much Guidance Does a Code Search Tool Need?](pdf/49-mcp-guidance.pdf) | 7 |
 | 50 | [Can a Session Title Save a Provider Request?](pdf/50-session-titles.pdf) | 8 |
 
+</details>
+
 ## Frontier coding agents
+
+For Claude Code cost estimates, preserve the split between five-minute and one-hour cache writes. Assuming every write lasted five minutes understated the recorded client estimates by $91.85 across 108 runs. The study did not examine invoices.
+
+[Selected tools](reproduction/earlier/README.md) · [Historical supplement](https://github.com/ch55secake/hosted-inference-notes/tree/93fb6ffa2924501d3a2c99cf6a277e577c03bde6/supplement)
+
+<details>
+<summary>Browse 15 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -212,7 +222,14 @@ Papers 45, 47 and 49 cover 132 live OpenCode 2.6.7 attempts, including a 24-atte
 | 43 | [Do Short Source Lists Help on New Packages?](pdf/43-location-transfer.pdf) | 8 |
 | 44 | [Do Instructions to Batch Work Reduce Coding Agent Interactions?](pdf/44-batching-instructions.pdf) | 8 |
 
+</details>
+
 ## Edits and file views
+
+Check the file version before reusing a previous view. A cache that invalidated a path only on editor writes gave 34 wrong answers in 8,037 attempts on archived OpenHands trajectories.
+
+<details>
+<summary>Browse 6 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -223,7 +240,16 @@ Papers 45, 47 and 49 cover 132 live OpenCode 2.6.7 attempts, including a 24-atte
 | 25 | [Can Request and Reply Share a Compressor?](pdf/25-shared-compression.pdf) | 8 |
 | 26 | [How Much Does It Cost to Remember an Edit?](pdf/26-edit-spans.pdf) | 7 |
 
+</details>
+
 ## Context and program repair
+
+Audit whether an attempted repair ever reached the model. In a 413-task replay, falling back to a multi-file view when the first file had no proposed edit raised DeepSeek resolutions from 180 to 206. All 26 gains were on tasks with no first request recorded.
+
+[Line address correction](reproduction/earlier/address/openhands-line-addresses.patch) · [Selected tools](reproduction/earlier/README.md)
+
+<details>
+<summary>Browse 16 papers</summary>
 
 | No. | Paper | Pages |
 | ---: | --- | ---: |
@@ -244,7 +270,11 @@ Papers 45, 47 and 49 cover 132 live OpenCode 2.6.7 attempts, including a 24-atte
 | 15 | [Where Should a Coding Agent Search After a Failed Repair?](pdf/15-repair-search.pdf) | 10 |
 | 16 | [How Many Tokens Does a Row Address Need?](pdf/16-row-labels.pdf) | 9 |
 
+</details>
+
 ## Credits and archive
+
+**Author** · [ch55secake](https://github.com/ch55secake)
 
 Codex assisted with research, analysis and writing.
 

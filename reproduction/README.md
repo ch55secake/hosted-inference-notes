@@ -12,6 +12,8 @@ The main library keeps each article in [PDF](../pdf/). This directory restores s
 | 82–88 | [Early repairs, verification, patch previews and answer phases](earlier-edits/README.md) | [Earlier edits](earlier-edits/explore.html) |
 | 89–99 | [Correction loops, result delivery and review timing](coding-corrections/README.md) | [Coding corrections](coding-corrections/explore.html) |
 
+The [optional release checks](regressions/README.md) reproduce two OpenCode 2.6.7 issues and a Caelum CLI 0.1.395 completion problem. They use local scripted replies and pinned macOS clients. The offline suite checks file integrity without starting either application.
+
 ## Running the offline suite
 
 From the repository root use Python 3.11 or later with assertions enabled. No packages are needed for these commands.
