@@ -1,27 +1,54 @@
 # Hosted Inference Notes
 
-**[ch55secake](https://github.com/ch55secake)** · 27 December 2026
+**[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 43 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 57 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
+| [Engineering sessions](pdf/engineering-sessions.pdf) | 14 | 119 |
 | [OpenCode and agent context](pdf/opencode-repairs.pdf) | 6 | 47 |
 | [Frontier coding agents](pdf/frontier-coding-agents.pdf) | 15 | 113 |
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The five volumes contain 451 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
 ## Where to start
 
-- [Avoiding a background request](pdf/50-session-titles.pdf) — Supplying a title at creation with `opencode run --title` removed one request in each of 16 paired tests with a scripted local provider. All coding request bodies matched. The experiment did not measure billing or speed.
+- [Checking an edit in the same turn](pdf/56-checking-edits.pdf) — On 12 repairs requiring a specific check, separate verification took 61 assistant decisions. Attaching it after each successful edit took 49. Letting the model choose took 48. Fresh input increased by 15% and 27%, respectively. On [six Python tasks with optional inspection](pdf/57-optional-inspection.pdf), automatic inspection saved only 0.37 seconds in total.
+- [Replaying an earlier edit](pdf/64-session-replay.pdf) — In a simulation, 300 of 305 incorrect file pairs still showed the correct changed lines. A reader with additional version evidence recovered 1,360 exact pairs out of 2,607, up from 766 using the last checkout alone. It withheld unverified comparisons.
+- [Measuring tool latency](pdf/62-tool-clocks.pdf) — Across 1,969 patch calls, the median interval to completion was 11,149 ms from the first input and 11 ms from dispatch. These clocks measure different phases of the same call.
+- [Keeping a descriptive session title](pdf/50-session-titles.pdf) — Supplying a title at creation with `opencode run --title` removed one request in each of 16 paired tests with a scripted local provider. All coding request bodies matched. The experiment did not measure billing or speed.
 - [Choosing what to attach](pdf/47-automatic-context.pdf) — On 12 JavaScript and Python repairs, automatic excerpts cut tool requests from 127 to 99. Time per verified repair rose from 40.86 to 46.05 seconds.
 - [Finding the right code](pdf/43-location-transfer.pdf) — Across 72 Python repair attempts, a short list of likely source locations reduced host operations per passing repair by 14.44%. Reply bytes rose 3.25%.
 - [Keeping line numbers accurate](pdf/14-addresses.pdf) — When a tool hid the middle of a file, counting the omitted line breaks raised correctly placed insertions from 96 to 192 out of 192 probes.
 - [Deciding when to retry](pdf/34-retry-signals.pdf) — Retrying after a recent shell failure added one success across two replay studies and increased time per success by 10–11%.
+
+## Engineering sessions
+
+The field studies draw on 72 Caelum-linked OpenCode 2.5.1 sessions from one workstation. They contain 14,556 assistant decisions across 14 projects. Thirty-nine sessions have at least 100 decisions. Paper 53 separately examines 587 public Claude Code and Codex trajectories. Papers 55–57 report 123 live OpenCode 2.6.7 attempts on 41 public or fictional tasks with GPT-6.3 Astra.
+
+A task-level saving can have limited reach. Only 51 of the 14,556 historical decisions met the narrow definition of a separate check immediately after a patch. [Larger search previews](pdf/60-search-expansion.pdf) covered 287 later reads at 20 extra lines per side, but just three whole follow-up decisions. [Changing retained excerpts](pdf/54-retained-lines.pdf) preserved 117 more relevant lines at compaction. The difference fell to three after later lookups.
+
+| No. | Paper | Pages |
+| ---: | --- | ---: |
+| 51 | [How Much of a Long Coding Session Can an Opening Hint Reach?](pdf/51-session-openings.pdf) | 7 |
+| 52 | [Do Three Source Hints Scale to Full Repositories?](pdf/52-repository-scale.pdf) | 8 |
+| 53 | [How Much Tool Output Can a Coding Agent Refer to Again?](pdf/53-repeated-evidence.pdf) | 9 |
+| 54 | [Which Lines Should a Coding Agent Keep After Compaction?](pdf/54-retained-lines.pdf) | 10 |
+| 55 | [Do Better Checkpoint Excerpts Prevent Source Lookups?](pdf/55-repair-continuations.pdf) | 8 |
+| 56 | [Can an Editor Return a Verified Check in the Same Decision?](pdf/56-checking-edits.pdf) | 9 |
+| 57 | [Will an Agent Check Its Edit Without Being Asked?](pdf/57-optional-inspection.pdf) | 8 |
+| 58 | [When a Patch Changes Its Own Context](pdf/58-patch-context.pdf) | 8 |
+| 59 | [Can an Exact Patch Produce Two Different Files?](pdf/59-exact-placements.pdf) | 9 |
+| 60 | [Can Search Previews Replace the Next Read?](pdf/60-search-expansion.pdf) | 6 |
+| 61 | [How Much Context Makes a Patch Unambiguous?](pdf/61-context-margins.pdf) | 8 |
+| 62 | [When Does a Coding Tool Actually Start?](pdf/62-tool-clocks.pdf) | 7 |
+| 63 | [Can a Display Diff Recover the File It Describes?](pdf/63-display-diffs.pdf) | 8 |
+| 64 | [Can an Agent Replay an Earlier Edit from the Final Checkout?](pdf/64-session-replay.pdf) | 14 |
 
 ## OpenCode and agent context
 
