@@ -37,3 +37,28 @@ def hosts():
     for b, order in enumerate((keys, list(reversed(keys)))):
         for mode, code, hold in order:
             yield b, mode, code, hold
+
+
+def long_plan():
+    for i, b in enumerate((1, 0)):
+        for mode in ("default", "wide") if not i else ("wide", "default"):
+            yield mode, b, 124000, bool(i), "caelum"
+
+
+def short_plan():
+    arms = (
+        ("serial", "caelum"),
+        ("default", "caelum"),
+        ("wide", "caelum"),
+        ("short", "caelum"),
+        ("async", "caelum"),
+        ("short", "native"),
+    )
+    cases = [
+        (m, code, 1200, reverse, c)
+        for code in (1, 0)
+        for reverse in (False, True)
+        for m, c in arms
+    ]
+    yield from cases
+    yield from reversed(cases)

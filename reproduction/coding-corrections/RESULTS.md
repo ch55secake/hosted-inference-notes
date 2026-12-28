@@ -287,4 +287,35 @@ Negative time means the command exited before the test could proceed. No child r
 
 Times in these last two studies follow imposed delays. Results concern the specified versions, protocols and scripted actions. The desktop, autonomous stopping behaviour and general end-to-end performance were not tested.
 
+## Two required checks
+
+A scripted receiver can report both named outcomes only after both status markers arrive. Every run has one failing test. A running receipt means that at least one tool returned a job instead of a final status. A later notice can still supply that status. Observed overlap counts positive intersections of the instrumented runner intervals, censored at command exit.
+
+### 250 ms and 1.2 s holds
+
+| Client and policy | Runs | Observed overlap | Running receipt | Both seen | Correct pair | Task calls | Titles | Median command ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Caelum · serial | 8 | 0 | 0 | 8 | 8 | 32 | 8 | 2,749.6 |
+| Caelum · defaults | 8 | 8 | 0 | 8 | 8 | 24 | 8 | 2,316.3 |
+| Caelum · 150 s | 8 | 8 | 0 | 8 | 8 | 24 | 8 | 2,374.0 |
+| Caelum · 0.5 s | 8 | 8 | 8 | 0 | 0 | 24 | 8 | 1,456.1 |
+| Caelum · background | 8 | 0 | 8 | 0 | 0 | 24 | 8 | 1,077.1 |
+| OpenCode · 0.5 s | 8 | 8 | 8 | 8 | 8 | 32 | 8 | 2,363.5 |
+
+### 250 ms and 124 s holds
+
+| Client and policy | Runs | Observed overlap | Running receipt | Both seen | Correct pair | Task calls | Titles | Median command ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Caelum · defaults | 2 | 2 | 2 | 0 | 0 | 6 | 2 | 121,215.1 |
+| Caelum · 150 s | 2 | 2 | 0 | 2 | 2 | 6 | 2 | 125,291.4 |
+
+The paired default commands returned earlier than serial commands in 8 of 8 short comparisons. The median paired difference was 475.2 ms. Across pairs the median fractional reduction was 17.2%. The holds, fixture and replies were controlled. Time to an incomplete acknowledgement cannot count as a speed improvement.
+
+| Session group | Decisions | Multiple checks | Multiple exits | Overlap | Adjacent sole checks | Running without flag | Near wait | Matched notice |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Development | 3479 | 3 | 0 | 0 | 0 | 27 | 23 | 14 |
+| Comparison | 9545 | 37 | 30 | 30 | 0 | 16 | 14 | 14 |
+
+The last two columns describe checks returned as running with the background field omitted. Near means within one second of the supplied timeout or 120 seconds when absent. It does not establish the cause of the return. A matching notice must identify the same shell and give a completed status with an integer exit inside the observed stretch.
+
 Codex assisted with research, analysis and writing.

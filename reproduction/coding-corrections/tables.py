@@ -15,6 +15,7 @@ import score as edition_score
 
 sys.path.insert(0, str(ROOT / "returns"))
 import report as delivery
+import score_pairs
 
 TERMINAL = dict(
     astra_63="Codex · GPT-6.3 Astra",
@@ -121,6 +122,7 @@ def screens(d, panel, mode):
 
 def verify(d):
     delivery.verify(d)
+    score_pairs.validate(d, score_pairs.members())
     c = d["cycles"]
     p = d["progress"]
     assert set(PANELS) == set(c["notices"]) == set(p["strict"])
@@ -871,6 +873,7 @@ def render():
         "",
     ]
     delivery.render(d, out, PANELS, table)
+    score_pairs.render(d, out, PANELS, table)
     out += [
         "Codex assisted with research, analysis and writing.",
         "",

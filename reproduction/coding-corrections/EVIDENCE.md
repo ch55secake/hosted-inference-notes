@@ -1,6 +1,6 @@
 # Evidence and limits
 
-[Coding corrections](README.md) · [Measured results](RESULTS.md) · [Offline explorer](explore.html) · [Papers 89–98](../../pdf/coding-corrections.pdf)
+[Coding corrections](README.md) · [Measured results](RESULTS.md) · [Offline explorer](explore.html) · [Papers 89–99](../../pdf/coding-corrections.pdf)
 
 These studies use three kinds of evidence. A recorded model name identifies the label in a source. The experiments made no new requests to a hosted model.
 
@@ -8,7 +8,7 @@ These studies use three kinds of evidence. A recorded model name identifies the 
 | --- | --- | --- |
 | Existing public trajectories | Issues, attempts and recorded calls | Signed differences, selection example and workload checks. An optional comparison against pinned local source files regenerates five aggregate files. |
 | Linked engineering sessions | Decisions, tool results, version changes, notices and reports | Reconciliation of aggregate counters and independent algorithms on supplied events. Private observations cannot be recreated from the totals. |
-| Scripted client trials | 509 isolated client runs | Full projected records of the constructed cases, expected outcomes, order and arithmetic. Fresh runs need a compatible macOS host and the pinned client. |
+| Scripted client trials | 561 isolated client runs | Full projected records of the constructed cases, expected outcomes, order and arithmetic. Fresh runs need a compatible macOS host and the pinned client. |
 
 ## 89 and 93 · Existing trajectories
 
@@ -31,7 +31,7 @@ python3 -IB reproduce.py --terminal /path/to/jobs /path/to/details /path/to/atif
 
 [reproduce.py](reproduce.py) requires exact agreement for [development](results/long-dev.json), [comparison](results/long-test.json), [selection](results/landmark.json), [Longtail diagnostics](results/diagnostics.json) and [Terminal-Bench diagnostics](results/terminal.json). The [status screen](checks/signs.py) distinguishes a whole command, the candidate producer and their union. A printed failure summary can be historical, quoted or intentionally handled. A missing diagnostic can reflect clipping or a different result field.
 
-## 90–97 · Engineering sessions
+## 90–97 and 99 · Engineering sessions
 
 The previous census ended on 27 December 2026 at 02:39:09 UTC. Eligible roots were linked to an engineering project, used the recorded GPT-6.3 Astra model throughout and excluded children, forks and research sessions. We matched the previous panel, membership fingerprint and ordinal, decision count, timing and usage. The 25 development roots matched. Four of 26 later roots and two of 21 other-project roots did not. The comparison is conditional on the remaining 41 roots across 13 projects. Missing membership has no inferred cause. [Paper 90](../../pdf/90-correction-loops.pdf) and [the bounds in the numerical tables](RESULTS.md) give the consequences of allocating none or all of the missing mass to the exact windows.
 
@@ -113,6 +113,20 @@ Require one match by time and arguments before looking at directory, exit or his
 
 The controlled task declares a single required test. [The direct API comparison](returns/direct_trial.py) observes whether the first execution success already includes the delivered result, then compares against selecting the first success after that delivery. In the pending condition the test is released only after the first execution success or a bounded timeout. All 12 reached success first. The subsequent execution and follow-up request were observed without submitting another prompt. This intervention distinguishes one execution from a whole task. It does not estimate a natural timing distribution.
 
+### Foreground checks and outstanding jobs
+
+[The wait analysis](returns/cohort_wait.py) uses the same assistant and shell projections. At a user message or the other original breaks it clears outstanding jobs. It retains the history across a clean stop for the purpose of counting later completion notices. Run it on the fictional data in the preceding example with the command below.
+
+```sh
+python3 -ISB returns/cohort_wait.py "demo=$d/events.jsonl"
+```
+
+[The aggregate counts](results/concurrency.json) cover only the original 25 development and 41 comparison sessions. We used the same narrow check recogniser as in the earlier return study. A foreground exit requires an integer status with no true background flag. A running return needs a shell identifier and running status. The analysis records the absence of the background field separately from explicit false. An interval extends from the recorded tool start to tool completion. Positive overlap means a strict intersection of two such intervals, which can include client overhead. Several simultaneous starts may share a decision. Check-only adjacency requires two consecutive valid assistant decisions with one foreground check each and no intervening event. The wider measure allows other tools and checks in each decision. Neither establishes independence or the permission to combine tests.
+
+For an omitted background flag, compare elapsed tool time against the timeout supplied by the agent or 120,000 ms when omitted. Count absolute differences up to 1,000 ms. This descriptive test does not assign a mechanism to a historical transition. The pinned client's timeout description motivated the default. The archives can include other clients. No correction for machine sleep was applied to this comparison. A synthetic completion must match the recorded identifier and carry an integer exit before a break. A missing completion within this stretch cannot establish that the caller dropped it.
+
+[Required](returns/required.py) is a small observer for known required calls in a trusted stream. A host binds each slot to exactly one successful shell tool response, including a response that only acknowledges a pending job. Pass *structured* metadata to `record`, followed by the corresponding delivered events from [Order](returns/inbox.py) to `deliver`. A completed failure is as informative as a pass. The observer withholds the set of exits on partial evidence. The job identity must be unique in the session. Invalidate both observers on discontinuity, loss of identity or contradictory events. Reject an incomplete state at a caller deadline. No change to a command, timeout or client lifecycle is made. A host still has to check whether the reply conveys both results and whether the right versions were checked. The aggregate analysis cannot replay this protocol from the historical records.
+
 ## Optional client runs
 
 The following drivers start a specific macOS OpenCode 2.6.7 executable on `PATH`. The expected SHA-256 is `c9590fb67689521185e5f7d640c34ac40a7bde4a4cd5bc11aefb5c73d78e2edc`. The drivers depend on the [host controls](../agent-actions/host/), including `sandbox-exec`, the loopback policy, a temporary project and an isolated profile. The Python checks use `/opt/homebrew/bin/python3`. Keep the sibling directories intact. The drivers abort on missing controls. Use the archived records on other systems. Run from this directory with assertions enabled and a compatible local setup.
@@ -129,11 +143,12 @@ python3 -ISB returns/server_trial.py smoke
 python3 -ISB returns/pending_run.py smoke
 python3 -ISB returns/direct_trial.py smoke
 python3 -ISB returns/host_trial.py smoke
+python3 -ISB returns/pair_trial.py smoke
 ```
 
-The last driver also requires Caelum CLI 0.1.380 with digest `d4abe6656c9290cd4871c39e0f186305f1c6c93c093df50fc0093489b8a4b99b` on `PATH`. The server drivers use a fresh loopback service and a one-use password. They never attach to an existing server. The Caelum comparison starts the terminal command with the OpenCode provider and an invented prompt. It preserves automatic naming. None of the drivers requires a provider key. On incompatible hosts the recorded results and offline tests remain usable.
+The last two drivers also require Caelum CLI 0.1.380 with digest `d4abe6656c9290cd4871c39e0f186305f1c6c93c093df50fc0093489b8a4b99b` on `PATH`. The server drivers use a fresh loopback service and a one-use password. They never attach to an existing server. The Caelum comparison starts the terminal command with the OpenCode provider and an invented prompt. It preserves automatic naming. None of the drivers requires a provider key. On incompatible hosts the recorded results and offline tests remain usable.
 
-Omit `smoke` for the measured designs and redirect each JSONL capture to a separate file outside the supplement. Do not overwrite the archived results. New timings, byte counts and process behaviour can vary. The receiver scripts the next tool calls and normal stop. All fixtures are invented. The host commands supplied to the client are fixed by the drivers. Real engineering sessions are never replayed into the client.
+For the two-test driver, replace `smoke` with `short` and then `long` for the full schedules. The four long controls take about eight minutes together. For the other drivers, omit `smoke` for the measured designs and redirect each JSONL capture to a separate file outside the supplement. Do not overwrite the archived results. New timings, byte counts and process behaviour can vary. The receiver scripts the next tool calls and normal stop. All fixtures are invented. The host commands supplied to the client are fixed by the drivers. Real engineering sessions are never replayed into the client.
 
 | Trial records | Runs | Controls |
 | --- | ---: | --- |
@@ -148,12 +163,19 @@ Omit `smoke` for the measured designs and redirect each JSONL capture to a separ
 | [Delayed attached jobs](results/pending.jsonl) | 12 | The gate can open after command exit or on a bounded delay. All 12 commands remained open until the delay elapsed. |
 | [Direct prompts](results/direct.jsonl) | 24 | One prompt per server, no CLI consumer. Vary two verdicts, two response modes, two release orders and three delays. |
 | [Terminal caller](results/host.jsonl) | 48 | Two blocks, two verdicts, three delays and four conditions. Compare the foreground, earlier and later background results in Caelum and a later result in native OpenCode. |
+| [Paired tests](results/pairs.jsonl) | 52 | Six short conditions on both test orders and both failure locations in two blocks, then four long controls. |
 
 The first three series use the producer’s exit and completion as ground truth. [Bash pipeline status](https://man7.org/linux/man-pages/man1/bash.1.html) and [grep exit status](https://www.man7.org/linux/man-pages/man1/grep.1.html) explain why a filter can change the interpretation. [The display tests](tests/test_display.py) also exercise the bounded reader across byte and line boundaries.
 
 The two-file series extends a pilot with a split read where a different intermediate version also passed. We retained it and added the stronger case in which every complete state fails before running the three blocks. [The schedule table](editions/plan.py) specifies the order independently of [the isolated driver](editions/client.py). The receipt is trusted only within this controlled checker. A job writing its own claims into a working directory would supply insufficient evidence in a real project. Relevant precedents include [atomic snapshots](https://doi.org/10.1145/153724.153741) and [Bazel’s discussion of changing build inputs](https://bazel.build/versions/7.3.0/remote/caching?hl=en).
 
 [The terminal experiment](returns/host_trial.py) makes a real Python child exit with the test outcome. The receiver reads an explicit status marker from the tool return before reporting the verdict. It never predicts the answer from the opening read. The signal `submitted` represents an acknowledgement with a stop reason. The runner announces readiness before waiting for the gate. In the early condition the delay holds the reply after test completion. In the other three arms it holds the test after readiness. Signed time is command exit observed after draining output minus gate release, in microseconds. The driver records the presence of the child return at exit and a second time one second after joining the gate thread. Missing results by this deadline remain unresolved. The comparison covers the installed terminal CLI only. It cannot establish a desktop defect or identify the exact process shutdown path.
+
+[The two-test driver](returns/pair_trial.py) requests a plan read, two independent Python tests and one report. One test passes and the other fails. Each runner records a start, waits its assigned time, runs a real unittest as a child, records an exit and end, then prints a distinct marker. The scripted receiver reads markers only from tool results or synthetic user notices and validates them against those exit records. The first tool response can be a running receipt. The command is scored on printing the two correct verdicts together. An acknowledgement alone fails. At client return the driver reads any available markers. It records missing starts or ends as unknown. This protocol does not establish whether any unobserved child later ran.
+
+The first pilot assumed that a background runner would have started by the time the terminal returned. An absent marker invalidated that assumption. In a second pilot we recorded missing markers and checked both stored tool outcomes directly. Neither pilot contributes to the 52 measured runs. For the short series, the unit hold is 250 ms and the pack hold is 1,200 ms. The order of the two requested tests and the location of the failure vary independently. Each of six conditions appears in the four cells, then the complete order is reversed. For the 124 s pack hold, the two cells swap order and failure together, and reverse the order of default and longer waits. Those controls are separate from the short comparison. All holds precede the real child test. Keep the elapsed time of an incomplete answer separate from the time to receive a valid pair.
+
+[The pair scorer](returns/score_pairs.py) checks the schedules, coverage per request, observed exits, intervals and correspondence with the other archive tables. Times are microseconds from command launch. Each runner interval is censored at command return when no end is observed. The overlap is missing when either start is missing. The fields `first_return_us` and `task_us` measure the gaps between arrivals of task requests 2 and 3 and of the first and last task requests respectively. The total time includes client startup and output draining. Data volume counts encoded task request bodies, with title requests counted separately. No token billing estimate follows. The [synthetic tests](tests/test_concurrency.py) check ambiguous receipts, duplicate jobs, unrelated completions, foreground overlap and interruption boundaries.
 
 [The offline scorer](returns/score_delivery.py) checks all stored schedules, record counts, identities of shared conditions, outcomes and arithmetic. [Tests](tests/test_delivery.py) cover absent and contradictory evidence, repeated job identities, clock sensitivity, the timing union, report boundaries, intervening edits, provisional stops and explicit waits. The drivers print only projected records of invented cases. No prompt, private build identifier or job record from an engineering session is distributed.
 

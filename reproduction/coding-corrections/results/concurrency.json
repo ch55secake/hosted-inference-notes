@@ -1,0 +1,196 @@
+{
+ "dev": {
+  "absent_running": {
+   "after_stop": 0,
+   "clocked": 27,
+   "configured": 27,
+   "default": 0,
+   "done": 14,
+   "failed": 9,
+   "n": 27,
+   "near": 23,
+   "near_configured": 23,
+   "near_default": 0,
+   "notice": 14,
+   "pending_at_stop": 12,
+   "projects": 1,
+   "sessions": 12,
+   "short": 8,
+   "valid": 27
+  },
+  "explicit_running": {
+   "after_stop": 2,
+   "clocked": 71,
+   "configured": 42,
+   "default": 29,
+   "done": 54,
+   "failed": 29,
+   "n": 71,
+   "near": 0,
+   "near_configured": 0,
+   "near_default": 0,
+   "notice": 54,
+   "pending_at_stop": 14,
+   "projects": 1,
+   "sessions": 18,
+   "short": 0,
+   "valid": 71
+  },
+  "multiple": {
+   "n": 3,
+   "projects": 1,
+   "sessions": 3
+  },
+  "receipts": {
+   "absent_exit": 127,
+   "absent_running": 27,
+   "explicit_running": 71,
+   "projects": 1,
+   "sessions": 24
+  },
+  "running": {
+   "after_stop": 2,
+   "clocked": 98,
+   "configured": 69,
+   "default": 29,
+   "done": 68,
+   "failed": 38,
+   "n": 98,
+   "near": 23,
+   "near_configured": 23,
+   "near_default": 0,
+   "notice": 68,
+   "pending_at_stop": 26,
+   "projects": 1,
+   "sessions": 23,
+   "short": 8,
+   "valid": 98
+  },
+  "steps": {
+   "adjacent": 0,
+   "adjacent_any": 8,
+   "check": 222,
+   "clocked": 0,
+   "mixed": 0,
+   "ms": 77585560,
+   "multiple": 3,
+   "multiple_ms": 25781,
+   "multiple_only": 0,
+   "n": 3479,
+   "overlapping": 0,
+   "projects": 1,
+   "sessions": 25,
+   "solo": 18,
+   "stops": 260,
+   "two_exit": 0,
+   "two_running": 3
+  },
+  "two_running": {
+   "n": 3,
+   "projects": 1,
+   "sessions": 3
+  }
+ },
+ "reserved": {
+  "absent_running": {
+   "after_stop": 0,
+   "clocked": 16,
+   "configured": 12,
+   "default": 4,
+   "done": 14,
+   "failed": 3,
+   "n": 16,
+   "near": 14,
+   "near_configured": 10,
+   "near_default": 4,
+   "notice": 14,
+   "pending_at_stop": 2,
+   "projects": 5,
+   "sessions": 6,
+   "short": 7,
+   "valid": 16
+  },
+  "explicit_running": {
+   "after_stop": 2,
+   "clocked": 189,
+   "configured": 118,
+   "default": 71,
+   "done": 157,
+   "failed": 54,
+   "n": 189,
+   "near": 0,
+   "near_configured": 0,
+   "near_default": 0,
+   "notice": 157,
+   "pending_at_stop": 9,
+   "projects": 6,
+   "sessions": 22,
+   "short": 0,
+   "valid": 189
+  },
+  "multiple": {
+   "n": 37,
+   "projects": 4,
+   "sessions": 4
+  },
+  "overlapping": {
+   "n": 30,
+   "projects": 4,
+   "sessions": 4
+  },
+  "receipts": {
+   "absent_exit": 387,
+   "absent_running": 16,
+   "explicit_running": 189,
+   "projects": 11,
+   "sessions": 31
+  },
+  "running": {
+   "after_stop": 2,
+   "clocked": 205,
+   "configured": 130,
+   "default": 75,
+   "done": 171,
+   "failed": 57,
+   "n": 205,
+   "near": 14,
+   "near_configured": 10,
+   "near_default": 4,
+   "notice": 171,
+   "pending_at_stop": 11,
+   "projects": 7,
+   "sessions": 23,
+   "short": 7,
+   "valid": 205
+  },
+  "steps": {
+   "adjacent": 0,
+   "adjacent_any": 61,
+   "check": 544,
+   "clocked": 30,
+   "mixed": 4,
+   "ms": 250992593,
+   "multiple": 37,
+   "multiple_ms": 830534,
+   "multiple_only": 3,
+   "n": 9545,
+   "overlapping": 30,
+   "projects": 13,
+   "sessions": 41,
+   "solo": 42,
+   "stops": 445,
+   "two_exit": 30,
+   "two_running": 4
+  },
+  "two_exit": {
+   "n": 30,
+   "projects": 4,
+   "sessions": 4
+  },
+  "two_running": {
+   "n": 4,
+   "projects": 1,
+   "sessions": 1
+  }
+ }
+}

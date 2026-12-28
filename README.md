@@ -2,13 +2,13 @@
 
 **[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 91 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 92 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
-| [Coding corrections](pdf/coding-corrections.pdf) | 10 | 56 |
+| [Coding corrections](pdf/coding-corrections.pdf) | 11 | 62 |
 | [Earlier edits](pdf/earlier-edits.pdf) | 7 | 50 |
 | [Coding investigations](pdf/investigations.pdf) | 3 | 34 |
 | [Agent actions](pdf/agent-actions.pdf) | 14 | 94 |
@@ -18,7 +18,7 @@ When does another model call help a coding agent produce a better patch? These 9
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The nine volumes contain 685 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The nine volumes contain 691 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
 [Reproduction guide](reproduction/README.md) · [Coding corrections explorer](reproduction/coding-corrections/explore.html) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html) · [Earlier edits explorer](reproduction/earlier-edits/explore.html)
 
@@ -26,6 +26,7 @@ Open the HTML files from a downloaded checkout to use the interactive comparison
 
 ## Where to start
 
+- [When two required checks share a turn](pdf/99-two-checks.pdf) — Requesting two independent tests together saved one task request in each of eight short comparisons. In two longer controls the default foreground wait expired before the second verdict. [Compare the waits](reproduction/coding-corrections/explore.html#paired).
 - [A terminal can return before a required test starts](pdf/98-required-check.pdf) — In scripted Caelum CLI trials, a stop with a pending check returned 0 of 12 verdicts. The foreground path returned 12 of 12 at the same task and title request counts. [Compare the commands](reproduction/coding-corrections/explore.html#verdict).
 - [Which version did a background check test?](pdf/95-background-results.pdf) — A check passed on two values that never coexisted. Every complete version failed. [Move the reads](reproduction/coding-corrections/explore.html#versions) or [run the example](reproduction/coding-corrections/editions/demo.py).
 - [Keeping a test’s exit when shortening its output](pdf/93-check-status.pdf) — In an isolated OpenCode client, an ordinary pipeline finished the suite and returned the correct status on 6 of 16 trials. A [bounded reader](reproduction/coding-corrections/checks/window.py) did so on all 16. [Compare the views](reproduction/coding-corrections/explore.html#checks).
@@ -60,7 +61,9 @@ Independent [build timings](reproduction/coding-corrections/explore.html#deliver
 
 One prompt can end a step, finish an execution and still have a required result outstanding. In 24 direct OpenCode prompts the first execution success followed the required result in 12. [Tracking the job through delivery](reproduction/coding-corrections/returns/inbox.py) located the intended completion in all 24. A separate [terminal comparison](pdf/98-required-check.pdf) tests the installed Caelum CLI 0.1.380 and OpenCode 2.6.7 with a real Python test. It covers a deliberately scripted stop and leaves the frequency of that behaviour in live work open.
 
-The ten studies use existing OpenCode, Longtail-SWE and Terminal-Bench records and 509 isolated client runs with scripted responses. The [review timing experiment](reproduction/coding-corrections/explore.html#review) also considers when to prepare a reversible diff. There is no measured 10% task-level speedup.
+Two independent foreground checks can run concurrently. In eight short comparisons, issuing both together reduced task requests from 32 to 24 while preserving all eight title requests. In [paper 99](pdf/99-two-checks.pdf), one runner waited 124 seconds. The default foreground wait expired in both long controls, leaving the CLI with a running job. The [required result observer](reproduction/coding-corrections/returns/required.py) follows structured returns for an explicit set of checks. Across the 41 sessions, we found no consecutive decisions where each ran just one foreground check and no other tools. This leaves little direct evidence for a general batching speedup.
+
+The eleven studies use existing OpenCode, Longtail-SWE and Terminal-Bench records and 561 isolated client runs with scripted responses. The [review timing experiment](reproduction/coding-corrections/explore.html#review) also considers when to prepare a reversible diff. The experiments have yet to establish a 10% speedup across full engineering tasks.
 
 [Explore the measurements](reproduction/coding-corrections/explore.html) · [Tables](reproduction/coding-corrections/RESULTS.md) · [Reproduction tools](reproduction/coding-corrections/README.md) · [Evidence and limits](reproduction/coding-corrections/EVIDENCE.md)
 
@@ -76,6 +79,7 @@ The ten studies use existing OpenCode, Longtail-SWE and Terminal-Bench records a
 | 96 | [Did the Build Finish Before the Edit?](pdf/96-build-delivery.pdf) | 5 |
 | 97 | [Is the First Stop the End of a Coding Run?](pdf/97-first-stop.pdf) | 6 |
 | 98 | [When a Successful Agent Command Leaves a Test Unresolved](pdf/98-required-check.pdf) | 5 |
+| 99 | [When Two Required Checks Share a Turn](pdf/99-two-checks.pdf) | 6 |
 
 ## Earlier edits
 

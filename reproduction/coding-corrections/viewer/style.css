@@ -236,3 +236,11 @@ footer span:last-child { margin-left:auto }
  nav { grid-template-columns:repeat(2,1fr) }
  nav a { padding:6px 0 5px }
 }
+.track-label { display:flex; justify-content:space-between; gap:6px 12px; align-items:baseline; flex-wrap:wrap; margin-top:24px; font:14px/1.4 var(--mono) }
+.track-label b { font:600 16px/1.4 var(--sans, sans-serif) }
+.test-track { background:#e4e9e1; height:14px; border-radius:3px; margin:7px 0 16px; overflow:hidden }
+.test-track i { display:block; height:100%; min-width:1px; background:var(--teal) }
+.test-track .failure { background:#ac4e2b }
+.test-track .pending { background:repeating-linear-gradient(-45deg,#ae6328,#ae6328 5px,#eed5a4 5px,#eed5a4 10px) }
+#pair-span { margin-top:24px }
+#pair-output .term { min-height:2.7em }

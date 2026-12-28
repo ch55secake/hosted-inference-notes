@@ -144,6 +144,13 @@ def calculate():
     }
     return dict(
         delivery=t.delivery.compact(d),
+        two=dict(
+            labels=t.score_pairs.LABELS,
+            archive=d["concurrency"]["reserved"],
+            records=[
+                r | dict(arm=t.score_pairs.key(r)) for r in t.score_pairs.members()
+            ],
+        ),
         cases=cases,
         scores=scores,
         rules=t.edition_score.LABELS,

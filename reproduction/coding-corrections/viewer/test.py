@@ -128,6 +128,44 @@ def run(page, folder):
     for key, a in d["exposure"].items():
         choose("field-panel", key)
         assert text("cross").startswith(f"{a['overlap_zero']['n']} of {a['zero']['n']}")
+    tab("paired")
+    layout("paired")
+    trials = t.score_pairs.members()
+    visited = 0
+    for hold in [124000, 1200]:
+        choose("pair-hold", hold)
+        records = [q for q in trials if q["hold"] == hold]
+        keys = {t.score_pairs.key(r) for r in records}
+        assert set(grid("pair-table")) == keys
+        for key in sorted(keys):
+            choose("pair-mode", key)
+            rows = [q for q in records if t.score_pairs.key(q) == key]
+            account = grid("pair-table")[key]
+            assert list(map(int, account[:4])) == [len(rows)] + [
+                sum(r[col] for r in rows) for col in ("shown", "requests", "titles")
+            ]
+            assert (
+                page.locator("#pair-table tr.strong").get_attribute("data-key") == key
+            )
+            for i, r in enumerate(rows):
+                choose("pair-run", i)
+                observed = text("pair-output")
+                assert ("acknowledgement only" in observed) == (not r["shown"])
+                assert " → ".join(map(str, r["coverage"])) in observed
+                assert ("running" in observed) == ("running" in r["receipts"])
+                if r["shown"]:
+                    assert ("pack failed" in observed) == bool(r["slow_exit"])
+                    assert ("unit failed" in observed) != bool(r["slow_exit"])
+                assert page.locator("#pair-bars .test-track").count() == sum(
+                    k is not None for k in r["starts_us"]
+                )
+                assert (
+                    "observed overlap" in text("pair-span")
+                    and "no observed" not in text("pair-span")
+                ) == ((r["overlap_us"] or 0) > 0)
+                visited += 1
+    assert visited == len(trials) == 52
+    layout("paired")
     tab("verdict")
     layout("verdict")
     actual = t.rows("host")
@@ -324,7 +362,7 @@ def run(page, folder):
         "e=>!/NaN|undefined|Infinity/.test(e.textContent.split('\"use strict\"')[0])"
     )
     print(
-        f"{reads} read orders, {views} trial filters, 60 window views, 14 clock settings, 64 review settings, 6 attempt pairs, 48 terminal filters, 2 server schedules, 48 build filters and 15 widths on each of 8 pages."
+        f"{reads} read orders, {views} trial filters, 60 window views, 14 clock settings, 64 review settings, 6 attempt pairs, 48 terminal filters, 2 server schedules, 48 build filters, 52 two-test cases and 15 widths on each of 9 pages."
     )
 
 

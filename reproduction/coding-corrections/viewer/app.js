@@ -328,3 +328,52 @@ change("strength build-panel buffer-ms",delivery);
 verdict();
 api();
 delivery();
+const pairRows = () => D.two.records.filter(r=>r.hold===Number(value("pair-hold")));
+const pairSubset = () => pairRows().filter(r=>r.arm===value("pair-mode"));
+const asSeconds = v => (v/1000000).toFixed(3)+" s";
+const outcome = code => code===1?"failed":code===0?"passed":"pending";
+function loadPairModes(){
+  const modes=new Set(pairRows().map(r=>r.arm));
+  options("pair-mode",Object.fromEntries(entries(D.two.labels).filter(([k])=>modes.has(k))),"default");
+  loadPairCases();
+}
+function loadPairCases(){
+  const records=pairSubset();
+  const cells=records.map((r,i)=>[String(i),(r.slow_exit?"Pack fails":"Unit fails")+" · "+(r.reverse?"pack":"unit")+" first"+(records.length>2?" · "+(i<4?"A":"B"):"")]);
+  options("pair-run",Object.fromEntries(cells),"0");
+  drawPair();
+}
+function drawPair(){
+  const record=pairSubset()[Number(value("pair-run"))], s=record;
+  const tracks=["Unit","Pack"].map((label,i)=>{
+    const start=s.starts_us[i], end=s.ends_us[i];
+    if(start===null)return '<div class="track-label"><b>'+label+'</b>Start unobserved</div>';
+    const color=end===null?"pending":s.exits[i]?"failure":"";
+    const w=100*((end===null?s.total_us:end)-start)/s.total_us;
+    const range=asSeconds(start)+" → "+(end===null?"exit":asSeconds(end));
+    return '<div class="track-label"><b>'+label+'</b><span>'+range+'</span></div>'+
+      '<div class="test-track" aria-hidden="true"><i class="'+color+'" style="margin-left:'+100*start/s.total_us+'%;width:'+w+'%"></i></div>';
+  });
+  write("pair-bars",tracks.join(""));
+  const overlap=s.overlap_us===null?"Overlap unknown":s.overlap_us>0?asSeconds(s.overlap_us)+" observed overlap":"No observed overlap";
+  say("pair-span",overlap+". The command returned after "+asSeconds(s.total_us)+".");
+  const tool=k=>s.receipts[k]==="running"?"running":outcome(s.receipts[k]);
+  const reply=s.shown?"Unit "+outcome(s.exits[0])+" / pack "+outcome(s.exits[1]):"Acknowledgement only";
+  const part=(k,v)=>'<div class="pair"><span>'+k+'</span><strong>'+v+'</strong></div>';
+  write("pair-output",'<div class="eyebrow">Terminal outcome</div><div class="term">'+reply+'</div>'+
+    part("Tool returns",tool(0)+" / "+tool(1))+part("Results seen per request",s.coverage.join(" → "))+part("Task + title requests",s.requests+" + "+s.titles));
+  const info=entries(D.two.labels).flatMap(([k,n])=>{
+    const q=pairRows().filter(z=>z.arm===k);
+    return q.length?[[k,n,q.length,amount(q,"shown"),amount(q,"requests"),amount(q,"titles"),asSeconds(middle(q.map(z=>z.total_us)))]]:[];
+  });
+  write("pair-table",table("All command variants at this delay",["Client and wait","Runs","Correct pairs","Task calls","Titles","Median time"],info,s.arm));
+  const prompt=s.arm==="serial"?"The two tests used separate task requests.":s.arm==="native"?"OpenCode kept the command open to receive the outstanding result.":s.arm==="async_"?"The agent requested background execution for both tests.":s.receipts.includes("running")?"A foreground wait expired. The returned job still needed a result.":"The two test outcomes arrived in the same task request.";
+  say("pair-lesson",prompt+" "+(s.shown?"The terminal included the failed test in its answer.":"The terminal returned without both requested verdicts."));
+}
+const frame=D.two.archive;
+say("pair-field",frame.steps.overlapping+" of "+frame.steps.two_exit+" decisions with multiple foreground checks had overlapping tool times. "+frame.absent_running.n+" checks returned as running with no background flag. "+frame.absent_running.near+" of those returned within one second of the specified or default wait.");
+options("pair-hold",{"1200":"1.2 seconds","124000":"124 seconds"},"124000");
+change("pair-hold",loadPairModes);
+change("pair-mode",loadPairCases);
+change("pair-run",drawPair);
+loadPairModes();

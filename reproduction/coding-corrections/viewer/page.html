@@ -16,7 +16,7 @@
   <a class="book" href="../../pdf/coding-corrections.pdf">Volume PDF <span aria-hidden="true">↗</span></a>
  </div>
  <nav aria-label="Studies">
-  <a href="#versions">Background checks</a><a href="#verdict">Terminal verdict</a><a href="#delivery">Build timing</a><a href="#checks">Tool output</a><a href="#loops">Rework</a><a href="#clocks">Sleep</a><a href="#review">Review timing</a><a href="#writing">Earlier edits</a>
+  <a href="#versions">Background checks</a><a href="#verdict">Terminal verdict</a><a href="#paired">Two checks</a><a href="#delivery">Build timing</a><a href="#checks">Tool output</a><a href="#loops">Rework</a><a href="#clocks">Sleep</a><a href="#review">Review timing</a><a href="#writing">Earlier edits</a>
  </nav>
 </header>
 <main id="study" tabindex="-1">
@@ -62,6 +62,39 @@
     <div id="cross" aria-live="polite"></div>
     <p class="note">Notice order alone cannot tell us when the check finished or which files it read. <a href="#delivery">Compare the independent build clock.</a></p>
    </article>
+  </div>
+ </section>
+<section id="paired" hidden>
+  <div class="kicker"><a href="../../pdf/99-two-checks.pdf">Paper 99 ↗</a>52 scripted runs · Two required tests</div>
+  <h1>Did both test results arrive?</h1>
+  <p class="intro">One test passes and the other fails. Compare running the tests in separate requests with asking for both at once. A foreground wait can expire while the slower test is still running.</p>
+  <div class="filters">
+    <label>Time before the pack test<select id="pair-hold"></select></label>
+    <label>Command and foreground wait<select id="pair-mode"></select></label>
+    <label>Recorded case<select id="pair-run"></select></label>
+  </div>
+  <div class="sheet experiment" aria-live="polite">
+    <div class="ledger">
+      <div class="eyebrow">Time from command launch</div>
+      <div id="pair-bars"></div>
+      <p id="pair-span" class="note"></p>
+    </div>
+    <div class="readout" id="pair-output"></div>
+  </div>
+  <div class="stack" id="pair-table"></div>
+  <p class="note">The highlighted row covers every case for that command and delay. Bars show the observed runner intervals, including the imposed wait. A missing end is drawn to command exit. The host may still have an outstanding job. A quick acknowledgement is an incomplete answer.</p>
+  <div class="duo">
+    <article>
+      <h2>What did the caller get?</h2>
+      <p id="pair-lesson"></p>
+      <p>These are local scripted replies with real Python tests. Times include command startup. Each run keeps session naming. No provider latency is simulated.</p>
+    </article>
+    <article class="field">
+      <div class="eyebrow">41 engineering sessions</div>
+      <h2>Does this happen in real work?</h2>
+      <p id="pair-field"></p>
+      <p>The records show overlapping tool intervals and background transitions. They cannot tell us whether a user needed both results or missed an answer.</p>
+    </article>
   </div>
  </section>
  <section id="verdict" hidden>

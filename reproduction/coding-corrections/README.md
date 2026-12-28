@@ -1,12 +1,14 @@
 # Coding corrections
 
-**ch55secake** · Hosted Inference Notes · Papers 89–98 · 28 December 2026
+**ch55secake** · Hosted Inference Notes · Papers 89–99 · 28 December 2026
 
-[Open the explorer](explore.html) · [Read the 56-page volume](../../pdf/coding-corrections.pdf) · [Browse the tables](RESULTS.md) · [Evidence and limits](EVIDENCE.md)
+[Open the explorer](explore.html) · [Read the 62-page volume](../../pdf/coding-corrections.pdf) · [Browse the tables](RESULTS.md) · [Evidence and limits](EVIDENCE.md)
+
+Two required tests can overlap even when both request the foreground. In [paper 99](../../pdf/99-two-checks.pdf), issuing two independent tests together used three task requests per run instead of four in eight short comparisons. The default wait expired for a slower test in both long controls. A caller that sees `running` still needs the job’s result. [Compare both tests](explore.html#paired) or [inspect the observer](returns/required.py).
 
 A request to run one Python test ended with “Check submitted.” The Caelum 0.1.380 terminal command exited before the test could proceed in **12 of 12** constructed background cases. Asking for that required check in the foreground delivered all 12 verdicts. Each arm used 36 task requests and 12 automatic title requests. [Compare the four conditions](explore.html#verdict) or [read paper 98](../../pdf/98-required-check.pdf). The receiver scripted the early stop. These runs do not measure its frequency with a live model or in the desktop application.
 
-A second example concerns what a passing test can prove. A program reads a price of 19. The agent edits the price, then the fee. The program reads the new fee of 1 and reports that the sum is 20. The three complete versions totalled **22, 21 and 19**. This happened in three isolated OpenCode clients with the same scheduled reads.
+Another example concerns what a passing test can prove. A program reads a price of 19. The agent edits the price, then the fee. The program reads the new fee of 1 and reports that the sum is 20. The three complete versions totalled **22, 21 and 19**. This happened in three isolated OpenCode clients with the same scheduled reads.
 
 [Paper 95](../../pdf/95-background-results.pdf) explains why a check can pass on inputs that never coexisted. In engineering sessions, 67 of 113 successful background notices arrived after another patch. [Paper 96](../../pdf/96-build-delivery.pdf) links 61 of those 67 to independent build records. The estimated end preceded the last patch by over a second in 36 cases. The archive cannot tell us how often an obsolete result reached the user.
 
@@ -15,6 +17,7 @@ A second example concerns what a passing test can prove. A program reads a price
 From this directory, check the recorded trial counts, replay an invented timing example or compare seven ways of attributing a result to the receiving version.
 
 ```sh
+python3 -ISB returns/score_pairs.py
 python3 -ISB returns/score_delivery.py
 python3 -ISB returns/demonstrate.py
 python3 -ISB editions/demo.py
@@ -23,7 +26,7 @@ python3 -ISB editions/score.py
 python3 -ISB verify.py
 ```
 
-The offline checks use Python 3.11 or newer on a Unix-like system with Bash, grep and sed. They need no model, account, client, network or Python package installation. Keep the adjacent [earlier-edits](../earlier-edits/README.md) directory for its existing parsers and test data. The verifier checks the file inventory, runs 57 tests in seven programs, checks the aggregate arithmetic and regenerates both the [tables](RESULTS.md) and the [standalone explorer](explore.html) in memory. Use `--no-manifest` when deliberately editing this copy.
+The offline checks use Python 3.11 or newer on a Unix-like system with Bash, grep and sed. They need no model, account, client, network or Python package installation. Keep the adjacent [earlier-edits](../earlier-edits/README.md) directory for its existing parsers and test data. The verifier checks the file inventory, runs 66 tests in eight programs, checks the aggregate arithmetic and regenerates both the [tables](RESULTS.md) and the [standalone explorer](explore.html) in memory. Use `--no-manifest` when deliberately editing this copy.
 
 Open `explore.html` locally in a browser. The page works offline. The relative paper links need the checkout or archive layout. Choose a price and fee to vary the read order. The page flags simulated schedules. The tables below the example always use the 45 recorded jobs. The [terminal view](explore.html#verdict) compares reported outcomes and request counts. [Build timing](explore.html#delivery) lets you vary the matching rule and clock margin. The other views change the command, session group, measurement, alarm, review rule or pair of attempts.
 
@@ -41,6 +44,7 @@ Open `explore.html` locally in a browser. The page works offline. The relative p
 | [96 · Delivery timing](../../pdf/96-build-delivery.pdf) | One of 150 corroborated build results had any intervening assistant decision created over a second after estimated finish. | Distinguish a late notice from a chance to include the result in an earlier request. |
 | [97 · First stop](../../pdf/97-first-stop.pdf) | On 24 direct prompts the first execution success followed delivery of the required job in 12 runs. Selecting the first success after delivery worked in 24. | Preserve the distinction between a stopped step, an execution and a task whose answer requires a particular job. |
 | [98 · Required check](../../pdf/98-required-check.pdf) | With an outstanding required test and a scripted stop, the Caelum CLI returned before gate release in all 12 cases. Foreground delivery printed every verdict. | Use a foreground launch when a finite check is the last dependency. Keep a host and subscription alive for required work that needs to overlap other activity. |
+| [99 · Two checks](../../pdf/99-two-checks.pdf) | With 124 seconds before the slow test, Caelum delivered neither complete pair at the default foreground wait. Both 150-second controls delivered both outcomes. | Track each required tool’s returned state. A foreground launch can produce a pending job. |
 
 These studies measure correctness on constructed interactions, opportunity in archived work and preparation time under specific rules. They do not demonstrate a 10% reduction in end-to-end engineering time. Several studies reuse the same decisions. Their percentages cannot be added.
 
@@ -58,6 +62,22 @@ The [Bash helper](checks/checked-lines.bash) shows a fixed number of matching li
 **Attributing a background result.** [Pending](editions/pending.py) observes launches, successful patches and notices. Reset at uncertain boundaries. A warning that an edit intervened is the strongest inference available from this observer. [Receipt](editions/receipt.py) needs a trusted host to identify the complete inputs actually consumed, including relevant configuration, dependencies and the check definition. It compares those identities against a coherent view at the time of use. Never infer this information from a process’s free text. Withhold attribution when the evidence is incomplete. Preserve both success and failure statuses.
 
 **Following a required result.** [Order](returns/inbox.py) observes the authenticated event stream of one session. Feed structured tool and inbox events from the start. Once the host has identified an explicitly required shell, its status progresses from `launched` to `queued` to `delivered`. The monitor also records whether a successful edit ran between enqueue and delivery. A disconnected observer must be discarded. Only a host with continuing access to the process can see later results. For a standalone OpenCode command, [Boundary](returns/finalize.py) picks a final marker from a fully read stream and a clean exit. Neither helper has authority to run a command or certify repository correctness.
+
+**Following two checks.** [Required](returns/required.py) binds the two slots below to host-selected shell calls. The example starts with two trusted tool responses. The host later passes a matching delivery from the continuous event stream. The failure remains visible in the result.
+
+```python
+from returns.required import Required
+from returns.inbox import Delivery
+
+required = Required(["unit", "pack"])
+required.record("unit", {"exit": 0})
+required.record("pack", {"status": "running", "shellID": "sample"})
+assert required.exits() is None
+required.deliver(Delivery("notice", "sample", 1, False))
+assert required.exits() == {"unit": 0, "pack": 1}
+```
+
+The constructed delivery illustrates the interface. With a real project, take it from [Order](returns/inbox.py), invalidate both observers on disconnect and keep a separate deadline. Neither observer verifies the final reply or establishes which version the tests checked.
 
 **Preparing a review.** [Review](answers/review.py) emits prepare, discard and ready actions tagged with a generation. The host owns invalidation, cancellation and the final check against a trusted version. The observer does no I/O. A text part can still be followed by another tool.
 
