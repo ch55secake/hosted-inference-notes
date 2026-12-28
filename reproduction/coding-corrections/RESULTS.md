@@ -1,0 +1,206 @@
+# Coding corrections in numbers
+
+[Research guide](README.md) · [Evidence](EVIDENCE.md) · [Interactive explorer](explore.html) · [Volume](../../pdf/coding-corrections.pdf)
+
+All percentages use the displayed frame. The clock sums cover decisions and can include overlap or machine sleep. A measured share of prior work is not a prediction of savings. Different screens can describe the same step.
+
+## 89 · Calls after the first apparent write
+
+Each row compares the attempt writing earlier with the one writing later on the same issue. Counts are signed totals. The first apparent write belongs to the second segment. The last column counts only later nonterminal positions after a recognised adverse check, with zero positions on unmarked attempts.
+
+| Model | Runs | Pairs | Before | From write | Total | Marked pairs alone | After signal |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Claude Opus 5.5 | 0 / 1 | 118 | -584 | 419 | -165 | 364 | 144 |
+| Claude Opus 5.5 | 0 / 2 | 113 | -558 | 411 | -147 | 168 | 31 |
+| Claude Opus 5.5 | 1 / 2 | 120 | -524 | 11 | -513 | 14 | 159 |
+| GPT-6.1 Sol | 0 / 1 | 107 | -245 | -7 | -252 | 71 | 95 |
+| GPT-6.1 Sol | 0 / 2 | 96 | -211 | -33 | -244 | 31 | 168 |
+| GPT-6.1 Sol | 1 / 2 | 97 | -204 | 230 | 26 | 44 | 6 |
+
+The comparison uses 144 issues across 92 repositories. Pairs share runs. Changing the landmark to a reported patch path is a retrospective diagnostic.
+
+## 90 · Rechecks on the same input
+
+A window starts at the failing check and ends just before the successful retry. The first edit and the final check remain outside it. The second row in each panel charges only decisions after the failure became observable.
+
+| Frame | Window | Decisions | Seconds | Time | Generation | Fresh input |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| strict | Identical input | 9 | 95.093 | 0.04% | 0.02% | 0.02% |
+| strict | After the result | 6 | 36.881 | 0.01% | 0.01% | 0.01% |
+| strict | Repeated failure | 0 | 0.000 | 0.00% | 0.00% | 0.00% |
+| strict | Command and directory | 9 | 95.093 | 0.04% | 0.02% | 0.02% |
+| strict | Wider grammar | 9 | 95.093 | 0.04% | 0.02% | 0.02% |
+| strict | Any check passes | 23 | 355.819 | 0.14% | 0.20% | 0.13% |
+| strict | All shell commands | 99 | 1,517.394 | 0.60% | 0.78% | 0.41% |
+| strict | Entire remaining run | 312 | 5,805.079 | 2.31% | 2.77% | 1.25% |
+| notices | Identical input | 62 | 585.755 | 0.23% | 0.35% | 0.36% |
+| notices | After the result | 32 | 205.384 | 0.08% | 0.11% | 0.18% |
+| notices | Repeated failure | 0 | 0.000 | 0.00% | 0.00% | 0.00% |
+| notices | Command and directory | 111 | 1,496.188 | 0.60% | 0.82% | 0.82% |
+| notices | Wider grammar | 116 | 1,557.535 | 0.62% | 0.87% | 0.85% |
+| notices | Any check passes | 246 | 3,610.267 | 1.44% | 2.47% | 2.11% |
+| notices | All shell commands | 250 | 3,503.976 | 1.40% | 2.02% | 1.54% |
+| notices | Entire remaining run | 1,122 | 35,208.431 | 14.03% | 10.55% | 7.88% |
+
+The notices frame accepts a completion notice bound to an earlier asynchronous request. The strict frame breaks at every other event. Wider and all-shell rules use the command and working directory. Entire remaining runs need no successful recheck.
+
+| Panel | Sessions | Decisions | Check results | Nonzero | After edit | Closed | Time |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Comparison | 41 | 9,545 | 556 | 83 | 76 | 13 | 0.23% |
+| Later | 22 | 2,392 | 71 | 40 | 38 | 1 | 0.04% |
+| Other projects | 19 | 7,153 | 485 | 43 | 38 | 12 | 0.33% |
+| Development | 25 | 3,479 | 193 | 82 | 79 | 26 | 5.13% |
+| Mixed roots | 6 | 8,258 | 590 | 107 | 105 | 18 | 1.49% |
+| New | 3 | 222 | 14 | 7 | 7 | 2 | 8.78% |
+
+The comparison combines Later and Other projects. Six members of the prior 47-session comparison are missing. Only target-model stretches count in mixed roots.
+
+| Weight | Original | Missing | Observed exact | Lower | Upper | Needed from missing for 10% |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Decisions | 11,077 | 1,532 | 62 | 0.56% | 14.39% | 68.26% |
+| Elapsed ms | 280,292,307 | 29,299,714 | 585,755 | 0.21% | 10.66% | 93.66% |
+| Generated tokens | 5,362,987 | 890,413 | 15,616 | 0.29% | 16.89% | 58.48% |
+| Fresh input | 34,220,149 | 5,424,449 | 103,427 | 0.30% | 16.15% | 61.18% |
+
+The bounds allow none or all of the missing mass to be in exact windows. The last column divides the gap to one tenth of the original total by the missing weight. Values above 100% would be infeasible.
+
+## 91 · Apparent inactivity
+
+The same 9,545 decisions include 9,537 timed records. The capped clock limits every decision to one minute in both numerator and denominator.
+
+| Screen | Decisions | Time | Capped | Generation | Fresh input |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Returns to a version | 181 | 1.90% | 1.73% | 1.53% | 0.67% |
+| Clean patch changes | 5 | 0.01% | 0.02% | 0.02% | 0.01% |
+| All visible replies repeated | 10 | 0.02% | 0.03% | 0.01% | 0.02% |
+| Repeated native, stable and silent | 0 | 0.00% | 0.00% | 0.00% | 0.00% |
+| Every tool errored | 35 | 4.65% | 0.76% | 0.46% | 0.13% |
+| Patch with equal endpoints | 188 | 1.63% | 2.63% | 3.86% | 1.42% |
+| No text or tool | 43 | 12.08% | 1.15% | 0.00% | 0.00% |
+| Union of broad flags | 451 | 20.24% | 6.22% | 5.75% | 2.20% |
+| Union with exact corrections | 511 | 20.47% | 6.59% | 6.09% | 2.55% |
+| Reversals and repeats outside other flags | 185 | 1.88% | 1.68% | 1.44% | 0.65% |
+| Residual plus exact corrections | 246 | 2.11% | 2.05% | 1.79% | 1.01% |
+| Residual plus positions after the result | 216 | 1.96% | 1.81% | 1.55% | 0.83% |
+
+Equal tracked endpoints can conceal real changes. The residual removes empty, all-error and equal-endpoint patch decisions from the broad union. The last two rows add windows to that residual, charging shared positions once. These sets still include potentially useful observations.
+
+## 92 · A deadline on the stream
+
+The alarm starts at the first token and stops at dispatch or stream end. All alarms use a strict threshold. The lead is measured to stream end on transport failures.
+
+| Seconds | Transport | Other | Lead in seconds | Total time share |
+| --- | ---: | ---: | ---: | ---: |
+| 30 | 39 | 704 | 40,035.711 | 15.95% |
+| 60 | 39 | 128 | 38,865.711 | 15.48% |
+| 120 | 39 | 14 | 36,525.711 | 14.55% |
+| 180 | 39 | 5 | 34,185.711 | 13.62% |
+| 300 | 39 | 1 | 29,505.711 | 11.76% |
+| 450 | 39 | 1 | 23,655.711 | 9.42% |
+| 600 | 38 | 1 | 17,845.977 | 7.11% |
+| 900 | 38 | 1 | 6,445.977 | 2.57% |
+
+At 300 seconds the power record brackets 33 of 39 transport alarms. Six are unresolved. The short convention ends a sleep at the first recorded return. The extended convention continues to a full wake. A positive margin expands each exclusion at both ends.
+
+| Convention | Margin in ms | Covered | Still cross 300 s | Remaining seconds in coverage | Uncovered |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| extended | -2000 | 33 | 0 | 0.000 | 6 |
+| extended | 0 | 33 | 0 | 0.000 | 6 |
+| extended | 2000 | 33 | 0 | 0.000 | 6 |
+| short | -2000 | 33 | 0 | 0.000 | 6 |
+| short | 0 | 33 | 0 | 0.000 | 6 |
+| short | 2000 | 33 | 0 | 0.000 | 6 |
+
+A repeat extraction of the host history changed some background-wake classifications. Each row uses the same 41 sessions. A start counts only when the last transition was a background wake immediately following sleep.
+
+| Extraction | Durations | Matched | Starts | Transport | Normal | Normal before full wake |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| First | 828 | 824 | 171 | 33 | 138 | 137 |
+| Repeat | 826 | 823 | 164 | 32 | 132 | 131 |
+
+On the second extraction we required a unique positive duration agreeing exactly with the first return. The following sensitivity reduces each end of those exclusions. All figures refer to the same covered transport alarms.
+
+| Trim per end in ms | Covered | Alarm during sleep | Still eligible | Longest adjusted interval in seconds |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 33 | 33 | 0 | 61.734 |
+| 2000 | 33 | 33 | 0 | 69.734 |
+
+## 93 · Preserving a check’s outcome
+
+All 216 client tests are local, scripted and independent of model inference. Correct requires reaching the end and reporting the producer’s exit. Bounded views must also meet their display checks. The direct control requests the whole result once per suite. Each display method has separate head and tail cells in the first two series.
+
+| Series | Method | Trials | Finished | Exit agrees | Correct | Mean result bytes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Generated diagnostic | Plain pipeline | 24 | 18 | 8 | 6 | 405.5 |
+| Generated diagnostic | Pipefail | 24 | 18 | 18 | 18 | 415.8 |
+| Generated diagnostic | Full drain and pipefail | 24 | 24 | 24 | 24 | 414.2 |
+| Generated diagnostic | Capped reader | 24 | 24 | 24 | 24 | 414.2 |
+| Python unittest | Direct | 8 | 8 | 8 | 8 | 27,156.5 |
+| Python unittest | Plain pipeline | 16 | 10 | 8 | 6 | 476.0 |
+| Python unittest | Pipefail | 16 | 10 | 10 | 10 | 484.9 |
+| Python unittest | Full drain and pipefail | 16 | 16 | 16 | 16 | 482.5 |
+| Python unittest | Capped reader | 16 | 16 | 16 | 16 | 482.5 |
+| Filtered unittest | Plain pipeline | 12 | 8 | 6 | 4 | 261.5 |
+| Filtered unittest | Pipefail | 12 | 8 | 4 | 4 | 268.7 |
+| Filtered unittest | Full drain and pipefail | 12 | 12 | 8 | 8 | 265.8 |
+| Filtered unittest | Separate statuses | 12 | 12 | 12 | 12 | 265.8 |
+
+The search series uses a literal grep filter. Separate statuses allow an empty search to coexist with a successful check. One completion marker prevents credit for a lucky exit code after early termination.
+
+| Archive | Candidates | Adverse with success | Head or tail mention | After search | Simple shape | Adverse in simple |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Claude Opus 5.5 | 1,710 | 168 | 1,537 | 284 | 66 | 14 |
+| GPT-6.1 Sol | 1,381 | 141 | 388 | 3 | 0 | 0 |
+| Codex · GPT-6.3 Astra | 265 | 0 | 17 | 0 | 0 | 0 |
+| Claude Code · Opus 5.6 | 352 | 47 | 232 | 18 | 1 | 0 |
+| Claude Code · Sonnet 5.6 | 320 | 33 | 214 | 16 | 10 | 1 |
+| OpenCode comparison | 495 | 1 | 9 | 0 | 5 | 0 |
+
+Candidates meet the whole-command or producer screen. A candidate can contain several actions. A diagnostic beside success is a clue and cannot by itself establish a mistaken outcome.
+
+## 94 · Preparing a review
+
+The stricter version chain contains 1,170 changes and 83 eligible reports. Times use a stored-row proxy. The last column assumes a 250 ms job with 100 ms notification lag and sums the preparation that could overlap the response.
+
+| Rule | Started | Kept | Discarded | Median lead in ms | At least 250 ms | Overlap in ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| On the edit | 1170 | 83 | 1087 | 65,904 | 83 | 20750 |
+| First token | 1065 | 83 | 982 | 61,287 | 83 | 20750 |
+| Text row | 129 | 83 | 46 | 3,927 | 80 | 20209 |
+| Final label | 83 | 83 | 0 | 31 | 0 | 190 |
+| Wait 250 ms | 85 | 77 | 8 | 2,554 | 74 | 18775 |
+| 250 ms or label | 91 | 83 | 8 | 2,467 | 74 | 18775 |
+| 500 ms or label | 89 | 83 | 6 | 2,158 | 74 | 18313 |
+| 1 s or label | 87 | 83 | 4 | 1,547 | 66 | 16475 |
+| 2 s or label | 85 | 83 | 2 | 524 | 50 | 12903 |
+
+The 20 visibility trials and 18 observer pairs measure a scripted local client. Of 12 paced valid previews all were ready before the stop. Three further paced previews were withdrawn. The three unpaced leads include one late result.
+
+## 95 · Which version did a background check test?
+
+A crossing means at least one successful single native patch follows launch and precedes the linked notice. We lack historical read versions and process finish times. The last two columns count reports. A newer pass can be any recognised verification launched after the last intervening edit.
+
+| Panel | Linked | Passes | Crossing passes | Reports | With crossing pass | No newer pass |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Comparison | 169 | 113 | 67 | 445 | 40 | 16 |
+| Later | 47 | 16 | 12 | 43 | 10 | 3 |
+| Other projects | 122 | 97 | 55 | 402 | 30 | 13 |
+| Development | 66 | 28 | 22 | 260 | 15 | 6 |
+| Mixed roots | 204 | 137 | 65 | 283 | 22 | 9 |
+| New | 6 | 3 | 2 | 3 | 1 | 0 |
+
+The controlled study has 45 jobs in three blocks of 15 schedules. Of these, 24 read the receiving version and 21 read different inputs. Each rule is applied to these same jobs. Wrong means the accepted exit disagrees with the test on the receiving version.
+
+| Rule | Current accepted | Different accepted | Current withheld | Wrong | False pass |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Apply every exit | 24 | 21 | 0 | 18 | 12 |
+| Withhold all | 0 | 0 | 24 | 0 | 0 |
+| No edit | 9 | 0 | 15 | 0 | 0 |
+| No relevant edit | 12 | 0 | 12 | 0 | 0 |
+| Equal inputs at both ends | 15 | 3 | 9 | 3 | 0 |
+| Compare at output | 21 | 3 | 3 | 3 | 3 |
+| Compare at delivery | 21 | 0 | 3 | 0 | 0 |
+
+A trusted comparison at delivery withheld three current jobs without evidence of complete inputs. The recorded exit stays intact. These constructed schedules test attribution and provide no estimate of the prevalence of stale results.
+
+Codex assisted with research, analysis and writing.

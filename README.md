@@ -2,12 +2,13 @@
 
 **[ch55secake](https://github.com/ch55secake)** · 28 December 2026
 
-When does another model call help a coding agent produce a better patch? These 81 papers examine how agents read code, share context, choose edits and verify repairs.
+When does another model call help a coding agent produce a better patch? These 88 papers examine how agents read code, share context, choose edits and verify repairs.
 
 ## Collected volumes
 
 | Volume | Papers | Pages |
 | --- | ---: | ---: |
+| [Coding corrections](pdf/coding-corrections.pdf) | 7 | 40 |
 | [Earlier edits](pdf/earlier-edits.pdf) | 7 | 50 |
 | [Coding investigations](pdf/investigations.pdf) | 3 | 34 |
 | [Agent actions](pdf/agent-actions.pdf) | 14 | 94 |
@@ -17,14 +18,16 @@ When does another model call help a coding agent produce a better patch? These 8
 | [Edits and file views](pdf/edits-and-file-views.pdf) | 6 | 48 |
 | [Context and program repair](pdf/hosted-inference-notes.pdf) | 16 | 124 |
 
-The eight volumes contain 629 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
+The nine volumes contain 669 pages. Each volume has bookmarks for the papers and their sections. The original paper numbers are preserved so citations still match.
 
-[Reproduction guide](reproduction/README.md) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html) · [Earlier edits explorer](reproduction/earlier-edits/explore.html)
+[Reproduction guide](reproduction/README.md) · [Coding corrections explorer](reproduction/coding-corrections/explore.html) · [OpenCode explorer](reproduction/opencode/explore.html) · [Engineering explorer](reproduction/engineering/explore.html) · [Agent actions explorer](reproduction/agent-actions/explore.html) · [Coding investigations explorer](reproduction/investigations/explore.html) · [Earlier edits explorer](reproduction/earlier-edits/explore.html)
 
 Open the HTML files from a downloaded checkout to use the interactive comparisons offline.
 
 ## Where to start
 
+- [Which version did a background check test?](pdf/95-background-results.pdf) — A check passed on two values that never coexisted. Every complete version failed. [Move the reads](reproduction/coding-corrections/explore.html#versions) or [run the example](reproduction/coding-corrections/editions/demo.py).
+- [Keeping a test’s exit when shortening its output](pdf/93-check-status.pdf) — In an isolated OpenCode client, an ordinary pipeline finished the suite and returned the correct status on 6 of 16 trials. A [bounded reader](reproduction/coding-corrections/checks/window.py) did so on all 16. [Compare the views](reproduction/coding-corrections/explore.html#checks).
 - [Distinguishing a progress update from a final answer](pdf/88-answer-phase.pdf) — In 8,972 additional Astra decisions, scanning saved text phases caught all 330 reports with one false alert. Text alone gave 540 false alerts. [Try a withdrawal](reproduction/earlier-edits/explore.html#phase) or [run the offline observer](reproduction/earlier-edits/phase/README.md).
 - [Seeing the submitted patch early](pdf/87-patch-previews.pdf) — Of 774 supported submissions, 166 had all their file changes visible. The latest change per path recovered 164, at a cost of 1,305 assessable proposals. [Compare six rules](reproduction/earlier-edits/explore.html#preview).
 - [Can a check report an old result on a new file?](pdf/86-incremental-checks.pdf) — A two-file example on TypeScript 7.0.2 reproduced a known stale diagnostic, including false passes. The tested 7.1.2 build agreed with every fresh check. [Run the one-digit example](reproduction/earlier-edits/reuse/minimal.py) or [inspect the grid](reproduction/earlier-edits/explore.html#reuse).
@@ -43,6 +46,28 @@ Open the HTML files from a downloaded checkout to use the interactive comparison
 - [Finding the right code](pdf/43-location-transfer.pdf) — Across 72 Python repair attempts, a short list of likely source locations reduced host operations per passing repair by 14.44%. Reply bytes rose 3.25%.
 - [Keeping line numbers accurate](pdf/14-addresses.pdf) — When a tool hid the middle of a file, counting the omitted line breaks raised correctly placed insertions from 96 to 192 out of 192 probes.
 - [Deciding when to retry](pdf/34-retry-signals.pdf) — Retrying after a recent shell failure added one success across two replay studies and increased time per success by 10–11%.
+
+## Coding corrections
+
+The new comparison links 41 of 47 previous engineering sessions. In 9,545 decisions we found 13 sequences with a failed check, another edit and a successful retry on identical input. The positions after the agent received the failure occupied 0.08% of summed decision time. [Wider definitions](reproduction/coding-corrections/explore.html#loops) admit much more work, including ordinary inspections and intentional experiments.
+
+A broad search for apparent inactivity covered 20.24% of time. After separating empty decisions, all-error decisions and patches with equal tracked endpoints, the remaining reversals and repetitions accounted for 1.88%. A [five-minute alarm](reproduction/coding-corrections/explore.html#clocks) looked promising until we examined machine sleep. All 33 covered transport alarms disappeared on the adjusted clock. Six lacked coverage.
+
+Which result should the agent trust? Of 113 passing background notices, 67 arrived after another patch. The records establish order but cannot establish which files the program read. In 45 controlled jobs a trusted record of the inputs accepted 21 of 24 current results and none of 21 with different inputs. Three current jobs lacked sufficient evidence. An ordinary observer can [flag an intervening edit](reproduction/coding-corrections/editions/pending.py) without changing the exit.
+
+The seven studies use existing OpenCode, Longtail-SWE and Terminal-Bench records and 317 isolated client runs with scripted responses. The [review timing experiment](reproduction/coding-corrections/explore.html#review) also considers when to prepare a reversible diff. There is no measured 10% task-level speedup.
+
+[Explore the measurements](reproduction/coding-corrections/explore.html) · [Tables](reproduction/coding-corrections/RESULTS.md) · [Reproduction tools](reproduction/coding-corrections/README.md) · [Evidence and limits](reproduction/coding-corrections/EVIDENCE.md)
+
+| No. | Paper | Pages |
+| ---: | --- | ---: |
+| 89 | [What Accounts for the Calls after an Earlier Edit?](pdf/89-after-writing.pdf) | 6 |
+| 90 | [How Often Does a Coding Agent Repair a Failed Check?](pdf/90-correction-loops.pdf) | 6 |
+| 91 | [What Does an Unchanged Snapshot Tell Us?](pdf/91-unchanged-state.pdf) | 6 |
+| 92 | [When a Coding Agent Waits through Sleep](pdf/92-sleep-clocks.pdf) | 5 |
+| 93 | [Preserving the Outcome of a Check in a Short Tool Result](pdf/93-check-status.pdf) | 6 |
+| 94 | [When Should a Coding Agent Prepare a Review?](pdf/94-review-timing.pdf) | 5 |
+| 95 | [Which Version Did the Background Check Test?](pdf/95-background-results.pdf) | 6 |
 
 ## Earlier edits
 

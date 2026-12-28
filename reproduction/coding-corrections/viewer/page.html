@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@SCRIPT_HASH@@'; style-src 'sha256-@@STYLE_HASH@@' 'sha256-@@SYNC_HASH@@'; style-src-attr 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Coding corrections · Hosted Inference Notes</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="skip" href="#study">Skip to study</a>
+<header>
+ <div class="top">
+  <div class="brand"><svg width="31" height="30" viewBox="0 0 31 30" fill="none" aria-hidden="true"><path d="M2 22V7l10-4v15L2 22ZM16 22V7l10-4v15L16 22Z" stroke="currentColor" stroke-width="2.1"/><path d="M2 27h26" stroke="currentColor" stroke-width="2.1"/></svg>Hosted Inference Notes</div>
+  <div class="issue">Vol. 09 &nbsp; / &nbsp; Coding corrections</div>
+  <a class="book" href="../../pdf/coding-corrections.pdf">Volume PDF <span aria-hidden="true">↗</span></a>
+ </div>
+ <nav aria-label="Studies">
+  <a href="#versions">Background checks</a><a href="#checks">Tool output</a><a href="#loops">Rework</a><a href="#clocks">Sleep</a><a href="#review">Review timing</a><a href="#writing">Earlier edits</a>
+ </nav>
+</header>
+<main id="study" tabindex="-1">
+ <noscript>This explorer uses local JavaScript. Read the <a href="RESULTS.md">numerical tables</a> for the same findings.</noscript>
+ <section id="versions" hidden>
+  <div class="kicker"><a href="../../pdf/95-background-results.pdf">Paper 95 ↗</a>45 controlled jobs · OpenCode 2.6.7</div>
+  <h1>Which version did the check test?</h1>
+  <p class="intro">A check reads a price, then a fee. The agent can edit files between reads. A total of 20 passes.</p>
+  <div class="sheet">
+   <div class="toolbar">
+    <label>Schedule<select id="scenario"></select></label>
+    <div class="evidence" id="source-kind"></div>
+    <button type="button" class="reset" id="reset">Restore recorded reads</button>
+   </div>
+   <div class="experiment">
+    <div class="ledger">
+     <div class="eyebrow">Files on disk</div>
+     <table class="schedule">
+      <caption class="sr">File states in order. Choose the two values consumed by the check.</caption>
+      <thead><tr><th scope="col">Version</th><th scope="col">Price</th><th scope="col">Fee</th><th scope="col">Total</th></tr></thead>
+      <tbody id="states"></tbody>
+     </table>
+     <p id="gesture" class="note"></p>
+    </div>
+    <div class="readout" aria-live="polite" aria-atomic="true">
+     <div class="eyebrow">What the check read</div>
+     <div class="sum" id="seen"></div>
+     <div class="pair"><span>Returned exit</span><strong id="reported"></strong></div>
+     <div class="pair"><span>At delivery</span><strong id="expected"></strong></div>
+     <p id="reason"></p>
+    </div>
+   </div>
+  </div>
+  <div class="duo">
+   <article><h2>When should a result count?</h2>
+    <p class="note">All 45 recorded jobs. Of these, 24 read the current inputs and 21 read different inputs. Wrong counts accepted exits that disagree with a fresh check.</p>
+    <div class="stack" id="policies"></div>
+    <p class="note">The delivery rule needs trusted evidence of every input consumed. It withheld three current results without that evidence. The check’s original exit stays visible.</p>
+   </article>
+   <article class="field"><div class="eyebrow">Recorded engineering sessions</div>
+    <h2>How often did an edit intervene?</h2>
+    <label>Session group<select id="field-panel"></select></label>
+    <div id="cross" aria-live="polite"></div>
+    <p class="note">These records establish notice order. They cannot tell us when the process finished, which files it read or whether the report was wrong.</p>
+   </article>
+  </div>
+ </section>
+ <section id="checks" hidden>
+  <div class="kicker"><a href="../../pdf/93-check-status.pdf">Paper 93 ↗</a>216 controlled jobs · OpenCode 2.6.7</div>
+  <h1>Can a short result hide a failure?</h1>
+  <p class="intro">A display can finish before the test does. Compare the result that reached the next request with the expected exit and a marker written at the end of the suite.</p>
+  <div class="filters">
+   <label>Series<select id="suite"></select></label>
+   <label>Program<select id="case"></select></label>
+   <label id="length-label">Length<select id="length"></select></label>
+   <label><span id="side-label">View</span><select id="side"></select></label>
+  </div>
+  <div id="check-result" aria-live="polite"></div>
+  <div class="duo">
+   <article><h2>What counts as correct?</h2><p>The program must finish, its exit must reach the next request and the view must pass its display checks. A coincidental exit match after interruption earns no credit.</p></article>
+   <article><h2>Where does this apply?</h2><p>These are deliberately constructed jobs. Only five of 495 candidate checks in the engineering comparison fit the simple head or tail pattern. None had a flagged diagnostic beside a successful status.</p></article>
+  </div>
+ </section>
+ <section id="loops" hidden>
+  <div class="kicker"><a href="../../pdf/90-correction-loops.pdf">Paper 90 ↗</a><a href="../../pdf/91-unchanged-state.pdf">Paper 91 ↗</a>OpenCode · GPT-6.3 Astra</div>
+  <h1>How much work looks repeated?</h1>
+  <p class="intro">A correction window runs from a failed check up to a passing retry after another edit. An unchanged snapshot can also hide a real change outside the tracked directory.</p>
+  <div class="filters">
+   <label>Session group<select id="loop-panel"></select></label>
+   <label>Boundaries<select id="mode"><option value="notices">Accept linked notices</option><option value="strict">Assistant only</option></select></label>
+   <label>Measure<select id="weight"><option value="ms">Time</option><option value="n">Decisions</option><option value="capped">Time capped at 60 s</option><option value="generated">Generation</option><option value="fresh">Fresh input</option></select></label>
+  </div>
+  <div id="loop-result" aria-live="polite"></div>
+  <p class="note">Panels overlap. The comparison contains the later group and other projects. Six of the original 47 comparison sessions were unavailable. Mixed roots retain only stretches with the target model. The new group has just three sessions.</p>
+ </section>
+ <section id="clocks" hidden>
+  <div class="kicker"><a href="../../pdf/92-sleep-clocks.pdf">Paper 92 ↗</a>9,537 timed decisions · 41 sessions</div>
+  <h1>Was the machine awake?</h1>
+  <p class="intro">Start a timer at the first token. Sound an alarm if the interval to tool dispatch or stream end exceeds the selected limit. Raw lead measures time from the alarm to stream end on transport failures.</p>
+  <div class="filters"><label>Alarm threshold<select id="threshold"></select></label></div>
+  <div id="raw-clock" aria-live="polite"></div>
+  <div class="duo">
+   <article><h2>The 300-second power audit</h2>
+    <p>Power records were matched for the five-minute rule only. This comparison stays fixed when you vary the threshold above.</p>
+    <div class="filters"><label>End of sleep<select id="wake"><option value="short">First return</option><option value="extended">Full wake</option></select></label>
+    <label>Exclusion margin<select id="pad"><option value="-2000">−2 seconds</option><option value="0" selected>None</option><option value="2000">+2 seconds</option></select></label></div>
+    <div id="awake" aria-live="polite"></div>
+   </article>
+   <article class="field"><div class="eyebrow">Interpretation</div><h2>Overlap leaves cause open</h2>
+    <p>Machine sleep can consume the deadline while the client cannot act. The records cannot establish why the connection failed, whether the server kept working or what a retry would have cost.</p>
+    <p>A later extraction changed the number of starts classed as background wakes from 171 to 164. Requiring matching duration records and trimming two seconds from each end still left every covered alarm below the limit. The longest adjusted interval was 69.734 seconds.</p>
+   </article>
+  </div>
+ </section>
+ <section id="review" hidden>
+  <div class="kicker"><a href="../../pdf/94-review-timing.pdf">Paper 94 ↗</a>Recorded timing · reversible work</div>
+  <h1>When should a review begin?</h1>
+  <p class="intro">Try preparing a private diff before the reply finishes. Start early and some previews are thrown away. Wait for the final label and very little time may remain.</p>
+  <div class="filters">
+   <label>Session group<select id="review-panel"></select></label>
+   <label>Preparation time<select id="setup"></select></label>
+   <label>Notification lag<select id="lag"></select></label>
+  </div>
+  <div id="review-result" aria-live="polite"></div>
+  <div class="duo"><article><h2>Reading the timing model</h2><p>Overlap sums the smaller of preparation time and usable lead after notification lag, with zero credit for a negative lead. The median is measured before lag on retained previews. Row times approximate visibility.</p></article>
+  <article><h2>What ran live?</h2><p>In 18 scripted client pairs, 12 paced previews were ready before stop, three were withdrawn, and one of three unpaced previews finished late. This supports reversible preparation. There is no measured reduction in model latency.</p></article></div>
+ </section>
+ <section id="writing" hidden>
+  <div class="kicker"><a href="../../pdf/89-after-writing.pdf">Paper 89 ↗</a>Longtail-SWE · 144 test issues</div>
+  <h1>What follows an earlier edit?</h1>
+  <p class="intro">For each issue, compare two attempts that begin writing at different positions. A positive number means more calls in the earlier-writing attempt. The first apparent write is included in the second segment.</p>
+  <div class="filters">
+   <label>Model<select id="arm"></select></label>
+   <label>Attempt indices<select id="indices"></select></label>
+  </div>
+  <div id="writing-result" aria-live="polite"></div>
+  <p class="note">Attempt pairs share runs. Sorting on when writing starts can itself redistribute calls across segments. A result after a signal may include unrelated work. Neither count estimates the effect of forcing an earlier edit.</p>
+ </section>
+</main>
+<footer><span>ch55secake &nbsp; / &nbsp; 28 December 2026</span><a href="RESULTS.md">Tables</a><a href="EVIDENCE.md">Evidence</a><a href="README.md">Reproduce</a><span>Codex assisted with research, analysis and writing.</span></footer>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

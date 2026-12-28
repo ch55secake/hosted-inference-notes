@@ -1,0 +1,1026 @@
+{
+ "opus": {
+  "left": {
+   "all": {
+    "gap": {
+     "at_least": 7745,
+     "central": [
+      147,
+      408
+     ],
+     "expected_milli": 266753,
+     "observed": 168,
+     "sample_milli": 266868,
+     "sd_milli": 66249
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      60,
+      74
+     ],
+     "expected_milli": 66928,
+     "observed": 32,
+     "sample_milli": 66970,
+     "sd_milli": 3489
+    },
+    "samples": 8192
+   },
+   "check": {
+    "gap": {
+     "at_least": 4634,
+     "central": [
+      53,
+      283
+     ],
+     "expected_milli": 175591,
+     "observed": 168,
+     "sample_milli": 175158,
+     "sd_milli": 63378
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      42,
+      53
+     ],
+     "expected_milli": 47579,
+     "observed": 32,
+     "sample_milli": 47587,
+     "sd_milli": 2704
+    },
+    "samples": 8192
+   },
+   "counts": {
+    "all": {
+     "before": 380,
+     "early": 4601,
+     "early_tags": 52,
+     "early_tests": 494,
+     "gap": 411,
+     "late": 4190,
+     "late_tags": 66,
+     "late_tests": 505,
+     "n": 113,
+     "tail": 31,
+     "tail_a": 420,
+     "tail_b": 389
+    },
+    "both": {
+     "before": 25,
+     "early": 646,
+     "early_tags": 44,
+     "early_tests": 166,
+     "gap": 108,
+     "late": 538,
+     "late_tags": 45,
+     "late_tests": 147,
+     "n": 14,
+     "tail": 83,
+     "tail_a": 320,
+     "tail_b": 237
+    },
+    "common_none": {
+     "early": 3472,
+     "gap": 384,
+     "late": 3088,
+     "n": 101
+    },
+    "common_tag": {
+     "early": 231,
+     "gap": 32,
+     "late": 199,
+     "n": 8
+    },
+    "early": {
+     "before": -108,
+     "early": 187,
+     "early_tags": 8,
+     "early_tests": 59,
+     "gap": -8,
+     "late": 195,
+     "late_tags": 0,
+     "late_tests": 13,
+     "n": 5,
+     "tail": 100,
+     "tail_a": 100,
+     "tail_b": 0
+    },
+    "late": {
+     "before": 220,
+     "early": 519,
+     "early_tags": 0,
+     "early_tests": 33,
+     "gap": 68,
+     "late": 451,
+     "late_tags": 21,
+     "late_tests": 94,
+     "n": 13,
+     "tail": -152,
+     "tail_a": 0,
+     "tail_b": 152
+    },
+    "marked": {
+     "before": 137,
+     "early": 1352,
+     "early_tags": 52,
+     "early_tests": 258,
+     "gap": 168,
+     "late": 1184,
+     "late_tags": 66,
+     "late_tests": 254,
+     "n": 32,
+     "tail": 31,
+     "tail_a": 420,
+     "tail_b": 389
+    },
+    "neither": {
+     "before": 243,
+     "early": 3249,
+     "early_tags": 0,
+     "early_tests": 236,
+     "gap": 243,
+     "late": 3006,
+     "late_tags": 0,
+     "late_tests": 251,
+     "n": 81,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    },
+    "unmarked": {
+     "before": 243,
+     "early": 3249,
+     "early_tags": 0,
+     "early_tests": 236,
+     "gap": 243,
+     "late": 3006,
+     "late_tags": 0,
+     "late_tests": 251,
+     "n": 81,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    }
+   },
+   "other": {
+    "a_other": 1657,
+    "a_verb": 853,
+    "b_other": 1470,
+    "b_verb": 668
+   }
+  },
+  "primary": {
+   "all": {
+    "gap": {
+     "at_least": 1430,
+     "central": [
+      198,
+      418
+     ],
+     "expected_milli": 310363,
+     "observed": 364,
+     "sample_milli": 310487,
+     "sd_milli": 56250
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      61,
+      75
+     ],
+     "expected_milli": 68326,
+     "observed": 36,
+     "sample_milli": 68332,
+     "sd_milli": 3594
+    },
+    "samples": 8192
+   },
+   "check": {
+    "gap": {
+     "at_least": 13,
+     "central": [
+      133,
+      322
+     ],
+     "expected_milli": 222646,
+     "observed": 364,
+     "sample_milli": 222697,
+     "sd_milli": 48125
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      44,
+      55
+     ],
+     "expected_milli": 49694,
+     "observed": 36,
+     "sample_milli": 49673,
+     "sd_milli": 2850
+    },
+    "samples": 8192
+   },
+   "counts": {
+    "all": {
+     "before": 275,
+     "early": 4797,
+     "early_tags": 69,
+     "early_tests": 486,
+     "gap": 419,
+     "late": 4378,
+     "late_tags": 50,
+     "late_tests": 424,
+     "n": 118,
+     "tail": 144,
+     "tail_a": 504,
+     "tail_b": 360
+    },
+    "both": {
+     "before": 93,
+     "early": 577,
+     "early_tags": 36,
+     "early_tests": 111,
+     "gap": 126,
+     "late": 451,
+     "late_tags": 30,
+     "late_tests": 122,
+     "n": 13,
+     "tail": 33,
+     "tail_a": 248,
+     "tail_b": 215
+    },
+    "common_none": {
+     "early": 3596,
+     "gap": 321,
+     "late": 3275,
+     "n": 109
+    },
+    "common_tag": {
+     "early": 254,
+     "gap": 93,
+     "late": 161,
+     "n": 8
+    },
+    "early": {
+     "before": -99,
+     "early": 659,
+     "early_tags": 33,
+     "early_tests": 121,
+     "gap": 157,
+     "late": 502,
+     "late_tags": 0,
+     "late_tests": 42,
+     "n": 14,
+     "tail": 256,
+     "tail_a": 256,
+     "tail_b": 0
+    },
+    "late": {
+     "before": 226,
+     "early": 451,
+     "early_tags": 0,
+     "early_tests": 35,
+     "gap": 81,
+     "late": 370,
+     "late_tags": 20,
+     "late_tests": 68,
+     "n": 9,
+     "tail": -145,
+     "tail_a": 0,
+     "tail_b": 145
+    },
+    "marked": {
+     "before": 220,
+     "early": 1687,
+     "early_tags": 69,
+     "early_tests": 267,
+     "gap": 364,
+     "late": 1323,
+     "late_tags": 50,
+     "late_tests": 232,
+     "n": 36,
+     "tail": 144,
+     "tail_a": 504,
+     "tail_b": 360
+    },
+    "neither": {
+     "before": 55,
+     "early": 3110,
+     "early_tags": 0,
+     "early_tests": 219,
+     "gap": 55,
+     "late": 3055,
+     "late_tags": 0,
+     "late_tests": 192,
+     "n": 82,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    },
+    "unmarked": {
+     "before": 55,
+     "early": 3110,
+     "early_tags": 0,
+     "early_tests": 219,
+     "gap": 55,
+     "late": 3055,
+     "late_tags": 0,
+     "late_tests": 192,
+     "n": 82,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    }
+   },
+   "other": {
+    "a_other": 1732,
+    "a_verb": 851,
+    "b_other": 1519,
+    "b_verb": 702
+   }
+  },
+  "right": {
+   "all": {
+    "gap": {
+     "at_least": 4608,
+     "central": [
+      -98,
+      158
+     ],
+     "expected_milli": 25539,
+     "observed": 14,
+     "sample_milli": 24918,
+     "sd_milli": 64762
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      59,
+      72
+     ],
+     "expected_milli": 65629,
+     "observed": 33,
+     "sample_milli": 65616,
+     "sd_milli": 3524
+    },
+    "samples": 8192
+   },
+   "check": {
+    "gap": {
+     "at_least": 5526,
+     "central": [
+      -79,
+      152
+     ],
+     "expected_milli": 42821,
+     "observed": 14,
+     "sample_milli": 42814,
+     "sd_milli": 60484
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      42,
+      53
+     ],
+     "expected_milli": 47298,
+     "observed": 33,
+     "sample_milli": 47303,
+     "sd_milli": 2821
+    },
+    "samples": 8192
+   },
+   "counts": {
+    "all": {
+     "before": -148,
+     "early": 4411,
+     "early_tags": 54,
+     "early_tests": 456,
+     "gap": 11,
+     "late": 4400,
+     "late_tags": 56,
+     "late_tests": 486,
+     "n": 120,
+     "tail": 159,
+     "tail_a": 493,
+     "tail_b": 334
+    },
+    "both": {
+     "before": 28,
+     "early": 592,
+     "early_tags": 30,
+     "early_tests": 116,
+     "gap": 59,
+     "late": 533,
+     "late_tags": 35,
+     "late_tests": 139,
+     "n": 13,
+     "tail": 31,
+     "tail_a": 230,
+     "tail_b": 199
+    },
+    "common_none": {
+     "early": 3265,
+     "gap": 119,
+     "late": 3146,
+     "n": 105
+    },
+    "common_tag": {
+     "early": 192,
+     "gap": -100,
+     "late": 292,
+     "n": 10
+    },
+    "early": {
+     "before": -312,
+     "early": 539,
+     "early_tags": 24,
+     "early_tests": 91,
+     "gap": -49,
+     "late": 588,
+     "late_tags": 0,
+     "late_tests": 23,
+     "n": 10,
+     "tail": 263,
+     "tail_a": 263,
+     "tail_b": 0
+    },
+    "late": {
+     "before": 139,
+     "early": 338,
+     "early_tags": 0,
+     "early_tests": 61,
+     "gap": 4,
+     "late": 334,
+     "late_tags": 21,
+     "late_tests": 92,
+     "n": 10,
+     "tail": -135,
+     "tail_a": 0,
+     "tail_b": 135
+    },
+    "marked": {
+     "before": -145,
+     "early": 1469,
+     "early_tags": 54,
+     "early_tests": 268,
+     "gap": 14,
+     "late": 1455,
+     "late_tags": 56,
+     "late_tests": 254,
+     "n": 33,
+     "tail": 159,
+     "tail_a": 493,
+     "tail_b": 334
+    },
+    "neither": {
+     "before": -3,
+     "early": 2942,
+     "early_tags": 0,
+     "early_tests": 188,
+     "gap": -3,
+     "late": 2945,
+     "late_tags": 0,
+     "late_tests": 232,
+     "n": 87,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    },
+    "unmarked": {
+     "before": -3,
+     "early": 2942,
+     "early_tags": 0,
+     "early_tests": 188,
+     "gap": -3,
+     "late": 2945,
+     "late_tags": 0,
+     "late_tests": 232,
+     "n": 87,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    }
+   },
+   "other": {
+    "a_other": 1524,
+    "a_verb": 817,
+    "b_other": 1510,
+    "b_verb": 722
+   }
+  }
+ },
+ "sol": {
+  "left": {
+   "all": {
+    "gap": {
+     "at_least": 171,
+     "central": [
+      -95,
+      28
+     ],
+     "expected_milli": -35263,
+     "observed": 31,
+     "sample_milli": -35189,
+     "sd_milli": 31494
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      53,
+      66
+     ],
+     "expected_milli": 59590,
+     "observed": 31,
+     "sample_milli": 59587,
+     "sd_milli": 3187
+    },
+    "samples": 8192
+   },
+   "check": {
+    "gap": {
+     "at_least": 386,
+     "central": [
+      -27,
+      35
+     ],
+     "expected_milli": 4885,
+     "observed": 31,
+     "sample_milli": 4968,
+     "sd_milli": 15678
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      34,
+      41
+     ],
+     "expected_milli": 37557,
+     "observed": 31,
+     "sample_milli": 37561,
+     "sd_milli": 1977
+    },
+    "samples": 8192
+   },
+   "counts": {
+    "all": {
+     "before": -201,
+     "early": 2077,
+     "early_tags": 63,
+     "early_tests": 342,
+     "gap": -33,
+     "late": 2110,
+     "late_tags": 41,
+     "late_tests": 294,
+     "n": 96,
+     "tail": 168,
+     "tail_a": 349,
+     "tail_b": 181
+    },
+    "both": {
+     "before": 6,
+     "early": 242,
+     "early_tags": 32,
+     "early_tests": 107,
+     "gap": 50,
+     "late": 192,
+     "late_tags": 31,
+     "late_tests": 106,
+     "n": 11,
+     "tail": 44,
+     "tail_a": 150,
+     "tail_b": 106
+    },
+    "common_none": {
+     "early": 1132,
+     "gap": -69,
+     "late": 1201,
+     "n": 71
+    },
+    "common_tag": {
+     "early": 177,
+     "gap": 8,
+     "late": 169,
+     "n": 16
+    },
+    "early": {
+     "before": -206,
+     "early": 263,
+     "early_tags": 31,
+     "early_tests": 91,
+     "gap": -7,
+     "late": 270,
+     "late_tags": 0,
+     "late_tests": 61,
+     "n": 13,
+     "tail": 199,
+     "tail_a": 199,
+     "tail_b": 0
+    },
+    "late": {
+     "before": 63,
+     "early": 124,
+     "early_tags": 0,
+     "early_tests": 30,
+     "gap": -12,
+     "late": 136,
+     "late_tags": 10,
+     "late_tests": 46,
+     "n": 7,
+     "tail": -75,
+     "tail_a": 0,
+     "tail_b": 75
+    },
+    "marked": {
+     "before": -137,
+     "early": 629,
+     "early_tags": 63,
+     "early_tests": 228,
+     "gap": 31,
+     "late": 598,
+     "late_tags": 41,
+     "late_tests": 213,
+     "n": 31,
+     "tail": 168,
+     "tail_a": 349,
+     "tail_b": 181
+    },
+    "neither": {
+     "before": -64,
+     "early": 1448,
+     "early_tags": 0,
+     "early_tests": 114,
+     "gap": -64,
+     "late": 1512,
+     "late_tags": 0,
+     "late_tests": 81,
+     "n": 65,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    },
+    "unmarked": {
+     "before": -64,
+     "early": 1448,
+     "early_tags": 0,
+     "early_tests": 114,
+     "gap": -64,
+     "late": 1512,
+     "late_tags": 0,
+     "late_tests": 81,
+     "n": 65,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    }
+   },
+   "other": {
+    "a_other": 574,
+    "a_verb": 265,
+    "b_other": 650,
+    "b_verb": 296
+   }
+  },
+  "primary": {
+   "all": {
+    "gap": {
+     "at_least": 39,
+     "central": [
+      -84,
+      47
+     ],
+     "expected_milli": -19696,
+     "observed": 71,
+     "sample_milli": -19693,
+     "sd_milli": 33798
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      49,
+      61
+     ],
+     "expected_milli": 55256,
+     "observed": 25,
+     "sample_milli": 55286,
+     "sd_milli": 3147
+    },
+    "samples": 8192
+   },
+   "check": {
+    "gap": {
+     "at_least": 1,
+     "central": [
+      -43,
+      32
+     ],
+     "expected_milli": -5229,
+     "observed": 71,
+     "sample_milli": -5306,
+     "sd_milli": 19456
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      33,
+      41
+     ],
+     "expected_milli": 36998,
+     "observed": 25,
+     "sample_milli": 36972,
+     "sd_milli": 2218
+    },
+    "samples": 8192
+   },
+   "counts": {
+    "all": {
+     "before": -102,
+     "early": 2231,
+     "early_tags": 41,
+     "early_tests": 397,
+     "gap": -7,
+     "late": 2238,
+     "late_tags": 44,
+     "late_tests": 339,
+     "n": 107,
+     "tail": 95,
+     "tail_a": 298,
+     "tail_b": 203
+    },
+    "both": {
+     "before": 11,
+     "early": 229,
+     "early_tags": 21,
+     "early_tests": 82,
+     "gap": 45,
+     "late": 184,
+     "late_tags": 30,
+     "late_tests": 87,
+     "n": 10,
+     "tail": 34,
+     "tail_a": 164,
+     "tail_b": 130
+    },
+    "common_none": {
+     "early": 1169,
+     "gap": -69,
+     "late": 1238,
+     "n": 80
+    },
+    "common_tag": {
+     "early": 221,
+     "gap": 44,
+     "late": 177,
+     "n": 17
+    },
+    "early": {
+     "before": -117,
+     "early": 181,
+     "early_tags": 20,
+     "early_tests": 64,
+     "gap": 17,
+     "late": 164,
+     "late_tags": 0,
+     "late_tests": 31,
+     "n": 7,
+     "tail": 134,
+     "tail_a": 134,
+     "tail_b": 0
+    },
+    "late": {
+     "before": 82,
+     "early": 182,
+     "early_tags": 0,
+     "early_tests": 66,
+     "gap": 9,
+     "late": 173,
+     "late_tags": 14,
+     "late_tests": 68,
+     "n": 8,
+     "tail": -73,
+     "tail_a": 0,
+     "tail_b": 73
+    },
+    "marked": {
+     "before": -24,
+     "early": 592,
+     "early_tags": 41,
+     "early_tests": 212,
+     "gap": 71,
+     "late": 521,
+     "late_tags": 44,
+     "late_tests": 186,
+     "n": 25,
+     "tail": 95,
+     "tail_a": 298,
+     "tail_b": 203
+    },
+    "neither": {
+     "before": -78,
+     "early": 1639,
+     "early_tags": 0,
+     "early_tests": 185,
+     "gap": -78,
+     "late": 1717,
+     "late_tags": 0,
+     "late_tests": 153,
+     "n": 82,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    },
+    "unmarked": {
+     "before": -78,
+     "early": 1639,
+     "early_tags": 0,
+     "early_tests": 185,
+     "gap": -78,
+     "late": 1717,
+     "late_tags": 0,
+     "late_tests": 153,
+     "n": 82,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    }
+   },
+   "other": {
+    "a_other": 592,
+    "a_verb": 303,
+    "b_other": 644,
+    "b_verb": 306
+   }
+  },
+  "right": {
+   "all": {
+    "gap": {
+     "at_least": 8189,
+     "central": [
+      102,
+      220
+     ],
+     "expected_milli": 166254,
+     "observed": 44,
+     "sample_milli": 166504,
+     "sd_milli": 29563
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      54,
+      67
+     ],
+     "expected_milli": 60152,
+     "observed": 24,
+     "sample_milli": 60187,
+     "sd_milli": 3252
+    },
+    "samples": 8192
+   },
+   "check": {
+    "gap": {
+     "at_least": 0,
+     "central": [
+      -36,
+      4
+     ],
+     "expected_milli": -14400,
+     "observed": 44,
+     "sample_milli": -14401,
+     "sd_milli": 9845
+    },
+    "pairs": {
+     "at_least": 8192,
+     "central": [
+      31,
+      37
+     ],
+     "expected_milli": 34058,
+     "observed": 24,
+     "sample_milli": 34064,
+     "sd_milli": 1704
+    },
+    "samples": 8192
+   },
+   "counts": {
+    "all": {
+     "before": 224,
+     "early": 2196,
+     "early_tags": 45,
+     "early_tests": 264,
+     "gap": 230,
+     "late": 1966,
+     "late_tags": 62,
+     "late_tests": 279,
+     "n": 97,
+     "tail": 6,
+     "tail_a": 259,
+     "tail_b": 253
+    },
+    "both": {
+     "before": 26,
+     "early": 269,
+     "early_tags": 32,
+     "early_tests": 103,
+     "gap": 15,
+     "late": 254,
+     "late_tags": 49,
+     "late_tests": 120,
+     "n": 13,
+     "tail": -11,
+     "tail_a": 176,
+     "tail_b": 187
+    },
+    "common_none": {
+     "early": 1248,
+     "gap": 201,
+     "late": 1047,
+     "n": 71
+    },
+    "common_tag": {
+     "early": 179,
+     "gap": 12,
+     "late": 167,
+     "n": 15
+    },
+    "early": {
+     "before": -49,
+     "early": 127,
+     "early_tags": 13,
+     "early_tests": 32,
+     "gap": 34,
+     "late": 93,
+     "late_tags": 0,
+     "late_tests": 17,
+     "n": 6,
+     "tail": 83,
+     "tail_a": 83,
+     "tail_b": 0
+    },
+    "late": {
+     "before": 61,
+     "early": 102,
+     "early_tags": 0,
+     "early_tests": 8,
+     "gap": -5,
+     "late": 107,
+     "late_tags": 13,
+     "late_tests": 33,
+     "n": 5,
+     "tail": -66,
+     "tail_a": 0,
+     "tail_b": 66
+    },
+    "marked": {
+     "before": 38,
+     "early": 498,
+     "early_tags": 45,
+     "early_tests": 143,
+     "gap": 44,
+     "late": 454,
+     "late_tags": 62,
+     "late_tests": 170,
+     "n": 24,
+     "tail": 6,
+     "tail_a": 259,
+     "tail_b": 253
+    },
+    "neither": {
+     "before": 186,
+     "early": 1698,
+     "early_tags": 0,
+     "early_tests": 121,
+     "gap": 186,
+     "late": 1512,
+     "late_tags": 0,
+     "late_tests": 109,
+     "n": 73,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    },
+    "unmarked": {
+     "before": 186,
+     "early": 1698,
+     "early_tags": 0,
+     "early_tests": 121,
+     "gap": 186,
+     "late": 1512,
+     "late_tags": 0,
+     "late_tests": 109,
+     "n": 73,
+     "tail": 0,
+     "tail_a": 0,
+     "tail_b": 0
+    }
+   },
+   "other": {
+    "a_other": 663,
+    "a_verb": 276,
+    "b_other": 530,
+    "b_verb": 251
+   }
+  }
+ }
+}

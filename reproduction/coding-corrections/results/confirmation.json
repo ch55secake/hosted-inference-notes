@@ -1,0 +1,144 @@
+{
+ "agreement": {
+  "match": 823,
+  "mismatch": 0,
+  "n": 823,
+  "recorded": 826,
+  "within": 823
+ },
+ "corroborated": {
+  "0": {
+   "active_lead_ms": 0,
+   "asleep": 33,
+   "covered": 33,
+   "eligible": 0,
+   "hits": 39,
+   "longest_ms": 61734,
+   "raw_lead_ms": 24872228,
+   "unknown": 6
+  },
+  "2000": {
+   "active_lead_ms": 0,
+   "asleep": 33,
+   "covered": 33,
+   "eligible": 0,
+   "hits": 39,
+   "longest_ms": 69734,
+   "raw_lead_ms": 24872228,
+   "unknown": 6
+  }
+ },
+ "matched": 823,
+ "starts": {
+  "0": {
+   "all": {
+    "alarm": 40,
+    "n": 9537
+   },
+   "dark": {
+    "alarm": 33,
+    "held_beyond_stop": 131,
+    "n": 164,
+    "normal": 132,
+    "projects": 2,
+    "sessions": 2,
+    "transport": 32
+   },
+   "dark_retry": {
+    "alarm": 15,
+    "held_beyond_stop": 16,
+    "n": 31,
+    "normal": 16,
+    "projects": 2,
+    "sessions": 2,
+    "transport": 15
+   },
+   "dark_two": {
+    "alarm": 5,
+    "held_beyond_stop": 8,
+    "n": 13,
+    "normal": 8,
+    "projects": 1,
+    "sessions": 1,
+    "transport": 5
+   }
+  },
+  "1000": {
+   "all": {
+    "alarm": 40,
+    "n": 9537
+   },
+   "dark": {
+    "alarm": 31,
+    "held_beyond_stop": 124,
+    "n": 155,
+    "normal": 125,
+    "projects": 2,
+    "sessions": 2,
+    "transport": 30
+   },
+   "dark_retry": {
+    "alarm": 15,
+    "held_beyond_stop": 16,
+    "n": 31,
+    "normal": 16,
+    "projects": 2,
+    "sessions": 2,
+    "transport": 15
+   },
+   "dark_two": {
+    "alarm": 5,
+    "held_beyond_stop": 8,
+    "n": 13,
+    "normal": 8,
+    "projects": 1,
+    "sessions": 1,
+    "transport": 5
+   }
+  },
+  "2000": {
+   "all": {
+    "alarm": 40,
+    "n": 9537
+   },
+   "dark": {
+    "alarm": 24,
+    "held_beyond_stop": 115,
+    "n": 140,
+    "normal": 116,
+    "projects": 2,
+    "sessions": 2,
+    "transport": 24
+   },
+   "dark_retry": {
+    "alarm": 14,
+    "held_beyond_stop": 16,
+    "n": 30,
+    "normal": 16,
+    "projects": 2,
+    "sessions": 2,
+    "transport": 14
+   },
+   "dark_two": {
+    "alarm": 5,
+    "held_beyond_stop": 8,
+    "n": 13,
+    "normal": 8,
+    "projects": 1,
+    "sessions": 1,
+    "transport": 5
+   }
+  }
+ },
+ "unfiltered": {
+  "covered": 6055,
+  "hit_asleep": 33,
+  "hit_covered": 33,
+  "hit_covered_adjusted": 0,
+  "hit_n": 39,
+  "known_excluded": 41166658,
+  "known_lead": 24872228,
+  "known_remaining": 0,
+  "timed": 9537
+ }
+}

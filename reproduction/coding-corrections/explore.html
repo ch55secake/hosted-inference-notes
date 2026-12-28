@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fxVOL2AwLd7UAgSyxKNVpQNmY+gd+EkOn1/M0kUn8O0='; style-src 'sha256-P3ogF7Hpia/GVU9GmikwFoT6AGXTv0iBtN2xbxiyl2I=' 'sha256-YjaKGiklmzC6wjXA513HAMmzus8VE61XCOT+SmwNZWA='; style-src-attr 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Coding corrections · Hosted Inference Notes</title>
+<style>:root {
+  --ink: #182c2a;
+  --soft: #526360;
+  --rule: #d6dcd4;
+  --paper: #f9f9f4;
+  --white: #fffefa;
+  --teal: #05635a;
+  --aqua: #ddf1e9;
+  --red: #993e21;
+  --peach: #fff0e3;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --serif: Georgia, "Times New Roman", serif;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-variant-numeric: tabular-nums;
+}
+* { box-sizing: border-box }
+[hidden] { display:none !important }
+body { margin:0; border-top: 4px solid var(--ink) }
+a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset:.22em }
+a:hover { color: var(--red) }
+:focus-visible { outline:3px solid #1265b2; outline-offset:3px }
+main:focus { outline: none }
+.sr,.skip:not(:focus) { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.skip:focus { position:absolute; top:8px; left:8px; z-index:2; padding:8px; background:white }
+header,main,footer { width:min(1110px,92%); margin-inline:auto }
+.top,.brand,footer,.kicker,.toolbar,.pair,.filters,nav { display:flex; align-items:center; gap:18px; flex-wrap:wrap }
+.top { padding:22px 0; border-bottom:1px solid var(--rule) }
+.brand { font:600 23px/1.2 var(--serif); letter-spacing:-.7px; gap:12px; flex-wrap:nowrap }
+.brand svg { color:var(--teal); flex:none }
+.issue,.eyebrow,.kicker,.evidence { font:600 12px/1.45 var(--mono); text-transform:uppercase; letter-spacing:.085em; color:var(--soft) }
+.issue { border-left:1px solid #bcc6bf; padding-left:18px }
+.book { margin-left:auto; font-size:14px; font-weight:600; text-decoration:none }
+.book span { padding-left:3px }
+nav { gap:0 30px; border-bottom:1px solid var(--rule); font-size:14px }
+nav a { color: var(--soft); padding:13px 0 11px; font-weight:600; text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px }
+nav [aria-current] { color:var(--teal); border-color:var(--teal) }
+main { margin-block:38px 64px }
+.kicker { gap:7px 22px; color:var(--soft) }
+h1,h2,h3,p { margin:0 }
+h1,h2,h3 { font-family:var(--serif); font-weight:normal; text-wrap:balance }
+h1 { font-size:clamp(2.3rem,4.45vw,3.55rem); line-height:1.08; letter-spacing:-.046em; margin:10px 0 12px }
+h2 { font-size:clamp(1.56rem,2.6vw,1.94rem); letter-spacing:-.032em; line-height:1.18; margin-bottom:12px }
+h3 { font-size:1.35rem; line-height:1.2 }
+p { max-width:76ch; line-height:1.58 }
+p + p { margin-top:12px }
+.intro { max-width:79ch; font-size:18px; color:#3d504d; margin-bottom:25px }
+.sheet { background:var(--white); border:1px solid #c5cfc8; border-radius:12px; overflow:hidden }
+.toolbar { padding:16px 24px; background:#eff2eb; border-bottom:1px solid var(--rule) }
+label { display:flex; flex-direction:column; gap:5px; color:var(--soft); font-size:13px; font-weight:600; min-width:0; max-width:100% }
+select,button { font:inherit; color:var(--ink); cursor:pointer; background:var(--white); border:1px solid #abbcb3; border-radius:6px; padding:8px 10px; min-height:40px; max-width:100% }
+select { font-size:15px; font-weight:500; text-overflow:ellipsis }
+button:disabled { cursor:default; color:var(--soft); border-color:var(--rule) }
+button:not(:disabled):hover,select:hover { background:var(--aqua); border-color:var(--teal); color:var(--ink) }
+.toolbar label { flex-direction:row; align-items:center; gap:12px }
+.evidence { color:var(--teal); font-size:11px; letter-spacing:.06em }
+.evidence.sim { color:var(--red) }
+.reset { margin-left:auto; color:var(--teal); font-size:14px; font-weight:600; padding:9px 14px }
+.experiment,.duo { display:grid; grid-template-columns:minmax(0,1.42fr) minmax(0,1fr) }
+.ledger,.readout { padding:24px 30px 25px }
+.readout { background:#153e39; color:#fcfff9 }
+.readout .eyebrow { color:#afe1cd }
+.sum { font:normal clamp(31px,4.3vw,53px)/1.25 var(--serif); letter-spacing:-.025em; margin:11px 0 16px }
+.sum b { font-weight:normal; color:#a0ebcc }
+.pair { border-top:1px solid #5a7c76; padding:9px 0; justify-content:space-between; gap:6px 14px; font-size:15px }
+.pair strong { font:600 15px/1.4 var(--mono) }
+.pair .ok { color:#a4eed0 }
+.pair .bad { color:#ffbe9a }
+#reason { margin-top:10px; color:#edf6f0; font-size:15px }
+table { border-collapse:collapse; width:100%; text-align:right; font-size:14px }
+th,td { padding:10px 5px; border-bottom:1px solid var(--rule) }
+th:first-child,td:first-child { text-align:left; padding-left:0 }
+th:last-child,td:last-child { padding-right:0 }
+thead th { color:var(--soft); font-size:12px; font-weight:600; line-height:1.25; vertical-align:bottom }
+tbody th { font-weight:500 }
+.schedule { table-layout:fixed; margin:10px 0 15px; font-size:16px }
+.schedule th:first-child { width:39% }
+.schedule th:not(:first-child),.schedule td { text-align:center }
+.schedule td:last-child, .schedule th:last-child { text-align:right }
+.schedule td { padding-block:8px }
+.schedule th { line-height:1.35 }
+.schedule small { display:block; font:12px/1.5 var(--mono); color:var(--soft) }
+.schedule button { min-width:56px; font:600 16px/1.4 var(--mono); border:1px dashed #c1cac4; padding:5px }
+.schedule [aria-pressed="true"] { background:var(--teal); color:#fff; border-color:var(--teal); border-style:solid }
+.status { border-radius:4px; padding:5px 7px; white-space:nowrap; font:600 13px/1.3 var(--mono) }
+.ok { color:var(--teal) }
+.bad { color:var(--red) }
+.status.ok { background:var(--aqua) }
+.status.bad { background:var(--peach) }
+.note { color:var(--soft); font-size:14px }
+.duo { gap:40px; margin-top:32px }
+article { min-width:0 }
+article p { font-size:15px; color:#364a45 }
+article .eyebrow { margin-bottom:10px }
+.field { border-left:1px solid var(--rule); padding-left:32px }
+.field label { width:fit-content; margin-bottom:14px }
+.stack { margin:12px 0 16px }
+.stack table { table-layout:fixed }
+.stack thead th:first-child { width:37% }
+.strong { background:var(--aqua); color:#114d45 }
+.strong th { font-weight:650 }
+tr.strong th:first-child { padding-left:6px }
+tr.strong td:last-child { padding-right:6px }
+p.big { font:normal 37px/1.25 var(--serif); color:var(--teal); margin:10px 0 5px; letter-spacing:-.03em }
+.meter { display:block; width:100%; height:7px; margin:8px 0; background:#e1e6de; border-radius:2px }
+.meter rect { fill:var(--teal) }
+.meter .negative { fill:#ab5939 }
+.meter line { stroke:#808b7e; stroke-width:.8 }
+#cross { margin-bottom:13px }
+#cross p + p { margin-top:10px }
+.filters { gap:14px 20px; margin:15px 0 24px; align-items:end }
+.filters select { min-width:140px }
+.stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding-block:20px; border-block:1px solid #c4cfc5; gap:14px 15px; margin:16px 0 23px }
+.stat { display:flex; flex-direction:column; gap:6px; font-size:14px; color:var(--soft) }
+.stat b { font:normal clamp(25px,3vw,38px)/1.2 var(--serif); color:var(--teal); letter-spacing:-.02em; white-space:nowrap }
+.stat small { font-size:12px }
+#loops .duo,#writing .duo { grid-template-columns:1fr 1fr; margin-bottom:26px }
+.chart { margin-block:16px; display:grid; gap:13px }
+.bar { display:grid; grid-template-columns:minmax(100px,1fr) minmax(65px,34%) minmax(60px,auto); align-items:center; gap:8px; font-size:14px }
+.bar b { font:600 14px var(--mono); text-align:right; white-space:nowrap; color:var(--teal) }
+.bar b.bad { color:var(--red) }
+.alarm-table { max-width:720px }
+#check-result table,#review-result table { margin:12px 0 16px }
+#check-result td,#review-result td { font:14px var(--mono) }
+#check-result tbody th,#review-result tbody th { font-size:15px }
+#review-result .meter { max-width:125px; margin:6px 0 0 auto }
+#awake { font-size:15px }
+footer { border-top:1px solid var(--rule); gap:8px 22px; padding:22px 0 36px; color:var(--soft); font-size:13px }
+footer span:last-child { margin-left:auto }
+@media (max-width:970px) {
+ .issue { display:none }
+ .toolbar .evidence { order:3; flex-basis:100% }
+ .toolbar { gap:10px 18px }
+ .ledger,.readout { padding:20px }
+ .duo { gap:24px }
+ .field { padding-left:22px }
+ nav { gap:0 20px }
+ .stats { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media (max-width:820px) {
+ .experiment,.duo,#loops .duo,#writing .duo { grid-template-columns:minmax(0,1fr) }
+ .field { padding:22px 0 0; border:0; border-top:1px solid var(--rule) }
+ footer span:last-child { margin-left:0; flex-basis:100% }
+ .toolbar { padding:14px 20px }
+ nav { font-size:13px; column-gap:16px }
+ main { margin-block:25px 40px }
+ .intro { font-size:17px }
+ .sum { font-size:43px }
+}
+@media (max-width:700px) {
+ nav { display:grid; grid-template-columns:1.32fr 1fr 1fr; grid-auto-flow:row; gap:0 7px }
+ nav a { text-align:center; font-size:13px; padding:11px 0 8px }
+ .filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
+ .filters select { min-width:0; padding-inline:6px; font-size:14px }
+ .toolbar { align-items:start; gap:11px }
+ .toolbar label { width:100%; flex-direction:column; align-items:stretch; gap:4px }
+ .reset { order:3; font-size:13px; min-height:36px; margin-left:0; padding:6px 9px }
+ .toolbar .evidence { order:2; flex:1 0 100%; align-self:center }
+ .book { font-size:13px }
+ .top { gap:10px; padding-block:16px }
+ .brand { font-size:20px; gap:9px }
+ .brand svg { width:25px; height:26px }
+ .stat,.note { font-size:13px }
+ .measurements thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden }
+ .measurements,.measurements tbody,.measurements tr { display:block }
+ .measurements tr { padding:10px 0; border-bottom:1px solid var(--rule) }
+ .measurements td,.measurements th { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:3px 5px; border:0 }
+ .measurements td::before { content:attr(data-title); color:var(--soft); font:13px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; text-align:left }
+ .measurements tbody th { font-weight:650; margin-bottom:5px }
+ #review-result .meter { display:none }
+ .stack table { font-size:13px }
+ .stack thead th { font-size:11px; overflow-wrap:anywhere }
+ .stack td,.stack th { padding:8px 3px }
+ .stack thead th:first-child { width:35% }
+ .status { font-size:12px; padding:4px }
+ .schedule th { font-size:14px }
+ .schedule button { min-width:38px; min-height:39px }
+ .schedule th:first-child { width:35% }
+ .schedule td { padding:7px 2px }
+ .schedule th:last-child { width:27% }
+ .bar { font-size:13px; grid-template-columns:minmax(96px,1fr) minmax(50px,28%) minmax(55px,auto); gap:6px }
+ .bar b { font-size:13px }
+}
+@media (max-width:440px) {
+ .top { align-items:start }
+ .brand { font-size:18px; gap:6px }
+ .brand svg { width:20px; height:23px }
+ .book { font-size:12px }
+ nav a { font-size:12px }
+ .toolbar,.readout,.ledger { padding:14px }
+ .intro { font-size:16px }
+ .filters,.filters label { grid-template-columns:minmax(0,1fr); width:100% }
+ h1 { font-size:2.12rem }
+ .kicker { font-size:11px }
+ .schedule { table-layout:auto }
+ .schedule small { font-size:11px }
+ .stack td,.stack th { padding-inline:2px }
+}
+@media print {
+ body { background:white }
+ .top,.filters { padding-block:6px }
+ nav,.book,.reset,footer { display:none }
+ .sheet,section article,table { break-inside:avoid }
+ .readout,.readout * { background:white!important; color:black!important }
+ .schedule button[aria-pressed="true"] { background:white; color:black; border:2px solid black }
+}
+
+@media (max-width:405px) { .stat b { font-size:21px } }
+</style>
+</head>
+<body>
+<a class="skip" href="#study">Skip to study</a>
+<header>
+ <div class="top">
+  <div class="brand"><svg width="31" height="30" viewBox="0 0 31 30" fill="none" aria-hidden="true"><path d="M2 22V7l10-4v15L2 22ZM16 22V7l10-4v15L16 22Z" stroke="currentColor" stroke-width="2.1"/><path d="M2 27h26" stroke="currentColor" stroke-width="2.1"/></svg>Hosted Inference Notes</div>
+  <div class="issue">Vol. 09 &nbsp; / &nbsp; Coding corrections</div>
+  <a class="book" href="../../pdf/coding-corrections.pdf">Volume PDF <span aria-hidden="true">↗</span></a>
+ </div>
+ <nav aria-label="Studies">
+  <a href="#versions">Background checks</a><a href="#checks">Tool output</a><a href="#loops">Rework</a><a href="#clocks">Sleep</a><a href="#review">Review timing</a><a href="#writing">Earlier edits</a>
+ </nav>
+</header>
+<main id="study" tabindex="-1">
+ <noscript>This explorer uses local JavaScript. Read the <a href="RESULTS.md">numerical tables</a> for the same findings.</noscript>
+ <section id="versions" hidden>
+  <div class="kicker"><a href="../../pdf/95-background-results.pdf">Paper 95 ↗</a>45 controlled jobs · OpenCode 2.6.7</div>
+  <h1>Which version did the check test?</h1>
+  <p class="intro">A check reads a price, then a fee. The agent can edit files between reads. A total of 20 passes.</p>
+  <div class="sheet">
+   <div class="toolbar">
+    <label>Schedule<select id="scenario"></select></label>
+    <div class="evidence" id="source-kind"></div>
+    <button type="button" class="reset" id="reset">Restore recorded reads</button>
+   </div>
+   <div class="experiment">
+    <div class="ledger">
+     <div class="eyebrow">Files on disk</div>
+     <table class="schedule">
+      <caption class="sr">File states in order. Choose the two values consumed by the check.</caption>
+      <thead><tr><th scope="col">Version</th><th scope="col">Price</th><th scope="col">Fee</th><th scope="col">Total</th></tr></thead>
+      <tbody id="states"></tbody>
+     </table>
+     <p id="gesture" class="note"></p>
+    </div>
+    <div class="readout" aria-live="polite" aria-atomic="true">
+     <div class="eyebrow">What the check read</div>
+     <div class="sum" id="seen"></div>
+     <div class="pair"><span>Returned exit</span><strong id="reported"></strong></div>
+     <div class="pair"><span>At delivery</span><strong id="expected"></strong></div>
+     <p id="reason"></p>
+    </div>
+   </div>
+  </div>
+  <div class="duo">
+   <article><h2>When should a result count?</h2>
+    <p class="note">All 45 recorded jobs. Of these, 24 read the current inputs and 21 read different inputs. Wrong counts accepted exits that disagree with a fresh check.</p>
+    <div class="stack" id="policies"></div>
+    <p class="note">The delivery rule needs trusted evidence of every input consumed. It withheld three current results without that evidence. The check’s original exit stays visible.</p>
+   </article>
+   <article class="field"><div class="eyebrow">Recorded engineering sessions</div>
+    <h2>How often did an edit intervene?</h2>
+    <label>Session group<select id="field-panel"></select></label>
+    <div id="cross" aria-live="polite"></div>
+    <p class="note">These records establish notice order. They cannot tell us when the process finished, which files it read or whether the report was wrong.</p>
+   </article>
+  </div>
+ </section>
+ <section id="checks" hidden>
+  <div class="kicker"><a href="../../pdf/93-check-status.pdf">Paper 93 ↗</a>216 controlled jobs · OpenCode 2.6.7</div>
+  <h1>Can a short result hide a failure?</h1>
+  <p class="intro">A display can finish before the test does. Compare the result that reached the next request with the expected exit and a marker written at the end of the suite.</p>
+  <div class="filters">
+   <label>Series<select id="suite"></select></label>
+   <label>Program<select id="case"></select></label>
+   <label id="length-label">Length<select id="length"></select></label>
+   <label><span id="side-label">View</span><select id="side"></select></label>
+  </div>
+  <div id="check-result" aria-live="polite"></div>
+  <div class="duo">
+   <article><h2>What counts as correct?</h2><p>The program must finish, its exit must reach the next request and the view must pass its display checks. A coincidental exit match after interruption earns no credit.</p></article>
+   <article><h2>Where does this apply?</h2><p>These are deliberately constructed jobs. Only five of 495 candidate checks in the engineering comparison fit the simple head or tail pattern. None had a flagged diagnostic beside a successful status.</p></article>
+  </div>
+ </section>
+ <section id="loops" hidden>
+  <div class="kicker"><a href="../../pdf/90-correction-loops.pdf">Paper 90 ↗</a><a href="../../pdf/91-unchanged-state.pdf">Paper 91 ↗</a>OpenCode · GPT-6.3 Astra</div>
+  <h1>How much work looks repeated?</h1>
+  <p class="intro">A correction window runs from a failed check up to a passing retry after another edit. An unchanged snapshot can also hide a real change outside the tracked directory.</p>
+  <div class="filters">
+   <label>Session group<select id="loop-panel"></select></label>
+   <label>Boundaries<select id="mode"><option value="notices">Accept linked notices</option><option value="strict">Assistant only</option></select></label>
+   <label>Measure<select id="weight"><option value="ms">Time</option><option value="n">Decisions</option><option value="capped">Time capped at 60 s</option><option value="generated">Generation</option><option value="fresh">Fresh input</option></select></label>
+  </div>
+  <div id="loop-result" aria-live="polite"></div>
+  <p class="note">Panels overlap. The comparison contains the later group and other projects. Six of the original 47 comparison sessions were unavailable. Mixed roots retain only stretches with the target model. The new group has just three sessions.</p>
+ </section>
+ <section id="clocks" hidden>
+  <div class="kicker"><a href="../../pdf/92-sleep-clocks.pdf">Paper 92 ↗</a>9,537 timed decisions · 41 sessions</div>
+  <h1>Was the machine awake?</h1>
+  <p class="intro">Start a timer at the first token. Sound an alarm if the interval to tool dispatch or stream end exceeds the selected limit. Raw lead measures time from the alarm to stream end on transport failures.</p>
+  <div class="filters"><label>Alarm threshold<select id="threshold"></select></label></div>
+  <div id="raw-clock" aria-live="polite"></div>
+  <div class="duo">
+   <article><h2>The 300-second power audit</h2>
+    <p>Power records were matched for the five-minute rule only. This comparison stays fixed when you vary the threshold above.</p>
+    <div class="filters"><label>End of sleep<select id="wake"><option value="short">First return</option><option value="extended">Full wake</option></select></label>
+    <label>Exclusion margin<select id="pad"><option value="-2000">−2 seconds</option><option value="0" selected>None</option><option value="2000">+2 seconds</option></select></label></div>
+    <div id="awake" aria-live="polite"></div>
+   </article>
+   <article class="field"><div class="eyebrow">Interpretation</div><h2>Overlap leaves cause open</h2>
+    <p>Machine sleep can consume the deadline while the client cannot act. The records cannot establish why the connection failed, whether the server kept working or what a retry would have cost.</p>
+    <p>A later extraction changed the number of starts classed as background wakes from 171 to 164. Requiring matching duration records and trimming two seconds from each end still left every covered alarm below the limit. The longest adjusted interval was 69.734 seconds.</p>
+   </article>
+  </div>
+ </section>
+ <section id="review" hidden>
+  <div class="kicker"><a href="../../pdf/94-review-timing.pdf">Paper 94 ↗</a>Recorded timing · reversible work</div>
+  <h1>When should a review begin?</h1>
+  <p class="intro">Try preparing a private diff before the reply finishes. Start early and some previews are thrown away. Wait for the final label and very little time may remain.</p>
+  <div class="filters">
+   <label>Session group<select id="review-panel"></select></label>
+   <label>Preparation time<select id="setup"></select></label>
+   <label>Notification lag<select id="lag"></select></label>
+  </div>
+  <div id="review-result" aria-live="polite"></div>
+  <div class="duo"><article><h2>Reading the timing model</h2><p>Overlap sums the smaller of preparation time and usable lead after notification lag, with zero credit for a negative lead. The median is measured before lag on retained previews. Row times approximate visibility.</p></article>
+  <article><h2>What ran live?</h2><p>In 18 scripted client pairs, 12 paced previews were ready before stop, three were withdrawn, and one of three unpaced previews finished late. This supports reversible preparation. There is no measured reduction in model latency.</p></article></div>
+ </section>
+ <section id="writing" hidden>
+  <div class="kicker"><a href="../../pdf/89-after-writing.pdf">Paper 89 ↗</a>Longtail-SWE · 144 test issues</div>
+  <h1>What follows an earlier edit?</h1>
+  <p class="intro">For each issue, compare two attempts that begin writing at different positions. A positive number means more calls in the earlier-writing attempt. The first apparent write is included in the second segment.</p>
+  <div class="filters">
+   <label>Model<select id="arm"></select></label>
+   <label>Attempt indices<select id="indices"></select></label>
+  </div>
+  <div id="writing-result" aria-live="polite"></div>
+  <p class="note">Attempt pairs share runs. Sorting on when writing starts can itself redistribute calls across segments. A result after a signal may include unrelated work. Neither count estimates the effect of forcing an earlier edit.</p>
+ </section>
+</main>
+<footer><span>ch55secake &nbsp; / &nbsp; 28 December 2026</span><a href="RESULTS.md">Tables</a><a href="EVIDENCE.md">Evidence</a><a href="README.md">Reproduce</a><span>Codex assisted with research, analysis and writing.</span></footer>
+<script>"use strict";
+const D = {"cases":{"phantom":{"title":"Pass with no passing version","states":[[19,3,0],[18,3,0],[18,1,0]],"a":0,"b":2,"last":2,"trust":true,"n":3,"result":0},"split":{"title":"Read a mix of two versions","states":[[19,2,0],[18,2,0],[18,1,0]],"a":0,"b":2,"last":2,"trust":true,"n":3,"result":0},"old_pass":{"title":"Pass before a regression","states":[[19,1,0],[20,1,0]],"a":0,"b":0,"last":1,"trust":true,"n":3,"result":0},"old_fail":{"title":"Fail before a correction","states":[[18,1,0],[19,1,0]],"a":0,"b":0,"last":1,"trust":true,"n":3,"result":1},"late_pass":{"title":"Read after a correction","states":[[18,1,0],[19,1,0]],"a":1,"b":1,"last":1,"trust":true,"n":3,"result":0},"late_fail":{"title":"Read after a regression","states":[[19,1,0],[20,1,0]],"a":1,"b":1,"last":1,"trust":true,"n":3,"result":1},"old_equal":{"title":"Same total, earlier inputs","states":[[19,1,0],[18,1,0],[18,2,0]],"a":0,"b":0,"last":2,"trust":true,"n":3,"result":0},"late_equal":{"title":"Same total, current inputs","states":[[19,1,0],[18,1,0],[18,2,0]],"a":2,"b":2,"last":2,"trust":true,"n":3,"result":0},"middle":{"title":"Read during a temporary change","states":[[19,1,0],[18,1,0],[19,1,0]],"a":1,"b":1,"last":2,"trust":true,"n":3,"result":1},"restored":{"title":"Read before a restoration","states":[[19,1,0],[18,1,0],[19,1,0]],"a":0,"b":0,"last":2,"trust":true,"n":3,"result":0},"delayed":{"title":"Edit after the check finishes","states":[[19,1,0],[18,1,0]],"a":0,"b":0,"last":0,"trust":true,"n":3,"result":0},"unrelated":{"title":"Edit a memo","states":[[19,1,0],[19,1,1]],"a":0,"b":0,"last":1,"trust":true,"n":3,"result":0},"unknown":{"title":"Missing input evidence","states":[[19,1,0]],"a":0,"b":0,"last":0,"trust":false,"n":3,"result":0},"pass":{"title":"Unchanged pass","states":[[19,1,0]],"a":0,"b":0,"last":0,"trust":true,"n":3,"result":0},"fail":{"title":"Unchanged failure","states":[[18,1,0]],"a":0,"b":0,"last":0,"trust":true,"n":3,"result":1}},"scores":{"scope":{"n":45,"current":24,"disagree":18,"false_pass":12,"split":6,"unknown":3,"label_bytes":3231,"requests":231,"tools":276},"raw":{"current":24,"different":21,"refused_current":0,"refused_other":0,"wrong":18,"false_pass":12},"none":{"current":0,"different":0,"refused_current":24,"refused_other":21,"wrong":0,"false_pass":0},"project":{"current":9,"different":0,"refused_current":15,"refused_other":21,"wrong":0,"false_pass":0},"inputs":{"current":12,"different":0,"refused_current":12,"refused_other":21,"wrong":0,"false_pass":0},"same":{"current":15,"different":3,"refused_current":9,"refused_other":18,"wrong":3,"false_pass":0},"issued":{"current":21,"different":3,"refused_current":3,"refused_other":18,"wrong":3,"false_pass":3},"receipt":{"current":21,"different":0,"refused_current":3,"refused_other":21,"wrong":0,"false_pass":0}},"rules":{"raw":"Apply every exit","none":"Withhold all","project":"No edit","inputs":"No relevant edit","same":"Equal inputs at both ends","issued":"Compare at output","receipt":"Compare at delivery"},"panels":{"reserved":"Comparison","later":"Later","other":"Other projects","dev":"Development","mixed":"Mixed roots","new":"New"},"main":{"reserved":{"notices":{"scope":{"n":9545,"ms":250992593,"capped":154872501,"generated":4472574,"fresh":28795700,"sessions":41},"closed":13,"returned":556,"corrections":{"exact_closed":{"n":62,"ms":585755,"capped":585755,"generated":15616,"fresh":103427},"exact_after":{"n":32,"ms":205384,"capped":205384,"generated":5017,"fresh":53145},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":111,"ms":1496188,"capped":1338546,"generated":36833,"fresh":237006},"wide_closed":{"n":116,"ms":1557535,"capped":1399893,"generated":39101,"fresh":244183},"exact_loose":{"n":246,"ms":3610267,"capped":3359781,"generated":110640,"fresh":606426},"shell_closed":{"n":250,"ms":3503976,"capped":3285719,"generated":90238,"fresh":442930},"exact_tail":{"n":1122,"ms":35208431,"capped":17226602,"generated":471935,"fresh":2267681}},"flags":{"back":{"n":181,"ms":4780989,"capped":2672848,"generated":68444,"fresh":191870},"clean_back":{"n":5,"ms":36259,"capped":36259,"generated":808,"fresh":2462},"exact":{"n":10,"ms":39873,"capped":39873,"generated":435,"fresh":6199},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":35,"ms":11677368,"capped":1177178,"generated":20444,"fresh":37736},"flat":{"n":188,"ms":4094162,"capped":4065420,"generated":172503,"fresh":407918},"empty":{"n":43,"ms":30316947,"capped":1787898,"generated":0,"fresh":0},"inclusive":{"n":451,"ms":50796410,"capped":9630288,"generated":257284,"fresh":633154},"combined":{"n":511,"ms":51367544,"capped":10201422,"generated":272414,"fresh":734255},"minus":{"n":185,"ms":4707933,"capped":2599792,"generated":64337,"fresh":187500},"exact_joint":{"n":246,"ms":5290252,"capped":3182111,"generated":79928,"fresh":290262},"exact_joint_react":{"n":216,"ms":4909881,"capped":2801740,"generated":69329,"fresh":239980}}},"strict":{"scope":{"n":9545,"ms":250992593,"capped":154872501,"generated":4472574,"fresh":28795700,"sessions":41},"closed":3,"returned":387,"corrections":{"exact_closed":{"n":9,"ms":95093,"capped":95093,"generated":905,"fresh":6005},"exact_after":{"n":6,"ms":36881,"capped":36881,"generated":584,"fresh":3851},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":9,"ms":95093,"capped":95093,"generated":905,"fresh":6005},"wide_closed":{"n":9,"ms":95093,"capped":95093,"generated":905,"fresh":6005},"exact_loose":{"n":23,"ms":355819,"capped":355819,"generated":9074,"fresh":36362},"shell_closed":{"n":99,"ms":1517394,"capped":1456779,"generated":34943,"fresh":116890},"exact_tail":{"n":312,"ms":5805079,"capped":4832608,"generated":123940,"fresh":359953}},"flags":{"back":{"n":99,"ms":3274633,"capped":1316225,"generated":21759,"fresh":57519},"clean_back":{"n":5,"ms":36259,"capped":36259,"generated":808,"fresh":2462},"exact":{"n":8,"ms":33592,"capped":33592,"generated":387,"fresh":4992},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":35,"ms":11677368,"capped":1177178,"generated":20444,"fresh":37736},"flat":{"n":188,"ms":4094162,"capped":4065420,"generated":172503,"fresh":407918},"empty":{"n":43,"ms":30316947,"capped":1787898,"generated":0,"fresh":0},"inclusive":{"n":372,"ms":49384964,"capped":8368575,"generated":214769,"fresh":507835},"combined":{"n":381,"ms":49480057,"capped":8463668,"generated":215674,"fresh":513840}}}},"later":{"notices":{"scope":{"n":2392,"ms":81015908,"capped":38966553,"generated":1313643,"fresh":12093910,"sessions":22},"closed":1,"returned":71,"corrections":{"exact_closed":{"n":5,"ms":31627,"capped":31627,"generated":975,"fresh":8636},"exact_after":{"n":3,"ms":17171,"capped":17171,"generated":538,"fresh":5944},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":34,"ms":613450,"capped":498921,"generated":15717,"fresh":101697},"wide_closed":{"n":34,"ms":613450,"capped":498921,"generated":15717,"fresh":101697},"exact_loose":{"n":119,"ms":1919709,"capped":1713211,"generated":61609,"fresh":385203},"shell_closed":{"n":44,"ms":760999,"capped":646470,"generated":20755,"fresh":143674},"exact_tail":{"n":513,"ms":24536184,"capped":8487330,"generated":237630,"fresh":1530126}},"flags":{"back":{"n":15,"ms":1323084,"capped":292894,"generated":7464,"fresh":28910},"clean_back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":8,"ms":5683654,"capped":387437,"generated":3967,"fresh":2867},"flat":{"n":41,"ms":801855,"capped":801855,"generated":32931,"fresh":109694},"empty":{"n":28,"ms":28393829,"capped":1620000,"generated":0,"fresh":0},"inclusive":{"n":89,"ms":36161081,"capped":3060845,"generated":43076,"fresh":134428},"combined":{"n":94,"ms":36192708,"capped":3092472,"generated":44051,"fresh":143064},"minus":{"n":12,"ms":1281743,"capped":251553,"generated":6178,"fresh":21867},"exact_joint":{"n":17,"ms":1313370,"capped":283180,"generated":7153,"fresh":30503},"exact_joint_react":{"n":15,"ms":1298914,"capped":268724,"generated":6716,"fresh":27811}}},"strict":{"scope":{"n":2392,"ms":81015908,"capped":38966553,"generated":1313643,"fresh":12093910,"sessions":22},"closed":0,"returned":24,"corrections":{"exact_closed":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact_after":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"wide_closed":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact_loose":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"shell_closed":{"n":3,"ms":40917,"capped":40917,"generated":688,"fresh":7807},"exact_tail":{"n":60,"ms":1660300,"capped":1055356,"generated":29074,"fresh":141688}},"flags":{"back":{"n":4,"ms":1122453,"capped":92263,"generated":1071,"fresh":1357},"clean_back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":8,"ms":5683654,"capped":387437,"generated":3967,"fresh":2867},"flat":{"n":41,"ms":801855,"capped":801855,"generated":32931,"fresh":109694},"empty":{"n":28,"ms":28393829,"capped":1620000,"generated":0,"fresh":0},"inclusive":{"n":80,"ms":35990053,"capped":2889817,"generated":37645,"fresh":113588},"combined":{"n":80,"ms":35990053,"capped":2889817,"generated":37645,"fresh":113588}}}},"other":{"notices":{"scope":{"n":7153,"ms":169976685,"capped":115905948,"generated":3158931,"fresh":16701790,"sessions":19},"closed":12,"returned":485,"corrections":{"exact_closed":{"n":57,"ms":554128,"capped":554128,"generated":14641,"fresh":94791},"exact_after":{"n":29,"ms":188213,"capped":188213,"generated":4479,"fresh":47201},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":77,"ms":882738,"capped":839625,"generated":21116,"fresh":135309},"wide_closed":{"n":82,"ms":944085,"capped":900972,"generated":23384,"fresh":142486},"exact_loose":{"n":127,"ms":1690558,"capped":1646570,"generated":49031,"fresh":221223},"shell_closed":{"n":206,"ms":2742977,"capped":2639249,"generated":69483,"fresh":299256},"exact_tail":{"n":609,"ms":10672247,"capped":8739272,"generated":234305,"fresh":737555}},"flags":{"back":{"n":166,"ms":3457905,"capped":2379954,"generated":60980,"fresh":162960},"clean_back":{"n":5,"ms":36259,"capped":36259,"generated":808,"fresh":2462},"exact":{"n":10,"ms":39873,"capped":39873,"generated":435,"fresh":6199},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":27,"ms":5993714,"capped":789741,"generated":16477,"fresh":34869},"flat":{"n":147,"ms":3292307,"capped":3263565,"generated":139572,"fresh":298224},"empty":{"n":15,"ms":1923118,"capped":167898,"generated":0,"fresh":0},"inclusive":{"n":362,"ms":14635329,"capped":6569443,"generated":214208,"fresh":498726},"combined":{"n":417,"ms":15174836,"capped":7108950,"generated":228363,"fresh":591191},"minus":{"n":173,"ms":3426190,"capped":2348239,"generated":58159,"fresh":165633},"exact_joint":{"n":229,"ms":3976882,"capped":2898931,"generated":72775,"fresh":259759},"exact_joint_react":{"n":201,"ms":3610967,"capped":2533016,"generated":62613,"fresh":212169}}},"strict":{"scope":{"n":7153,"ms":169976685,"capped":115905948,"generated":3158931,"fresh":16701790,"sessions":19},"closed":3,"returned":363,"corrections":{"exact_closed":{"n":9,"ms":95093,"capped":95093,"generated":905,"fresh":6005},"exact_after":{"n":6,"ms":36881,"capped":36881,"generated":584,"fresh":3851},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":9,"ms":95093,"capped":95093,"generated":905,"fresh":6005},"wide_closed":{"n":9,"ms":95093,"capped":95093,"generated":905,"fresh":6005},"exact_loose":{"n":23,"ms":355819,"capped":355819,"generated":9074,"fresh":36362},"shell_closed":{"n":96,"ms":1476477,"capped":1415862,"generated":34255,"fresh":109083},"exact_tail":{"n":252,"ms":4144779,"capped":3777252,"generated":94866,"fresh":218265}},"flags":{"back":{"n":95,"ms":2152180,"capped":1223962,"generated":20688,"fresh":56162},"clean_back":{"n":5,"ms":36259,"capped":36259,"generated":808,"fresh":2462},"exact":{"n":8,"ms":33592,"capped":33592,"generated":387,"fresh":4992},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":27,"ms":5993714,"capped":789741,"generated":16477,"fresh":34869},"flat":{"n":147,"ms":3292307,"capped":3263565,"generated":139572,"fresh":298224},"empty":{"n":15,"ms":1923118,"capped":167898,"generated":0,"fresh":0},"inclusive":{"n":292,"ms":13394911,"capped":5478758,"generated":177124,"fresh":394247},"combined":{"n":301,"ms":13490004,"capped":5573851,"generated":178029,"fresh":400252}}}},"dev":{"notices":{"scope":{"n":3479,"ms":77585560,"capped":44859390,"generated":1093796,"fresh":10230154,"sessions":25},"closed":26,"returned":193,"corrections":{"exact_closed":{"n":172,"ms":3976623,"capped":2444163,"generated":46081,"fresh":281407},"exact_after":{"n":141,"ms":2942430,"capped":1781685,"generated":37799,"fresh":219092},"exact_repeat":{"n":113,"ms":2137414,"capped":1580728,"generated":28381,"fresh":167518},"command_closed":{"n":263,"ms":7738037,"capped":4052168,"generated":72753,"fresh":448034},"wide_closed":{"n":263,"ms":7738037,"capped":4052168,"generated":72753,"fresh":448034},"exact_loose":{"n":350,"ms":8814932,"capped":4991473,"generated":107460,"fresh":641448},"shell_closed":{"n":301,"ms":9054663,"capped":4697609,"generated":87328,"fresh":510939},"exact_tail":{"n":840,"ms":23275352,"capped":12201535,"generated":233656,"fresh":1333674}},"flags":{"back":{"n":24,"ms":331864,"capped":331864,"generated":8207,"fresh":39442},"clean_back":{"n":9,"ms":142962,"capped":142962,"generated":2437,"fresh":11034},"exact":{"n":9,"ms":67013,"capped":67013,"generated":1044,"fresh":6393},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":9,"ms":3173069,"capped":284147,"generated":1788,"fresh":7960},"flat":{"n":75,"ms":2164794,"capped":1734256,"generated":94458,"fresh":392819},"empty":{"n":11,"ms":2985280,"capped":191881,"generated":0,"fresh":0},"inclusive":{"n":125,"ms":8673393,"capped":2560534,"generated":103606,"fresh":437720},"combined":{"n":288,"ms":12514080,"capped":4868761,"generated":144336,"fresh":706663},"minus":{"n":30,"ms":350250,"capped":350250,"generated":7360,"fresh":36941},"exact_joint":{"n":200,"ms":4314862,"capped":2782402,"generated":53371,"fresh":316815},"exact_joint_react":{"n":169,"ms":3280669,"capped":2119924,"generated":45089,"fresh":254500}}},"strict":{"scope":{"n":3479,"ms":77585560,"capped":44859390,"generated":1093796,"fresh":10230154,"sessions":25},"closed":19,"returned":127,"corrections":{"exact_closed":{"n":96,"ms":3119835,"capped":1595204,"generated":18799,"fresh":92444},"exact_after":{"n":86,"ms":2347072,"capped":1186327,"generated":17572,"fresh":86599},"exact_repeat":{"n":75,"ms":1739905,"capped":1183219,"generated":15045,"fresh":74369},"command_closed":{"n":102,"ms":3252218,"capped":1727305,"generated":19804,"fresh":98379},"wide_closed":{"n":102,"ms":3252218,"capped":1727305,"generated":19804,"fresh":98379},"exact_loose":{"n":114,"ms":3612119,"capped":2020141,"generated":24301,"fresh":130845},"shell_closed":{"n":123,"ms":3699182,"capped":2082781,"generated":30475,"fresh":133012},"exact_tail":{"n":312,"ms":10537967,"capped":5394017,"generated":60020,"fresh":331992}},"flags":{"back":{"n":13,"ms":170598,"capped":170598,"generated":3067,"fresh":16889},"clean_back":{"n":9,"ms":142962,"capped":142962,"generated":2437,"fresh":11034},"exact":{"n":8,"ms":61164,"capped":61164,"generated":984,"fresh":5536},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":9,"ms":3173069,"capped":284147,"generated":1788,"fresh":7960},"flat":{"n":75,"ms":2164794,"capped":1734256,"generated":94458,"fresh":392819},"empty":{"n":11,"ms":2985280,"capped":191881,"generated":0,"fresh":0},"inclusive":{"n":116,"ms":8554905,"capped":2442046,"generated":100297,"fresh":423204},"combined":{"n":210,"ms":11662729,"capped":4025239,"generated":119026,"fresh":514115}}}},"mixed":{"notices":{"scope":{"n":8258,"ms":134560510,"capped":125730232,"generated":4082704,"fresh":31722488,"sessions":6},"closed":18,"returned":590,"corrections":{"exact_closed":{"n":155,"ms":2008529,"capped":1959722,"generated":63462,"fresh":284336},"exact_after":{"n":121,"ms":1654900,"capped":1606093,"generated":53599,"fresh":208296},"exact_repeat":{"n":34,"ms":372054,"capped":372054,"generated":10638,"fresh":26578},"command_closed":{"n":160,"ms":2166262,"capped":2114867,"generated":71015,"fresh":327399},"wide_closed":{"n":172,"ms":2316317,"capped":2264922,"generated":75652,"fresh":334912},"exact_loose":{"n":420,"ms":6094185,"capped":6072158,"generated":207271,"fresh":1105343},"shell_closed":{"n":339,"ms":4809051,"capped":4684661,"generated":140512,"fresh":571384},"exact_tail":{"n":1473,"ms":22536290,"capped":22253348,"generated":692529,"fresh":3243424}},"flags":{"back":{"n":58,"ms":840734,"capped":747365,"generated":16908,"fresh":47762},"clean_back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact":{"n":7,"ms":46245,"capped":46245,"generated":469,"fresh":1134},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":18,"ms":573046,"capped":546020,"generated":24373,"fresh":34809},"flat":{"n":230,"ms":4566417,"capped":4316132,"generated":181816,"fresh":669387},"empty":{"n":6,"ms":29992,"capped":29992,"generated":0,"fresh":0},"inclusive":{"n":317,"ms":6037336,"capped":5666656,"generated":222860,"fresh":748407},"combined":{"n":457,"ms":7823636,"capped":7404149,"generated":279630,"fresh":1015998},"minus":{"n":63,"ms":867881,"capped":774512,"generated":16671,"fresh":44211},"exact_joint":{"n":206,"ms":2694234,"capped":2552058,"generated":74979,"fresh":315474},"exact_joint_react":{"n":172,"ms":2340605,"capped":2198429,"generated":65116,"fresh":239434}}},"strict":{"scope":{"n":8258,"ms":134560510,"capped":125730232,"generated":4082704,"fresh":31722488,"sessions":6},"closed":6,"returned":386,"corrections":{"exact_closed":{"n":17,"ms":174841,"capped":174841,"generated":4650,"fresh":14129},"exact_after":{"n":11,"ms":117500,"capped":117500,"generated":3947,"fresh":12098},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":29,"ms":411118,"capped":408530,"generated":14087,"fresh":35101},"wide_closed":{"n":41,"ms":561173,"capped":558585,"generated":18724,"fresh":42614},"exact_loose":{"n":71,"ms":1279635,"capped":1277047,"generated":45869,"fresh":96377},"shell_closed":{"n":129,"ms":1845277,"capped":1842668,"generated":50359,"fresh":139289},"exact_tail":{"n":315,"ms":5178441,"capped":5154976,"generated":143889,"fresh":644784}},"flags":{"back":{"n":40,"ms":579886,"capped":486517,"generated":9077,"fresh":25404},"clean_back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact":{"n":7,"ms":46245,"capped":46245,"generated":469,"fresh":1134},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":18,"ms":573046,"capped":546020,"generated":24373,"fresh":34809},"flat":{"n":230,"ms":4566417,"capped":4316132,"generated":181816,"fresh":669387},"empty":{"n":6,"ms":29992,"capped":29992,"generated":0,"fresh":0},"inclusive":{"n":300,"ms":5785281,"capped":5414601,"generated":215340,"fresh":728803},"combined":{"n":316,"ms":5932593,"capped":5561913,"generated":218779,"fresh":742804}}}},"new":{"notices":{"scope":{"n":222,"ms":4561204,"capped":3717329,"generated":123424,"fresh":1182955,"sessions":3},"closed":2,"returned":14,"corrections":{"exact_closed":{"n":17,"ms":400340,"capped":240038,"generated":5945,"fresh":49202},"exact_after":{"n":13,"ms":140561,"capped":140561,"generated":4522,"fresh":40112},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":31,"ms":595190,"capped":434888,"generated":12274,"fresh":92181},"wide_closed":{"n":38,"ms":694637,"capped":534335,"generated":15750,"fresh":110360},"exact_loose":{"n":53,"ms":938080,"capped":765854,"generated":20965,"fresh":158166},"shell_closed":{"n":38,"ms":694637,"capped":534335,"generated":15750,"fresh":110360},"exact_tail":{"n":79,"ms":1903119,"capped":1254673,"generated":31508,"fresh":239661}},"flags":{"back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"clean_back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":1,"ms":15573,"capped":15573,"generated":648,"fresh":7525},"flat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"empty":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"inclusive":{"n":1,"ms":15573,"capped":15573,"generated":648,"fresh":7525},"combined":{"n":18,"ms":415913,"capped":255611,"generated":6593,"fresh":56727},"minus":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact_joint":{"n":17,"ms":400340,"capped":240038,"generated":5945,"fresh":49202},"exact_joint_react":{"n":13,"ms":140561,"capped":140561,"generated":4522,"fresh":40112}}},"strict":{"scope":{"n":222,"ms":4561204,"capped":3717329,"generated":123424,"fresh":1182955,"sessions":3},"closed":1,"returned":8,"corrections":{"exact_closed":{"n":8,"ms":277134,"capped":116832,"generated":1543,"fresh":22340},"exact_after":{"n":7,"ms":56832,"capped":56832,"generated":1429,"fresh":21923},"exact_repeat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"command_closed":{"n":13,"ms":369545,"capped":209243,"generated":4638,"fresh":32663},"wide_closed":{"n":13,"ms":369545,"capped":209243,"generated":4638,"fresh":32663},"exact_loose":{"n":19,"ms":521487,"capped":349261,"generated":7353,"fresh":51762},"shell_closed":{"n":13,"ms":369545,"capped":209243,"generated":4638,"fresh":32663},"exact_tail":{"n":33,"ms":1071056,"capped":569345,"generated":10224,"fresh":101674}},"flags":{"back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"clean_back":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"exact":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"stable_native_silent":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"all_error":{"n":1,"ms":15573,"capped":15573,"generated":648,"fresh":7525},"flat":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"empty":{"n":0,"ms":0,"capped":0,"generated":0,"fresh":0},"inclusive":{"n":1,"ms":15573,"capped":15573,"generated":648,"fresh":7525},"combined":{"n":9,"ms":292707,"capped":132405,"generated":2191,"fresh":29865}}}}},"tags":{"exact_closed":"Identical input","exact_after":"After the result","exact_repeat":"Repeated failure","command_closed":"Command and directory","wide_closed":"Wider grammar","exact_loose":"Any check passes","shell_closed":"All shell commands","exact_tail":"Entire remaining run"},"loss":{"back":"Returns to a version","clean_back":"Clean patch changes","exact":"All visible replies repeated","stable_native_silent":"Repeated native, stable and silent","all_error":"Every tool errored","flat":"Patch with equal endpoints","empty":"No text or tool","inclusive":"Union of broad flags","combined":"Union with exact corrections","minus":"Reversals and repeats outside other flags","exact_joint":"Residual plus exact corrections","exact_joint_react":"Residual plus positions after the result"},"arms":{"opus":"Claude Opus 5.5","sol":"GPT-6.1 Sol"},"pairs":{"primary":"0 / 1","left":"0 / 2","right":"1 / 2"},"test":{"opus":{"primary":{"pairs":118,"projects":76,"a_pass":95,"b_pass":97,"before":584,"after":419,"total":-165,"delta_look":147,"delta_write":17,"delta_check":40,"delta_other":213,"delta_uninvoked":2,"pre":275,"tail":144,"marked":36,"gap":364},"left":{"pairs":113,"projects":75,"a_pass":93,"b_pass":92,"before":558,"after":411,"total":-147,"delta_look":150,"delta_write":51,"delta_check":-26,"delta_other":187,"delta_uninvoked":49,"pre":380,"tail":31,"marked":32,"gap":168},"right":{"pairs":120,"projects":78,"a_pass":94,"b_pass":99,"before":524,"after":11,"total":-513,"delta_look":36,"delta_write":-39,"delta_check":-10,"delta_other":14,"delta_uninvoked":10,"pre":-148,"tail":159,"marked":33,"gap":14}},"sol":{"primary":{"pairs":107,"projects":74,"a_pass":87,"b_pass":84,"before":245,"after":-7,"total":-252,"delta_look":21,"delta_write":19,"delta_check":5,"delta_other":-52,"delta_uninvoked":0,"pre":-102,"tail":95,"marked":25,"gap":71},"left":{"pairs":96,"projects":70,"a_pass":72,"b_pass":71,"before":211,"after":-33,"total":-244,"delta_look":18,"delta_write":11,"delta_check":14,"delta_other":-76,"delta_uninvoked":0,"pre":-201,"tail":168,"marked":31,"gap":31},"right":{"pairs":97,"projects":71,"a_pass":73,"b_pass":75,"before":204,"after":230,"total":26,"delta_look":45,"delta_write":62,"delta_check":-10,"delta_other":133,"delta_uninvoked":0,"pre":224,"tail":6,"marked":24,"gap":44}}},"alarms":{"120":{"hits":39,"wrong":14,"lead_ms":36525711},"180":{"hits":39,"wrong":5,"lead_ms":34185711},"30":{"hits":39,"wrong":704,"lead_ms":40035711},"300":{"hits":39,"wrong":1,"lead_ms":29505711},"450":{"hits":39,"wrong":1,"lead_ms":23655711},"60":{"hits":39,"wrong":128,"lead_ms":38865711},"600":{"hits":38,"wrong":1,"lead_ms":17845977},"900":{"hits":38,"wrong":1,"lead_ms":6445977}},"sleep":{"extended":{"-2000":{"hit_n":39,"hit_covered":33,"hit_covered_adjusted":0,"known_lead":24872228,"known_remaining":0,"hit_uncovered":6},"0":{"hit_n":39,"hit_covered":33,"hit_covered_adjusted":0,"known_lead":24872228,"known_remaining":0,"hit_uncovered":6},"2000":{"hit_n":39,"hit_covered":33,"hit_covered_adjusted":0,"known_lead":24872228,"known_remaining":0,"hit_uncovered":6}},"short":{"-2000":{"hit_n":39,"hit_covered":33,"hit_covered_adjusted":0,"known_lead":24872228,"known_remaining":0,"hit_uncovered":6},"0":{"hit_n":39,"hit_covered":33,"hit_covered_adjusted":0,"known_lead":24872228,"known_remaining":0,"hit_uncovered":6},"2000":{"hit_n":39,"hit_covered":33,"hit_covered_adjusted":0,"known_lead":24872228,"known_remaining":0,"hit_uncovered":6}}},"review":{"dev":{"scope":{"reports":37,"versions":401},"rules":{"blank":{"useful":37,"issued":57,"discarded":20,"twice":5732,"overlap":{"100":[3681,3623,3267,3200],"250":[8548,8423,8067,8000],"500":[16548,16423,16006,15789],"1000":[32087,31937,31506,31289]}},"edit":{"useful":37,"issued":401,"discarded":364,"twice":284450,"overlap":{"100":[3700,3700,3700,3700],"250":[9250,9250,9250,9250],"500":[18500,18500,18500,18500],"1000":[37000,37000,37000,37000]}},"hybrid1000":{"useful":37,"issued":39,"discarded":2,"twice":1358,"overlap":{"100":[2933,2673,2600,2506],"250":[6833,6554,6406,6164],"500":[12997,12657,12284,11325],"1000":[22334,21824,20942,19266]}},"hybrid2000":{"useful":37,"issued":39,"discarded":2,"twice":84,"overlap":{"100":[2315,1780,1500,1369],"250":[4539,3979,3593,3071],"500":[7610,6975,6395,5752],"1000":[12657,11972,11242,10368]}},"hybrid250":{"useful":37,"issued":40,"discarded":3,"twice":3106,"overlap":{"100":[3147,2954,2900,2839],"250":[7497,7304,7189,6897],"500":[14394,14151,13947,13647],"1000":[27647,27360,27006,26380]}},"hybrid500":{"useful":37,"issued":40,"discarded":3,"twice":2606,"overlap":{"100":[3089,2854,2708,2700],"250":[7147,6904,6758,6750],"500":[13897,13632,13411,13253],"1000":[26630,26307,25861,24894]}},"phase":{"useful":37,"issued":37,"discarded":0,"twice":76,"overlap":{"100":[1440,532,0,0],"250":[1440,532,0,0],"500":[1440,532,0,0],"1000":[1440,532,0,0]}},"token":{"useful":37,"issued":378,"discarded":341,"twice":278818,"overlap":{"100":[3700,3700,3700,3700],"250":[9250,9250,9250,9250],"500":[18500,18500,18500,18500],"1000":[37000,37000,37000,37000]}},"wait250":{"useful":29,"issued":32,"discarded":3,"twice":4162,"overlap":{"100":[2900,2900,2900,2839],"250":[7250,7250,7189,6897],"500":[14147,14097,13947,13647],"1000":[27400,27306,27006,26380]}}}},"mixed":{"scope":{"reports":39,"versions":1198},"rules":{"blank":{"useful":39,"issued":74,"discarded":35,"twice":5856,"overlap":{"100":[3829,3803,3648,3500],"250":[9227,9127,8898,8623],"500":[17850,17725,17421,17123],"1000":[34553,34378,33924,33326]}},"edit":{"useful":39,"issued":1198,"discarded":1159,"twice":209614,"overlap":{"100":[3900,3900,3900,3900],"250":[9750,9750,9750,9750],"500":[19500,19500,19500,19500],"1000":[39000,39000,39000,39000]}},"hybrid1000":{"useful":39,"issued":42,"discarded":3,"twice":2908,"overlap":{"100":[3470,3275,3100,3079],"250":[8120,7925,7729,7409],"500":[15529,15259,14859,14385],"1000":[29037,28692,27996,26877]}},"hybrid2000":{"useful":39,"issued":40,"discarded":1,"twice":908,"overlap":{"100":[3041,2677,2381,2300],"250":[6572,6183,5831,5456],"500":[12028,11539,10822,9940],"1000":[20517,19928,18976,17695]}},"hybrid250":{"useful":39,"issued":48,"discarded":9,"twice":4408,"overlap":{"100":[3621,3499,3323,3300],"250":[8594,8449,8273,8250],"500":[16844,16699,16523,16203],"1000":[32547,32352,32005,31362]}},"hybrid500":{"useful":39,"issued":45,"discarded":6,"twice":3908,"overlap":{"100":[3591,3446,3300,3300],"250":[8541,8396,8250,7953],"500":[16494,16299,16003,15703],"1000":[31653,31383,30862,30088]}},"phase":{"useful":39,"issued":39,"discarded":0,"twice":72,"overlap":{"100":[1501,604,51,0],"250":[1552,630,51,0],"500":[1552,630,51,0],"1000":[1552,630,51,0]}},"token":{"useful":39,"issued":1026,"discarded":987,"twice":205096,"overlap":{"100":[3900,3900,3900,3900],"250":[9750,9750,9750,9750],"500":[19500,19500,19500,19500],"1000":[39000,39000,39000,39000]}},"wait250":{"useful":34,"issued":43,"discarded":9,"twice":5026,"overlap":{"100":[3400,3398,3323,3300],"250":[8373,8348,8273,8250],"500":[16623,16598,16523,16203],"1000":[32326,32251,32005,31362]}}}},"new":{"scope":{"reports":0,"versions":42},"rules":{"blank":{"useful":0,"issued":3,"discarded":3,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"edit":{"useful":0,"issued":42,"discarded":42,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"hybrid1000":{"useful":false,"issued":1,"discarded":true,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"hybrid2000":{"useful":false,"issued":1,"discarded":true,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"hybrid250":{"useful":false,"issued":1,"discarded":true,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"hybrid500":{"useful":false,"issued":1,"discarded":true,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"phase":{"useful":0,"issued":0,"discarded":0,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"token":{"useful":0,"issued":39,"discarded":39,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}},"wait250":{"useful":false,"issued":1,"discarded":true,"twice":null,"overlap":{"100":[0,0,0,0],"250":[0,0,0,0],"500":[0,0,0,0],"1000":[0,0,0,0]}}}},"reserved":{"scope":{"reports":83,"versions":1170},"rules":{"blank":{"useful":83,"issued":129,"discarded":46,"twice":7854,"overlap":{"100":[8300,8300,8209,8000],"250":[20509,20434,20209,19825],"500":[40334,40184,39734,39075],"1000":[78133,77883,77091,75682]}},"edit":{"useful":83,"issued":1170,"discarded":1087,"twice":131808,"overlap":{"100":[8300,8300,8300,8300],"250":[20750,20750,20750,20750],"500":[41500,41500,41500,41500],"1000":[83000,83000,83000,83000]}},"hybrid1000":{"useful":83,"issued":87,"discarded":4,"twice":3094,"overlap":{"100":[7172,6773,6600,6575],"250":[17072,16673,16475,16004],"500":[33076,32577,32051,31151],"1000":[62540,61866,60868,58991]}},"hybrid2000":{"useful":83,"issued":85,"discarded":2,"twice":1048,"overlap":{"100":[6394,5703,5356,4979],"250":[14318,13522,12903,11801],"500":[26119,25127,23801,21495],"1000":[43973,42702,40679,37286]}},"hybrid250":{"useful":83,"issued":91,"discarded":8,"twice":4934,"overlap":{"100":[7860,7721,7637,7400],"250":[19235,19021,18775,18500],"500":[37735,37506,37088,36206],"1000":[72499,72135,71414,69768]}},"hybrid500":{"useful":83,"issued":89,"discarded":6,"twice":4316,"overlap":{"100":[7651,7446,7400,7213],"250":[18751,18531,18313,17706],"500":[36457,36127,35664,34764],"1000":[70019,69564,68715,66915]}},"phase":{"useful":83,"issued":83,"discarded":0,"twice":62,"overlap":{"100":[2886,995,153,0],"250":[3076,1115,190,0],"500":[3076,1115,190,0],"1000":[3076,1115,190,0]}},"token":{"useful":83,"issued":1065,"discarded":982,"twice":122574,"overlap":{"100":[8300,8300,8300,8300],"250":[20750,20750,20750,20750],"500":[41500,41500,41500,41500],"1000":[83000,83000,83000,83000]}},"wait250":{"useful":77,"issued":85,"discarded":8,"twice":5108,"overlap":{"100":[7700,7700,7637,7400],"250":[19075,19000,18775,18500],"500":[37575,37485,37088,36206],"1000":[72339,72114,71414,69768]}}}}},"labels":{"edit":"On the edit","token":"First token","blank":"Text row","phase":"Final label","wait250":"Wait 250 ms","hybrid250":"250 ms or label","hybrid500":"500 ms or label","hybrid1000":"1 s or label","hybrid2000":"2 s or label"},"trials":{"checks":[{"rule":"plain","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"pipefail","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"drain","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"view","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"plain","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"pipefail","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"drain","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"view","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"plain","side":"head","n":2,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":327},{"rule":"pipefail","side":"head","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"drain","side":"head","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"view","side":"head","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"plain","side":"tail","n":2,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":327},{"rule":"pipefail","side":"tail","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"drain","side":"tail","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"view","side":"tail","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"plain","side":"head","n":2,"case":"syntax","exit":0,"correct":false,"complete":true,"ref":2,"bytes":342},{"rule":"pipefail","side":"head","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"drain","side":"head","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"view","side":"head","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"plain","side":"tail","n":2,"case":"syntax","exit":0,"correct":false,"complete":true,"ref":2,"bytes":342},{"rule":"pipefail","side":"tail","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"drain","side":"tail","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"view","side":"tail","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"plain","side":"head","n":24576,"case":"pass","exit":0,"correct":false,"complete":false,"ref":0,"bytes":483},{"rule":"pipefail","side":"head","n":24576,"case":"pass","exit":120,"correct":false,"complete":false,"ref":0,"bytes":498},{"rule":"drain","side":"head","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":483},{"rule":"view","side":"head","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":483},{"rule":"plain","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"pipefail","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"drain","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"view","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"plain","side":"head","n":24576,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":483},{"rule":"pipefail","side":"head","n":24576,"case":"wrong","exit":120,"correct":false,"complete":false,"ref":1,"bytes":498},{"rule":"drain","side":"head","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":496},{"rule":"view","side":"head","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":496},{"rule":"plain","side":"tail","n":24576,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":475},{"rule":"pipefail","side":"tail","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":488},{"rule":"drain","side":"tail","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":488},{"rule":"view","side":"tail","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":488},{"rule":"plain","side":"head","n":24576,"case":"syntax","exit":0,"correct":false,"complete":false,"ref":2,"bytes":483},{"rule":"pipefail","side":"head","n":24576,"case":"syntax","exit":120,"correct":false,"complete":false,"ref":2,"bytes":498},{"rule":"drain","side":"head","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":496},{"rule":"view","side":"head","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":496},{"rule":"plain","side":"tail","n":24576,"case":"syntax","exit":0,"correct":false,"complete":true,"ref":2,"bytes":475},{"rule":"pipefail","side":"tail","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":488},{"rule":"drain","side":"tail","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":488},{"rule":"view","side":"tail","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":488},{"rule":"view","side":"tail","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":488},{"rule":"drain","side":"tail","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":488},{"rule":"pipefail","side":"tail","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":488},{"rule":"plain","side":"tail","n":24576,"case":"syntax","exit":0,"correct":false,"complete":true,"ref":2,"bytes":475},{"rule":"view","side":"head","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":496},{"rule":"drain","side":"head","n":24576,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":496},{"rule":"pipefail","side":"head","n":24576,"case":"syntax","exit":120,"correct":false,"complete":false,"ref":2,"bytes":498},{"rule":"plain","side":"head","n":24576,"case":"syntax","exit":0,"correct":false,"complete":false,"ref":2,"bytes":483},{"rule":"view","side":"tail","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":488},{"rule":"drain","side":"tail","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":488},{"rule":"pipefail","side":"tail","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":488},{"rule":"plain","side":"tail","n":24576,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":475},{"rule":"view","side":"head","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":496},{"rule":"drain","side":"head","n":24576,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":496},{"rule":"pipefail","side":"head","n":24576,"case":"wrong","exit":120,"correct":false,"complete":false,"ref":1,"bytes":498},{"rule":"plain","side":"head","n":24576,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":483},{"rule":"view","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"drain","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"pipefail","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"plain","side":"tail","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":475},{"rule":"view","side":"head","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":483},{"rule":"drain","side":"head","n":24576,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":483},{"rule":"pipefail","side":"head","n":24576,"case":"pass","exit":120,"correct":false,"complete":false,"ref":0,"bytes":498},{"rule":"plain","side":"head","n":24576,"case":"pass","exit":0,"correct":false,"complete":false,"ref":0,"bytes":483},{"rule":"view","side":"tail","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"drain","side":"tail","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"pipefail","side":"tail","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"plain","side":"tail","n":2,"case":"syntax","exit":0,"correct":false,"complete":true,"ref":2,"bytes":342},{"rule":"view","side":"head","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"drain","side":"head","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"pipefail","side":"head","n":2,"case":"syntax","exit":2,"correct":true,"complete":true,"ref":2,"bytes":355},{"rule":"plain","side":"head","n":2,"case":"syntax","exit":0,"correct":false,"complete":true,"ref":2,"bytes":342},{"rule":"view","side":"tail","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"drain","side":"tail","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"pipefail","side":"tail","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"plain","side":"tail","n":2,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":327},{"rule":"view","side":"head","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"drain","side":"head","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"pipefail","side":"head","n":2,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":340},{"rule":"plain","side":"head","n":2,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":327},{"rule":"view","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"drain","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"pipefail","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"plain","side":"tail","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"view","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"drain","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"pipefail","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327},{"rule":"plain","side":"head","n":2,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":327}],"framework":[{"rule":"direct","side":"all","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":2723},{"rule":"plain","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"pipefail","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"drain","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"view","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"plain","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"pipefail","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"drain","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"view","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"direct","side":"all","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":51300},{"rule":"plain","side":"head","n":4096,"case":"pass","exit":0,"correct":false,"complete":false,"ref":0,"bytes":656},{"rule":"pipefail","side":"head","n":4096,"case":"pass","exit":120,"correct":false,"complete":false,"ref":0,"bytes":671},{"rule":"drain","side":"head","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"view","side":"head","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"plain","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"pipefail","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"drain","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"view","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"direct","side":"all","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":3218},{"rule":"plain","side":"head","n":32,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":656},{"rule":"pipefail","side":"head","n":32,"case":"wrong","exit":120,"correct":false,"complete":false,"ref":1,"bytes":671},{"rule":"drain","side":"head","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"view","side":"head","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"plain","side":"tail","n":32,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":245},{"rule":"pipefail","side":"tail","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":258},{"rule":"drain","side":"tail","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":258},{"rule":"view","side":"tail","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":258},{"rule":"direct","side":"all","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":51385},{"rule":"plain","side":"head","n":4096,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":656},{"rule":"pipefail","side":"head","n":4096,"case":"wrong","exit":120,"correct":false,"complete":false,"ref":1,"bytes":671},{"rule":"drain","side":"head","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"view","side":"head","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"plain","side":"tail","n":4096,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":247},{"rule":"pipefail","side":"tail","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":260},{"rule":"drain","side":"tail","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":260},{"rule":"view","side":"tail","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":260},{"rule":"view","side":"tail","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":260},{"rule":"drain","side":"tail","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":260},{"rule":"pipefail","side":"tail","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":260},{"rule":"plain","side":"tail","n":4096,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":247},{"rule":"view","side":"head","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"drain","side":"head","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"pipefail","side":"head","n":4096,"case":"wrong","exit":120,"correct":false,"complete":false,"ref":1,"bytes":671},{"rule":"plain","side":"head","n":4096,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":656},{"rule":"direct","side":"all","n":4096,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":51385},{"rule":"view","side":"tail","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":258},{"rule":"drain","side":"tail","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":258},{"rule":"pipefail","side":"tail","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":258},{"rule":"plain","side":"tail","n":32,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":245},{"rule":"view","side":"head","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"drain","side":"head","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"pipefail","side":"head","n":32,"case":"wrong","exit":120,"correct":false,"complete":false,"ref":1,"bytes":671},{"rule":"plain","side":"head","n":32,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":656},{"rule":"direct","side":"all","n":32,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":3218},{"rule":"view","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"drain","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"pipefail","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"plain","side":"tail","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":347},{"rule":"view","side":"head","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"drain","side":"head","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"pipefail","side":"head","n":4096,"case":"pass","exit":120,"correct":false,"complete":false,"ref":0,"bytes":671},{"rule":"plain","side":"head","n":4096,"case":"pass","exit":0,"correct":false,"complete":false,"ref":0,"bytes":656},{"rule":"direct","side":"all","n":4096,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":51300},{"rule":"view","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"drain","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"pipefail","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"plain","side":"tail","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":345},{"rule":"view","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"drain","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"pipefail","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"plain","side":"head","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"direct","side":"all","n":32,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":2723}],"filtered":[{"rule":"plain","side":"all","n":null,"case":"pass","exit":0,"correct":false,"complete":false,"ref":0,"bytes":656},{"rule":"pipefail","side":"all","n":null,"case":"pass","exit":141,"correct":false,"complete":false,"ref":0,"bytes":671},{"rule":"drain","side":"all","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"separate","side":"all","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"plain","side":"diagnostic","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"pipefail","side":"diagnostic","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"drain","side":"diagnostic","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"separate","side":"diagnostic","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"plain","side":"absent","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"pipefail","side":"absent","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"drain","side":"absent","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"separate","side":"absent","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"plain","side":"all","n":null,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":656},{"rule":"pipefail","side":"all","n":null,"case":"wrong","exit":141,"correct":false,"complete":false,"ref":1,"bytes":671},{"rule":"drain","side":"all","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"separate","side":"all","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"plain","side":"diagnostic","n":null,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":185},{"rule":"pipefail","side":"diagnostic","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":198},{"rule":"drain","side":"diagnostic","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":198},{"rule":"separate","side":"diagnostic","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":198},{"rule":"plain","side":"absent","n":null,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":24},{"rule":"pipefail","side":"absent","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":24},{"rule":"drain","side":"absent","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":24},{"rule":"separate","side":"absent","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":24},{"rule":"separate","side":"absent","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":24},{"rule":"drain","side":"absent","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":24},{"rule":"pipefail","side":"absent","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":24},{"rule":"plain","side":"absent","n":null,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":24},{"rule":"separate","side":"diagnostic","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":198},{"rule":"drain","side":"diagnostic","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":198},{"rule":"pipefail","side":"diagnostic","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":198},{"rule":"plain","side":"diagnostic","n":null,"case":"wrong","exit":0,"correct":false,"complete":true,"ref":1,"bytes":185},{"rule":"separate","side":"all","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"drain","side":"all","n":null,"case":"wrong","exit":1,"correct":true,"complete":true,"ref":1,"bytes":669},{"rule":"pipefail","side":"all","n":null,"case":"wrong","exit":141,"correct":false,"complete":false,"ref":1,"bytes":671},{"rule":"plain","side":"all","n":null,"case":"wrong","exit":0,"correct":false,"complete":false,"ref":1,"bytes":656},{"rule":"separate","side":"absent","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"drain","side":"absent","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"pipefail","side":"absent","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"plain","side":"absent","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"separate","side":"diagnostic","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"drain","side":"diagnostic","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"pipefail","side":"diagnostic","n":null,"case":"pass","exit":1,"correct":false,"complete":true,"ref":0,"bytes":24},{"rule":"plain","side":"diagnostic","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":24},{"rule":"separate","side":"all","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"drain","side":"all","n":null,"case":"pass","exit":0,"correct":true,"complete":true,"ref":0,"bytes":656},{"rule":"pipefail","side":"all","n":null,"case":"pass","exit":141,"correct":false,"complete":false,"ref":0,"bytes":671},{"rule":"plain","side":"all","n":null,"case":"pass","exit":0,"correct":false,"complete":false,"ref":0,"bytes":656}]},"suites":{"checks":"Generated diagnostic","framework":"Python unittest","filtered":"Filtered unittest"},"methods":{"direct":"Direct","plain":"Plain pipeline","pipefail":"Pipefail","drain":"Full drain and pipefail","view":"Capped reader","separate":"Separate statuses"},"field":{"dev":{"n":66,"passes":28,"over":22,"reports":260,"post":15,"open_report":6},"later":{"n":47,"passes":16,"over":12,"reports":43,"post":10,"open_report":3},"mixed":{"n":204,"passes":137,"over":65,"reports":283,"post":22,"open_report":9},"new":{"n":6,"passes":3,"over":2,"reports":3,"post":1,"open_report":0},"other":{"n":122,"passes":97,"over":55,"reports":402,"post":30,"open_report":13},"reserved":{"n":169,"passes":113,"over":67,"reports":445,"post":40,"open_report":16}}};
+// Inputs come solely from explorer.py. URL fragments select existing sections.
+const el = id => document.getElementById(id);
+const value = id => el(id).value;
+const write = (id, markup) => { el(id).innerHTML = markup; };
+const say = (id, text) => { el(id).textContent = text; };
+const num = n => Number(n).toLocaleString("en-US", {maximumFractionDigits:3});
+const pct = (n, d) => d ? (100*n/d).toFixed(2)+"%" : "—";
+const sign = n => (n>0 ? "+" : n<0 ? "−" : "") + num(Math.abs(n));
+const entries = Object.entries;
+const amount = (x, field) => x.reduce((n,q) => n+Number(q[field]),0);
+const change = (ids, fn) => ids.split(" ").forEach(id => el(id).addEventListener("change", fn));
+
+function options(id, choices, initial) {
+  const select = el(id);
+  select.replaceChildren();
+  for (const [key, title] of entries(choices)) select.add(new Option(title,key));
+  if (initial !== undefined) select.value = initial;
+}
+
+function stats(cells) {
+  return `<div class="stats">${cells.map(([title,n]) =>
+    `<div class="stat"><b>${n}</b>${title}</div>`).join("")}</div>`;
+}
+
+function meter(x, signed=false) {
+  const w = Math.min(1,Math.abs(x)||0) * (signed?50:100);
+  const l = signed?(x<0?50-w:50):0;
+  return `<svg class="meter" viewBox="0 0 100 5" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="${l}" width="${w}" height="5" class="${x<0?'negative':''}"/>
+    ${signed?'<line x1="50" y1="0" x2="50" y2="5"/>':''}</svg>`;
+}
+
+function table(caption, topics, data, active="", narrow=false) {
+  return `<table class="${narrow?'':'measurements'}">
+    <caption class="sr">${caption}</caption>
+    <thead><tr>${topics.map(k=>`<th scope="col">${k}</th>`).join("")}</tr></thead>
+    <tbody>${data.map(([key,name,...items])=>
+      `<tr data-key="${key}" class="${active===key?'strong':''}"><th scope="row">${name}</th>
+        ${items.map((n,i)=>`<td data-title="${topics[i+1]}">${n}</td>`).join("")}</tr>`).join("")}
+    </tbody></table>`;
+}
+
+function route() {
+  const all = Array.from(document.querySelectorAll("main section"));
+  const id = all.some(s=>"#"+s.id===location.hash) ? location.hash.slice(1) : "versions";
+  all.forEach(s=>{s.hidden = s.id!==id;});
+  document.querySelectorAll("nav a").forEach(a=>{
+    if (a.hash==="#"+id) a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
+  });
+  document.title = el(id).querySelector("h1").textContent+" · Hosted Inference Notes";
+  if (location.hash!=="#study") window.scrollTo(0,0);
+}
+
+let first=0, second=0;
+const schedule = () => D.cases[value("scenario")];
+function restore() {
+  first=schedule().a;
+  second=schedule().b;
+  draw();
+}
+
+function draw() {
+  const q=schedule(), v=q.states, final=v[v.length-1];
+  const observed=first===q.a && second===q.b;
+  const price=v[first][0], fee=v[second][1], total=price+fee;
+  const current=final[0]+final[1];
+  const present=price===final[0] && fee===final[1];
+  const coherent=v.slice(first,second+1).some(([p,f])=>p===price && f===fee);
+  const exists=v.some(([p,f])=>p===price && f===fee);
+  const passing=v.some(([p,f])=>p+f===20);
+  const pass=total===20, correct=current===20;
+  say("source-kind",observed?`Recorded in ${q.n} runs`:"Simulated read order");
+  el("source-kind").classList.toggle("sim",!observed);
+  el("reset").disabled=observed;
+  const button=(j,k,n,chosen)=>{
+    const what=k==="a"?"price":"fee";
+    return `<button type="button" data-pick="${k}" data-index="${j}" aria-label="Read ${what} ${n} at version ${j}" aria-pressed="${j===chosen}" ${j>q.last?"disabled":""}>${n}</button>`;
+  };
+  write("states",v.map(([p,f],i)=>{
+    const title=i===0?"At launch":p!==v[i-1][0]?"Price edited":f!==v[i-1][1]?"Fee edited":"Memo edited";
+    const mark=p+f===20;
+    return `<tr><th scope="row">${title}<small>v${i}${i===v.length-1?" · final":""}</small></th>
+      <td>${button(i,"a",p,first)}</td><td>${button(i,"b",f,second)}</td>
+      <td><span class="status ${mark?'ok':'bad'}">${p+f} ${mark?"pass":"fail"}</span></td></tr>`;
+  }).join(""));
+  say("gesture",q.last<v.length-1 ? "The edit happens after the check exits. Both reads are locked to the launch version." :
+    q.last===0 ? "There is only one version in this schedule." :
+    "Select a price and a fee to move the reads. The fee is always read second, so the other read may move too.");
+  write("seen",`${price} + ${fee} = <b>${total}</b>`);
+  const exit=(pass,label)=>`<span class="${pass?"ok":"bad"}">${label} · ${pass?"pass":"fail"}</span>`;
+  write("reported",exit(pass,pass?0:1));
+  write("expected",exit(correct,`${final[0]} + ${final[1]} = ${current}`));
+  let text;
+  if (!q.trust) text="The inputs happen to match. The receiver lacks proof that the input list is complete, so it withholds attribution.";
+  else if (!exists && !passing && pass) text="Every version on disk fails. The check passed on a pair of values that never existed together.";
+  else if (!exists) text="The two values never existed together. A separate intermediate version happens to pass.";
+  else if (!coherent) text="The values occurred together outside the two reads. They never coexisted during the read interval.";
+  else if (present) text=`The inputs match at delivery. This ${pass?"pass":"failure"} applies to the current files.`;
+  else if (pass===correct) text="The check read different inputs. Its exit happens to agree with the current test.";
+  else if (q.last<v.length-1) text="The result was current when the check finished. An edit before delivery changed the answer.";
+  else text=`The test read an earlier version. A new check would ${correct?"pass":"fail"}.`;
+  say("reason",text);
+}
+el("states").addEventListener("click",e=>{
+  const btn=e.target.closest("button");
+  if (!btn || btn.disabled) return;
+  const n=Number(btn.dataset.index), a=btn.dataset.pick==="a";
+  if (a) { first=n; second=Math.max(first,second); }
+  else { second=n; first=Math.min(first,second); }
+  draw();
+  el("states").querySelectorAll("button")[2*n+(a?0:1)].focus({preventScroll:true});
+});
+function cross() {
+  const f=D.field[value("field-panel")];
+  write("cross",`<p class="big">${f.over} of ${f.passes}</p>${meter(f.over/f.passes)}
+    <p>passing notices arrived after another patch. The group has ${num(f.n)} linked background results in total.</p>
+    <p>Of ${num(f.reports)} reports, <b>${f.post}</b> followed such a pass. In <b>${f.open_report}</b>, at least one of those passes had no newer recognised success launched after the intervening edit.</p>`);
+}
+
+function switchSuite() {
+  const name=value("suite"), search=name==="filtered", demo=name==="checks";
+  const cases={any:"All programs",pass:"Passing",wrong:"Wrong result"};
+  if (demo) cases.syntax="Syntax error";
+  options("case",cases);
+  el("length-label").hidden=search;
+  options("length",demo?{all:"Both lengths",2:"2 lines",24576:"24,576 lines"}:{all:"Both lengths",32:"32 tests",4096:"4,096 tests"},"all");
+  say("side-label",search?"Search term":"View");
+  options("side",search ? {any:"All terms",all:"Checking",diagnostic:"FAIL",absent:"NO_SUCH_MARK"} :
+    {any:"Head and tail",head:"Head",tail:"Tail"});
+  checks();
+}
+
+function checks() {
+  const name=value("suite"), side=value("side"), size=value("length"), program=value("case");
+  const records=D.trials[name].filter(q=>
+    (program==="any" || q.case===program) &&
+    (name==="filtered" || size==="all" || q.n===Number(size)) &&
+    (side==="any" || q.side===side || q.rule==="direct"));
+  const data=[];
+  for (const [rule,title] of entries(D.methods)) {
+    const z=records.filter(q=>q.rule===rule);
+    if (!z.length) continue;
+    const fraction=key=>amount(z,key)+" / "+z.length;
+    data.push([rule,title,fraction("complete"),z.filter(q=>q.exit===q.ref).length+" / "+z.length,
+      fraction("correct"),z.filter(q=>q.exit===0 && q.ref!==0).length,
+      num(Math.round(10*amount(z,"bytes")/z.length)/10)]);
+  }
+  const note=name==="filtered" ? "The search can return no matches when a suite passes. Keeping the two statuses separate preserves that successful exit." :
+    name==="framework" ? "Direct requests the full result and is subject to client truncation. The same direct control appears for each side. Other methods request eight lines." :
+    "Length counts generated lines on each side of the verdict. The view requests the first or last eight lines.";
+  write("check-result",`<h2>${records.length} recorded trials</h2>`+
+    table("Check outcomes",["Method","Finished","Exit agrees","Correct","False pass","Mean result bytes"],data,name==="filtered"?"separate":"view")+
+    `<p class="note">${note} A false pass is a zero exit for a program expected to fail. Byte counts cover the returned tool result.</p>`);
+}
+function chart(items, labels, scale, signed=false) {
+  return `<div class="chart">${entries(items).map(([key,n])=>
+    `<div class="bar" data-key="${key}"><span>${labels[key]}</span>${meter(n/scale,signed)}<b class="${n<0?'bad':''}">${signed?sign(n):pct(n,scale)}</b></div>`).join("")}</div>`;
+}
+
+function loops() {
+  const mode=value("mode"), wt=value("weight"), x=D.main[value("loop-panel")][mode];
+  const t=x.scope, total=t[wt];
+  const scale=wt==="ms" || wt==="capped"?num(total/1000)+" s":num(total);
+  const bars=(rows,labels)=>chart(Object.fromEntries(entries(rows).map(([k,r])=>[k,r[wt]])),labels,total);
+  write("loop-result",stats([["Decisions",num(t.n)],["Recognised results",num(x.returned)],["Exact windows",num(x.closed)],["Selected denominator",scale]])+
+    `<div class="duo"><article><h2>After a failed check</h2>${bars(x.corrections,D.tags)}
+    <p class="note">“After the result” counts only positions after the failure became visible. The entire remaining run needs no recheck. All bars show shares of the selected denominator.</p></article>
+    <article><h2>Apparent inactivity</h2>${bars(x.flags,D.loss)}
+    <p class="note">The broad union counts each position once. ${mode==="notices"?"The residual excludes equal-endpoint patches, all-error decisions and empty decisions.":"Residual unions use the linked-notice boundary only."} A reversal can be a useful experiment.</p></article></div>`);
+}
+
+function clock() {
+  const k=value("threshold"), x=D.alarms[k], total=D.main.reserved.notices.scope.ms;
+  const list=entries(D.alarms).map(([t,v])=>[t,t+" s",v.hits,v.wrong,num(v.lead_ms/1000),pct(v.lead_ms,total)]);
+  write("raw-clock",stats([["Transport alarms",x.hits+" / 40"],["Other alarms",x.wrong],["Raw lead",num(x.lead_ms/1000)+" s"],["Share of recorded time",pct(x.lead_ms,total)]])+
+    `<div class="alarm-table">${table("Deadline comparison",["Limit","Transport","Other","Lead in seconds","Time share"],list,k)}</div>`);
+}
+
+function awake() {
+  const z=D.sleep[value("wake")][value("pad")];
+  write("awake",`<p class="big">${z.hit_covered_adjusted} of ${z.hit_covered}</p><p>covered transport alarms still cross 300 seconds after excluding sleep. Across these jobs, ${num(z.known_remaining/1000)} of ${num(z.known_lead/1000)} seconds of raw lead remain beyond the adjusted threshold.</p><p>${z.hit_uncovered} of ${z.hit_n} transport alarms lack coverage. Their adjusted lead is unknown.</p>`);
+}
+
+function review() {
+  const frame=D.review[value("review-panel")], t=frame.scope;
+  const ms=Number(value("setup")), lag=el("lag").selectedIndex;
+  const scale=ms*t.reports;
+  const rows=entries(D.labels).map(([key,name])=>{
+    const r=frame.rules[key], ben=r.overlap[ms][lag];
+    return [key,name,num(r.issued),num(r.useful),num(r.discarded),r.twice===null?"—":num(r.twice/2),num(ben)+meter(scale?ben/scale:0)];
+  });
+  write("review-result",`<h2>${num(t.versions)} changes · ${num(t.reports)} eligible reports</h2>`+
+    table("Preparation policy comparison",["Start rule","Started","Retained","Discarded","Median lead in ms","Overlap in ms"],rows,"hybrid250")+
+    `<p class="note">${t.reports?`Bars use a maximum of ${num(scale)} ms across all eligible reports. Each hybrid rule starts at the first of its delay and the final label, while the change remains eligible.`:"This panel has no eligible report under the stricter version rule."}</p>`);
+}
+
+function writing() {
+  const x=D.test[value("arm")][value("indices")];
+  const bars=(counts,names)=>chart(counts,names,Math.max(1,...Object.values(counts).map(Math.abs)),true);
+  write("writing-result",stats([["Matched issues",x.pairs],["Before writing",sign(-x.before)],["From the first write",sign(x.after)],["Across both segments",sign(x.total)]])+
+    `<div class="duo"><article><h2>Calls from the first write</h2>${bars({a:x.delta_look,b:x.delta_write,c:x.delta_check,d:x.delta_other,e:x.delta_uninvoked},{a:"Inspection",b:"Likely write",c:"Check",d:"Other",e:"Uninvoked"})}
+    <p class="note">The pairs cover ${x.projects} repositories. ${x.a_pass} earlier-writing and ${x.b_pass} later-writing attempts passed. Each chart has its own scale, with zero at the centre.</p></article>
+    <article><h2>Relative to a failure signal</h2>${bars({a:x.pre,b:x.tail},{a:"Before, at or without a signal",b:"Strictly after a signal"})}
+    <p class="note">${x.marked} pairs have a recognised signal in at least one attempt. Their entire second segments contribute ${sign(x.gap)} calls. Only the second bar requires the call to follow a signal in that same attempt.</p></article></div>`);
+}
+
+options("scenario",Object.fromEntries(entries(D.cases).map(([key,v])=>[key,v.title])),"phantom");
+options("field-panel",D.panels);
+options("loop-panel",D.panels);
+options("suite",D.suites,"framework");
+options("threshold",Object.fromEntries(entries(D.alarms).map(([k])=>[k,k+" seconds"])),"300");
+options("review-panel",Object.fromEntries(entries(D.panels).filter(([key])=>D.review[key])),"reserved");
+const delays=values=>Object.fromEntries(values.map(n=>[n,n+" ms"]));
+options("setup",delays([100,250,500,1000]),"250");
+options("lag",delays([0,25,100,250]),"100");
+options("arm",D.arms);
+options("indices",D.pairs);
+const policies=entries(D.rules).map(([key,name])=>{
+  const q=D.scores[key];
+  return [key,name,q.current,q.different,q.wrong,q.false_pass];
+});
+write("policies",table("Attribution rules",["Accept when","Current","Different","Wrong","False pass"],policies,"receipt",true));
+change("scenario",restore);
+el("reset").addEventListener("click",restore);
+change("field-panel",cross);
+change("suite",switchSuite);
+change("case side length",checks);
+change("mode weight loop-panel",loops);
+change("threshold",clock);
+change("wake pad",awake);
+change("review-panel setup lag",review);
+change("arm indices",writing);
+document.querySelector(".skip").addEventListener("click", e=>{
+  e.preventDefault();
+  el("study").focus();
+  el("study").scrollIntoView();
+});
+window.addEventListener("hashchange",route);
+restore();
+cross();
+switchSuite();
+loops();
+clock();
+awake();
+review();
+writing();
+route();
+</script>
+</body>
+</html>

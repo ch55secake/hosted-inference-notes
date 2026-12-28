@@ -68,4 +68,7 @@
 !/reproduction/earlier-edits/preview/dev.json
 !/reproduction/earlier-edits/preview/host.json
 !/reproduction/earlier-edits/preview/test.json
+!/reproduction/coding-corrections/results/*.json
+!/reproduction/coding-corrections/results/*.jsonl
+!/reproduction/coding-corrections/checks/checked-lines.bash
 !/reproduction/agent-actions/grouping/preview-example.json

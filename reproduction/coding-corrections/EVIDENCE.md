@@ -1,0 +1,115 @@
+# Evidence and limits
+
+[Coding corrections](README.md) · [Measured results](RESULTS.md) · [Offline explorer](explore.html) · [Papers 89–95](../../pdf/coding-corrections.pdf)
+
+These studies use three kinds of evidence. A recorded model name identifies the label in a source. The experiments made no new requests to a hosted model.
+
+| Evidence | Units | What can be independently checked here |
+| --- | --- | --- |
+| Existing public trajectories | Issues, attempts and recorded calls | Signed differences, selection example and workload checks. An optional comparison against pinned local source files regenerates five aggregate files. |
+| Linked engineering sessions | Decisions, tool results, version changes, notices and reports | Reconciliation of aggregate counters and independent algorithms on supplied events. Private observations cannot be recreated from the totals. |
+| Scripted client trials | 317 isolated OpenCode runs | Full projected records of the constructed cases, expected outcomes, order and arithmetic. Fresh runs need a compatible macOS host and the pinned client. |
+
+## 89 and 93 · Existing trajectories
+
+**Longtail-SWE.** The public source is Nebius, [Longtail-SWE trajectories at revision dfd6075c](https://huggingface.co/datasets/nebius/Longtail-SWE-trajectories/tree/dfd6075c56b7841b9c254cc70a57e39c1df0076c/data). The compilation is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected the Claude Opus 5.5 high and GPT-6.1 Sol high files and computed new command categories, labels and aggregate comparisons. [Source names, sizes and digests](../earlier-edits/EVIDENCE.md#longtail-swe) and the [reader](../earlier-edits/transfer/roster.py) are shared with the preceding volume. Keep permitted copies in one directory, unmodified. The supplement omits the prompts, completions, patches and third-party code.
+
+The same repository split gives 58 development and 144 comparison issues. There are three recorded attempts per system and issue. In the comparison, six Opus attempts containing 293 calls are outside the action grammar. The signed comparison uses eligible pairs for the same issue and task version with distinct first apparent write positions. Runs 0 and 1 are primary. The other two pairs share attempts. We did not run either model. Agreement with a saved grade concerns the submitted artifact.
+
+[split.py](public/split.py) assigns mutually exclusive action families and [signals.py](public/signals.py) tests for checks and printed summaries separately. A command can contain a mutation and a check. The second time origin in [landmark.py](public/landmark.py) counts nonterminal positions strictly after the first recognised adverse result from the first write onward. An unmarked attempt contributes zero to that tail. Conditioning on the presence of a mark can select longer runs. The supplement computes the corresponding conditional randomisation example and checks it against direct enumeration in [test_pairs.py](tests/test_pairs.py). It does not randomise when an agent should edit.
+
+**Terminal-Bench.** The independent command comparison uses [Terminal-Bench 4.1.0 submissions](https://github.com/harbor-framework/terminal-bench/tree/567c989ec147751f955f5e29f6c2d57a51f636f2/leaderboard/submissions) and the existing Harbor jobs for [Claude Sonnet 5.6](https://hub.harborframework.com/jobs/5559045d-9e34-59e4-b0cf-ef4825aa86b0), [Claude Opus 5.6](https://hub.harborframework.com/jobs/2415032e-4962-550f-8fb8-3ca5264efa13) and [GPT-6.3 Astra](https://hub.harborframework.com/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6). Respect the [terms](https://hub.harborframework.com/terms) and [acceptable use policy](https://hub.harborframework.com/acceptable-use). The 40-task [selection and inventory](../earlier-edits/terminal/panel.py) has 600 original slots. Thirteen Opus attempts fail the identity check. The three retained counts are 200, 187 and 200 respectively.
+
+Supply public job listings under `jobs/JOB-ID.json`, the corresponding detail objects under `details/MODEL/ID.json` and unmodified trajectory bytes under `atif/MODEL/ID.json`. Use `claude-sonnet-5-6`, `claude-opus-5-6` or `gpt-6.3-astra` and the lowercase trial identifier. The [source adapter](../earlier-edits/terminal/source.py) describes the projected alternatives and [replay](../earlier-edits/terminal/replay.py) authenticates the inventory.
+
+With Python and PyArrow 22.0.0 locally available, run either input independently or supply both options together. This optional replay reads only local copies. It has no downloader and never executes an archived command.
+
+```sh
+python3 -IB reproduce.py --longtail /path/to/parquet
+python3 -IB reproduce.py --terminal /path/to/jobs /path/to/details /path/to/atif
+```
+
+[reproduce.py](reproduce.py) requires exact agreement for [development](results/long-dev.json), [comparison](results/long-test.json), [selection](results/landmark.json), [Longtail diagnostics](results/diagnostics.json) and [Terminal-Bench diagnostics](results/terminal.json). The [status screen](checks/signs.py) distinguishes a whole command, the candidate producer and their union. A printed failure summary can be historical, quoted or intentionally handled. A missing diagnostic can reflect clipping or a different result field.
+
+## 90–95 · Engineering sessions
+
+The previous census ended on 27 December 2026 at 02:39:09 UTC. Eligible roots were linked to an engineering project, used the recorded GPT-6.3 Astra model throughout and excluded children, forks and research sessions. We matched the previous panel, membership fingerprint and ordinal, decision count, timing and usage. The 25 development roots matched. Four of 26 later roots and two of 21 other-project roots did not. The comparison is conditional on the remaining 41 roots across 13 projects. Missing membership has no inferred cause. [Paper 90](../../pdf/90-correction-loops.pdf) and [the bounds in the numerical tables](RESULTS.md) give the consequences of allocating none or all of the missing mass to the exact windows.
+
+Separate comparisons through 28 December at 18:18 UTC include six mixed roots and three newer single-model roots. Every other model breaks a mixed stretch. Only target-model decisions count. The panels were reused for different questions. Their observations are neither independent replicates nor a random sample of coding tasks.
+
+### Replaying a fictional session
+
+The following commands use [a seven-decision example](example_session.py). The temporary directory is for invented data only. One failure is delivered after a read. Requiring unbroken assistant adjacency loses the window. Accepting its linked notice recovers one.
+
+```sh
+d=$(mktemp -d)
+python3 -ISB example_session.py > "$d/events.jsonl"
+python3 -ISB flow/cycles.py "demo=$d/events.jsonl"
+python3 -ISB flow/cycles.py --notices "demo=$d/events.jsonl"
+python3 -ISB flow/versions.py "demo=$d/events.jsonl"
+python3 -ISB flow/progress.py --notices "demo=$d/events.jsonl"
+python3 -ISB flow/audit.py "/demo=$d/events.jsonl"
+python3 -ISB checks/field.py "demo=$d/events.jsonl"
+python3 -ISB editions/exposure.py "demo=$d/events.jsonl"
+python3 -ISB stream/clock.py "demo=$d/events.jsonl"
+python3 -ISB answers/lead.py "$d/events.jsonl"
+python3 -ISB answers/prepare.py "$d/events.jsonl"
+printf '[[0,"Wake"],[1500,"Sleep"],[1700,"DarkWake"],[1900,"Wake"],[9000,"Sleep"]]\n' > "$d/power.json"
+python3 -ISB stream/power.py "$d/power.json" "demo=$d/events.jsonl"
+python3 -ISB stream/restarts.py "$d/power.json" "demo=$d/events.jsonl"
+printf '[[1500,200]]\n' > "$d/durations.json"
+python3 -ISB stream/repeat.py "$d/power.json" "$d/durations.json" "demo=$d/events.jsonl"
+```
+
+For a separate local evaluation prepare one ordered JSONL file per session. Keep any real inputs, intermediate results and identifiers private. The reducers take `GROUP=FILE` arguments except for the answer scripts, which take file paths, and `flow/audit.py`, which takes `LINKED_DIRECTORY=FILE`. Group labels must be consistent within a project. The directory is used for lexical comparison. No file mentioned in an event is opened. [The reader](flow/reader.py) and [preceding grammar](../earlier-edits/core/observe.py) define the projection.
+
+* Each assistant event has `kind` equal to `assistant`, a Boolean `linked`, a `message` object and ordered `parts`. Set `linked` only for the correct project and directory. Optional `snapshot.start` and `snapshot.end` in the message are opaque nonempty state identifiers. An absent identity gives no evidence of equality.
+* Message times `created`, `firstToken`, `streamed` and `completed` use a common millisecond clock. Include `finish`, `tokens`, `error` and `retry` as recorded. The message clock is usable when positive and ordered. Tool clocks belong in each part’s `time`. A text part can carry `native.phase` and the pair `stored` of row creation and update times for paper 94.
+* Tool parts carry `name` and `state`. Include the original status, input, text content and metadata. A completed foreground shell result needs an integer exit. A pending launch has a nonempty `shellID` with running status. A notice has `kind` equal to `notice` and metadata with source `shell`, the same identifier, completed state and integer exit. Other boundaries can be represented by a single `{"kind":"gap"}`. Keep boundaries at user input, missing events, other systems and uncertain associations.
+* A successful single native patch in a clean decision counts as an edit. The independent diff audit uses the file, status and unified patch text in the tool’s metadata. Use consistent identities and relative timing. Redacting content or converting paths changes what can be matched. The local database adapter and the original records are deliberately absent.
+
+### How the labels were selected
+
+**Correction windows.** The first screen was strict foreground adjacency. Accepting linked shell notices was a specified sensitivity that recovered many more checks. Both appear in [cycles](results/cycles.json). The exact screen compares the complete canonical input. A separate screen compares command and directory. The failure result must be observable before the next qualifying edit. The first launch of the closing success is excluded from the charge. [The second matcher](flow/versions.py) reconstructs closed windows from the passing side and compares their unions with [the opening-side calculation](flow/cycles.py). [Version checks](results/versions.json) distinguish a constant tracked state from agreement with the inputs of a real check.
+
+**Repeated work.** [progress.py](flow/progress.py) uses the first departure from a version to recover the union of return intervals and tests exact repetitions of displayed text. [audit.py](flow/audit.py) separately counts successful patches with equal endpoints and later additions seen in a numbered read or the old side of another patch. A matching line need not have been written by that action. See [the broad groups](results/progress.json) and [the event audit](results/incidents.json).
+
+**Sleep.** Inspection of empty and failed decisions motivated the [deadline sweep](results/stalls.json). A separate [power comparison](results/sleep.json) followed the large raw leads. A preliminary parser admitted wake-request lines and was discarded. Retained data use only actual Sleep, DarkWake and Wake transitions from the local power log. See the [pmset manual](https://github.com/apple-oss-distributions/PowerManagement/blob/main/pmset/pmset.1). The optional transition file is an ordered JSON array of millisecond and label pairs on the same clock. No collection of machine history occurs in these programs. The [power reducer](stream/power.py) unions complete exclusions, distinguishes the first return from a full wake and varies each endpoint by two seconds. The [restart comparison](results/restarts.json) publishes the counts for the affected groups and two total counters. It includes ordinary work that would also be delayed by a deferral rule. No process, device or power setting was changed by the replay.
+
+**Repeat extraction.** The host history changed during verification. We keep the first aggregates and [an additional comparison](results/confirmation.json) on the same 41 sessions. A separate read reproduced the additional comparison exactly. [repeat.py](stream/repeat.py) takes a second JSON array of sleep entry times and explicit durations in milliseconds. It credits only unambiguous positive durations equal to the time until the first return. It intersects those spans directly with each covered alarm interval and repeats after removing two seconds from each end. The longest adjusted interval in the latter calculation is 69.734 seconds. Starts classed as background wakes changed from 171 to 164. We cannot reconstruct which transitions changed or why.
+
+**Status.** The field comparison in [field.json](results/field.json) requires completed foreground results. It uses the same two command screens as the public-archive analysis. A possible mention of a filter, a syntactically simple pipeline and a demonstrated masking error are three different forms of evidence. None of the five simple head or tail cases in this field comparison had the adverse-with-success signal.
+
+**Review.** [The historical lead calculation](results/answer.json) uses stored rows, which cannot establish visibility at a live subscriber. The [stricter version calculation](results/prepare.json) invalidates an open version at a failed decision, a gap or a new change. A pending row prompted the timed alternative after a separate visibility experiment. The 250 ms rule is an example. The 500 ms variant retained the same 83 preparations with two fewer starts and less total overlap at the displayed settings. A live system must choose a tradeoff for the cost and duration of its own work.
+
+**Attribution.** Five of the 13 closing launches in paper 90 had an edit before their result. We then examined [all matched asynchronous checks](results/exposure.json). The warning in [pending.py](editions/pending.py) is checked against explicit position searches in [exposure.py](editions/exposure.py). A later qualifying success can be unrelated to the original check. The historical data have no complete read set or process finish clock for these jobs. We did not classify final statements as correct or incorrect.
+
+## Optional client runs
+
+The following drivers start a specific macOS OpenCode 2.6.7 executable on `PATH`. The expected SHA-256 is `c9590fb67689521185e5f7d640c34ac40a7bde4a4cd5bc11aefb5c73d78e2edc`. The drivers depend on the [host controls](../agent-actions/host/), including `sandbox-exec`, the loopback policy, a temporary project and an isolated profile. The Python checks use `/opt/homebrew/bin/python3`. Keep the sibling directories intact. The drivers abort on missing controls. Use the archived records on other systems. Run from this directory with assertions enabled and a compatible local setup.
+
+```sh
+python3 -ISB checks/client.py smoke
+python3 -ISB checks/framework.py smoke
+python3 -ISB checks/filtered.py smoke
+python3 -ISB answers/barrier.py smoke
+python3 -ISB answers/live.py smoke
+python3 -ISB editions/client.py smoke
+```
+
+Omit `smoke` for the measured designs and redirect each JSONL capture to a separate file outside the supplement. Do not overwrite the archived results. New timings, byte counts and process behaviour can vary. The receiver scripts the next tool calls and normal stop. All fixtures are invented. The host commands supplied to the client are fixed by the drivers. Real engineering sessions are never replayed into the client.
+
+| Trial records | Runs | Controls |
+| --- | ---: | --- |
+| [Generated diagnostics](results/checks.jsonl) | 96 | Three known outcomes, two lengths, head and tail, four methods, then reverse order. The long view omits the verdict. An import-path pilot was corrected before measurement. |
+| [Python unittest](results/framework.jsonl) | 72 | Two outcomes, 32 or 4,096 tests, full result once per suite or four methods on either side, then reverse order. Completion is witnessed separately from the displayed exit. |
+| [Filtered unittest](results/filtered.jsonl) | 48 | Two outcomes, three literal searches, four methods in both orders. The pilot established the client’s empty-output presentation. A no-match search is allowed. |
+| [Visibility barriers](results/barrier.jsonl) | 20 | Two blocks of ten response schedules. Read the temporary profile before and after each scripted event. The earlier timestamp can precede a visible label. |
+| [Live review](results/live.jsonl) | 36 | Three blocks of six pairs with and without a private diff observer. Compare the prepared diff with the end state and retain withdrawals and negative leads. |
+| [Background results](results/editions.jsonl) | 45 | Fifteen schedules in original, reverse and rotated order. Capture the actual reads, verify the original request bytes and compare attribution rules on every row. |
+
+The first three series use the producer’s exit and completion as ground truth. [Bash pipeline status](https://man7.org/linux/man-pages/man1/bash.1.html) and [grep exit status](https://www.man7.org/linux/man-pages/man1/grep.1.html) explain why a filter can change the interpretation. [The display tests](tests/test_display.py) also exercise the bounded reader across byte and line boundaries.
+
+The last series extends a pilot with a split read where a different intermediate version also passed. We retained it and added the stronger case in which every complete state fails before running the three blocks. [The schedule table](editions/plan.py) specifies the order independently of [the isolated driver](editions/client.py). The receipt is trusted only within this controlled checker. A job writing its own claims into a working directory would supply insufficient evidence in a real project. Relevant precedents include [atomic snapshots](https://doi.org/10.1145/153724.153741) and [Bazel’s discussion of changing build inputs](https://bazel.build/versions/7.3.0/remote/caching?hl=en).
+
+Codex assisted with research, analysis and writing.
