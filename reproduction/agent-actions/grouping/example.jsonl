@@ -1,0 +1,7 @@
+{"type":"step_start","sessionID":"demo","part":{"sessionID":"demo","messageID":"one"}}
+{"type":"tool_use","sessionID":"demo","part":{"sessionID":"demo","messageID":"one","tool":"read","state":{"input":{"path":"src/a.go","offset":2,"limit":5},"output":"Result excluded from counts.","status":"completed"}}}
+{"type":"tool_use","sessionID":"demo","part":{"sessionID":"demo","messageID":"one","tool":"read","state":{"input":{"path":"src/b.go"},"output":"Result excluded from counts.","status":"completed"}}}
+{"type":"step_finish","sessionID":"demo","part":{"sessionID":"demo","messageID":"one","tokens":{"output":58,"reasoning":0}}}
+{"type":"step_start","sessionID":"demo","part":{"sessionID":"demo","messageID":"two"}}
+{"type":"tool_use","sessionID":"demo","part":{"sessionID":"demo","messageID":"two","tool":"read","state":{"input":{"path":"src/a.go","offset":2,"limit":5},"output":"Result excluded from counts.","status":"completed"}}}
+{"type":"step_finish","sessionID":"demo","part":{"sessionID":"demo","messageID":"two","tokens":{"output":27,"reasoning":0}}}

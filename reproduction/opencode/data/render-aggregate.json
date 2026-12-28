@@ -1,0 +1,700 @@
+{
+  "go": {
+    "arms": {
+      "direct": {
+        "all_full": 2,
+        "all_hits": 2,
+        "all_visible": 13,
+        "displayed": 2152,
+        "nonblank_full": 2,
+        "nonblank_hits": 2,
+        "nonblank_visible": 12,
+        "with_source": 6
+      },
+      "original": {
+        "all_full": 2,
+        "all_hits": 2,
+        "all_visible": 13,
+        "displayed": 1091,
+        "nonblank_full": 2,
+        "nonblank_hits": 2,
+        "nonblank_visible": 12,
+        "with_source": 5
+      },
+      "revised": {
+        "all_full": 2,
+        "all_hits": 2,
+        "all_visible": 13,
+        "displayed": 1153,
+        "nonblank_full": 2,
+        "nonblank_hits": 2,
+        "nonblank_visible": 12,
+        "with_source": 5
+      },
+      "uncut": {
+        "all_full": 2,
+        "all_hits": 2,
+        "all_visible": 13,
+        "displayed": 1758,
+        "nonblank_full": 2,
+        "nonblank_hits": 2,
+        "nonblank_visible": 12,
+        "with_source": 5
+      }
+    },
+    "counts": {
+      "cases": 6,
+      "changed": 5,
+      "direct_failed": 0,
+      "edited_files": 8,
+      "hook_failed": 0,
+      "init_failed": 0,
+      "insertion_hunks": 11,
+      "lost_rows": 0,
+      "new_rows": 62,
+      "other_candidate": 0,
+      "project_files": 90,
+      "source_files": 76,
+      "verified_clipped": 5,
+      "verified_clipped_literal": 5,
+      "violations": 0
+    },
+    "paired": {
+      "all": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 0,
+        "cutoff_losses": 0,
+        "eligible": 2,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 4,
+        "targets": 13
+      },
+      "nonblank": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 0,
+        "cutoff_losses": 0,
+        "eligible": 2,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 4,
+        "targets": 12
+      }
+    },
+    "render": {
+      "extended": 5,
+      "wrapper": 1
+    },
+    "sizes": {
+      "after": {
+        "raw": {
+          "codepoints": 45812,
+          "tokens": 13890,
+          "utf16": 45812,
+          "utf8": 45932
+        },
+        "trimmed": {
+          "codepoints": 45806,
+          "tokens": 13890,
+          "utf16": 45806,
+          "utf8": 45926
+        }
+      },
+      "before": {
+        "raw": {
+          "codepoints": 46800,
+          "tokens": 13915,
+          "utf16": 46800,
+          "utf8": 46920
+        },
+        "trimmed": {
+          "codepoints": 46794,
+          "tokens": 13915,
+          "utf16": 46794,
+          "utf8": 46914
+        }
+      }
+    },
+    "states": {
+      "matched": 5,
+      "nonstructural": 1
+    }
+  },
+  "js": {
+    "arms": {
+      "direct": {
+        "all_full": 2,
+        "all_hits": 4,
+        "all_visible": 8,
+        "displayed": 1817,
+        "nonblank_full": 2,
+        "nonblank_hits": 4,
+        "nonblank_visible": 8,
+        "with_source": 6
+      },
+      "original": {
+        "all_full": 1,
+        "all_hits": 3,
+        "all_visible": 4,
+        "displayed": 683,
+        "nonblank_full": 1,
+        "nonblank_hits": 3,
+        "nonblank_visible": 4,
+        "with_source": 4
+      },
+      "revised": {
+        "all_full": 1,
+        "all_hits": 3,
+        "all_visible": 4,
+        "displayed": 718,
+        "nonblank_full": 1,
+        "nonblank_hits": 3,
+        "nonblank_visible": 4,
+        "with_source": 4
+      },
+      "uncut": {
+        "all_full": 1,
+        "all_hits": 3,
+        "all_visible": 6,
+        "displayed": 1024,
+        "nonblank_full": 1,
+        "nonblank_hits": 3,
+        "nonblank_visible": 6,
+        "with_source": 4
+      }
+    },
+    "counts": {
+      "cases": 6,
+      "changed": 3,
+      "direct_failed": 0,
+      "edited_files": 9,
+      "hook_failed": 0,
+      "init_failed": 0,
+      "insertion_hunks": 3,
+      "lost_rows": 0,
+      "new_rows": 35,
+      "other_candidate": 0,
+      "project_files": 230,
+      "source_files": 216,
+      "verified_clipped": 3,
+      "verified_clipped_literal": 3,
+      "violations": 0
+    },
+    "paired": {
+      "all": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 2,
+        "cutoff_losses": 0,
+        "eligible": 6,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 0,
+        "targets": 28
+      },
+      "nonblank": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 2,
+        "cutoff_losses": 0,
+        "eligible": 6,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 0,
+        "targets": 28
+      }
+    },
+    "render": {
+      "extended": 3,
+      "uncut": 1,
+      "wrapper": 2
+    },
+    "sizes": {
+      "after": {
+        "raw": {
+          "codepoints": 33602,
+          "tokens": 8899,
+          "utf16": 33602,
+          "utf8": 33729
+        },
+        "trimmed": {
+          "codepoints": 33596,
+          "tokens": 8899,
+          "utf16": 33596,
+          "utf8": 33723
+        }
+      },
+      "before": {
+        "raw": {
+          "codepoints": 34226,
+          "tokens": 8929,
+          "utf16": 34226,
+          "utf8": 34351
+        },
+        "trimmed": {
+          "codepoints": 34220,
+          "tokens": 8929,
+          "utf16": 34220,
+          "utf8": 34345
+        }
+      }
+    },
+    "states": {
+      "matched": 4,
+      "nonstructural": 2
+    }
+  },
+  "pynew": {
+    "arms": {
+      "direct": {
+        "all_full": 2,
+        "all_hits": 3,
+        "all_visible": 8,
+        "displayed": 2198,
+        "nonblank_full": 2,
+        "nonblank_hits": 3,
+        "nonblank_visible": 8,
+        "with_source": 6
+      },
+      "original": {
+        "all_full": 0,
+        "all_hits": 0,
+        "all_visible": 0,
+        "displayed": 1039,
+        "nonblank_full": 0,
+        "nonblank_hits": 0,
+        "nonblank_visible": 0,
+        "with_source": 5
+      },
+      "revised": {
+        "all_full": 0,
+        "all_hits": 0,
+        "all_visible": 0,
+        "displayed": 1088,
+        "nonblank_full": 0,
+        "nonblank_hits": 0,
+        "nonblank_visible": 0,
+        "with_source": 5
+      },
+      "uncut": {
+        "all_full": 2,
+        "all_hits": 3,
+        "all_visible": 8,
+        "displayed": 1864,
+        "nonblank_full": 2,
+        "nonblank_hits": 3,
+        "nonblank_visible": 8,
+        "with_source": 5
+      }
+    },
+    "counts": {
+      "cases": 6,
+      "changed": 5,
+      "direct_failed": 0,
+      "edited_files": 10,
+      "hook_failed": 0,
+      "init_failed": 0,
+      "insertion_hunks": 7,
+      "lost_rows": 0,
+      "new_rows": 49,
+      "other_candidate": 0,
+      "project_files": 76,
+      "source_files": 69,
+      "verified_clipped": 5,
+      "verified_clipped_literal": 5,
+      "violations": 0
+    },
+    "paired": {
+      "all": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 8,
+        "cutoff_losses": 3,
+        "eligible": 5,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 1,
+        "targets": 22
+      },
+      "nonblank": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 8,
+        "cutoff_losses": 3,
+        "eligible": 5,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 1,
+        "targets": 22
+      }
+    },
+    "render": {
+      "extended": 5,
+      "wrapper": 1
+    },
+    "sizes": {
+      "after": {
+        "raw": {
+          "codepoints": 46206,
+          "tokens": 12060,
+          "utf16": 46206,
+          "utf8": 46308
+        },
+        "trimmed": {
+          "codepoints": 46200,
+          "tokens": 12060,
+          "utf16": 46200,
+          "utf8": 46302
+        }
+      },
+      "before": {
+        "raw": {
+          "codepoints": 46572,
+          "tokens": 12082,
+          "utf16": 46572,
+          "utf8": 46674
+        },
+        "trimmed": {
+          "codepoints": 46566,
+          "tokens": 12082,
+          "utf16": 46566,
+          "utf8": 46668
+        }
+      }
+    },
+    "states": {
+      "matched": 5,
+      "nonstructural": 1
+    }
+  },
+  "rust": {
+    "arms": {
+      "direct": {
+        "all_full": 2,
+        "all_hits": 3,
+        "all_visible": 5,
+        "displayed": 1990,
+        "nonblank_full": 2,
+        "nonblank_hits": 3,
+        "nonblank_visible": 5,
+        "with_source": 6
+      },
+      "original": {
+        "all_full": 2,
+        "all_hits": 3,
+        "all_visible": 5,
+        "displayed": 1023,
+        "nonblank_full": 2,
+        "nonblank_hits": 3,
+        "nonblank_visible": 5,
+        "with_source": 5
+      },
+      "revised": {
+        "all_full": 2,
+        "all_hits": 3,
+        "all_visible": 5,
+        "displayed": 1065,
+        "nonblank_full": 2,
+        "nonblank_hits": 3,
+        "nonblank_visible": 5,
+        "with_source": 5
+      },
+      "uncut": {
+        "all_full": 2,
+        "all_hits": 3,
+        "all_visible": 5,
+        "displayed": 1647,
+        "nonblank_full": 2,
+        "nonblank_hits": 3,
+        "nonblank_visible": 5,
+        "with_source": 5
+      }
+    },
+    "counts": {
+      "cases": 6,
+      "changed": 4,
+      "direct_failed": 0,
+      "edited_files": 9,
+      "hook_failed": 0,
+      "init_failed": 0,
+      "insertion_hunks": 1,
+      "lost_rows": 0,
+      "new_rows": 42,
+      "other_candidate": 0,
+      "project_files": 59,
+      "source_files": 41,
+      "verified_clipped": 4,
+      "verified_clipped_literal": 4,
+      "violations": 0
+    },
+    "paired": {
+      "all": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 0,
+        "cutoff_losses": 0,
+        "eligible": 6,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 0,
+        "targets": 22
+      },
+      "nonblank": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 0,
+        "cutoff_losses": 0,
+        "eligible": 6,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 0,
+        "targets": 22
+      }
+    },
+    "render": {
+      "extended": 4,
+      "uncut": 1,
+      "wrapper": 1
+    },
+    "sizes": {
+      "after": {
+        "raw": {
+          "codepoints": 46043,
+          "tokens": 12796,
+          "utf16": 46043,
+          "utf8": 46175
+        },
+        "trimmed": {
+          "codepoints": 46037,
+          "tokens": 12796,
+          "utf16": 46037,
+          "utf8": 46169
+        }
+      },
+      "before": {
+        "raw": {
+          "codepoints": 46383,
+          "tokens": 12806,
+          "utf16": 46383,
+          "utf8": 46515
+        },
+        "trimmed": {
+          "codepoints": 46377,
+          "tokens": 12806,
+          "utf16": 46377,
+          "utf8": 46509
+        }
+      }
+    },
+    "states": {
+      "matched": 5,
+      "nonstructural": 1
+    }
+  },
+  "total": {
+    "arms": {
+      "direct": {
+        "all_full": 8,
+        "all_hits": 12,
+        "all_visible": 34,
+        "displayed": 8157,
+        "nonblank_full": 8,
+        "nonblank_hits": 12,
+        "nonblank_visible": 33,
+        "with_source": 24
+      },
+      "original": {
+        "all_full": 5,
+        "all_hits": 8,
+        "all_visible": 22,
+        "displayed": 3836,
+        "nonblank_full": 5,
+        "nonblank_hits": 8,
+        "nonblank_visible": 21,
+        "with_source": 19
+      },
+      "revised": {
+        "all_full": 5,
+        "all_hits": 8,
+        "all_visible": 22,
+        "displayed": 4024,
+        "nonblank_full": 5,
+        "nonblank_hits": 8,
+        "nonblank_visible": 21,
+        "with_source": 19
+      },
+      "uncut": {
+        "all_full": 7,
+        "all_hits": 11,
+        "all_visible": 32,
+        "displayed": 6293,
+        "nonblank_full": 7,
+        "nonblank_hits": 11,
+        "nonblank_visible": 31,
+        "with_source": 19
+      }
+    },
+    "counts": {
+      "cases": 24,
+      "changed": 17,
+      "direct_failed": 0,
+      "edited_files": 36,
+      "hook_failed": 0,
+      "init_failed": 0,
+      "insertion_hunks": 22,
+      "lost_rows": 0,
+      "new_rows": 188,
+      "other_candidate": 0,
+      "project_files": 455,
+      "source_files": 402,
+      "verified_clipped": 17,
+      "verified_clipped_literal": 17,
+      "violations": 0
+    },
+    "paired": {
+      "all": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 10,
+        "cutoff_losses": 3,
+        "eligible": 19,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 5,
+        "targets": 85
+      },
+      "nonblank": {
+        "cases_improved_full": 0,
+        "cases_improved_hits": 0,
+        "cases_improved_visible": 0,
+        "cases_lost_full": 0,
+        "cases_lost_hits": 0,
+        "cases_lost_visible": 0,
+        "cutoff_extra_visible": 10,
+        "cutoff_losses": 3,
+        "eligible": 19,
+        "lost_full": 0,
+        "lost_hits": 0,
+        "lost_visible": 0,
+        "new_full": 0,
+        "new_hits": 0,
+        "new_visible": 0,
+        "no_targets": 5,
+        "targets": 84
+      }
+    },
+    "render": {
+      "extended": 17,
+      "uncut": 2,
+      "wrapper": 5
+    },
+    "sizes": {
+      "after": {
+        "raw": {
+          "codepoints": 171663,
+          "tokens": 47645,
+          "utf16": 171663,
+          "utf8": 172144
+        },
+        "trimmed": {
+          "codepoints": 171639,
+          "tokens": 47645,
+          "utf16": 171639,
+          "utf8": 172120
+        }
+      },
+      "before": {
+        "raw": {
+          "codepoints": 173981,
+          "tokens": 47732,
+          "utf16": 173981,
+          "utf8": 174460
+        },
+        "trimmed": {
+          "codepoints": 173957,
+          "tokens": 47732,
+          "utf16": 173957,
+          "utf8": 174436
+        }
+      }
+    },
+    "states": {
+      "matched": 19,
+      "nonstructural": 5
+    }
+  }
+}

@@ -1,0 +1,6552 @@
+{
+  "all": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 52,
+        "mean": 0.25295102,
+        "median": 0.29483147,
+        "omit": [
+          0.34180473,
+          0.41364486
+        ],
+        "pooled": 0.40891043,
+        "positive": 53,
+        "project": [
+          0.34194634,
+          0.56432412
+        ],
+        "top": 0.34953267
+      },
+      "active_calls": {
+        "above10": 49,
+        "mean": 0.19191493,
+        "median": 0.22641509,
+        "omit": [
+          0.24882419,
+          0.25694596
+        ],
+        "pooled": 0.25398363,
+        "positive": 53,
+        "project": [
+          0.2267951,
+          0.25694596
+        ],
+        "top": 0.08944468
+      },
+      "all_bytes": {
+        "above10": 67,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 67,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.221828
+      },
+      "all_calls": {
+        "above10": 67,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 67,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.09496124
+      },
+      "disjoint_bytes": {
+        "above10": 49,
+        "mean": 0.1923998,
+        "median": 0.21594385,
+        "omit": [
+          0.24903734,
+          0.29721423
+        ],
+        "pooled": 0.29107956,
+        "positive": 53,
+        "project": [
+          0.24912149,
+          0.37618734
+        ],
+        "top": 0.33422365
+      },
+      "disjoint_calls": {
+        "above10": 40,
+        "mean": 0.13332009,
+        "median": 0.14950166,
+        "omit": [
+          0.15848387,
+          0.16892696
+        ],
+        "pooled": 0.16128338,
+        "positive": 53,
+        "project": [
+          0.10726795,
+          0.16918861
+        ],
+        "top": 0.08411215
+      },
+      "display_covered_bytes": {
+        "above10": 12,
+        "mean": 0.05219985,
+        "median": 0.01316732,
+        "omit": [
+          0.08437858,
+          0.10569052
+        ],
+        "pooled": 0.09513864,
+        "positive": 37,
+        "project": [
+          0.07980253,
+          0.10575598
+        ],
+        "top": 0.15026117
+      },
+      "display_covered_calls": {
+        "above10": 22,
+        "mean": 0.07263512,
+        "median": 0.02564103,
+        "omit": [
+          0.13811563,
+          0.15751842
+        ],
+        "pooled": 0.15450043,
+        "positive": 37,
+        "project": [
+          0.13832956,
+          0.24255692
+        ],
+        "top": 0.19094077
+      },
+      "either_bytes": {
+        "above10": 52,
+        "mean": 0.33854926,
+        "median": 0.40592385,
+        "omit": [
+          0.50718079,
+          0.58083367
+        ],
+        "pooled": 0.57747917,
+        "positive": 53,
+        "project": [
+          0.50742482,
+          0.75074007
+        ],
+        "top": 0.31655736
+      },
+      "either_calls": {
+        "above10": 51,
+        "mean": 0.28711753,
+        "median": 0.34375,
+        "omit": [
+          0.43956698,
+          0.45733975
+        ],
+        "pooled": 0.45327304,
+        "positive": 53,
+        "project": [
+          0.44024783,
+          0.49518389
+        ],
+        "top": 0.12232779
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.00537941,
+        "median": 0.0,
+        "omit": [
+          0.00526149,
+          0.00719928
+        ],
+        "pooled": 0.00613636,
+        "positive": 28,
+        "project": [
+          0.0052626,
+          0.00995143
+        ],
+        "top": 0.15243783
+      },
+      "exact_args_calls": {
+        "above10": 2,
+        "mean": 0.01681922,
+        "median": 0.0,
+        "omit": [
+          0.0280539,
+          0.03510566
+        ],
+        "pooled": 0.03380706,
+        "positive": 28,
+        "project": [
+          0.02808802,
+          0.09807356
+        ],
+        "top": 0.22611465
+      },
+      "latest_bytes": {
+        "above10": 52,
+        "mean": 0.32101149,
+        "median": 0.38498542,
+        "omit": [
+          0.47349798,
+          0.53471988
+        ],
+        "pooled": 0.53180317,
+        "positive": 53,
+        "project": [
+          0.47372115,
+          0.67893449
+        ],
+        "top": 0.30714428
+      },
+      "latest_calls": {
+        "above10": 51,
+        "mean": 0.27276212,
+        "median": 0.34375,
+        "omit": [
+          0.40709017,
+          0.42649311
+        ],
+        "pooled": 0.42291128,
+        "positive": 53,
+        "project": [
+          0.40772072,
+          0.48073555
+        ],
+        "top": 0.12881874
+      },
+      "lru_1024_bytes": {
+        "above10": 52,
+        "mean": 0.31697476,
+        "median": 0.39449385,
+        "omit": [
+          0.46321399,
+          0.52540709
+        ],
+        "pooled": 0.52200863,
+        "positive": 53,
+        "project": [
+          0.46343079,
+          0.67318013
+        ],
+        "top": 0.30947471
+      },
+      "lru_1024_calls": {
+        "above10": 51,
+        "mean": 0.26466636,
+        "median": 0.33707865,
+        "omit": [
+          0.38865096,
+          0.40811639
+        ],
+        "pooled": 0.40482343,
+        "positive": 53,
+        "project": [
+          0.38925295,
+          0.46234676
+        ],
+        "top": 0.13111702
+      },
+      "lru_256_bytes": {
+        "above10": 50,
+        "mean": 0.22304603,
+        "median": 0.2371257,
+        "omit": [
+          0.28130905,
+          0.37023532
+        ],
+        "pooled": 0.36344319,
+        "positive": 53,
+        "project": [
+          0.28141319,
+          0.59506182
+        ],
+        "top": 0.39768626
+      },
+      "lru_256_calls": {
+        "above10": 49,
+        "mean": 0.17333088,
+        "median": 0.19148936,
+        "omit": [
+          0.22614799,
+          0.23921435
+        ],
+        "pooled": 0.23568045,
+        "positive": 53,
+        "project": [
+          0.22649827,
+          0.31392294
+        ],
+        "top": 0.13156693
+      },
+      "lru_4096_bytes": {
+        "above10": 52,
+        "mean": 0.3278199,
+        "median": 0.39449385,
+        "omit": [
+          0.49366805,
+          0.54983171
+        ],
+        "pooled": 0.54697449,
+        "positive": 53,
+        "project": [
+          0.49390371,
+          0.67891283
+        ],
+        "top": 0.29766623
+      },
+      "lru_4096_calls": {
+        "above10": 51,
+        "mean": 0.28096681,
+        "median": 0.34375,
+        "omit": [
+          0.42862241,
+          0.44705754
+        ],
+        "pooled": 0.44315245,
+        "positive": 53,
+        "project": [
+          0.42928631,
+          0.48117338
+        ],
+        "top": 0.12463557
+      },
+      "lru_64_bytes": {
+        "above10": 17,
+        "mean": 0.08182063,
+        "median": 0.06797183,
+        "omit": [
+          0.07169948,
+          0.09121793
+        ],
+        "pooled": 0.07524019,
+        "positive": 53,
+        "project": [
+          0.05777691,
+          0.09120433
+        ],
+        "top": 0.08057305
+      },
+      "lru_64_calls": {
+        "above10": 18,
+        "mean": 0.07503367,
+        "median": 0.06382979,
+        "omit": [
+          0.0847014,
+          0.08963872
+        ],
+        "pooled": 0.08796296,
+        "positive": 53,
+        "project": [
+          0.0848326,
+          0.12259194
+        ],
+        "top": 0.12851897
+      },
+      "lru_8192_bytes": {
+        "above10": 52,
+        "mean": 0.32785519,
+        "median": 0.39449385,
+        "omit": [
+          0.49366805,
+          0.55036751
+        ],
+        "pooled": 0.54749896,
+        "positive": 53,
+        "project": [
+          0.49390371,
+          0.68074018
+        ],
+        "top": 0.29833902
+      },
+      "lru_8192_calls": {
+        "above10": 51,
+        "mean": 0.28119857,
+        "median": 0.34375,
+        "omit": [
+          0.42981204,
+          0.44815139
+        ],
+        "pooled": 0.44422911,
+        "positive": 53,
+        "project": [
+          0.43047778,
+          0.48555166
+        ],
+        "top": 0.12433349
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.00522704,
+        "median": 0.0,
+        "omit": [
+          0.00485565,
+          0.00671769
+        ],
+        "pooled": 0.00573519,
+        "positive": 28,
+        "project": [
+          0.00485667,
+          0.00985358
+        ],
+        "top": 0.16310068
+      },
+      "lru_args_calls": {
+        "above10": 2,
+        "mean": 0.0159952,
+        "median": 0.0,
+        "omit": [
+          0.02573448,
+          0.03306067
+        ],
+        "pooled": 0.03154608,
+        "positive": 28,
+        "project": [
+          0.02576579,
+          0.09500876
+        ],
+        "top": 0.23549488
+      },
+      "lru_disjoint_bytes": {
+        "above10": 49,
+        "mean": 0.19073103,
+        "median": 0.21269368,
+        "omit": [
+          0.24373318,
+          0.29274469
+        ],
+        "pooled": 0.28643274,
+        "positive": 53,
+        "project": [
+          0.24381404,
+          0.37437809
+        ],
+        "top": 0.33783289
+      },
+      "lru_disjoint_calls": {
+        "above10": 40,
+        "mean": 0.13188449,
+        "median": 0.1461794,
+        "omit": [
+          0.15493738,
+          0.16476326
+        ],
+        "pooled": 0.15751507,
+        "positive": 53,
+        "project": [
+          0.10551664,
+          0.16501847
+        ],
+        "top": 0.08339029
+      },
+      "sibling_bytes": {
+        "above10": 2,
+        "mean": 0.02773034,
+        "median": 0.01533538,
+        "omit": [
+          0.03269438,
+          0.13189759
+        ],
+        "pooled": 0.12695478,
+        "positive": 40,
+        "project": [
+          0.03271462,
+          0.35742423
+        ],
+        "top": 0.79959913
+      },
+      "sibling_calls": {
+        "above10": 1,
+        "mean": 0.01515782,
+        "median": 0.01015228,
+        "omit": [
+          0.01827857,
+          0.02807518
+        ],
+        "pooled": 0.02583979,
+        "positive": 40,
+        "project": [
+          0.01836355,
+          0.03984238
+        ],
+        "top": 0.34166667
+      },
+      "since_compaction_bytes": {
+        "above10": 52,
+        "mean": 0.25315261,
+        "median": 0.2967839,
+        "omit": [
+          0.34225727,
+          0.41401242
+        ],
+        "pooled": 0.40926258,
+        "positive": 53,
+        "project": [
+          0.34239916,
+          0.56432412
+        ],
+        "top": 0.34923191
+      },
+      "since_compaction_calls": {
+        "above10": 49,
+        "mean": 0.19213578,
+        "median": 0.22641509,
+        "omit": [
+          0.24927212,
+          0.2573835
+        ],
+        "pooled": 0.2544143,
+        "positive": 53,
+        "project": [
+          0.2267951,
+          0.2573835
+        ],
+        "top": 0.08929327
+      },
+      "unbounded_bytes": {
+        "above10": 52,
+        "mean": 0.32785519,
+        "median": 0.39449385,
+        "omit": [
+          0.49366805,
+          0.55036751
+        ],
+        "pooled": 0.54749896,
+        "positive": 53,
+        "project": [
+          0.49390371,
+          0.68074018
+        ],
+        "top": 0.29833902
+      },
+      "unbounded_calls": {
+        "above10": 51,
+        "mean": 0.28119857,
+        "median": 0.34375,
+        "omit": [
+          0.42981204,
+          0.44815139
+        ],
+        "pooled": 0.44422911,
+        "positive": 53,
+        "project": [
+          0.43047778,
+          0.48555166
+        ],
+        "top": 0.12433349
+      },
+      "verified_time_bytes": {
+        "above10": 52,
+        "mean": 0.31697476,
+        "median": 0.39449385,
+        "omit": [
+          0.46321399,
+          0.52540709
+        ],
+        "pooled": 0.52200863,
+        "positive": 53,
+        "project": [
+          0.46343079,
+          0.67318013
+        ],
+        "top": 0.30947471
+      },
+      "verified_time_calls": {
+        "above10": 51,
+        "mean": 0.26466636,
+        "median": 0.33707865,
+        "omit": [
+          0.38865096,
+          0.40811639
+        ],
+        "pooled": 0.40482343,
+        "positive": 53,
+        "project": [
+          0.38925295,
+          0.46234676
+        ],
+        "top": 0.13111702
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 73821358,
+        "calls": 2359,
+        "capped_ms": 132,
+        "decisions": 1475,
+        "early_ms": 132,
+        "exclusive": 17,
+        "lines": 170650,
+        "long": 0,
+        "message": 22956663,
+        "negative": 0,
+        "positive": 34,
+        "projects": 7,
+        "shown": 7595710,
+        "support": 53,
+        "timed_calls": 2291,
+        "upper_ms": 132
+      },
+      "all": {
+        "bytes": 180531856,
+        "calls": 9288,
+        "capped_ms": 879,
+        "decisions": 3178,
+        "early_ms": 879,
+        "exclusive": 104,
+        "lines": 992425,
+        "long": 0,
+        "message": 47600352,
+        "negative": 0,
+        "positive": 135,
+        "projects": 14,
+        "shown": 41873516,
+        "support": 67,
+        "timed_calls": 9008,
+        "upper_ms": 879
+      },
+      "cache_stats": {
+        "active_evictions": 413,
+        "active_peak": 1048558,
+        "latest_evictions": 765,
+        "latest_peak": 1048570,
+        "lru_1024_evictions": 2172,
+        "lru_1024_peak": 1048564,
+        "lru_256_evictions": 6012,
+        "lru_256_peak": 262142,
+        "lru_4096_evictions": 45,
+        "lru_4096_peak": 4194035,
+        "lru_64_evictions": 7836,
+        "lru_64_peak": 65536,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 7044843,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 99869155,
+        "calls": 4149,
+        "different": 16,
+        "different_bytes": 185411,
+        "projects": 7,
+        "stale": 25,
+        "stale_bytes": 1033460,
+        "support": 53
+      },
+      "control_patch_reset": {
+        "bytes": 100365905,
+        "calls": 4225,
+        "different": 121,
+        "different_bytes": 1709258,
+        "projects": 7,
+        "stale": 134,
+        "stale_bytes": 1921257,
+        "support": 53
+      },
+      "control_path": {
+        "bytes": 133192939,
+        "calls": 5852,
+        "different": 1507,
+        "different_bytes": 27380274,
+        "projects": 10,
+        "stale": 1740,
+        "stale_bytes": 34531153,
+        "support": 58
+      },
+      "disjoint": {
+        "bytes": 52549133,
+        "calls": 1498,
+        "capped_ms": 124,
+        "decisions": 1069,
+        "early_ms": 124,
+        "exclusive": 12,
+        "lines": 110916,
+        "long": 0,
+        "message": 16563084,
+        "negative": 0,
+        "positive": 30,
+        "projects": 7,
+        "shown": 5042308,
+        "support": 53,
+        "timed_calls": 1451,
+        "upper_ms": 124
+      },
+      "display_covered": {
+        "bytes": 17175555,
+        "calls": 1435,
+        "capped_ms": 90,
+        "decisions": 883,
+        "early_ms": 90,
+        "exclusive": 6,
+        "lines": 123946,
+        "long": 0,
+        "message": 13049132,
+        "negative": 0,
+        "positive": 21,
+        "projects": 7,
+        "shown": 5020051,
+        "support": 37,
+        "timed_calls": 1399,
+        "upper_ms": 90
+      },
+      "either": {
+        "bytes": 104253387,
+        "calls": 4210,
+        "capped_ms": 302,
+        "decisions": 2043,
+        "early_ms": 302,
+        "exclusive": 27,
+        "lines": 381657,
+        "long": 0,
+        "message": 30817631,
+        "negative": 0,
+        "positive": 66,
+        "projects": 7,
+        "shown": 16293730,
+        "support": 53,
+        "timed_calls": 4105,
+        "upper_ms": 302
+      },
+      "exact_args": {
+        "bytes": 1107809,
+        "calls": 314,
+        "capped_ms": 3,
+        "decisions": 221,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 30216,
+        "long": 0,
+        "message": 2982564,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 1205480,
+        "support": 28,
+        "timed_calls": 309,
+        "upper_ms": 3
+      },
+      "latest": {
+        "bytes": 96007414,
+        "calls": 3928,
+        "capped_ms": 289,
+        "decisions": 1964,
+        "early_ms": 289,
+        "exclusive": 26,
+        "lines": 359141,
+        "long": 0,
+        "message": 29888843,
+        "negative": 0,
+        "positive": 61,
+        "projects": 7,
+        "shown": 15306448,
+        "support": 53,
+        "timed_calls": 3832,
+        "upper_ms": 289
+      },
+      "lru_1024": {
+        "bytes": 94239187,
+        "calls": 3760,
+        "capped_ms": 283,
+        "decisions": 1920,
+        "early_ms": 283,
+        "exclusive": 22,
+        "lines": 344335,
+        "long": 0,
+        "message": 29170718,
+        "negative": 0,
+        "positive": 59,
+        "projects": 7,
+        "shown": 14695115,
+        "support": 53,
+        "timed_calls": 3668,
+        "upper_ms": 283
+      },
+      "lru_256": {
+        "bytes": 65613074,
+        "calls": 2189,
+        "capped_ms": 97,
+        "decisions": 1402,
+        "early_ms": 97,
+        "exclusive": 15,
+        "lines": 204096,
+        "long": 0,
+        "message": 22280444,
+        "negative": 0,
+        "positive": 23,
+        "projects": 7,
+        "shown": 8869454,
+        "support": 53,
+        "timed_calls": 2138,
+        "upper_ms": 97
+      },
+      "lru_4096": {
+        "bytes": 98746320,
+        "calls": 4116,
+        "capped_ms": 302,
+        "decisions": 2002,
+        "early_ms": 302,
+        "exclusive": 27,
+        "lines": 374458,
+        "long": 0,
+        "message": 30375229,
+        "negative": 0,
+        "positive": 66,
+        "projects": 7,
+        "shown": 15943410,
+        "support": 53,
+        "timed_calls": 4014,
+        "upper_ms": 302
+      },
+      "lru_64": {
+        "bytes": 13583252,
+        "calls": 817,
+        "capped_ms": 31,
+        "decisions": 656,
+        "early_ms": 31,
+        "exclusive": 11,
+        "lines": 74829,
+        "long": 0,
+        "message": 9959665,
+        "negative": 0,
+        "positive": 6,
+        "projects": 7,
+        "shown": 3100063,
+        "support": 53,
+        "timed_calls": 795,
+        "upper_ms": 31
+      },
+      "lru_8192": {
+        "bytes": 98841003,
+        "calls": 4126,
+        "capped_ms": 302,
+        "decisions": 2007,
+        "early_ms": 302,
+        "exclusive": 27,
+        "lines": 375060,
+        "long": 0,
+        "message": 30436553,
+        "negative": 0,
+        "positive": 66,
+        "projects": 7,
+        "shown": 15972449,
+        "support": 53,
+        "timed_calls": 4024,
+        "upper_ms": 302
+      },
+      "lru_args": {
+        "bytes": 1035385,
+        "calls": 293,
+        "capped_ms": 3,
+        "decisions": 205,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 28271,
+        "long": 0,
+        "message": 2819877,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 1123655,
+        "support": 28,
+        "timed_calls": 288,
+        "upper_ms": 3
+      },
+      "lru_disjoint": {
+        "bytes": 51710234,
+        "calls": 1463,
+        "capped_ms": 120,
+        "decisions": 1045,
+        "early_ms": 120,
+        "exclusive": 11,
+        "lines": 107801,
+        "long": 0,
+        "message": 16317938,
+        "negative": 0,
+        "positive": 29,
+        "projects": 7,
+        "shown": 4907296,
+        "support": 53,
+        "timed_calls": 1417,
+        "upper_ms": 120
+      },
+      "scope": {
+        "compatible": 9381,
+        "decisions": 14556,
+        "ms": 357877867,
+        "parsed": 9773,
+        "projects": 14,
+        "reads": 15040,
+        "sessions": 72,
+        "support": 72,
+        "timed": 14541,
+        "too_large": 93,
+        "tools": 49145
+      },
+      "sibling": {
+        "bytes": 22919382,
+        "calls": 240,
+        "capped_ms": 9,
+        "decisions": 193,
+        "early_ms": 9,
+        "exclusive": 0,
+        "lines": 19052,
+        "long": 0,
+        "message": 2873661,
+        "negative": 0,
+        "positive": 2,
+        "projects": 6,
+        "shown": 1048421,
+        "support": 40,
+        "timed_calls": 237,
+        "upper_ms": 9
+      },
+      "since_compaction": {
+        "bytes": 73884933,
+        "calls": 2363,
+        "capped_ms": 132,
+        "decisions": 1477,
+        "early_ms": 132,
+        "exclusive": 17,
+        "lines": 170808,
+        "long": 0,
+        "message": 22977993,
+        "negative": 0,
+        "positive": 34,
+        "projects": 7,
+        "shown": 7602494,
+        "support": 53,
+        "timed_calls": 2295,
+        "upper_ms": 132
+      },
+      "unbounded": {
+        "bytes": 98841003,
+        "calls": 4126,
+        "capped_ms": 302,
+        "decisions": 2007,
+        "early_ms": 302,
+        "exclusive": 27,
+        "lines": 375060,
+        "long": 0,
+        "message": 30436553,
+        "negative": 0,
+        "positive": 66,
+        "projects": 7,
+        "shown": 15972449,
+        "support": 53,
+        "timed_calls": 4024,
+        "upper_ms": 302
+      },
+      "verified_time": {
+        "bytes": 94239187,
+        "calls": 3760,
+        "capped_ms": 283,
+        "decisions": 1920,
+        "early_ms": 283,
+        "exclusive": 22,
+        "lines": 344335,
+        "long": 0,
+        "message": 29170718,
+        "negative": 0,
+        "positive": 59,
+        "projects": 7,
+        "shown": 14695115,
+        "support": 53,
+        "timed_calls": 3668,
+        "upper_ms": 283
+      }
+    }
+  },
+  "dev": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 21,
+        "mean": 0.33776484,
+        "median": 0.33203298,
+        "omit": [
+          0.34569739,
+          0.35741408
+        ],
+        "pooled": 0.35151564,
+        "positive": 21,
+        "project": [],
+        "top": 0.19503754
+      },
+      "active_calls": {
+        "above10": 21,
+        "mean": 0.26850683,
+        "median": 0.27102804,
+        "omit": [
+          0.26731302,
+          0.27782765
+        ],
+        "pooled": 0.27347826,
+        "positive": 21,
+        "project": [],
+        "top": 0.20508744
+      },
+      "all_bytes": {
+        "above10": 21,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 21,
+        "project": [],
+        "top": 0.20832191
+      },
+      "all_calls": {
+        "above10": 21,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 21,
+        "project": [],
+        "top": 0.21130435
+      },
+      "disjoint_bytes": {
+        "above10": 19,
+        "mean": 0.26975939,
+        "median": 0.26909637,
+        "omit": [
+          0.28002913,
+          0.28968746
+        ],
+        "pooled": 0.28443133,
+        "positive": 21,
+        "project": [],
+        "top": 0.2152815
+      },
+      "disjoint_calls": {
+        "above10": 17,
+        "mean": 0.2021746,
+        "median": 0.2037037,
+        "omit": [
+          0.19971469,
+          0.20949185
+        ],
+        "pooled": 0.20391304,
+        "positive": 21,
+        "project": [],
+        "top": 0.21108742
+      },
+      "display_covered_bytes": {
+        "above10": 1,
+        "mean": 0.02784241,
+        "median": 0.00102036,
+        "omit": [
+          0.03631114,
+          0.0485372
+        ],
+        "pooled": 0.04467333,
+        "positive": 11,
+        "project": [],
+        "top": 0.35056332
+      },
+      "display_covered_calls": {
+        "above10": 4,
+        "mean": 0.03511372,
+        "median": 0.01408451,
+        "omit": [
+          0.04796031,
+          0.06894912
+        ],
+        "pooled": 0.06434783,
+        "positive": 11,
+        "project": [],
+        "top": 0.41216216
+      },
+      "either_bytes": {
+        "above10": 21,
+        "mean": 0.38957061,
+        "median": 0.40900477,
+        "omit": [
+          0.4344179,
+          0.46944901
+        ],
+        "pooled": 0.46189228,
+        "positive": 21,
+        "project": [],
+        "top": 0.25541269
+      },
+      "either_calls": {
+        "above10": 21,
+        "mean": 0.32376964,
+        "median": 0.34375,
+        "omit": [
+          0.35501654,
+          0.40170557
+        ],
+        "pooled": 0.39347826,
+        "positive": 21,
+        "project": [],
+        "top": 0.28839779
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.0014185,
+        "median": 0.0,
+        "omit": [
+          0.00137493,
+          0.00197061
+        ],
+        "pooled": 0.00179233,
+        "positive": 5,
+        "project": [],
+        "top": 0.29179224
+      },
+      "exact_args_calls": {
+        "above10": 0,
+        "mean": 0.00521144,
+        "median": 0.0,
+        "omit": [
+          0.0056391,
+          0.00867052
+        ],
+        "pooled": 0.00782609,
+        "positive": 5,
+        "project": [],
+        "top": 0.33333333
+      },
+      "latest_bytes": {
+        "above10": 21,
+        "mean": 0.37884191,
+        "median": 0.40900477,
+        "omit": [
+          0.42121334,
+          0.43956197
+        ],
+        "pooled": 0.43306977,
+        "positive": 21,
+        "project": [],
+        "top": 0.22763484
+      },
+      "latest_calls": {
+        "above10": 21,
+        "mean": 0.31466933,
+        "median": 0.34375,
+        "omit": [
+          0.34840132,
+          0.37163375
+        ],
+        "pooled": 0.36434783,
+        "positive": 21,
+        "project": [],
+        "top": 0.24582339
+      },
+      "lru_1024_bytes": {
+        "above10": 21,
+        "mean": 0.37715049,
+        "median": 0.40648179,
+        "omit": [
+          0.41534997,
+          0.43276094
+        ],
+        "pooled": 0.42651098,
+        "positive": 21,
+        "project": [],
+        "top": 0.22162503
+      },
+      "lru_1024_calls": {
+        "above10": 21,
+        "mean": 0.31060794,
+        "median": 0.33928571,
+        "omit": [
+          0.34123484,
+          0.36086176
+        ],
+        "pooled": 0.35391304,
+        "positive": 21,
+        "project": [],
+        "top": 0.23955774
+      },
+      "lru_256_bytes": {
+        "above10": 21,
+        "mean": 0.31119737,
+        "median": 0.2897564,
+        "omit": [
+          0.2997013,
+          0.32009262
+        ],
+        "pooled": 0.30680253,
+        "positive": 21,
+        "project": [],
+        "top": 0.17402796
+      },
+      "lru_256_calls": {
+        "above10": 21,
+        "mean": 0.2464679,
+        "median": 0.2247191,
+        "omit": [
+          0.2345337,
+          0.24906015
+        ],
+        "pooled": 0.24173913,
+        "positive": 21,
+        "project": [],
+        "top": 0.19064748
+      },
+      "lru_4096_bytes": {
+        "above10": 21,
+        "mean": 0.38449916,
+        "median": 0.40900477,
+        "omit": [
+          0.42497083,
+          0.4600397
+        ],
+        "pooled": 0.45281812,
+        "positive": 21,
+        "project": [],
+        "top": 0.25700833
+      },
+      "lru_4096_calls": {
+        "above10": 21,
+        "mean": 0.32066568,
+        "median": 0.34375,
+        "omit": [
+          0.35005513,
+          0.39587074
+        ],
+        "pooled": 0.38782609,
+        "positive": 21,
+        "project": [],
+        "top": 0.28811659
+      },
+      "lru_64_bytes": {
+        "above10": 10,
+        "mean": 0.12537659,
+        "median": 0.09255953,
+        "omit": [
+          0.10164707,
+          0.12439856
+        ],
+        "pooled": 0.11177523,
+        "positive": 21,
+        "project": [],
+        "top": 0.17288296
+      },
+      "lru_64_calls": {
+        "above10": 11,
+        "mean": 0.12125974,
+        "median": 0.11111111,
+        "omit": [
+          0.09372114,
+          0.11190739
+        ],
+        "pooled": 0.10043478,
+        "positive": 21,
+        "project": [],
+        "top": 0.14285714
+      },
+      "lru_8192_bytes": {
+        "above10": 21,
+        "mean": 0.38449916,
+        "median": 0.40900477,
+        "omit": [
+          0.42497083,
+          0.4600397
+        ],
+        "pooled": 0.45281812,
+        "positive": 21,
+        "project": [],
+        "top": 0.25700833
+      },
+      "lru_8192_calls": {
+        "above10": 21,
+        "mean": 0.32066568,
+        "median": 0.34375,
+        "omit": [
+          0.35005513,
+          0.39587074
+        ],
+        "pooled": 0.38782609,
+        "positive": 21,
+        "project": [],
+        "top": 0.28811659
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.00134475,
+        "median": 0.0,
+        "omit": [
+          0.00102558,
+          0.0016159
+        ],
+        "pooled": 0.00146971,
+        "positive": 5,
+        "project": [],
+        "top": 0.35559492
+      },
+      "lru_args_calls": {
+        "above10": 0,
+        "mean": 0.00491749,
+        "median": 0.0,
+        "omit": [
+          0.00422932,
+          0.00722543
+        ],
+        "pooled": 0.00652174,
+        "positive": 5,
+        "project": [],
+        "top": 0.4
+      },
+      "lru_disjoint_bytes": {
+        "above10": 19,
+        "mean": 0.26689558,
+        "median": 0.26585686,
+        "omit": [
+          0.26938341,
+          0.27964461
+        ],
+        "pooled": 0.27417808,
+        "positive": 21,
+        "project": [],
+        "top": 0.19253752
+      },
+      "lru_disjoint_calls": {
+        "above10": 17,
+        "mean": 0.20000149,
+        "median": 0.20238095,
+        "omit": [
+          0.19210651,
+          0.20230105
+        ],
+        "pooled": 0.19652174,
+        "positive": 21,
+        "project": [],
+        "top": 0.19026549
+      },
+      "sibling_bytes": {
+        "above10": 0,
+        "mean": 0.01796197,
+        "median": 0.0126607,
+        "omit": [
+          0.02052759,
+          0.02540529
+        ],
+        "pooled": 0.02361067,
+        "positive": 12,
+        "project": [],
+        "top": 0.24417176
+      },
+      "sibling_calls": {
+        "above10": 0,
+        "mean": 0.01371005,
+        "median": 0.00892857,
+        "omit": [
+          0.01503759,
+          0.0177373
+        ],
+        "pooled": 0.01652174,
+        "positive": 12,
+        "project": [],
+        "top": 0.26315789
+      },
+      "since_compaction_bytes": {
+        "above10": 21,
+        "mean": 0.33809887,
+        "median": 0.33203298,
+        "omit": [
+          0.34649505,
+          0.35807371
+        ],
+        "pooled": 0.35229667,
+        "positive": 21,
+        "project": [],
+        "top": 0.19533981
+      },
+      "since_compaction_calls": {
+        "above10": 21,
+        "mean": 0.26884653,
+        "median": 0.27102804,
+        "omit": [
+          0.26823638,
+          0.27872531
+        ],
+        "pooled": 0.27434783,
+        "positive": 21,
+        "project": [],
+        "top": 0.20602219
+      },
+      "unbounded_bytes": {
+        "above10": 21,
+        "mean": 0.38449916,
+        "median": 0.40900477,
+        "omit": [
+          0.42497083,
+          0.4600397
+        ],
+        "pooled": 0.45281812,
+        "positive": 21,
+        "project": [],
+        "top": 0.25700833
+      },
+      "unbounded_calls": {
+        "above10": 21,
+        "mean": 0.32066568,
+        "median": 0.34375,
+        "omit": [
+          0.35005513,
+          0.39587074
+        ],
+        "pooled": 0.38782609,
+        "positive": 21,
+        "project": [],
+        "top": 0.28811659
+      },
+      "verified_time_bytes": {
+        "above10": 21,
+        "mean": 0.37715049,
+        "median": 0.40648179,
+        "omit": [
+          0.41534997,
+          0.43276094
+        ],
+        "pooled": 0.42651098,
+        "positive": 21,
+        "project": [],
+        "top": 0.22162503
+      },
+      "verified_time_calls": {
+        "above10": 21,
+        "mean": 0.31060794,
+        "median": 0.33928571,
+        "omit": [
+          0.34123484,
+          0.36086176
+        ],
+        "pooled": 0.35391304,
+        "positive": 21,
+        "project": [],
+        "top": 0.23955774
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 14446752,
+        "calls": 629,
+        "capped_ms": 49,
+        "decisions": 430,
+        "early_ms": 49,
+        "exclusive": 9,
+        "lines": 43949,
+        "long": 0,
+        "message": 5802137,
+        "negative": 0,
+        "positive": 9,
+        "projects": 1,
+        "shown": 1892465,
+        "support": 21,
+        "timed_calls": 622,
+        "upper_ms": 49
+      },
+      "all": {
+        "bytes": 41098461,
+        "calls": 2300,
+        "capped_ms": 208,
+        "decisions": 897,
+        "early_ms": 208,
+        "exclusive": 33,
+        "lines": 213270,
+        "long": 0,
+        "message": 12091459,
+        "negative": 0,
+        "positive": 34,
+        "projects": 1,
+        "shown": 9035842,
+        "support": 21,
+        "timed_calls": 2273,
+        "upper_ms": 208
+      },
+      "cache_stats": {
+        "active_evictions": 121,
+        "active_peak": 1048558,
+        "latest_evictions": 251,
+        "latest_peak": 1048570,
+        "lru_1024_evictions": 536,
+        "lru_1024_peak": 1048564,
+        "lru_256_evictions": 1457,
+        "lru_256_peak": 262137,
+        "lru_4096_evictions": 0,
+        "lru_4096_peak": 3713195,
+        "lru_64_evictions": 1989,
+        "lru_64_peak": 65533,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 3713195,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 18723945,
+        "calls": 898,
+        "different": 5,
+        "different_bytes": 95446,
+        "projects": 1,
+        "stale": 6,
+        "stale_bytes": 113817,
+        "support": 21
+      },
+      "control_patch_reset": {
+        "bytes": 19119123,
+        "calls": 920,
+        "different": 28,
+        "different_bytes": 501240,
+        "projects": 1,
+        "stale": 31,
+        "stale_bytes": 580693,
+        "support": 21
+      },
+      "control_path": {
+        "bytes": 25167787,
+        "calls": 1228,
+        "different": 283,
+        "different_bytes": 5418109,
+        "projects": 1,
+        "stale": 338,
+        "stale_bytes": 6605020,
+        "support": 21
+      },
+      "disjoint": {
+        "bytes": 11689690,
+        "calls": 469,
+        "capped_ms": 52,
+        "decisions": 350,
+        "early_ms": 52,
+        "exclusive": 9,
+        "lines": 32101,
+        "long": 0,
+        "message": 5087281,
+        "negative": 0,
+        "positive": 9,
+        "projects": 1,
+        "shown": 1413655,
+        "support": 21,
+        "timed_calls": 465,
+        "upper_ms": 52
+      },
+      "display_covered": {
+        "bytes": 1836005,
+        "calls": 148,
+        "capped_ms": 4,
+        "decisions": 107,
+        "early_ms": 4,
+        "exclusive": 0,
+        "lines": 13870,
+        "long": 0,
+        "message": 1697932,
+        "negative": 0,
+        "positive": 2,
+        "projects": 1,
+        "shown": 572458,
+        "support": 11,
+        "timed_calls": 147,
+        "upper_ms": 4
+      },
+      "either": {
+        "bytes": 18983062,
+        "calls": 905,
+        "capped_ms": 83,
+        "decisions": 519,
+        "early_ms": 83,
+        "exclusive": 11,
+        "lines": 73409,
+        "long": 0,
+        "message": 7545176,
+        "negative": 0,
+        "positive": 14,
+        "projects": 1,
+        "shown": 3119361,
+        "support": 21,
+        "timed_calls": 898,
+        "upper_ms": 83
+      },
+      "exact_args": {
+        "bytes": 73662,
+        "calls": 18,
+        "capped_ms": 0,
+        "decisions": 13,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 1946,
+        "long": 0,
+        "message": 132085,
+        "negative": 0,
+        "positive": 0,
+        "projects": 1,
+        "shown": 83011,
+        "support": 5,
+        "timed_calls": 18,
+        "upper_ms": 0
+      },
+      "latest": {
+        "bytes": 17798501,
+        "calls": 838,
+        "capped_ms": 75,
+        "decisions": 504,
+        "early_ms": 75,
+        "exclusive": 11,
+        "lines": 67928,
+        "long": 0,
+        "message": 7394979,
+        "negative": 0,
+        "positive": 12,
+        "projects": 1,
+        "shown": 2892507,
+        "support": 21,
+        "timed_calls": 831,
+        "upper_ms": 75
+      },
+      "lru_1024": {
+        "bytes": 17528945,
+        "calls": 814,
+        "capped_ms": 72,
+        "decisions": 496,
+        "early_ms": 72,
+        "exclusive": 10,
+        "lines": 65332,
+        "long": 0,
+        "message": 7316962,
+        "negative": 0,
+        "positive": 11,
+        "projects": 1,
+        "shown": 2784299,
+        "support": 21,
+        "timed_calls": 807,
+        "upper_ms": 72
+      },
+      "lru_256": {
+        "bytes": 12609112,
+        "calls": 556,
+        "capped_ms": 36,
+        "decisions": 396,
+        "early_ms": 36,
+        "exclusive": 8,
+        "lines": 42119,
+        "long": 0,
+        "message": 5987927,
+        "negative": 0,
+        "positive": 7,
+        "projects": 1,
+        "shown": 1803211,
+        "support": 21,
+        "timed_calls": 550,
+        "upper_ms": 36
+      },
+      "lru_4096": {
+        "bytes": 18610128,
+        "calls": 892,
+        "capped_ms": 83,
+        "decisions": 514,
+        "early_ms": 83,
+        "exclusive": 11,
+        "lines": 72549,
+        "long": 0,
+        "message": 7495352,
+        "negative": 0,
+        "positive": 14,
+        "projects": 1,
+        "shown": 3083812,
+        "support": 21,
+        "timed_calls": 885,
+        "upper_ms": 83
+      },
+      "lru_64": {
+        "bytes": 4593790,
+        "calls": 231,
+        "capped_ms": 16,
+        "decisions": 192,
+        "early_ms": 16,
+        "exclusive": 6,
+        "lines": 16623,
+        "long": 0,
+        "message": 2910950,
+        "negative": 0,
+        "positive": 3,
+        "projects": 1,
+        "shown": 705989,
+        "support": 21,
+        "timed_calls": 229,
+        "upper_ms": 16
+      },
+      "lru_8192": {
+        "bytes": 18610128,
+        "calls": 892,
+        "capped_ms": 83,
+        "decisions": 514,
+        "early_ms": 83,
+        "exclusive": 11,
+        "lines": 72549,
+        "long": 0,
+        "message": 7495352,
+        "negative": 0,
+        "positive": 14,
+        "projects": 1,
+        "shown": 3083812,
+        "support": 21,
+        "timed_calls": 885,
+        "upper_ms": 83
+      },
+      "lru_args": {
+        "bytes": 60403,
+        "calls": 15,
+        "capped_ms": 0,
+        "decisions": 11,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 1571,
+        "long": 0,
+        "message": 117717,
+        "negative": 0,
+        "positive": 0,
+        "projects": 1,
+        "shown": 67981,
+        "support": 5,
+        "timed_calls": 15,
+        "upper_ms": 0
+      },
+      "lru_disjoint": {
+        "bytes": 11268297,
+        "calls": 452,
+        "capped_ms": 48,
+        "decisions": 337,
+        "early_ms": 48,
+        "exclusive": 8,
+        "lines": 30667,
+        "long": 0,
+        "message": 4954031,
+        "negative": 0,
+        "positive": 8,
+        "projects": 1,
+        "shown": 1349518,
+        "support": 21,
+        "timed_calls": 448,
+        "upper_ms": 48
+      },
+      "scope": {
+        "compatible": 2300,
+        "decisions": 3479,
+        "ms": 77585560,
+        "parsed": 2407,
+        "projects": 1,
+        "reads": 3457,
+        "sessions": 25,
+        "support": 25,
+        "timed": 3473,
+        "tools": 11042
+      },
+      "sibling": {
+        "bytes": 970362,
+        "calls": 38,
+        "capped_ms": 5,
+        "decisions": 35,
+        "early_ms": 5,
+        "exclusive": 0,
+        "lines": 2397,
+        "long": 0,
+        "message": 349928,
+        "negative": 0,
+        "positive": 1,
+        "projects": 1,
+        "shown": 99188,
+        "support": 12,
+        "timed_calls": 38,
+        "upper_ms": 5
+      },
+      "since_compaction": {
+        "bytes": 14478851,
+        "calls": 631,
+        "capped_ms": 49,
+        "decisions": 432,
+        "early_ms": 49,
+        "exclusive": 9,
+        "lines": 44050,
+        "long": 0,
+        "message": 5823467,
+        "negative": 0,
+        "positive": 9,
+        "projects": 1,
+        "shown": 1896892,
+        "support": 21,
+        "timed_calls": 624,
+        "upper_ms": 49
+      },
+      "unbounded": {
+        "bytes": 18610128,
+        "calls": 892,
+        "capped_ms": 83,
+        "decisions": 514,
+        "early_ms": 83,
+        "exclusive": 11,
+        "lines": 72549,
+        "long": 0,
+        "message": 7495352,
+        "negative": 0,
+        "positive": 14,
+        "projects": 1,
+        "shown": 3083812,
+        "support": 21,
+        "timed_calls": 885,
+        "upper_ms": 83
+      },
+      "verified_time": {
+        "bytes": 17528945,
+        "calls": 814,
+        "capped_ms": 72,
+        "decisions": 496,
+        "early_ms": 72,
+        "exclusive": 10,
+        "lines": 65332,
+        "long": 0,
+        "message": 7316962,
+        "negative": 0,
+        "positive": 11,
+        "projects": 1,
+        "shown": 2784299,
+        "support": 21,
+        "timed_calls": 807,
+        "upper_ms": 72
+      }
+    }
+  },
+  "later": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 24,
+        "mean": 0.30003368,
+        "median": 0.32488805,
+        "omit": [
+          0.33206521,
+          0.34801515
+        ],
+        "pooled": 0.34392633,
+        "positive": 25,
+        "project": [],
+        "top": 0.122815
+      },
+      "active_calls": {
+        "above10": 23,
+        "mean": 0.22633931,
+        "median": 0.23065134,
+        "omit": [
+          0.24735389,
+          0.26099576
+        ],
+        "pooled": 0.25765306,
+        "positive": 25,
+        "project": [],
+        "top": 0.1130363
+      },
+      "all_bytes": {
+        "above10": 26,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 26,
+        "project": [],
+        "top": 0.09148261
+      },
+      "all_calls": {
+        "above10": 26,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 26,
+        "project": [],
+        "top": 0.10204082
+      },
+      "disjoint_bytes": {
+        "above10": 24,
+        "mean": 0.22268139,
+        "median": 0.22705448,
+        "omit": [
+          0.23555524,
+          0.25266214
+        ],
+        "pooled": 0.24386853,
+        "positive": 25,
+        "project": [],
+        "top": 0.10644693
+      },
+      "disjoint_calls": {
+        "above10": 21,
+        "mean": 0.15304289,
+        "median": 0.15497364,
+        "omit": [
+          0.16129759,
+          0.17140152
+        ],
+        "pooled": 0.16666667,
+        "positive": 25,
+        "project": [],
+        "top": 0.10076531
+      },
+      "display_covered_bytes": {
+        "above10": 8,
+        "mean": 0.08708672,
+        "median": 0.06078729,
+        "omit": [
+          0.10772432,
+          0.13278597
+        ],
+        "pooled": 0.12787903,
+        "positive": 20,
+        "project": [],
+        "top": 0.23033513
+      },
+      "display_covered_calls": {
+        "above10": 13,
+        "mean": 0.10987618,
+        "median": 0.09739812,
+        "omit": [
+          0.13636364,
+          0.15972066
+        ],
+        "pooled": 0.15582483,
+        "positive": 20,
+        "project": [],
+        "top": 0.21418827
+      },
+      "either_bytes": {
+        "above10": 24,
+        "mean": 0.43771573,
+        "median": 0.49150829,
+        "omit": [
+          0.51588138,
+          0.53483422
+        ],
+        "pooled": 0.52923647,
+        "positive": 25,
+        "project": [],
+        "top": 0.11440872
+      },
+      "either_calls": {
+        "above10": 23,
+        "mean": 0.37740395,
+        "median": 0.42509472,
+        "omit": [
+          0.44625947,
+          0.46783626
+        ],
+        "pooled": 0.46215986,
+        "positive": 25,
+        "project": [],
+        "top": 0.13293468
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.00497085,
+        "median": 0.00217867,
+        "omit": [
+          0.00493638,
+          0.00624518
+        ],
+        "pooled": 0.00591789,
+        "positive": 18,
+        "project": [],
+        "top": 0.20134653
+      },
+      "exact_args_calls": {
+        "above10": 0,
+        "mean": 0.01250323,
+        "median": 0.00608469,
+        "omit": [
+          0.01339585,
+          0.01599459
+        ],
+        "pooled": 0.01530612,
+        "positive": 18,
+        "project": [],
+        "top": 0.16666667
+      },
+      "latest_bytes": {
+        "above10": 24,
+        "mean": 0.41087865,
+        "median": 0.4675512,
+        "omit": [
+          0.47922355,
+          0.49611803
+        ],
+        "pooled": 0.49110721,
+        "positive": 25,
+        "project": [],
+        "top": 0.11346664
+      },
+      "latest_calls": {
+        "above10": 23,
+        "mean": 0.35186723,
+        "median": 0.40476482,
+        "omit": [
+          0.41279337,
+          0.42863303
+        ],
+        "pooled": 0.42346939,
+        "positive": 25,
+        "project": [],
+        "top": 0.12148594
+      },
+      "lru_1024_bytes": {
+        "above10": 24,
+        "mean": 0.40140021,
+        "median": 0.44519736,
+        "omit": [
+          0.46529562,
+          0.48220561
+        ],
+        "pooled": 0.4774057,
+        "positive": 25,
+        "project": [],
+        "top": 0.11452847
+      },
+      "lru_1024_calls": {
+        "above10": 23,
+        "mean": 0.33605776,
+        "median": 0.38511416,
+        "omit": [
+          0.39116429,
+          0.40664079
+        ],
+        "pooled": 0.40178571,
+        "positive": 25,
+        "project": [],
+        "top": 0.11798942
+      },
+      "lru_256_bytes": {
+        "above10": 22,
+        "mean": 0.22310002,
+        "median": 0.23832954,
+        "omit": [
+          0.24384506,
+          0.25809909
+        ],
+        "pooled": 0.25304072,
+        "positive": 25,
+        "project": [],
+        "top": 0.12449871
+      },
+      "lru_256_calls": {
+        "above10": 21,
+        "mean": 0.17237676,
+        "median": 0.19285212,
+        "omit": [
+          0.18752876,
+          0.19777035
+        ],
+        "pooled": 0.19472789,
+        "positive": 25,
+        "project": [],
+        "top": 0.11026201
+      },
+      "lru_4096_bytes": {
+        "above10": 24,
+        "mean": 0.42277871,
+        "median": 0.46970288,
+        "omit": [
+          0.49975213,
+          0.51846577
+        ],
+        "pooled": 0.51311616,
+        "positive": 25,
+        "project": [],
+        "top": 0.11514482
+      },
+      "lru_4096_calls": {
+        "above10": 23,
+        "mean": 0.36769346,
+        "median": 0.41665145,
+        "omit": [
+          0.43465909,
+          0.45730918
+        ],
+        "pooled": 0.4517432,
+        "positive": 25,
+        "project": [],
+        "top": 0.136
+      },
+      "lru_64_bytes": {
+        "above10": 1,
+        "mean": 0.06090558,
+        "median": 0.06318048,
+        "omit": [
+          0.06611469,
+          0.07103419
+        ],
+        "pooled": 0.06843021,
+        "positive": 25,
+        "project": [],
+        "top": 0.1163863
+      },
+      "lru_64_calls": {
+        "above10": 1,
+        "mean": 0.05720876,
+        "median": 0.05937225,
+        "omit": [
+          0.0632969,
+          0.06654554
+        ],
+        "pooled": 0.06505102,
+        "positive": 25,
+        "project": [],
+        "top": 0.11111111
+      },
+      "lru_8192_bytes": {
+        "above10": 24,
+        "mean": 0.42277871,
+        "median": 0.46970288,
+        "omit": [
+          0.49975213,
+          0.51846577
+        ],
+        "pooled": 0.51311616,
+        "positive": 25,
+        "project": [],
+        "top": 0.11514482
+      },
+      "lru_8192_calls": {
+        "above10": 23,
+        "mean": 0.36769346,
+        "median": 0.41665145,
+        "omit": [
+          0.43465909,
+          0.45730918
+        ],
+        "pooled": 0.4517432,
+        "positive": 25,
+        "project": [],
+        "top": 0.136
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.00464418,
+        "median": 0.00187585,
+        "omit": [
+          0.00431719,
+          0.00558358
+        ],
+        "pooled": 0.0053005,
+        "positive": 18,
+        "project": [],
+        "top": 0.22016735
+      },
+      "lru_args_calls": {
+        "above10": 0,
+        "mean": 0.01100304,
+        "median": 0.00550968,
+        "omit": [
+          0.01116321,
+          0.01362707
+        ],
+        "pooled": 0.01296769,
+        "positive": 18,
+        "project": [],
+        "top": 0.18032787
+      },
+      "lru_disjoint_bytes": {
+        "above10": 24,
+        "mean": 0.22078422,
+        "median": 0.22640406,
+        "omit": [
+          0.23268888,
+          0.24944002
+        ],
+        "pooled": 0.24017342,
+        "positive": 25,
+        "project": [],
+        "top": 0.1030705
+      },
+      "lru_disjoint_calls": {
+        "above10": 21,
+        "mean": 0.15133757,
+        "median": 0.15497364,
+        "omit": [
+          0.15881955,
+          0.16879735
+        ],
+        "pooled": 0.16369048,
+        "positive": 25,
+        "project": [],
+        "top": 0.0974026
+      },
+      "sibling_bytes": {
+        "above10": 0,
+        "mean": 0.03350513,
+        "median": 0.0322902,
+        "omit": [
+          0.0361128,
+          0.04117201
+        ],
+        "pooled": 0.03913857,
+        "positive": 23,
+        "project": [],
+        "top": 0.14176037
+      },
+      "sibling_calls": {
+        "above10": 0,
+        "mean": 0.02075858,
+        "median": 0.01863212,
+        "omit": [
+          0.02225755,
+          0.02485795
+        ],
+        "pooled": 0.02359694,
+        "positive": 23,
+        "project": [],
+        "top": 0.12612613
+      },
+      "since_compaction_bytes": {
+        "above10": 24,
+        "mean": 0.30028336,
+        "median": 0.32488805,
+        "omit": [
+          0.33246062,
+          0.34840833
+        ],
+        "pooled": 0.34428557,
+        "positive": 25,
+        "project": [],
+        "top": 0.12268685
+      },
+      "since_compaction_calls": {
+        "above10": 23,
+        "mean": 0.22663404,
+        "median": 0.23347395,
+        "omit": [
+          0.24781408,
+          0.26144229
+        ],
+        "pooled": 0.25807823,
+        "positive": 25,
+        "project": [],
+        "top": 0.11285008
+      },
+      "unbounded_bytes": {
+        "above10": 24,
+        "mean": 0.42277871,
+        "median": 0.46970288,
+        "omit": [
+          0.49975213,
+          0.51846577
+        ],
+        "pooled": 0.51311616,
+        "positive": 25,
+        "project": [],
+        "top": 0.11514482
+      },
+      "unbounded_calls": {
+        "above10": 23,
+        "mean": 0.36769346,
+        "median": 0.41665145,
+        "omit": [
+          0.43465909,
+          0.45730918
+        ],
+        "pooled": 0.4517432,
+        "positive": 25,
+        "project": [],
+        "top": 0.136
+      },
+      "verified_time_bytes": {
+        "above10": 24,
+        "mean": 0.40140021,
+        "median": 0.44519736,
+        "omit": [
+          0.46529562,
+          0.48220561
+        ],
+        "pooled": 0.4774057,
+        "positive": 25,
+        "project": [],
+        "top": 0.11452847
+      },
+      "verified_time_calls": {
+        "above10": 23,
+        "mean": 0.33605776,
+        "median": 0.38511416,
+        "omit": [
+          0.39116429,
+          0.40664079
+        ],
+        "pooled": 0.40178571,
+        "positive": 25,
+        "project": [],
+        "top": 0.11798942
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 30134462,
+        "calls": 1212,
+        "capped_ms": 68,
+        "decisions": 728,
+        "early_ms": 68,
+        "exclusive": 3,
+        "lines": 87595,
+        "long": 0,
+        "message": 12076908,
+        "negative": 0,
+        "positive": 21,
+        "projects": 1,
+        "shown": 3818833,
+        "support": 25,
+        "timed_calls": 1163,
+        "upper_ms": 68
+      },
+      "all": {
+        "bytes": 87618945,
+        "calls": 4704,
+        "capped_ms": 455,
+        "decisions": 1381,
+        "early_ms": 455,
+        "exclusive": 37,
+        "lines": 565734,
+        "long": 0,
+        "message": 22418604,
+        "negative": 0,
+        "positive": 76,
+        "projects": 1,
+        "shown": 23760293,
+        "support": 26,
+        "timed_calls": 4518,
+        "upper_ms": 455
+      },
+      "cache_stats": {
+        "active_evictions": 249,
+        "active_peak": 1048431,
+        "latest_evictions": 514,
+        "latest_peak": 1048554,
+        "lru_1024_evictions": 1276,
+        "lru_1024_peak": 1048538,
+        "lru_256_evictions": 3393,
+        "lru_256_peak": 262142,
+        "lru_4096_evictions": 0,
+        "lru_4096_peak": 2710347,
+        "lru_64_evictions": 4168,
+        "lru_64_peak": 65522,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 2710347,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 45134006,
+        "calls": 2134,
+        "different": 4,
+        "different_bytes": 74595,
+        "projects": 1,
+        "stale": 9,
+        "stale_bytes": 175309,
+        "support": 25
+      },
+      "control_patch_reset": {
+        "bytes": 45877290,
+        "calls": 2179,
+        "different": 50,
+        "different_bytes": 854590,
+        "projects": 1,
+        "stale": 56,
+        "stale_bytes": 968108,
+        "support": 25
+      },
+      "control_path": {
+        "bytes": 59442090,
+        "calls": 2904,
+        "different": 665,
+        "different_bytes": 11697392,
+        "projects": 1,
+        "stale": 780,
+        "stale_bytes": 14521688,
+        "support": 25
+      },
+      "disjoint": {
+        "bytes": 21367503,
+        "calls": 784,
+        "capped_ms": 46,
+        "decisions": 534,
+        "early_ms": 46,
+        "exclusive": 2,
+        "lines": 59492,
+        "long": 0,
+        "message": 8592862,
+        "negative": 0,
+        "positive": 15,
+        "projects": 1,
+        "shown": 2627217,
+        "support": 25,
+        "timed_calls": 747,
+        "upper_ms": 46
+      },
+      "display_covered": {
+        "bytes": 11204626,
+        "calls": 733,
+        "capped_ms": 44,
+        "decisions": 459,
+        "early_ms": 44,
+        "exclusive": 1,
+        "lines": 65797,
+        "long": 0,
+        "message": 6096386,
+        "negative": 0,
+        "positive": 13,
+        "projects": 1,
+        "shown": 2717178,
+        "support": 20,
+        "timed_calls": 715,
+        "upper_ms": 44
+      },
+      "either": {
+        "bytes": 46371141,
+        "calls": 2174,
+        "capped_ms": 122,
+        "decisions": 1000,
+        "early_ms": 122,
+        "exclusive": 5,
+        "lines": 203198,
+        "long": 0,
+        "message": 15005077,
+        "negative": 0,
+        "positive": 36,
+        "projects": 1,
+        "shown": 8582970,
+        "support": 25,
+        "timed_calls": 2105,
+        "upper_ms": 122
+      },
+      "exact_args": {
+        "bytes": 518519,
+        "calls": 72,
+        "capped_ms": 0,
+        "decisions": 56,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 13216,
+        "long": 0,
+        "message": 453291,
+        "negative": 0,
+        "positive": 0,
+        "projects": 1,
+        "shown": 540061,
+        "support": 18,
+        "timed_calls": 72,
+        "upper_ms": 0
+      },
+      "latest": {
+        "bytes": 43030296,
+        "calls": 1992,
+        "capped_ms": 117,
+        "decisions": 954,
+        "early_ms": 117,
+        "exclusive": 4,
+        "lines": 188749,
+        "long": 0,
+        "message": 14517365,
+        "negative": 0,
+        "positive": 33,
+        "projects": 1,
+        "shown": 7968596,
+        "support": 25,
+        "timed_calls": 1932,
+        "upper_ms": 117
+      },
+      "lru_1024": {
+        "bytes": 41829784,
+        "calls": 1890,
+        "capped_ms": 117,
+        "decisions": 931,
+        "early_ms": 117,
+        "exclusive": 4,
+        "lines": 180225,
+        "long": 0,
+        "message": 14168465,
+        "negative": 0,
+        "positive": 33,
+        "projects": 1,
+        "shown": 7628918,
+        "support": 25,
+        "timed_calls": 1831,
+        "upper_ms": 117
+      },
+      "lru_256": {
+        "bytes": 22171161,
+        "calls": 916,
+        "capped_ms": 38,
+        "decisions": 612,
+        "early_ms": 38,
+        "exclusive": 2,
+        "lines": 92912,
+        "long": 0,
+        "message": 10082379,
+        "negative": 0,
+        "positive": 11,
+        "projects": 1,
+        "shown": 3961821,
+        "support": 25,
+        "timed_calls": 885,
+        "upper_ms": 38
+      },
+      "lru_4096": {
+        "bytes": 44958697,
+        "calls": 2125,
+        "capped_ms": 122,
+        "decisions": 983,
+        "early_ms": 122,
+        "exclusive": 5,
+        "lines": 199258,
+        "long": 0,
+        "message": 14828374,
+        "negative": 0,
+        "positive": 36,
+        "projects": 1,
+        "shown": 8413497,
+        "support": 25,
+        "timed_calls": 2059,
+        "upper_ms": 122
+      },
+      "lru_64": {
+        "bytes": 5995783,
+        "calls": 306,
+        "capped_ms": 7,
+        "decisions": 257,
+        "early_ms": 7,
+        "exclusive": 1,
+        "lines": 31333,
+        "long": 0,
+        "message": 4128623,
+        "negative": 0,
+        "positive": 2,
+        "projects": 1,
+        "shown": 1288365,
+        "support": 25,
+        "timed_calls": 291,
+        "upper_ms": 7
+      },
+      "lru_8192": {
+        "bytes": 44958697,
+        "calls": 2125,
+        "capped_ms": 122,
+        "decisions": 983,
+        "early_ms": 122,
+        "exclusive": 5,
+        "lines": 199258,
+        "long": 0,
+        "message": 14828374,
+        "negative": 0,
+        "positive": 36,
+        "projects": 1,
+        "shown": 8413497,
+        "support": 25,
+        "timed_calls": 2059,
+        "upper_ms": 122
+      },
+      "lru_args": {
+        "bytes": 464424,
+        "calls": 61,
+        "capped_ms": 0,
+        "decisions": 47,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 11773,
+        "long": 0,
+        "message": 383623,
+        "negative": 0,
+        "positive": 0,
+        "projects": 1,
+        "shown": 479053,
+        "support": 18,
+        "timed_calls": 61,
+        "upper_ms": 0
+      },
+      "lru_disjoint": {
+        "bytes": 21043742,
+        "calls": 770,
+        "capped_ms": 46,
+        "decisions": 526,
+        "early_ms": 46,
+        "exclusive": 2,
+        "lines": 58408,
+        "long": 0,
+        "message": 8503414,
+        "negative": 0,
+        "positive": 15,
+        "projects": 1,
+        "shown": 2581293,
+        "support": 25,
+        "timed_calls": 734,
+        "upper_ms": 46
+      },
+      "scope": {
+        "compatible": 4704,
+        "decisions": 2817,
+        "ms": 90854880,
+        "parsed": 4906,
+        "projects": 1,
+        "reads": 6576,
+        "sessions": 26,
+        "support": 26,
+        "timed": 2816,
+        "tools": 12668
+      },
+      "sibling": {
+        "bytes": 3429280,
+        "calls": 111,
+        "capped_ms": 4,
+        "decisions": 99,
+        "early_ms": 4,
+        "exclusive": 0,
+        "lines": 7762,
+        "long": 0,
+        "message": 1564323,
+        "negative": 0,
+        "positive": 1,
+        "projects": 1,
+        "shown": 339146,
+        "support": 23,
+        "timed_calls": 108,
+        "upper_ms": 4
+      },
+      "since_compaction": {
+        "bytes": 30165938,
+        "calls": 1214,
+        "capped_ms": 68,
+        "decisions": 728,
+        "early_ms": 68,
+        "exclusive": 3,
+        "lines": 87652,
+        "long": 0,
+        "message": 12076908,
+        "negative": 0,
+        "positive": 21,
+        "projects": 1,
+        "shown": 3821190,
+        "support": 25,
+        "timed_calls": 1165,
+        "upper_ms": 68
+      },
+      "unbounded": {
+        "bytes": 44958697,
+        "calls": 2125,
+        "capped_ms": 122,
+        "decisions": 983,
+        "early_ms": 122,
+        "exclusive": 5,
+        "lines": 199258,
+        "long": 0,
+        "message": 14828374,
+        "negative": 0,
+        "positive": 36,
+        "projects": 1,
+        "shown": 8413497,
+        "support": 25,
+        "timed_calls": 2059,
+        "upper_ms": 122
+      },
+      "verified_time": {
+        "bytes": 41829784,
+        "calls": 1890,
+        "capped_ms": 117,
+        "decisions": 931,
+        "early_ms": 117,
+        "exclusive": 4,
+        "lines": 180225,
+        "long": 0,
+        "message": 14168465,
+        "negative": 0,
+        "positive": 33,
+        "projects": 1,
+        "shown": 7628918,
+        "support": 25,
+        "timed_calls": 1831,
+        "upper_ms": 117
+      }
+    }
+  },
+  "long": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 28,
+        "mean": 0.25151685,
+        "median": 0.29774318,
+        "omit": [
+          0.34409189,
+          0.43893821
+        ],
+        "pooled": 0.43134676,
+        "positive": 28,
+        "project": [
+          0.34422131,
+          0.56581686
+        ],
+        "top": 0.43412593
+      },
+      "active_calls": {
+        "above10": 26,
+        "mean": 0.19196332,
+        "median": 0.23927263,
+        "omit": [
+          0.25159332,
+          0.26242282
+        ],
+        "pooled": 0.25834773,
+        "positive": 28,
+        "project": [
+          0.23066607,
+          0.26242282
+        ],
+        "top": 0.11754875
+      },
+      "all_bytes": {
+        "above10": 36,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 36,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.29063149
+      },
+      "all_calls": {
+        "above10": 36,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 36,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.12694301
+      },
+      "disjoint_bytes": {
+        "above10": 25,
+        "mean": 0.1743368,
+        "median": 0.19815431,
+        "omit": [
+          0.23853602,
+          0.30514302
+        ],
+        "pooled": 0.29667031,
+        "positive": 28,
+        "project": [
+          0.23862574,
+          0.37711891
+        ],
+        "top": 0.42963644
+      },
+      "disjoint_calls": {
+        "above10": 20,
+        "mean": 0.12179823,
+        "median": 0.12820513,
+        "omit": [
+          0.15260152,
+          0.16650181
+        ],
+        "pooled": 0.15659182,
+        "positive": 28,
+        "project": [
+          0.10862763,
+          0.16650181
+        ],
+        "top": 0.11580882
+      },
+      "display_covered_bytes": {
+        "above10": 11,
+        "mean": 0.07245991,
+        "median": 0.0522773,
+        "omit": [
+          0.09012629,
+          0.12266677
+        ],
+        "pooled": 0.10390822,
+        "positive": 24,
+        "project": [
+          0.08004056,
+          0.12271291
+        ],
+        "top": 0.180252
+      },
+      "display_covered_calls": {
+        "above10": 16,
+        "mean": 0.10158813,
+        "median": 0.07587094,
+        "omit": [
+          0.15759974,
+          0.18175085
+        ],
+        "pooled": 0.17702936,
+        "positive": 24,
+        "project": [
+          0.15759974,
+          0.24765311
+        ],
+        "top": 0.22276423
+      },
+      "either_bytes": {
+        "above10": 28,
+        "mean": 0.36558862,
+        "median": 0.43696498,
+        "omit": [
+          0.53108817,
+          0.62168224
+        ],
+        "pooled": 0.61624248,
+        "positive": 28,
+        "project": [
+          0.53128793,
+          0.75278884
+        ],
+        "top": 0.38865425
+      },
+      "either_calls": {
+        "above10": 28,
+        "mean": 0.32158653,
+        "median": 0.39054726,
+        "omit": [
+          0.46950214,
+          0.49014996
+        ],
+        "pooled": 0.48402418,
+        "positive": 28,
+        "project": [
+          0.46950214,
+          0.50469379
+        ],
+        "top": 0.15313708
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.00856005,
+        "median": 0.00162079,
+        "omit": [
+          0.00581747,
+          0.00881851
+        ],
+        "pooled": 0.00695531,
+        "positive": 19,
+        "project": [
+          0.00581908,
+          0.00998111
+        ],
+        "top": 0.17620311
+      },
+      "exact_args_calls": {
+        "above10": 2,
+        "mean": 0.02648858,
+        "median": 0.00450459,
+        "omit": [
+          0.03380995,
+          0.04363974
+        ],
+        "pooled": 0.04130685,
+        "positive": 19,
+        "project": [
+          0.03386543,
+          0.10013411
+        ],
+        "top": 0.24738676
+      },
+      "latest_bytes": {
+        "above10": 28,
+        "mean": 0.34013665,
+        "median": 0.41630722,
+        "omit": [
+          0.48958417,
+          0.56713389
+        ],
+        "pooled": 0.5612985,
+        "positive": 28,
+        "project": [
+          0.48976832,
+          0.68076907
+        ],
+        "top": 0.38126399
+      },
+      "latest_calls": {
+        "above10": 28,
+        "mean": 0.30044821,
+        "median": 0.37810945,
+        "omit": [
+          0.4297725,
+          0.45339606
+        ],
+        "pooled": 0.4480426,
+        "positive": 28,
+        "project": [
+          0.4297725,
+          0.48994189
+        ],
+        "top": 0.16254417
+      },
+      "lru_1024_bytes": {
+        "above10": 28,
+        "mean": 0.33490829,
+        "median": 0.4109258,
+        "omit": [
+          0.47856038,
+          0.55758273
+        ],
+        "pooled": 0.55113097,
+        "positive": 28,
+        "project": [
+          0.47874038,
+          0.67499755
+        ],
+        "top": 0.38403813
+      },
+      "lru_1024_calls": {
+        "above10": 28,
+        "mean": 0.29006945,
+        "median": 0.37239092,
+        "omit": [
+          0.4096604,
+          0.43354896
+        ],
+        "pooled": 0.42861255,
+        "positive": 28,
+        "project": [
+          0.4096604,
+          0.47116674
+        ],
+        "top": 0.16554735
+      },
+      "lru_256_bytes": {
+        "above10": 28,
+        "mean": 0.23254194,
+        "median": 0.25947328,
+        "omit": [
+          0.29364983,
+          0.40868201
+        ],
+        "pooled": 0.39767256,
+        "positive": 28,
+        "project": [
+          0.29376028,
+          0.59664624
+        ],
+        "top": 0.4761873
+      },
+      "lru_256_calls": {
+        "above10": 28,
+        "mean": 0.18547409,
+        "median": 0.21370466,
+        "omit": [
+          0.243818,
+          0.2605133
+        ],
+        "pooled": 0.25431779,
+        "positive": 28,
+        "project": [
+          0.243818,
+          0.3196245
+        ],
+        "top": 0.16298812
+      },
+      "lru_4096_bytes": {
+        "above10": 28,
+        "mean": 0.35127847,
+        "median": 0.42120155,
+        "omit": [
+          0.51682589,
+          0.58464431
+        ],
+        "pooled": 0.57993578,
+        "positive": 28,
+        "project": [
+          0.51702029,
+          0.68074735
+        ],
+        "top": 0.36782653
+      },
+      "lru_4096_calls": {
+        "above10": 28,
+        "mean": 0.31384563,
+        "median": 0.3880597,
+        "omit": [
+          0.45746785,
+          0.47912379
+        ],
+        "pooled": 0.47322971,
+        "positive": 28,
+        "project": [
+          0.45746785,
+          0.49038891
+        ],
+        "top": 0.1560219
+      },
+      "lru_64_bytes": {
+        "above10": 12,
+        "mean": 0.09013188,
+        "median": 0.07739204,
+        "omit": [
+          0.07227007,
+          0.10051952
+        ],
+        "pooled": 0.0768827,
+        "positive": 28,
+        "project": [
+          0.05775875,
+          0.10055733
+        ],
+        "top": 0.10330882
+      },
+      "lru_64_calls": {
+        "above10": 12,
+        "mean": 0.07863326,
+        "median": 0.08356611,
+        "omit": [
+          0.09174448,
+          0.09857629
+        ],
+        "pooled": 0.095711,
+        "positive": 28,
+        "project": [
+          0.09174448,
+          0.12427358
+        ],
+        "top": 0.15789474
+      },
+      "lru_8192_bytes": {
+        "above10": 28,
+        "mean": 0.35134415,
+        "median": 0.42120155,
+        "omit": [
+          0.51682589,
+          0.58535105
+        ],
+        "pooled": 0.58062292,
+        "positive": 28,
+        "project": [
+          0.51702029,
+          0.68258015
+        ],
+        "top": 0.36857468
+      },
+      "lru_8192_calls": {
+        "above10": 28,
+        "mean": 0.31427696,
+        "median": 0.3880597,
+        "omit": [
+          0.45911639,
+          0.48059394
+        ],
+        "pooled": 0.47466897,
+        "positive": 28,
+        "project": [
+          0.45911639,
+          0.49485919
+        ],
+        "top": 0.15554882
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.00833646,
+        "median": 0.00115447,
+        "omit": [
+          0.00535032,
+          0.00821867
+        ],
+        "pooled": 0.0064952,
+        "positive": 19,
+        "project": [
+          0.00535179,
+          0.00988297
+        ],
+        "top": 0.18868506
+      },
+      "lru_args_calls": {
+        "above10": 2,
+        "mean": 0.02526134,
+        "median": 0.00354792,
+        "omit": [
+          0.03098004,
+          0.04116373
+        ],
+        "pooled": 0.03857225,
+        "positive": 19,
+        "project": [
+          0.03103088,
+          0.09700492
+        ],
+        "top": 0.25746269
+      },
+      "lru_disjoint_bytes": {
+        "above10": 25,
+        "mean": 0.17123104,
+        "median": 0.19464852,
+        "omit": [
+          0.23091265,
+          0.29920667
+        ],
+        "pooled": 0.29058221,
+        "positive": 28,
+        "project": [
+          0.2309995,
+          0.37530427
+        ],
+        "top": 0.43629666
+      },
+      "lru_disjoint_calls": {
+        "above10": 20,
+        "mean": 0.11912643,
+        "median": 0.12347756,
+        "omit": [
+          0.14768401,
+          0.16073195
+        ],
+        "pooled": 0.1515544,
+        "positive": 28,
+        "project": [
+          0.10683952,
+          0.16073195
+        ],
+        "top": 0.11585945
+      },
+      "sibling_bytes": {
+        "above10": 2,
+        "mean": 0.0352806,
+        "median": 0.01699673,
+        "omit": [
+          0.03316729,
+          0.16506325
+        ],
+        "pooled": 0.15652662,
+        "positive": 25,
+        "project": [
+          0.03317976,
+          0.35849033
+        ],
+        "top": 0.849688
+      },
+      "sibling_calls": {
+        "above10": 1,
+        "mean": 0.01687362,
+        "median": 0.01057065,
+        "omit": [
+          0.01744924,
+          0.03099242
+        ],
+        "pooled": 0.02763385,
+        "positive": 25,
+        "project": [
+          0.01749642,
+          0.04067948
+        ],
+        "top": 0.42708333
+      },
+      "since_compaction_bytes": {
+        "above10": 28,
+        "mean": 0.25189202,
+        "median": 0.29916327,
+        "omit": [
+          0.3447423,
+          0.43942639
+        ],
+        "pooled": 0.43180814,
+        "positive": 28,
+        "project": [
+          0.34487197,
+          0.56581686
+        ],
+        "top": 0.43366207
+      },
+      "since_compaction_calls": {
+        "above10": 26,
+        "mean": 0.19237434,
+        "median": 0.24034777,
+        "omit": [
+          0.2522003,
+          0.26301088
+        ],
+        "pooled": 0.25892343,
+        "positive": 28,
+        "project": [
+          0.23066607,
+          0.26301088
+        ],
+        "top": 0.11728738
+      },
+      "unbounded_bytes": {
+        "above10": 28,
+        "mean": 0.35134415,
+        "median": 0.42120155,
+        "omit": [
+          0.51682589,
+          0.58535105
+        ],
+        "pooled": 0.58062292,
+        "positive": 28,
+        "project": [
+          0.51702029,
+          0.68258015
+        ],
+        "top": 0.36857468
+      },
+      "unbounded_calls": {
+        "above10": 28,
+        "mean": 0.31427696,
+        "median": 0.3880597,
+        "omit": [
+          0.45911639,
+          0.48059394
+        ],
+        "pooled": 0.47466897,
+        "positive": 28,
+        "project": [
+          0.45911639,
+          0.49485919
+        ],
+        "top": 0.15554882
+      },
+      "verified_time_bytes": {
+        "above10": 28,
+        "mean": 0.33490829,
+        "median": 0.4109258,
+        "omit": [
+          0.47856038,
+          0.55758273
+        ],
+        "pooled": 0.55113097,
+        "positive": 28,
+        "project": [
+          0.47874038,
+          0.67499755
+        ],
+        "top": 0.38403813
+      },
+      "verified_time_calls": {
+        "above10": 28,
+        "mean": 0.29006945,
+        "median": 0.37239092,
+        "omit": [
+          0.4096604,
+          0.43354896
+        ],
+        "pooled": 0.42861255,
+        "positive": 28,
+        "project": [
+          0.4096604,
+          0.47116674
+        ],
+        "top": 0.16554735
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 59436616,
+        "calls": 1795,
+        "capped_ms": 92,
+        "decisions": 1117,
+        "early_ms": 92,
+        "exclusive": 11,
+        "lines": 127702,
+        "long": 0,
+        "message": 17545739,
+        "negative": 0,
+        "positive": 23,
+        "projects": 7,
+        "shown": 5722391,
+        "support": 28,
+        "timed_calls": 1747,
+        "upper_ms": 92
+      },
+      "all": {
+        "bytes": 137793119,
+        "calls": 6948,
+        "capped_ms": 651,
+        "decisions": 2444,
+        "early_ms": 651,
+        "exclusive": 76,
+        "lines": 712719,
+        "long": 0,
+        "message": 36212477,
+        "negative": 0,
+        "positive": 95,
+        "projects": 12,
+        "shown": 29968503,
+        "support": 36,
+        "timed_calls": 6767,
+        "upper_ms": 651
+      },
+      "cache_stats": {
+        "active_evictions": 352,
+        "active_peak": 1048558,
+        "latest_evictions": 704,
+        "latest_peak": 1048554,
+        "lru_1024_evictions": 1808,
+        "lru_1024_peak": 1048558,
+        "lru_256_evictions": 4483,
+        "lru_256_peak": 262137,
+        "lru_4096_evictions": 45,
+        "lru_4096_peak": 4194035,
+        "lru_64_evictions": 5840,
+        "lru_64_peak": 65536,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 7044843,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 80982774,
+        "calls": 3318,
+        "different": 13,
+        "different_bytes": 134190,
+        "projects": 7,
+        "stale": 22,
+        "stale_bytes": 982239,
+        "support": 28
+      },
+      "control_patch_reset": {
+        "bytes": 81170410,
+        "calls": 3372,
+        "different": 99,
+        "different_bytes": 1392949,
+        "projects": 7,
+        "stale": 108,
+        "stale_bytes": 1528403,
+        "support": 28
+      },
+      "control_path": {
+        "bytes": 108236913,
+        "calls": 4694,
+        "different": 1224,
+        "different_bytes": 22313873,
+        "projects": 10,
+        "stale": 1409,
+        "stale_bytes": 28377768,
+        "support": 33
+      },
+      "disjoint": {
+        "bytes": 40879128,
+        "calls": 1088,
+        "capped_ms": 78,
+        "decisions": 783,
+        "early_ms": 78,
+        "exclusive": 7,
+        "lines": 78200,
+        "long": 0,
+        "message": 12142276,
+        "negative": 0,
+        "positive": 18,
+        "projects": 7,
+        "shown": 3585548,
+        "support": 28,
+        "timed_calls": 1057,
+        "upper_ms": 78
+      },
+      "display_covered": {
+        "bytes": 14317838,
+        "calls": 1230,
+        "capped_ms": 81,
+        "decisions": 749,
+        "early_ms": 81,
+        "exclusive": 6,
+        "lines": 105694,
+        "long": 0,
+        "message": 11042825,
+        "negative": 0,
+        "positive": 17,
+        "projects": 7,
+        "shown": 4266040,
+        "support": 24,
+        "timed_calls": 1197,
+        "upper_ms": 81
+      },
+      "either": {
+        "bytes": 84913974,
+        "calls": 3363,
+        "capped_ms": 242,
+        "decisions": 1613,
+        "early_ms": 242,
+        "exclusive": 21,
+        "lines": 306131,
+        "long": 0,
+        "message": 24703608,
+        "negative": 0,
+        "positive": 49,
+        "projects": 7,
+        "shown": 13062892,
+        "support": 28,
+        "timed_calls": 3281,
+        "upper_ms": 242
+      },
+      "exact_args": {
+        "bytes": 958394,
+        "calls": 287,
+        "capped_ms": 3,
+        "decisions": 203,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 26437,
+        "long": 0,
+        "message": 2826492,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 1049356,
+        "support": 19,
+        "timed_calls": 282,
+        "upper_ms": 3
+      },
+      "latest": {
+        "bytes": 77343071,
+        "calls": 3113,
+        "capped_ms": 230,
+        "decisions": 1544,
+        "early_ms": 230,
+        "exclusive": 20,
+        "lines": 286230,
+        "long": 0,
+        "message": 23869483,
+        "negative": 0,
+        "positive": 45,
+        "projects": 7,
+        "shown": 12181637,
+        "support": 28,
+        "timed_calls": 3039,
+        "upper_ms": 230
+      },
+      "lru_1024": {
+        "bytes": 75942055,
+        "calls": 2978,
+        "capped_ms": 224,
+        "decisions": 1506,
+        "early_ms": 224,
+        "exclusive": 16,
+        "lines": 274050,
+        "long": 0,
+        "message": 23223026,
+        "negative": 0,
+        "positive": 43,
+        "projects": 7,
+        "shown": 11675076,
+        "support": 28,
+        "timed_calls": 2907,
+        "upper_ms": 224
+      },
+      "lru_256": {
+        "bytes": 54796543,
+        "calls": 1767,
+        "capped_ms": 71,
+        "decisions": 1106,
+        "early_ms": 71,
+        "exclusive": 10,
+        "lines": 165155,
+        "long": 0,
+        "message": 17975741,
+        "negative": 0,
+        "positive": 18,
+        "projects": 7,
+        "shown": 7180987,
+        "support": 28,
+        "timed_calls": 1729,
+        "upper_ms": 71
+      },
+      "lru_4096": {
+        "bytes": 79911160,
+        "calls": 3288,
+        "capped_ms": 242,
+        "decisions": 1580,
+        "early_ms": 242,
+        "exclusive": 21,
+        "lines": 300332,
+        "long": 0,
+        "message": 24338377,
+        "negative": 0,
+        "positive": 49,
+        "projects": 7,
+        "shown": 12769097,
+        "support": 28,
+        "timed_calls": 3208,
+        "upper_ms": 242
+      },
+      "lru_64": {
+        "bytes": 10593907,
+        "calls": 665,
+        "capped_ms": 23,
+        "decisions": 526,
+        "early_ms": 23,
+        "exclusive": 8,
+        "lines": 61169,
+        "long": 0,
+        "message": 7870977,
+        "negative": 0,
+        "positive": 5,
+        "projects": 7,
+        "shown": 2530485,
+        "support": 28,
+        "timed_calls": 649,
+        "upper_ms": 23
+      },
+      "lru_8192": {
+        "bytes": 80005843,
+        "calls": 3298,
+        "capped_ms": 242,
+        "decisions": 1585,
+        "early_ms": 242,
+        "exclusive": 21,
+        "lines": 300934,
+        "long": 0,
+        "message": 24399701,
+        "negative": 0,
+        "positive": 49,
+        "projects": 7,
+        "shown": 12798136,
+        "support": 28,
+        "timed_calls": 3218,
+        "upper_ms": 242
+      },
+      "lru_args": {
+        "bytes": 894994,
+        "calls": 268,
+        "capped_ms": 3,
+        "decisions": 189,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 24751,
+        "long": 0,
+        "message": 2676682,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 977758,
+        "support": 19,
+        "timed_calls": 263,
+        "upper_ms": 3
+      },
+      "lru_disjoint": {
+        "bytes": 40040229,
+        "calls": 1053,
+        "capped_ms": 74,
+        "decisions": 759,
+        "early_ms": 74,
+        "exclusive": 6,
+        "lines": 75085,
+        "long": 0,
+        "message": 11897130,
+        "negative": 0,
+        "positive": 17,
+        "projects": 7,
+        "shown": 3450536,
+        "support": 28,
+        "timed_calls": 1023,
+        "upper_ms": 74
+      },
+      "scope": {
+        "compatible": 7041,
+        "decisions": 12859,
+        "ms": 325364783,
+        "parsed": 7417,
+        "projects": 12,
+        "reads": 11753,
+        "sessions": 39,
+        "support": 39,
+        "timed": 12844,
+        "too_large": 93,
+        "tools": 42275
+      },
+      "sibling": {
+        "bytes": 21568291,
+        "calls": 192,
+        "capped_ms": 4,
+        "decisions": 148,
+        "early_ms": 4,
+        "exclusive": 0,
+        "lines": 15234,
+        "long": 0,
+        "message": 2327769,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 887863,
+        "support": 25,
+        "timed_calls": 190,
+        "upper_ms": 4
+      },
+      "since_compaction": {
+        "bytes": 59500191,
+        "calls": 1799,
+        "capped_ms": 92,
+        "decisions": 1119,
+        "early_ms": 92,
+        "exclusive": 11,
+        "lines": 127860,
+        "long": 0,
+        "message": 17567069,
+        "negative": 0,
+        "positive": 23,
+        "projects": 7,
+        "shown": 5729175,
+        "support": 28,
+        "timed_calls": 1751,
+        "upper_ms": 92
+      },
+      "unbounded": {
+        "bytes": 80005843,
+        "calls": 3298,
+        "capped_ms": 242,
+        "decisions": 1585,
+        "early_ms": 242,
+        "exclusive": 21,
+        "lines": 300934,
+        "long": 0,
+        "message": 24399701,
+        "negative": 0,
+        "positive": 49,
+        "projects": 7,
+        "shown": 12798136,
+        "support": 28,
+        "timed_calls": 3218,
+        "upper_ms": 242
+      },
+      "verified_time": {
+        "bytes": 75942055,
+        "calls": 2978,
+        "capped_ms": 224,
+        "decisions": 1506,
+        "early_ms": 224,
+        "exclusive": 16,
+        "lines": 274050,
+        "long": 0,
+        "message": 23223026,
+        "negative": 0,
+        "positive": 43,
+        "projects": 7,
+        "shown": 11675076,
+        "support": 28,
+        "timed_calls": 2907,
+        "upper_ms": 224
+      }
+    }
+  },
+  "other": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 7,
+        "mean": 0.10268905,
+        "median": 0.0,
+        "omit": [
+          0.29209165,
+          0.59574593
+        ],
+        "pooled": 0.56432412,
+        "positive": 7,
+        "project": [
+          0.2934236,
+          0.59633807
+        ],
+        "top": 0.88245037
+      },
+      "active_calls": {
+        "above10": 5,
+        "mean": 0.06674174,
+        "median": 0.0,
+        "omit": [
+          0.20304878,
+          0.23760524
+        ],
+        "pooled": 0.2267951,
+        "positive": 7,
+        "project": [
+          0.206875,
+          0.23760524
+        ],
+        "top": 0.40733591
+      },
+      "all_bytes": {
+        "above10": 20,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 20,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.77289289
+      },
+      "all_calls": {
+        "above10": 20,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 20,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.38616462
+      },
+      "disjoint_bytes": {
+        "above10": 6,
+        "mean": 0.07180616,
+        "median": 0.0,
+        "omit": [
+          0.16390809,
+          0.40208386
+        ],
+        "pooled": 0.37618734,
+        "positive": 7,
+        "project": [
+          0.16428578,
+          0.40248351
+        ],
+        "top": 0.90104746
+      },
+      "disjoint_calls": {
+        "above10": 2,
+        "mean": 0.0353832,
+        "median": 0.0,
+        "omit": [
+          0.07256098,
+          0.11911555
+        ],
+        "pooled": 0.10726795,
+        "positive": 7,
+        "project": [
+          0.073125,
+          0.12023038
+        ],
+        "top": 0.51428571
+      },
+      "display_covered_bytes": {
+        "above10": 3,
+        "mean": 0.03242224,
+        "median": 0.0,
+        "omit": [
+          0.06605864,
+          0.15358358
+        ],
+        "pooled": 0.07980253,
+        "positive": 6,
+        "project": [
+          0.0661243,
+          0.15472693
+        ],
+        "top": 0.56292208
+      },
+      "display_covered_calls": {
+        "above10": 5,
+        "mean": 0.06361922,
+        "median": 0.0,
+        "omit": [
+          0.19971469,
+          0.26158537
+        ],
+        "pooled": 0.24255692,
+        "positive": 6,
+        "project": [
+          0.20158387,
+          0.268125
+        ],
+        "top": 0.49458484
+      },
+      "either_bytes": {
+        "above10": 7,
+        "mean": 0.15606044,
+        "median": 0.0,
+        "omit": [
+          0.50112956,
+          0.77147011
+        ],
+        "pooled": 0.75074007,
+        "positive": 7,
+        "project": [
+          0.50401769,
+          0.77223691
+        ],
+        "top": 0.84840281
+      },
+      "either_calls": {
+        "above10": 7,
+        "mean": 0.13126047,
+        "median": 0.0,
+        "omit": [
+          0.43937233,
+          0.51543499
+        ],
+        "pooled": 0.49518389,
+        "positive": 7,
+        "project": [
+          0.44348452,
+          0.51543499
+        ],
+        "top": 0.45534925
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.0100695,
+        "median": 0.0,
+        "omit": [
+          0.00697178,
+          0.03562452
+        ],
+        "pooled": 0.00995143,
+        "positive": 5,
+        "project": [
+          0.00697704,
+          0.03588972
+        ],
+        "top": 0.32750743
+      },
+      "exact_args_calls": {
+        "above10": 2,
+        "mean": 0.03461818,
+        "median": 0.0,
+        "omit": [
+          0.08,
+          0.11280488
+        ],
+        "pooled": 0.09807356,
+        "positive": 5,
+        "project": [
+          0.08043158,
+          0.115625
+        ],
+        "top": 0.31696429
+      },
+      "latest_bytes": {
+        "above10": 7,
+        "mean": 0.14346224,
+        "median": 0.0,
+        "omit": [
+          0.48357959,
+          0.6916195
+        ],
+        "pooled": 0.67893449,
+        "positive": 7,
+        "project": [
+          0.48633707,
+          0.69189505
+        ],
+        "top": 0.83824012
+      },
+      "latest_calls": {
+        "above10": 7,
+        "mean": 0.12592291,
+        "median": 0.0,
+        "omit": [
+          0.42225392,
+          0.5
+        ],
+        "pooled": 0.48073555,
+        "positive": 7,
+        "project": [
+          0.4262059,
+          0.5
+        ],
+        "top": 0.46083789
+      },
+      "lru_1024_bytes": {
+        "above10": 7,
+        "mean": 0.14403717,
+        "median": 0.0,
+        "omit": [
+          0.48573163,
+          0.68506802
+        ],
+        "pooled": 0.67318013,
+        "positive": 7,
+        "project": [
+          0.48850513,
+          0.68574894
+        ],
+        "top": 0.83613137
+      },
+      "lru_1024_calls": {
+        "above10": 7,
+        "mean": 0.12361886,
+        "median": 0.0,
+        "omit": [
+          0.40156919,
+          0.48035547
+        ],
+        "pooled": 0.46234676,
+        "positive": 7,
+        "project": [
+          0.40532757,
+          0.48035547
+        ],
+        "top": 0.46685606
+      },
+      "lru_256_bytes": {
+        "above10": 7,
+        "mean": 0.13041692,
+        "median": 0.0,
+        "omit": [
+          0.4027543,
+          0.61569408
+        ],
+        "pooled": 0.59506182,
+        "positive": 7,
+        "project": [
+          0.40491007,
+          0.61630605
+        ],
+        "top": 0.84628763
+      },
+      "lru_256_calls": {
+        "above10": 7,
+        "mean": 0.09777739,
+        "median": 0.0,
+        "omit": [
+          0.29707317,
+          0.32179607
+        ],
+        "pooled": 0.31392294,
+        "positive": 7,
+        "project": [
+          0.29867582,
+          0.32179607
+        ],
+        "top": 0.40167364
+      },
+      "lru_4096_bytes": {
+        "above10": 7,
+        "mean": 0.14486021,
+        "median": 0.0,
+        "omit": [
+          0.49153044,
+          0.69070781
+        ],
+        "pooled": 0.67891283,
+        "positive": 7,
+        "project": [
+          0.4943471,
+          0.69078636
+        ],
+        "top": 0.83557527
+      },
+      "lru_4096_calls": {
+        "above10": 7,
+        "mean": 0.12653836,
+        "median": 0.0,
+        "omit": [
+          0.41797432,
+          0.50046773
+        ],
+        "pooled": 0.48117338,
+        "positive": 7,
+        "project": [
+          0.42188625,
+          0.50046773
+        ],
+        "top": 0.46678799
+      },
+      "lru_64_bytes": {
+        "above10": 6,
+        "mean": 0.06327642,
+        "median": 0.0,
+        "omit": [
+          0.04177331,
+          0.18909507
+        ],
+        "pooled": 0.05777691,
+        "positive": 7,
+        "project": [
+          0.04181484,
+          0.18966027
+        ],
+        "top": 0.36558495
+      },
+      "lru_64_calls": {
+        "above10": 6,
+        "mean": 0.04966868,
+        "median": 0.0,
+        "omit": [
+          0.11233797,
+          0.12926829
+        ],
+        "pooled": 0.12259194,
+        "positive": 7,
+        "project": [
+          0.11233797,
+          0.13125
+        ],
+        "top": 0.375
+      },
+      "lru_8192_bytes": {
+        "above10": 7,
+        "mean": 0.14497842,
+        "median": 0.0,
+        "omit": [
+          0.49153044,
+          0.69260715
+        ],
+        "pooled": 0.68074018,
+        "positive": 7,
+        "project": [
+          0.4943471,
+          0.69287096
+        ],
+        "top": 0.83601665
+      },
+      "lru_8192_calls": {
+        "above10": 7,
+        "mean": 0.12731476,
+        "median": 0.0,
+        "omit": [
+          0.42510699,
+          0.505145
+        ],
+        "pooled": 0.48555166,
+        "positive": 7,
+        "project": [
+          0.42908567,
+          0.505145
+        ],
+        "top": 0.4625789
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.01006117,
+        "median": 0.0,
+        "omit": [
+          0.00686985,
+          0.03559885
+        ],
+        "pooled": 0.00985358,
+        "positive": 5,
+        "project": [
+          0.00687503,
+          0.03586387
+        ],
+        "top": 0.33075968
+      },
+      "lru_args_calls": {
+        "above10": 2,
+        "mean": 0.0341166,
+        "median": 0.0,
+        "omit": [
+          0.07658537,
+          0.11158537
+        ],
+        "pooled": 0.09500876,
+        "positive": 5,
+        "project": [
+          0.07699853,
+          0.114375
+        ],
+        "top": 0.31797235
+      },
+      "lru_disjoint_bytes": {
+        "above10": 6,
+        "mean": 0.07168911,
+        "median": 0.0,
+        "omit": [
+          0.16390809,
+          0.40002196
+        ],
+        "pooled": 0.37437809,
+        "positive": 7,
+        "project": [
+          0.16428578,
+          0.40041956
+        ],
+        "top": 0.90056925
+      },
+      "lru_disjoint_calls": {
+        "above10": 2,
+        "mean": 0.03507264,
+        "median": 0.0,
+        "omit": [
+          0.07256098,
+          0.11626248
+        ],
+        "pooled": 0.10551664,
+        "positive": 7,
+        "project": [
+          0.073125,
+          0.11735061
+        ],
+        "top": 0.50622407
+      },
+      "sibling_bytes": {
+        "above10": 2,
+        "mean": 0.03047992,
+        "median": 0.0,
+        "omit": [
+          0.01643706,
+          0.40544779
+        ],
+        "pooled": 0.35742423,
+        "positive": 5,
+        "project": [
+          0.01655943,
+          0.40585079
+        ],
+        "top": 0.9895559
+      },
+      "sibling_calls": {
+        "above10": 1,
+        "mean": 0.00939698,
+        "median": 0.0,
+        "omit": [
+          0.0054878,
+          0.06205421
+        ],
+        "pooled": 0.03984238,
+        "positive": 5,
+        "project": [
+          0.005625,
+          0.06263499
+        ],
+        "top": 0.9010989
+      },
+      "since_compaction_bytes": {
+        "above10": 7,
+        "mean": 0.10268905,
+        "median": 0.0,
+        "omit": [
+          0.29209165,
+          0.59574593
+        ],
+        "pooled": 0.56432412,
+        "positive": 7,
+        "project": [
+          0.2934236,
+          0.59633807
+        ],
+        "top": 0.88245037
+      },
+      "since_compaction_calls": {
+        "above10": 5,
+        "mean": 0.06674174,
+        "median": 0.0,
+        "omit": [
+          0.20304878,
+          0.23760524
+        ],
+        "pooled": 0.2267951,
+        "positive": 7,
+        "project": [
+          0.206875,
+          0.23760524
+        ],
+        "top": 0.40733591
+      },
+      "unbounded_bytes": {
+        "above10": 7,
+        "mean": 0.14497842,
+        "median": 0.0,
+        "omit": [
+          0.49153044,
+          0.69260715
+        ],
+        "pooled": 0.68074018,
+        "positive": 7,
+        "project": [
+          0.4943471,
+          0.69287096
+        ],
+        "top": 0.83601665
+      },
+      "unbounded_calls": {
+        "above10": 7,
+        "mean": 0.12731476,
+        "median": 0.0,
+        "omit": [
+          0.42510699,
+          0.505145
+        ],
+        "pooled": 0.48555166,
+        "positive": 7,
+        "project": [
+          0.42908567,
+          0.505145
+        ],
+        "top": 0.4625789
+      },
+      "verified_time_bytes": {
+        "above10": 7,
+        "mean": 0.14403717,
+        "median": 0.0,
+        "omit": [
+          0.48573163,
+          0.68506802
+        ],
+        "pooled": 0.67318013,
+        "positive": 7,
+        "project": [
+          0.48850513,
+          0.68574894
+        ],
+        "top": 0.83613137
+      },
+      "verified_time_calls": {
+        "above10": 7,
+        "mean": 0.12361886,
+        "median": 0.0,
+        "omit": [
+          0.40156919,
+          0.48035547
+        ],
+        "pooled": 0.46234676,
+        "positive": 7,
+        "project": [
+          0.40532757,
+          0.48035547
+        ],
+        "top": 0.46685606
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 29240144,
+        "calls": 518,
+        "capped_ms": 15,
+        "decisions": 317,
+        "early_ms": 15,
+        "exclusive": 5,
+        "lines": 39106,
+        "long": 0,
+        "message": 5077618,
+        "negative": 0,
+        "positive": 4,
+        "projects": 6,
+        "shown": 1884412,
+        "support": 7,
+        "timed_calls": 506,
+        "upper_ms": 15
+      },
+      "all": {
+        "bytes": 51814450,
+        "calls": 2284,
+        "capped_ms": 216,
+        "decisions": 900,
+        "early_ms": 216,
+        "exclusive": 34,
+        "lines": 213421,
+        "long": 0,
+        "message": 13090289,
+        "negative": 0,
+        "positive": 25,
+        "projects": 13,
+        "shown": 9077381,
+        "support": 20,
+        "timed_calls": 2217,
+        "upper_ms": 216
+      },
+      "cache_stats": {
+        "active_evictions": 43,
+        "active_peak": 1047965,
+        "latest_evictions": 0,
+        "latest_peak": 841215,
+        "lru_1024_evictions": 360,
+        "lru_1024_peak": 1048549,
+        "lru_256_evictions": 1162,
+        "lru_256_peak": 262130,
+        "lru_4096_evictions": 45,
+        "lru_4096_peak": 4194035,
+        "lru_64_evictions": 1679,
+        "lru_64_peak": 65536,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 7044843,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 36011204,
+        "calls": 1117,
+        "different": 7,
+        "different_bytes": 15370,
+        "projects": 6,
+        "stale": 10,
+        "stale_bytes": 744334,
+        "support": 7
+      },
+      "control_patch_reset": {
+        "bytes": 35369492,
+        "calls": 1126,
+        "different": 43,
+        "different_bytes": 353428,
+        "projects": 6,
+        "stale": 47,
+        "stale_bytes": 372456,
+        "support": 7
+      },
+      "control_path": {
+        "bytes": 48583062,
+        "calls": 1720,
+        "different": 559,
+        "different_bytes": 10264773,
+        "projects": 9,
+        "stale": 622,
+        "stale_bytes": 13404445,
+        "support": 12
+      },
+      "disjoint": {
+        "bytes": 19491940,
+        "calls": 245,
+        "capped_ms": 26,
+        "decisions": 185,
+        "early_ms": 26,
+        "exclusive": 1,
+        "lines": 19323,
+        "long": 0,
+        "message": 2882941,
+        "negative": 0,
+        "positive": 6,
+        "projects": 6,
+        "shown": 1001436,
+        "support": 7,
+        "timed_calls": 239,
+        "upper_ms": 26
+      },
+      "display_covered": {
+        "bytes": 4134924,
+        "calls": 554,
+        "capped_ms": 42,
+        "decisions": 317,
+        "early_ms": 42,
+        "exclusive": 5,
+        "lines": 44279,
+        "long": 0,
+        "message": 5254814,
+        "negative": 0,
+        "positive": 6,
+        "projects": 6,
+        "shown": 1730415,
+        "support": 6,
+        "timed_calls": 537,
+        "upper_ms": 42
+      },
+      "either": {
+        "bytes": 38899184,
+        "calls": 1131,
+        "capped_ms": 97,
+        "decisions": 524,
+        "early_ms": 97,
+        "exclusive": 11,
+        "lines": 105050,
+        "long": 0,
+        "message": 8267378,
+        "negative": 0,
+        "positive": 16,
+        "projects": 6,
+        "shown": 4591399,
+        "support": 7,
+        "timed_calls": 1102,
+        "upper_ms": 97
+      },
+      "exact_args": {
+        "bytes": 515628,
+        "calls": 224,
+        "capped_ms": 3,
+        "decisions": 152,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 15054,
+        "long": 0,
+        "message": 2397188,
+        "negative": 0,
+        "positive": 1,
+        "projects": 5,
+        "shown": 582408,
+        "support": 5,
+        "timed_calls": 219,
+        "upper_ms": 3
+      },
+      "latest": {
+        "bytes": 35178617,
+        "calls": 1098,
+        "capped_ms": 97,
+        "decisions": 506,
+        "early_ms": 97,
+        "exclusive": 11,
+        "lines": 102464,
+        "long": 0,
+        "message": 7976499,
+        "negative": 0,
+        "positive": 16,
+        "projects": 6,
+        "shown": 4445345,
+        "support": 7,
+        "timed_calls": 1069,
+        "upper_ms": 97
+      },
+      "lru_1024": {
+        "bytes": 34880458,
+        "calls": 1056,
+        "capped_ms": 94,
+        "decisions": 493,
+        "early_ms": 94,
+        "exclusive": 8,
+        "lines": 98778,
+        "long": 0,
+        "message": 7685291,
+        "negative": 0,
+        "positive": 15,
+        "projects": 6,
+        "shown": 4281898,
+        "support": 7,
+        "timed_calls": 1030,
+        "upper_ms": 94
+      },
+      "lru_256": {
+        "bytes": 30832801,
+        "calls": 717,
+        "capped_ms": 23,
+        "decisions": 394,
+        "early_ms": 23,
+        "exclusive": 5,
+        "lines": 69065,
+        "long": 0,
+        "message": 6210138,
+        "negative": 0,
+        "positive": 5,
+        "projects": 6,
+        "shown": 3104422,
+        "support": 7,
+        "timed_calls": 703,
+        "upper_ms": 23
+      },
+      "lru_4096": {
+        "bytes": 35177495,
+        "calls": 1099,
+        "capped_ms": 97,
+        "decisions": 505,
+        "early_ms": 97,
+        "exclusive": 11,
+        "lines": 102651,
+        "long": 0,
+        "message": 8051503,
+        "negative": 0,
+        "positive": 16,
+        "projects": 6,
+        "shown": 4446101,
+        "support": 7,
+        "timed_calls": 1070,
+        "upper_ms": 97
+      },
+      "lru_64": {
+        "bytes": 2993679,
+        "calls": 280,
+        "capped_ms": 8,
+        "decisions": 207,
+        "early_ms": 8,
+        "exclusive": 4,
+        "lines": 26873,
+        "long": 0,
+        "message": 2920092,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 1105709,
+        "support": 7,
+        "timed_calls": 275,
+        "upper_ms": 8
+      },
+      "lru_8192": {
+        "bytes": 35272178,
+        "calls": 1109,
+        "capped_ms": 97,
+        "decisions": 510,
+        "early_ms": 97,
+        "exclusive": 11,
+        "lines": 103253,
+        "long": 0,
+        "message": 8112827,
+        "negative": 0,
+        "positive": 16,
+        "projects": 6,
+        "shown": 4475140,
+        "support": 7,
+        "timed_calls": 1080,
+        "upper_ms": 97
+      },
+      "lru_args": {
+        "bytes": 510558,
+        "calls": 217,
+        "capped_ms": 3,
+        "decisions": 147,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 14927,
+        "long": 0,
+        "message": 2318537,
+        "negative": 0,
+        "positive": 1,
+        "projects": 5,
+        "shown": 576621,
+        "support": 5,
+        "timed_calls": 212,
+        "upper_ms": 3
+      },
+      "lru_disjoint": {
+        "bytes": 19398195,
+        "calls": 241,
+        "capped_ms": 26,
+        "decisions": 182,
+        "early_ms": 26,
+        "exclusive": 1,
+        "lines": 18726,
+        "long": 0,
+        "message": 2860493,
+        "negative": 0,
+        "positive": 6,
+        "projects": 6,
+        "shown": 976485,
+        "support": 7,
+        "timed_calls": 235,
+        "upper_ms": 26
+      },
+      "scope": {
+        "compatible": 2377,
+        "decisions": 8260,
+        "ms": 189437427,
+        "parsed": 2460,
+        "projects": 13,
+        "reads": 5007,
+        "sessions": 21,
+        "support": 21,
+        "timed": 8252,
+        "too_large": 93,
+        "tools": 25435
+      },
+      "sibling": {
+        "bytes": 18519740,
+        "calls": 91,
+        "capped_ms": 0,
+        "decisions": 59,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 8893,
+        "long": 0,
+        "message": 959410,
+        "negative": 0,
+        "positive": 0,
+        "projects": 5,
+        "shown": 610087,
+        "support": 5,
+        "timed_calls": 91,
+        "upper_ms": 0
+      },
+      "since_compaction": {
+        "bytes": 29240144,
+        "calls": 518,
+        "capped_ms": 15,
+        "decisions": 317,
+        "early_ms": 15,
+        "exclusive": 5,
+        "lines": 39106,
+        "long": 0,
+        "message": 5077618,
+        "negative": 0,
+        "positive": 4,
+        "projects": 6,
+        "shown": 1884412,
+        "support": 7,
+        "timed_calls": 506,
+        "upper_ms": 15
+      },
+      "unbounded": {
+        "bytes": 35272178,
+        "calls": 1109,
+        "capped_ms": 97,
+        "decisions": 510,
+        "early_ms": 97,
+        "exclusive": 11,
+        "lines": 103253,
+        "long": 0,
+        "message": 8112827,
+        "negative": 0,
+        "positive": 16,
+        "projects": 6,
+        "shown": 4475140,
+        "support": 7,
+        "timed_calls": 1080,
+        "upper_ms": 97
+      },
+      "verified_time": {
+        "bytes": 34880458,
+        "calls": 1056,
+        "capped_ms": 94,
+        "decisions": 493,
+        "early_ms": 94,
+        "exclusive": 8,
+        "lines": 98778,
+        "long": 0,
+        "message": 7685291,
+        "negative": 0,
+        "positive": 15,
+        "projects": 6,
+        "shown": 4281898,
+        "support": 7,
+        "timed_calls": 1030,
+        "upper_ms": 94
+      }
+    }
+  },
+  "reserved": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 31,
+        "mean": 0.21423167,
+        "median": 0.28081706,
+        "omit": [
+          0.33778906,
+          0.43300816
+        ],
+        "pooled": 0.42582773,
+        "positive": 32,
+        "project": [
+          0.33798575,
+          0.56432412
+        ],
+        "top": 0.43457932
+      },
+      "active_calls": {
+        "above10": 28,
+        "mean": 0.15694906,
+        "median": 0.19700483,
+        "omit": [
+          0.24027149,
+          0.25138848
+        ],
+        "pooled": 0.24756726,
+        "positive": 32,
+        "project": [
+          0.2267951,
+          0.25138848
+        ],
+        "top": 0.12196532
+      },
+      "all_bytes": {
+        "above10": 46,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 46,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.28721254
+      },
+      "all_calls": {
+        "above10": 46,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 46,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.12621637
+      },
+      "disjoint_bytes": {
+        "above10": 30,
+        "mean": 0.15708346,
+        "median": 0.18508872,
+        "omit": [
+          0.23440114,
+          0.30119816
+        ],
+        "pooled": 0.29303915,
+        "positive": 32,
+        "project": [
+          0.2345073,
+          0.37618734
+        ],
+        "top": 0.42984343
+      },
+      "disjoint_calls": {
+        "above10": 23,
+        "mean": 0.1018865,
+        "median": 0.10332626,
+        "omit": [
+          0.14233922,
+          0.15574844
+        ],
+        "pooled": 0.14725243,
+        "positive": 32,
+        "project": [
+          0.10726795,
+          0.15608075
+        ],
+        "top": 0.12244898
+      },
+      "display_covered_bytes": {
+        "above10": 11,
+        "mean": 0.06331956,
+        "median": 0.03883611,
+        "omit": [
+          0.09675318,
+          0.13092247
+        ],
+        "pooled": 0.11001346,
+        "positive": 26,
+        "project": [
+          0.07980253,
+          0.13103712
+        ],
+        "top": 0.16824607
+      },
+      "display_covered_calls": {
+        "above10": 18,
+        "mean": 0.08976445,
+        "median": 0.0678265,
+        "omit": [
+          0.16590239,
+          0.18786256
+        ],
+        "pooled": 0.18417287,
+        "positive": 26,
+        "project": [
+          0.16625636,
+          0.24255692
+        ],
+        "top": 0.21289821
+      },
+      "either_bytes": {
+        "above10": 31,
+        "mean": 0.31525691,
+        "median": 0.36831724,
+        "omit": [
+          0.52590859,
+          0.61639365
+        ],
+        "pooled": 0.6115488,
+        "positive": 32,
+        "project": [
+          0.52627001,
+          0.75074007
+        ],
+        "top": 0.38703004
+      },
+      "either_calls": {
+        "above10": 30,
+        "mean": 0.27038504,
+        "median": 0.31056092,
+        "omit": [
+          0.45692761,
+          0.47880737
+        ],
+        "pooled": 0.47295363,
+        "positive": 32,
+        "project": [
+          0.45790251,
+          0.49518389
+        ],
+        "top": 0.15582451
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.00718765,
+        "median": 0.0003667,
+        "omit": [
+          0.00629951,
+          0.00943518
+        ],
+        "pooled": 0.00741678,
+        "positive": 23,
+        "project": [
+          0.00630123,
+          0.00995143
+        ],
+        "top": 0.16329593
+      },
+      "exact_args_calls": {
+        "above10": 2,
+        "mean": 0.02211842,
+        "median": 0.00188679,
+        "omit": [
+          0.03494226,
+          0.04440688
+        ],
+        "pooled": 0.04235833,
+        "positive": 23,
+        "project": [
+          0.03499926,
+          0.09807356
+        ],
+        "top": 0.23986486
+      },
+      "latest_bytes": {
+        "above10": 31,
+        "mean": 0.29461064,
+        "median": 0.35198257,
+        "omit": [
+          0.49021594,
+          0.56568491
+        ],
+        "pooled": 0.56090518,
+        "positive": 32,
+        "project": [
+          0.49054611,
+          0.67893449
+        ],
+        "top": 0.37704306
+      },
+      "latest_calls": {
+        "above10": 30,
+        "mean": 0.25363057,
+        "median": 0.30419149,
+        "omit": [
+          0.4231903,
+          0.44738381
+        ],
+        "pooled": 0.44218661,
+        "positive": 32,
+        "project": [
+          0.42409322,
+          0.48073555
+        ],
+        "top": 0.16375405
+      },
+      "lru_1024_bytes": {
+        "above10": 31,
+        "mean": 0.28950324,
+        "median": 0.36326712,
+        "omit": [
+          0.4783915,
+          0.555013
+        ],
+        "pooled": 0.55015688,
+        "positive": 32,
+        "project": [
+          0.47871132,
+          0.67318013
+        ],
+        "top": 0.38019232
+      },
+      "lru_1024_calls": {
+        "above10": 30,
+        "mean": 0.24369302,
+        "median": 0.2807564,
+        "omit": [
+          0.401736,
+          0.42633733
+        ],
+        "pooled": 0.42157985,
+        "positive": 32,
+        "project": [
+          0.40259314,
+          0.46234676
+        ],
+        "top": 0.16734555
+      },
+      "lru_256_bytes": {
+        "above10": 29,
+        "mean": 0.18280302,
+        "median": 0.20573132,
+        "omit": [
+          0.27076693,
+          0.39000488
+        ],
+        "pooled": 0.38013822,
+        "positive": 32,
+        "project": [
+          0.27090494,
+          0.59506182
+        ],
+        "top": 0.49229184
+      },
+      "lru_256_calls": {
+        "above10": 28,
+        "mean": 0.13994225,
+        "median": 0.16570881,
+        "omit": [
+          0.22027514,
+          0.23832207
+        ],
+        "pooled": 0.23368632,
+        "positive": 32,
+        "project": [
+          0.22074512,
+          0.31392294
+        ],
+        "top": 0.17636252
+      },
+      "lru_4096_bytes": {
+        "above10": 31,
+        "mean": 0.30194458,
+        "median": 0.36326712,
+        "omit": [
+          0.5105604,
+          0.57923227
+        ],
+        "pooled": 0.5747274,
+        "positive": 32,
+        "project": [
+          0.51090838,
+          0.67891283
+        ],
+        "top": 0.36679363
+      },
+      "lru_4096_calls": {
+        "above10": 30,
+        "mean": 0.26284342,
+        "median": 0.30419149,
+        "omit": [
+          0.44398952,
+          0.46696872
+        ],
+        "pooled": 0.46136234,
+        "positive": 32,
+        "project": [
+          0.44493681,
+          0.48117338
+        ],
+        "top": 0.15911911
+      },
+      "lru_64_bytes": {
+        "above10": 7,
+        "mean": 0.06193638,
+        "median": 0.04941871,
+        "omit": [
+          0.05932347,
+          0.08271703
+        ],
+        "pooled": 0.06447137,
+        "positive": 32,
+        "project": [
+          0.05777691,
+          0.08269036
+        ],
+        "top": 0.12174744
+      },
+      "lru_64_calls": {
+        "above10": 7,
+        "mean": 0.05393047,
+        "median": 0.05367943,
+        "omit": [
+          0.07877498,
+          0.08568865
+        ],
+        "pooled": 0.08385804,
+        "positive": 32,
+        "project": [
+          0.07894305,
+          0.12259194
+        ],
+        "top": 0.17918089
+      },
+      "lru_8192_bytes": {
+        "above10": 31,
+        "mean": 0.30199598,
+        "median": 0.36326712,
+        "omit": [
+          0.5105604,
+          0.57993045
+        ],
+        "pooled": 0.57540645,
+        "positive": 32,
+        "project": [
+          0.51090838,
+          0.68074018
+        ],
+        "top": 0.3675409
+      },
+      "lru_8192_calls": {
+        "above10": 30,
+        "mean": 0.26318098,
+        "median": 0.30419149,
+        "omit": [
+          0.44562725,
+          0.46843028
+        ],
+        "pooled": 0.46279336,
+        "positive": 32,
+        "project": [
+          0.44657804,
+          0.48555166
+        ],
+        "top": 0.15862709
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.0069994,
+        "median": 0.0003667,
+        "omit": [
+          0.00586876,
+          0.00888785
+        ],
+        "pooled": 0.00699246,
+        "positive": 23,
+        "project": [
+          0.00587037,
+          0.00985358
+        ],
+        "top": 0.17320525
+      },
+      "lru_args_calls": {
+        "above10": 2,
+        "mean": 0.02105241,
+        "median": 0.00166113,
+        "omit": [
+          0.03227717,
+          0.04194837
+        ],
+        "pooled": 0.03978248,
+        "positive": 23,
+        "project": [
+          0.03232982,
+          0.09500876
+        ],
+        "top": 0.24820144
+      },
+      "lru_disjoint_bytes": {
+        "above10": 30,
+        "mean": 0.15596026,
+        "median": 0.18508872,
+        "omit": [
+          0.23114354,
+          0.2985312
+        ],
+        "pooled": 0.29004484,
+        "positive": 32,
+        "project": [
+          0.23124685,
+          0.37437809
+        ],
+        "top": 0.43196294
+      },
+      "lru_disjoint_calls": {
+        "above10": 23,
+        "mean": 0.1007876,
+        "median": 0.10332626,
+        "omit": [
+          0.14013241,
+          0.15280052
+        ],
+        "pooled": 0.14467659,
+        "positive": 32,
+        "project": [
+          0.10551664,
+          0.15312654
+        ],
+        "top": 0.1206726
+      },
+      "sibling_bytes": {
+        "above10": 2,
+        "mean": 0.03218982,
+        "median": 0.01659337,
+        "omit": [
+          0.03645069,
+          0.16543512
+        ],
+        "pooled": 0.1574158,
+        "positive": 28,
+        "project": [
+          0.03648261,
+          0.35742423
+        ],
+        "top": 0.83494926
+      },
+      "sibling_calls": {
+        "above10": 1,
+        "mean": 0.01581876,
+        "median": 0.01174451,
+        "omit": [
+          0.01891551,
+          0.03242712
+        ],
+        "pooled": 0.0289067,
+        "positive": 28,
+        "project": [
+          0.01903553,
+          0.03984238
+        ],
+        "top": 0.40594059
+      },
+      "since_compaction_bytes": {
+        "above10": 31,
+        "mean": 0.21437279,
+        "median": 0.28081706,
+        "omit": [
+          0.33810576,
+          0.43324685
+        ],
+        "pooled": 0.42605347,
+        "positive": 32,
+        "project": [
+          0.33830273,
+          0.56432412
+        ],
+        "top": 0.43434906
+      },
+      "since_compaction_calls": {
+        "above10": 28,
+        "mean": 0.15711565,
+        "median": 0.19700483,
+        "omit": [
+          0.24057315,
+          0.2516808
+        ],
+        "pooled": 0.24785346,
+        "positive": 32,
+        "project": [
+          0.2267951,
+          0.2516808
+        ],
+        "top": 0.12182448
+      },
+      "unbounded_bytes": {
+        "above10": 31,
+        "mean": 0.30199598,
+        "median": 0.36326712,
+        "omit": [
+          0.5105604,
+          0.57993045
+        ],
+        "pooled": 0.57540645,
+        "positive": 32,
+        "project": [
+          0.51090838,
+          0.68074018
+        ],
+        "top": 0.3675409
+      },
+      "unbounded_calls": {
+        "above10": 30,
+        "mean": 0.26318098,
+        "median": 0.30419149,
+        "omit": [
+          0.44562725,
+          0.46843028
+        ],
+        "pooled": 0.46279336,
+        "positive": 32,
+        "project": [
+          0.44657804,
+          0.48555166
+        ],
+        "top": 0.15862709
+      },
+      "verified_time_bytes": {
+        "above10": 31,
+        "mean": 0.28950324,
+        "median": 0.36326712,
+        "omit": [
+          0.4783915,
+          0.555013
+        ],
+        "pooled": 0.55015688,
+        "positive": 32,
+        "project": [
+          0.47871132,
+          0.67318013
+        ],
+        "top": 0.38019232
+      },
+      "verified_time_calls": {
+        "above10": 30,
+        "mean": 0.24369302,
+        "median": 0.2807564,
+        "omit": [
+          0.401736,
+          0.42633733
+        ],
+        "pooled": 0.42157985,
+        "positive": 32,
+        "project": [
+          0.40259314,
+          0.46234676
+        ],
+        "top": 0.16734555
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 59374606,
+        "calls": 1730,
+        "capped_ms": 83,
+        "decisions": 1045,
+        "early_ms": 83,
+        "exclusive": 8,
+        "lines": 126701,
+        "long": 0,
+        "message": 17154526,
+        "negative": 0,
+        "positive": 25,
+        "projects": 7,
+        "shown": 5703245,
+        "support": 32,
+        "timed_calls": 1669,
+        "upper_ms": 83
+      },
+      "all": {
+        "bytes": 139433395,
+        "calls": 6988,
+        "capped_ms": 671,
+        "decisions": 2281,
+        "early_ms": 671,
+        "exclusive": 71,
+        "lines": 779155,
+        "long": 0,
+        "message": 35508893,
+        "negative": 0,
+        "positive": 101,
+        "projects": 14,
+        "shown": 32837674,
+        "support": 46,
+        "timed_calls": 6735,
+        "upper_ms": 671
+      },
+      "cache_stats": {
+        "active_evictions": 292,
+        "active_peak": 1048431,
+        "latest_evictions": 514,
+        "latest_peak": 1048554,
+        "lru_1024_evictions": 1636,
+        "lru_1024_peak": 1048549,
+        "lru_256_evictions": 4555,
+        "lru_256_peak": 262142,
+        "lru_4096_evictions": 45,
+        "lru_4096_peak": 4194035,
+        "lru_64_evictions": 5847,
+        "lru_64_peak": 65536,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 7044843,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 81145210,
+        "calls": 3251,
+        "different": 11,
+        "different_bytes": 89965,
+        "projects": 7,
+        "stale": 19,
+        "stale_bytes": 919643,
+        "support": 32
+      },
+      "control_patch_reset": {
+        "bytes": 81246782,
+        "calls": 3305,
+        "different": 93,
+        "different_bytes": 1208018,
+        "projects": 7,
+        "stale": 103,
+        "stale_bytes": 1340564,
+        "support": 32
+      },
+      "control_path": {
+        "bytes": 108025152,
+        "calls": 4624,
+        "different": 1224,
+        "different_bytes": 21962165,
+        "projects": 10,
+        "stale": 1402,
+        "stale_bytes": 27926133,
+        "support": 37
+      },
+      "disjoint": {
+        "bytes": 40859443,
+        "calls": 1029,
+        "capped_ms": 72,
+        "decisions": 719,
+        "early_ms": 72,
+        "exclusive": 3,
+        "lines": 78815,
+        "long": 0,
+        "message": 11475803,
+        "negative": 0,
+        "positive": 21,
+        "projects": 7,
+        "shown": 3628653,
+        "support": 32,
+        "timed_calls": 986,
+        "upper_ms": 72
+      },
+      "display_covered": {
+        "bytes": 15339550,
+        "calls": 1287,
+        "capped_ms": 86,
+        "decisions": 776,
+        "early_ms": 86,
+        "exclusive": 6,
+        "lines": 110076,
+        "long": 0,
+        "message": 11351200,
+        "negative": 0,
+        "positive": 19,
+        "projects": 7,
+        "shown": 4447593,
+        "support": 26,
+        "timed_calls": 1252,
+        "upper_ms": 86
+      },
+      "either": {
+        "bytes": 85270325,
+        "calls": 3305,
+        "capped_ms": 219,
+        "decisions": 1524,
+        "early_ms": 219,
+        "exclusive": 16,
+        "lines": 308248,
+        "long": 0,
+        "message": 23272455,
+        "negative": 0,
+        "positive": 52,
+        "projects": 7,
+        "shown": 13174369,
+        "support": 32,
+        "timed_calls": 3207,
+        "upper_ms": 219
+      },
+      "exact_args": {
+        "bytes": 1034147,
+        "calls": 296,
+        "capped_ms": 3,
+        "decisions": 208,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 28270,
+        "long": 0,
+        "message": 2850479,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 1122469,
+        "support": 23,
+        "timed_calls": 291,
+        "upper_ms": 3
+      },
+      "latest": {
+        "bytes": 78208913,
+        "calls": 3090,
+        "capped_ms": 214,
+        "decisions": 1460,
+        "early_ms": 214,
+        "exclusive": 15,
+        "lines": 291213,
+        "long": 0,
+        "message": 22493864,
+        "negative": 0,
+        "positive": 49,
+        "projects": 7,
+        "shown": 12413941,
+        "support": 32,
+        "timed_calls": 3001,
+        "upper_ms": 214
+      },
+      "lru_1024": {
+        "bytes": 76710242,
+        "calls": 2946,
+        "capped_ms": 211,
+        "decisions": 1424,
+        "early_ms": 211,
+        "exclusive": 12,
+        "lines": 279003,
+        "long": 0,
+        "message": 21853756,
+        "negative": 0,
+        "positive": 48,
+        "projects": 7,
+        "shown": 11910816,
+        "support": 32,
+        "timed_calls": 2861,
+        "upper_ms": 211
+      },
+      "lru_256": {
+        "bytes": 53003962,
+        "calls": 1633,
+        "capped_ms": 61,
+        "decisions": 1006,
+        "early_ms": 61,
+        "exclusive": 7,
+        "lines": 161977,
+        "long": 0,
+        "message": 16292517,
+        "negative": 0,
+        "positive": 16,
+        "projects": 7,
+        "shown": 7066243,
+        "support": 32,
+        "timed_calls": 1588,
+        "upper_ms": 61
+      },
+      "lru_4096": {
+        "bytes": 80136192,
+        "calls": 3224,
+        "capped_ms": 219,
+        "decisions": 1488,
+        "early_ms": 219,
+        "exclusive": 16,
+        "lines": 301909,
+        "long": 0,
+        "message": 22879877,
+        "negative": 0,
+        "positive": 52,
+        "projects": 7,
+        "shown": 12859598,
+        "support": 32,
+        "timed_calls": 3129,
+        "upper_ms": 219
+      },
+      "lru_64": {
+        "bytes": 8989462,
+        "calls": 586,
+        "capped_ms": 15,
+        "decisions": 464,
+        "early_ms": 15,
+        "exclusive": 5,
+        "lines": 58206,
+        "long": 0,
+        "message": 7048715,
+        "negative": 0,
+        "positive": 3,
+        "projects": 7,
+        "shown": 2394074,
+        "support": 32,
+        "timed_calls": 566,
+        "upper_ms": 15
+      },
+      "lru_8192": {
+        "bytes": 80230875,
+        "calls": 3234,
+        "capped_ms": 219,
+        "decisions": 1493,
+        "early_ms": 219,
+        "exclusive": 16,
+        "lines": 302511,
+        "long": 0,
+        "message": 22941201,
+        "negative": 0,
+        "positive": 52,
+        "projects": 7,
+        "shown": 12888637,
+        "support": 32,
+        "timed_calls": 3139,
+        "upper_ms": 219
+      },
+      "lru_args": {
+        "bytes": 974982,
+        "calls": 278,
+        "capped_ms": 3,
+        "decisions": 194,
+        "early_ms": 3,
+        "exclusive": 0,
+        "lines": 26700,
+        "long": 0,
+        "message": 2702160,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 1055674,
+        "support": 23,
+        "timed_calls": 273,
+        "upper_ms": 3
+      },
+      "lru_disjoint": {
+        "bytes": 40441937,
+        "calls": 1011,
+        "capped_ms": 72,
+        "decisions": 708,
+        "early_ms": 72,
+        "exclusive": 3,
+        "lines": 77134,
+        "long": 0,
+        "message": 11363907,
+        "negative": 0,
+        "positive": 21,
+        "projects": 7,
+        "shown": 3557778,
+        "support": 32,
+        "timed_calls": 969,
+        "upper_ms": 72
+      },
+      "scope": {
+        "compatible": 7081,
+        "decisions": 11077,
+        "ms": 280292307,
+        "parsed": 7366,
+        "projects": 14,
+        "reads": 11583,
+        "sessions": 47,
+        "support": 47,
+        "timed": 11068,
+        "too_large": 93,
+        "tools": 38103
+      },
+      "sibling": {
+        "bytes": 21949020,
+        "calls": 202,
+        "capped_ms": 4,
+        "decisions": 158,
+        "early_ms": 4,
+        "exclusive": 0,
+        "lines": 16655,
+        "long": 0,
+        "message": 2523733,
+        "negative": 0,
+        "positive": 1,
+        "projects": 6,
+        "shown": 949233,
+        "support": 28,
+        "timed_calls": 199,
+        "upper_ms": 4
+      },
+      "since_compaction": {
+        "bytes": 59406082,
+        "calls": 1732,
+        "capped_ms": 83,
+        "decisions": 1045,
+        "early_ms": 83,
+        "exclusive": 8,
+        "lines": 126758,
+        "long": 0,
+        "message": 17154526,
+        "negative": 0,
+        "positive": 25,
+        "projects": 7,
+        "shown": 5705602,
+        "support": 32,
+        "timed_calls": 1671,
+        "upper_ms": 83
+      },
+      "unbounded": {
+        "bytes": 80230875,
+        "calls": 3234,
+        "capped_ms": 219,
+        "decisions": 1493,
+        "early_ms": 219,
+        "exclusive": 16,
+        "lines": 302511,
+        "long": 0,
+        "message": 22941201,
+        "negative": 0,
+        "positive": 52,
+        "projects": 7,
+        "shown": 12888637,
+        "support": 32,
+        "timed_calls": 3139,
+        "upper_ms": 219
+      },
+      "verified_time": {
+        "bytes": 76710242,
+        "calls": 2946,
+        "capped_ms": 211,
+        "decisions": 1424,
+        "early_ms": 211,
+        "exclusive": 12,
+        "lines": 279003,
+        "long": 0,
+        "message": 21853756,
+        "negative": 0,
+        "positive": 48,
+        "projects": 7,
+        "shown": 11910816,
+        "support": 32,
+        "timed_calls": 2861,
+        "upper_ms": 211
+      }
+    }
+  },
+  "short": {
+    "distribution": {
+      "active_bytes": {
+        "above10": 24,
+        "mean": 0.25461651,
+        "median": 0.29372875,
+        "omit": [
+          0.32711666,
+          0.34205845
+        ],
+        "pooled": 0.33657387,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.33692977
+        ],
+        "top": 0.12583271
+      },
+      "active_calls": {
+        "above10": 23,
+        "mean": 0.19185873,
+        "median": 0.20289855,
+        "omit": [
+          0.22787194,
+          0.24626209
+        ],
+        "pooled": 0.24102564,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.24255503
+        ],
+        "top": 0.14184397
+      },
+      "all_bytes": {
+        "above10": 31,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 31,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.11554871
+      },
+      "all_calls": {
+        "above10": 31,
+        "mean": 1.0,
+        "median": 1.0,
+        "omit": [
+          1.0,
+          1.0
+        ],
+        "pooled": 1.0,
+        "positive": 31,
+        "project": [
+          1.0,
+          1.0
+        ],
+        "top": 0.1034188
+      },
+      "disjoint_bytes": {
+        "above10": 24,
+        "mean": 0.21337619,
+        "median": 0.25426962,
+        "omit": [
+          0.26724237,
+          0.27830336
+        ],
+        "pooled": 0.27305451,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.27334325
+        ],
+        "top": 0.119705
+      },
+      "disjoint_calls": {
+        "above10": 20,
+        "mean": 0.1467003,
+        "median": 0.16326531,
+        "omit": [
+          0.16902072,
+          0.17854002
+        ],
+        "pooled": 0.17521368,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.17619252
+        ],
+        "top": 0.12439024
+      },
+      "display_covered_bytes": {
+        "above10": 1,
+        "mean": 0.02867205,
+        "median": 0.0,
+        "omit": [
+          0.04761241,
+          0.06947981
+        ],
+        "pooled": 0.0668648,
+        "positive": 13,
+        "project": [
+          0.0,
+          0.06694343
+        ],
+        "top": 0.37020881
+      },
+      "display_covered_calls": {
+        "above10": 6,
+        "mean": 0.03901227,
+        "median": 0.0,
+        "omit": [
+          0.07149666,
+          0.09098979
+        ],
+        "pooled": 0.08760684,
+        "positive": 13,
+        "project": [
+          0.0,
+          0.08847648
+        ],
+        "top": 0.26829268
+      },
+      "either_bytes": {
+        "above10": 24,
+        "mean": 0.30714872,
+        "median": 0.34669916,
+        "omit": [
+          0.43263179,
+          0.46170635
+        ],
+        "pooled": 0.45250315,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.45298163
+        ],
+        "top": 0.15438876
+      },
+      "either_calls": {
+        "above10": 23,
+        "mean": 0.24708901,
+        "median": 0.23529412,
+        "omit": [
+          0.34175405,
+          0.37027265
+        ],
+        "pooled": 0.36196581,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.36469573
+        ],
+        "top": 0.15348288
+      },
+      "exact_args_bytes": {
+        "above10": 0,
+        "mean": 0.00168577,
+        "median": 0.0,
+        "omit": [
+          0.00262291,
+          0.00372198
+        ],
+        "pooled": 0.00349601,
+        "positive": 9,
+        "project": [
+          0.0,
+          0.00350012
+        ],
+        "top": 0.33643209
+      },
+      "exact_args_calls": {
+        "above10": 0,
+        "mean": 0.00559029,
+        "median": 0.0,
+        "omit": [
+          0.00968635,
+          0.01208594
+        ],
+        "pooled": 0.01153846,
+        "positive": 9,
+        "project": [
+          0.0,
+          0.011653
+        ],
+        "top": 0.22222222
+      },
+      "latest_bytes": {
+        "above10": 24,
+        "mean": 0.29880162,
+        "median": 0.34669916,
+        "omit": [
+          0.41606376,
+          0.44540442
+        ],
+        "pooled": 0.43670787,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.43716966
+        ],
+        "top": 0.15735861
+      },
+      "latest_calls": {
+        "above10": 23,
+        "mean": 0.24061054,
+        "median": 0.23529412,
+        "omit": [
+          0.32840801,
+          0.35664028
+        ],
+        "pooled": 0.3482906,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.35088476
+        ],
+        "top": 0.15460123
+      },
+      "lru_1024_bytes": {
+        "above10": 24,
+        "mean": 0.29614873,
+        "median": 0.34669916,
+        "omit": [
+          0.41042201,
+          0.43653682
+        ],
+        "pooled": 0.42811588,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.42856858
+        ],
+        "top": 0.15210274
+      },
+      "lru_1024_calls": {
+        "above10": 23,
+        "mean": 0.23516599,
+        "median": 0.23529412,
+        "omit": [
+          0.31744519,
+          0.34212841
+        ],
+        "pooled": 0.33418803,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.33664221
+        ],
+        "top": 0.1483376
+      },
+      "lru_256_bytes": {
+        "above10": 22,
+        "mean": 0.21201851,
+        "median": 0.23124293,
+        "omit": [
+          0.24553166,
+          0.25873109
+        ],
+        "pooled": 0.25308495,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.25335256
+        ],
+        "top": 0.10826234
+      },
+      "lru_256_calls": {
+        "above10": 21,
+        "mean": 0.1592291,
+        "median": 0.17647059,
+        "omit": [
+          0.17478261,
+          0.18508655
+        ],
+        "pooled": 0.18034188,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.18134938
+        ],
+        "top": 0.11137441
+      },
+      "lru_4096_bytes": {
+        "above10": 24,
+        "mean": 0.30057768,
+        "median": 0.34669916,
+        "omit": [
+          0.42029293,
+          0.4495294
+        ],
+        "pooled": 0.44070465,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.44117066
+        ],
+        "top": 0.15651303
+      },
+      "lru_4096_calls": {
+        "above10": 23,
+        "mean": 0.24278496,
+        "median": 0.23529412,
+        "omit": [
+          0.3336511,
+          0.36235708
+        ],
+        "pooled": 0.35384615,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.35649547
+        ],
+        "top": 0.15458937
+      },
+      "lru_64_bytes": {
+        "above10": 5,
+        "mean": 0.07216885,
+        "median": 0.05635746,
+        "omit": [
+          0.0676458,
+          0.0718808
+        ],
+        "pooled": 0.06994463,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.07001859
+        ],
+        "top": 0.10669494
+      },
+      "lru_64_calls": {
+        "above10": 6,
+        "mean": 0.0708535,
+        "median": 0.05813953,
+        "omit": [
+          0.06284976,
+          0.06702175
+        ],
+        "pooled": 0.06495726,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.06532015
+        ],
+        "top": 0.11184211
+      },
+      "lru_8192_bytes": {
+        "above10": 24,
+        "mean": 0.30057768,
+        "median": 0.34669916,
+        "omit": [
+          0.42029293,
+          0.4495294
+        ],
+        "pooled": 0.44070465,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.44117066
+        ],
+        "top": 0.15651303
+      },
+      "lru_8192_calls": {
+        "above10": 23,
+        "mean": 0.24278496,
+        "median": 0.23529412,
+        "omit": [
+          0.3336511,
+          0.36235708
+        ],
+        "pooled": 0.35384615,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.35649547
+        ],
+        "top": 0.15458937
+      },
+      "lru_args_bytes": {
+        "above10": 0,
+        "mean": 0.00161611,
+        "median": 0.0,
+        "omit": [
+          0.00256601,
+          0.00349357
+        ],
+        "pooled": 0.00328487,
+        "positive": 9,
+        "project": [
+          0.0,
+          0.00328873
+        ],
+        "top": 0.30910101
+      },
+      "lru_args_calls": {
+        "above10": 0,
+        "mean": 0.00523452,
+        "median": 0.0,
+        "omit": [
+          0.00876384,
+          0.01119069
+        ],
+        "pooled": 0.01068376,
+        "positive": 9,
+        "project": [
+          0.0,
+          0.01078981
+        ],
+        "top": 0.24
+      },
+      "lru_disjoint_bytes": {
+        "above10": 24,
+        "mean": 0.21337619,
+        "median": 0.25426962,
+        "omit": [
+          0.26724237,
+          0.27830336
+        ],
+        "pooled": 0.27305451,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.27334325
+        ],
+        "top": 0.119705
+      },
+      "lru_disjoint_calls": {
+        "above10": 20,
+        "mean": 0.1467003,
+        "median": 0.16326531,
+        "omit": [
+          0.16902072,
+          0.17854002
+        ],
+        "pooled": 0.17521368,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.17619252
+        ],
+        "top": 0.12439024
+      },
+      "sibling_bytes": {
+        "above10": 0,
+        "mean": 0.0189623,
+        "median": 0.0,
+        "omit": [
+          0.02929314,
+          0.03344122
+        ],
+        "pooled": 0.0316128,
+        "positive": 15,
+        "project": [
+          0.0,
+          0.03164997
+        ],
+        "top": 0.16564317
+      },
+      "sibling_calls": {
+        "above10": 0,
+        "mean": 0.01316527,
+        "median": 0.0,
+        "omit": [
+          0.01906578,
+          0.02130493
+        ],
+        "pooled": 0.02051282,
+        "positive": 15,
+        "project": [
+          0.0,
+          0.02071644
+        ],
+        "top": 0.16666667
+      },
+      "since_compaction_bytes": {
+        "above10": 24,
+        "mean": 0.25461651,
+        "median": 0.29372875,
+        "omit": [
+          0.32711666,
+          0.34205845
+        ],
+        "pooled": 0.33657387,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.33692977
+        ],
+        "top": 0.12583271
+      },
+      "since_compaction_calls": {
+        "above10": 23,
+        "mean": 0.19185873,
+        "median": 0.20289855,
+        "omit": [
+          0.22787194,
+          0.24626209
+        ],
+        "pooled": 0.24102564,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.24255503
+        ],
+        "top": 0.14184397
+      },
+      "unbounded_bytes": {
+        "above10": 24,
+        "mean": 0.30057768,
+        "median": 0.34669916,
+        "omit": [
+          0.42029293,
+          0.4495294
+        ],
+        "pooled": 0.44070465,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.44117066
+        ],
+        "top": 0.15651303
+      },
+      "unbounded_calls": {
+        "above10": 23,
+        "mean": 0.24278496,
+        "median": 0.23529412,
+        "omit": [
+          0.3336511,
+          0.36235708
+        ],
+        "pooled": 0.35384615,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.35649547
+        ],
+        "top": 0.15458937
+      },
+      "verified_time_bytes": {
+        "above10": 24,
+        "mean": 0.29614873,
+        "median": 0.34669916,
+        "omit": [
+          0.41042201,
+          0.43653682
+        ],
+        "pooled": 0.42811588,
+        "positive": 25,
+        "project": [
+          0.06386569,
+          0.42856858
+        ],
+        "top": 0.15210274
+      },
+      "verified_time_calls": {
+        "above10": 23,
+        "mean": 0.23516599,
+        "median": 0.23529412,
+        "omit": [
+          0.31744519,
+          0.34212841
+        ],
+        "pooled": 0.33418803,
+        "positive": 25,
+        "project": [
+          0.04255319,
+          0.33664221
+        ],
+        "top": 0.1483376
+      }
+    },
+    "totals": {
+      "active": {
+        "bytes": 14384742,
+        "calls": 564,
+        "capped_ms": 40,
+        "decisions": 358,
+        "early_ms": 40,
+        "exclusive": 6,
+        "lines": 42948,
+        "long": 0,
+        "message": 5410924,
+        "negative": 0,
+        "positive": 11,
+        "projects": 2,
+        "shown": 1873319,
+        "support": 25,
+        "timed_calls": 544,
+        "upper_ms": 40
+      },
+      "all": {
+        "bytes": 42738737,
+        "calls": 2340,
+        "capped_ms": 228,
+        "decisions": 734,
+        "early_ms": 228,
+        "exclusive": 28,
+        "lines": 279706,
+        "long": 0,
+        "message": 11387875,
+        "negative": 0,
+        "positive": 40,
+        "projects": 6,
+        "shown": 11905013,
+        "support": 31,
+        "timed_calls": 2241,
+        "upper_ms": 228
+      },
+      "cache_stats": {
+        "active_evictions": 61,
+        "active_peak": 1047910,
+        "latest_evictions": 61,
+        "latest_peak": 1048570,
+        "lru_1024_evictions": 364,
+        "lru_1024_peak": 1048564,
+        "lru_256_evictions": 1529,
+        "lru_256_peak": 262142,
+        "lru_4096_evictions": 0,
+        "lru_4096_peak": 1952618,
+        "lru_64_evictions": 1996,
+        "lru_64_peak": 65520,
+        "lru_8192_evictions": 0,
+        "lru_8192_peak": 1952618,
+        "projects": 0,
+        "support": 0
+      },
+      "control_length": {
+        "bytes": 18886381,
+        "calls": 831,
+        "different": 3,
+        "different_bytes": 51221,
+        "projects": 2,
+        "stale": 3,
+        "stale_bytes": 51221,
+        "support": 25
+      },
+      "control_patch_reset": {
+        "bytes": 19195495,
+        "calls": 853,
+        "different": 22,
+        "different_bytes": 316309,
+        "projects": 2,
+        "stale": 26,
+        "stale_bytes": 392854,
+        "support": 25
+      },
+      "control_path": {
+        "bytes": 24956026,
+        "calls": 1158,
+        "different": 283,
+        "different_bytes": 5066401,
+        "projects": 2,
+        "stale": 331,
+        "stale_bytes": 6153385,
+        "support": 25
+      },
+      "disjoint": {
+        "bytes": 11670005,
+        "calls": 410,
+        "capped_ms": 46,
+        "decisions": 286,
+        "early_ms": 46,
+        "exclusive": 5,
+        "lines": 32716,
+        "long": 0,
+        "message": 4420808,
+        "negative": 0,
+        "positive": 12,
+        "projects": 2,
+        "shown": 1456760,
+        "support": 25,
+        "timed_calls": 394,
+        "upper_ms": 46
+      },
+      "display_covered": {
+        "bytes": 2857717,
+        "calls": 205,
+        "capped_ms": 9,
+        "decisions": 134,
+        "early_ms": 9,
+        "exclusive": 0,
+        "lines": 18252,
+        "long": 0,
+        "message": 2006307,
+        "negative": 0,
+        "positive": 4,
+        "projects": 1,
+        "shown": 754011,
+        "support": 13,
+        "timed_calls": 202,
+        "upper_ms": 9
+      },
+      "either": {
+        "bytes": 19339413,
+        "calls": 847,
+        "capped_ms": 60,
+        "decisions": 430,
+        "early_ms": 60,
+        "exclusive": 6,
+        "lines": 75526,
+        "long": 0,
+        "message": 6114023,
+        "negative": 0,
+        "positive": 17,
+        "projects": 2,
+        "shown": 3230838,
+        "support": 25,
+        "timed_calls": 824,
+        "upper_ms": 60
+      },
+      "exact_args": {
+        "bytes": 149415,
+        "calls": 27,
+        "capped_ms": 0,
+        "decisions": 18,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 3779,
+        "long": 0,
+        "message": 156072,
+        "negative": 0,
+        "positive": 0,
+        "projects": 1,
+        "shown": 156124,
+        "support": 9,
+        "timed_calls": 27,
+        "upper_ms": 0
+      },
+      "latest": {
+        "bytes": 18664343,
+        "calls": 815,
+        "capped_ms": 59,
+        "decisions": 420,
+        "early_ms": 59,
+        "exclusive": 6,
+        "lines": 72911,
+        "long": 0,
+        "message": 6019360,
+        "negative": 0,
+        "positive": 16,
+        "projects": 2,
+        "shown": 3124811,
+        "support": 25,
+        "timed_calls": 793,
+        "upper_ms": 59
+      },
+      "lru_1024": {
+        "bytes": 18297132,
+        "calls": 782,
+        "capped_ms": 59,
+        "decisions": 414,
+        "early_ms": 59,
+        "exclusive": 6,
+        "lines": 70285,
+        "long": 0,
+        "message": 5947692,
+        "negative": 0,
+        "positive": 16,
+        "projects": 2,
+        "shown": 3020039,
+        "support": 25,
+        "timed_calls": 761,
+        "upper_ms": 59
+      },
+      "lru_256": {
+        "bytes": 10816531,
+        "calls": 422,
+        "capped_ms": 26,
+        "decisions": 296,
+        "early_ms": 26,
+        "exclusive": 5,
+        "lines": 38941,
+        "long": 0,
+        "message": 4304703,
+        "negative": 0,
+        "positive": 5,
+        "projects": 2,
+        "shown": 1688467,
+        "support": 25,
+        "timed_calls": 409,
+        "upper_ms": 26
+      },
+      "lru_4096": {
+        "bytes": 18835160,
+        "calls": 828,
+        "capped_ms": 60,
+        "decisions": 422,
+        "early_ms": 60,
+        "exclusive": 6,
+        "lines": 74126,
+        "long": 0,
+        "message": 6036852,
+        "negative": 0,
+        "positive": 17,
+        "projects": 2,
+        "shown": 3174313,
+        "support": 25,
+        "timed_calls": 806,
+        "upper_ms": 60
+      },
+      "lru_64": {
+        "bytes": 2989345,
+        "calls": 152,
+        "capped_ms": 8,
+        "decisions": 130,
+        "early_ms": 8,
+        "exclusive": 3,
+        "lines": 13660,
+        "long": 0,
+        "message": 2088688,
+        "negative": 0,
+        "positive": 1,
+        "projects": 2,
+        "shown": 569578,
+        "support": 25,
+        "timed_calls": 146,
+        "upper_ms": 8
+      },
+      "lru_8192": {
+        "bytes": 18835160,
+        "calls": 828,
+        "capped_ms": 60,
+        "decisions": 422,
+        "early_ms": 60,
+        "exclusive": 6,
+        "lines": 74126,
+        "long": 0,
+        "message": 6036852,
+        "negative": 0,
+        "positive": 17,
+        "projects": 2,
+        "shown": 3174313,
+        "support": 25,
+        "timed_calls": 806,
+        "upper_ms": 60
+      },
+      "lru_args": {
+        "bytes": 140391,
+        "calls": 25,
+        "capped_ms": 0,
+        "decisions": 16,
+        "early_ms": 0,
+        "exclusive": 0,
+        "lines": 3520,
+        "long": 0,
+        "message": 143195,
+        "negative": 0,
+        "positive": 0,
+        "projects": 1,
+        "shown": 145897,
+        "support": 9,
+        "timed_calls": 25,
+        "upper_ms": 0
+      },
+      "lru_disjoint": {
+        "bytes": 11670005,
+        "calls": 410,
+        "capped_ms": 46,
+        "decisions": 286,
+        "early_ms": 46,
+        "exclusive": 5,
+        "lines": 32716,
+        "long": 0,
+        "message": 4420808,
+        "negative": 0,
+        "positive": 12,
+        "projects": 2,
+        "shown": 1456760,
+        "support": 25,
+        "timed_calls": 394,
+        "upper_ms": 46
+      },
+      "scope": {
+        "compatible": 2340,
+        "decisions": 1697,
+        "ms": 32513084,
+        "parsed": 2356,
+        "projects": 6,
+        "reads": 3287,
+        "sessions": 33,
+        "support": 33,
+        "timed": 1697,
+        "tools": 6870
+      },
+      "sibling": {
+        "bytes": 1351091,
+        "calls": 48,
+        "capped_ms": 5,
+        "decisions": 45,
+        "early_ms": 5,
+        "exclusive": 0,
+        "lines": 3818,
+        "long": 0,
+        "message": 545892,
+        "negative": 0,
+        "positive": 1,
+        "projects": 1,
+        "shown": 160558,
+        "support": 15,
+        "timed_calls": 47,
+        "upper_ms": 5
+      },
+      "since_compaction": {
+        "bytes": 14384742,
+        "calls": 564,
+        "capped_ms": 40,
+        "decisions": 358,
+        "early_ms": 40,
+        "exclusive": 6,
+        "lines": 42948,
+        "long": 0,
+        "message": 5410924,
+        "negative": 0,
+        "positive": 11,
+        "projects": 2,
+        "shown": 1873319,
+        "support": 25,
+        "timed_calls": 544,
+        "upper_ms": 40
+      },
+      "unbounded": {
+        "bytes": 18835160,
+        "calls": 828,
+        "capped_ms": 60,
+        "decisions": 422,
+        "early_ms": 60,
+        "exclusive": 6,
+        "lines": 74126,
+        "long": 0,
+        "message": 6036852,
+        "negative": 0,
+        "positive": 17,
+        "projects": 2,
+        "shown": 3174313,
+        "support": 25,
+        "timed_calls": 806,
+        "upper_ms": 60
+      },
+      "verified_time": {
+        "bytes": 18297132,
+        "calls": 782,
+        "capped_ms": 59,
+        "decisions": 414,
+        "early_ms": 59,
+        "exclusive": 6,
+        "lines": 70285,
+        "long": 0,
+        "message": 5947692,
+        "negative": 0,
+        "positive": 16,
+        "projects": 2,
+        "shown": 3020039,
+        "support": 25,
+        "timed_calls": 761,
+        "upper_ms": 59
+      }
+    }
+  }
+}

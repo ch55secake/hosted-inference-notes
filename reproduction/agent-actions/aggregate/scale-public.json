@@ -1,0 +1,2240 @@
+{
+  "astra_63": {
+    "dev": {
+      "bytes_only_16384": {
+        "flag": 0,
+        "fn": 12,
+        "large": 12,
+        "n": 2300,
+        "taken": 0,
+        "tn": 2288,
+        "volume": 1005814
+      },
+      "bytes_only_4096": {
+        "flag": 170,
+        "fn": 150,
+        "fp": 58,
+        "large": 262,
+        "n": 2300,
+        "taken": 726537,
+        "tn": 1980,
+        "tp": 112,
+        "volume": 2582946
+      },
+      "bytes_only_8192": {
+        "flag": 29,
+        "fn": 37,
+        "fp": 10,
+        "large": 56,
+        "n": 2300,
+        "taken": 217354,
+        "tn": 2234,
+        "tp": 19,
+        "volume": 1469060
+      },
+      "bytes_plus_16384": {
+        "flag": 1,
+        "fn": 11,
+        "large": 12,
+        "n": 2300,
+        "taken": 17787,
+        "tn": 2288,
+        "tp": 1,
+        "volume": 1005814
+      },
+      "bytes_plus_4096": {
+        "flag": 201,
+        "fn": 67,
+        "fp": 6,
+        "large": 262,
+        "n": 2300,
+        "taken": 1332690,
+        "tn": 2032,
+        "tp": 195,
+        "volume": 2582946
+      },
+      "bytes_plus_8192": {
+        "flag": 43,
+        "fn": 17,
+        "fp": 4,
+        "large": 56,
+        "n": 2300,
+        "taken": 431419,
+        "tn": 2240,
+        "tp": 39,
+        "volume": 1469060
+      },
+      "tokens_only_16384": {
+        "flag": 2,
+        "fn": 10,
+        "large": 12,
+        "n": 2300,
+        "taken": 34995,
+        "tn": 2288,
+        "tp": 2,
+        "volume": 1005814
+      },
+      "tokens_only_4096": {
+        "flag": 102,
+        "fn": 160,
+        "large": 262,
+        "n": 2300,
+        "taken": 687282,
+        "tn": 2038,
+        "tp": 102,
+        "volume": 2582946
+      },
+      "tokens_only_8192": {
+        "flag": 19,
+        "fn": 37,
+        "large": 56,
+        "n": 2300,
+        "taken": 217354,
+        "tn": 2244,
+        "tp": 19,
+        "volume": 1469060
+      },
+      "tokens_plus_16384": {
+        "flag": 3,
+        "fn": 9,
+        "large": 12,
+        "n": 2300,
+        "taken": 52782,
+        "tn": 2288,
+        "tp": 3,
+        "volume": 1005814
+      },
+      "tokens_plus_4096": {
+        "flag": 258,
+        "fn": 15,
+        "fp": 11,
+        "large": 262,
+        "n": 2300,
+        "taken": 1583657,
+        "tn": 2027,
+        "tp": 247,
+        "volume": 2582946
+      },
+      "tokens_plus_8192": {
+        "flag": 46,
+        "fn": 11,
+        "fp": 1,
+        "large": 56,
+        "n": 2300,
+        "taken": 492562,
+        "tn": 2243,
+        "tp": 45,
+        "volume": 1469060
+      }
+    },
+    "dev_other": {
+      "bytes_only_16384": {
+        "flag": 0,
+        "fn": 2,
+        "large": 2,
+        "n": 1095,
+        "taken": 0,
+        "tn": 1093,
+        "volume": 253805
+      },
+      "bytes_only_4096": {
+        "flag": 26,
+        "fn": 26,
+        "fp": 10,
+        "large": 42,
+        "n": 1095,
+        "taken": 82161,
+        "tn": 1043,
+        "tp": 16,
+        "volume": 478385
+      },
+      "bytes_only_8192": {
+        "flag": 1,
+        "fn": 4,
+        "fp": 1,
+        "large": 4,
+        "n": 1095,
+        "taken": 0,
+        "tn": 1090,
+        "volume": 277698
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "fn": 2,
+        "large": 2,
+        "n": 1095,
+        "taken": 0,
+        "tn": 1093,
+        "volume": 253805
+      },
+      "bytes_plus_4096": {
+        "flag": 23,
+        "fn": 19,
+        "large": 42,
+        "n": 1095,
+        "taken": 135498,
+        "tn": 1053,
+        "tp": 23,
+        "volume": 478385
+      },
+      "bytes_plus_8192": {
+        "flag": 1,
+        "fn": 3,
+        "large": 4,
+        "n": 1095,
+        "taken": 11453,
+        "tn": 1091,
+        "tp": 1,
+        "volume": 277698
+      },
+      "tokens_only_16384": {
+        "flag": 0,
+        "fn": 2,
+        "large": 2,
+        "n": 1095,
+        "taken": 0,
+        "tn": 1093,
+        "volume": 253805
+      },
+      "tokens_only_4096": {
+        "flag": 19,
+        "fn": 24,
+        "fp": 1,
+        "large": 42,
+        "n": 1095,
+        "taken": 92679,
+        "tn": 1052,
+        "tp": 18,
+        "volume": 478385
+      },
+      "tokens_only_8192": {
+        "flag": 0,
+        "fn": 4,
+        "large": 4,
+        "n": 1095,
+        "taken": 0,
+        "tn": 1091,
+        "volume": 277698
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "fn": 2,
+        "large": 2,
+        "n": 1095,
+        "taken": 0,
+        "tn": 1093,
+        "volume": 253805
+      },
+      "tokens_plus_4096": {
+        "flag": 40,
+        "fn": 5,
+        "fp": 3,
+        "large": 42,
+        "n": 1095,
+        "taken": 198892,
+        "tn": 1050,
+        "tp": 37,
+        "volume": 478385
+      },
+      "tokens_plus_8192": {
+        "flag": 1,
+        "fn": 3,
+        "large": 4,
+        "n": 1095,
+        "taken": 11453,
+        "tn": 1091,
+        "tp": 1,
+        "volume": 277698
+      }
+    },
+    "rules": {
+      "bytes_only": [
+        4096,
+        10099
+      ],
+      "bytes_plus": [
+        7511,
+        23439
+      ],
+      "tokens_only": [
+        8192,
+        7821
+      ],
+      "tokens_plus": [
+        25,
+        24
+      ]
+    },
+    "test": {
+      "bytes_only_16384": {
+        "flag": 14,
+        "fn": 32,
+        "fp": 13,
+        "large": 33,
+        "n": 5844,
+        "taken": 25642,
+        "tn": 5798,
+        "tp": 1,
+        "volume": 1089719
+      },
+      "bytes_only_4096": {
+        "flag": 648,
+        "fn": 798,
+        "fp": 300,
+        "large": 1146,
+        "n": 5844,
+        "taken": 2576117,
+        "tn": 4398,
+        "tp": 348,
+        "volume": 8436576
+      },
+      "bytes_only_8192": {
+        "flag": 152,
+        "fn": 172,
+        "fp": 74,
+        "large": 250,
+        "n": 5844,
+        "taken": 881603,
+        "tn": 5520,
+        "tp": 78,
+        "volume": 3412945
+      },
+      "bytes_plus_16384": {
+        "flag": 15,
+        "fn": 18,
+        "large": 33,
+        "n": 5844,
+        "taken": 296193,
+        "tn": 5811,
+        "tp": 15,
+        "volume": 1089719
+      },
+      "bytes_plus_4096": {
+        "flag": 913,
+        "fn": 279,
+        "fp": 46,
+        "large": 1146,
+        "n": 5844,
+        "taken": 6433505,
+        "tn": 4652,
+        "tp": 867,
+        "volume": 8436576
+      },
+      "bytes_plus_8192": {
+        "flag": 227,
+        "fn": 67,
+        "fp": 44,
+        "large": 250,
+        "n": 5844,
+        "taken": 2186678,
+        "tn": 5550,
+        "tp": 183,
+        "volume": 3412945
+      },
+      "tokens_only_16384": {
+        "flag": 4,
+        "fn": 29,
+        "large": 33,
+        "n": 5844,
+        "taken": 102986,
+        "tn": 5811,
+        "tp": 4,
+        "volume": 1089719
+      },
+      "tokens_only_4096": {
+        "flag": 435,
+        "fn": 714,
+        "fp": 3,
+        "large": 1146,
+        "n": 5844,
+        "taken": 3046701,
+        "tn": 4695,
+        "tp": 432,
+        "volume": 8436576
+      },
+      "tokens_only_8192": {
+        "flag": 84,
+        "fn": 167,
+        "fp": 1,
+        "large": 250,
+        "n": 5844,
+        "taken": 931232,
+        "tn": 5593,
+        "tp": 83,
+        "volume": 3412945
+      },
+      "tokens_plus_16384": {
+        "flag": 19,
+        "fn": 14,
+        "large": 33,
+        "n": 5844,
+        "taken": 399179,
+        "tn": 5811,
+        "tp": 19,
+        "volume": 1089719
+      },
+      "tokens_plus_4096": {
+        "flag": 1137,
+        "fn": 42,
+        "fp": 33,
+        "large": 1146,
+        "n": 5844,
+        "taken": 7636835,
+        "tn": 4665,
+        "tp": 1104,
+        "volume": 8436576
+      },
+      "tokens_plus_8192": {
+        "flag": 241,
+        "fn": 28,
+        "fp": 19,
+        "large": 250,
+        "n": 5844,
+        "taken": 2561613,
+        "tn": 5575,
+        "tp": 222,
+        "volume": 3412945
+      }
+    },
+    "test_other": {
+      "bytes_only_16384": {
+        "flag": 3,
+        "fn": 8,
+        "fp": 3,
+        "large": 8,
+        "n": 3151,
+        "taken": 0,
+        "tn": 3140,
+        "volume": 504794
+      },
+      "bytes_only_4096": {
+        "flag": 72,
+        "fn": 203,
+        "fp": 21,
+        "large": 254,
+        "n": 3151,
+        "taken": 359701,
+        "tn": 2876,
+        "tp": 51,
+        "volume": 2019675
+      },
+      "bytes_only_8192": {
+        "flag": 20,
+        "fn": 26,
+        "fp": 9,
+        "large": 37,
+        "n": 3151,
+        "taken": 120612,
+        "tn": 3105,
+        "tp": 11,
+        "volume": 814845
+      },
+      "bytes_plus_16384": {
+        "flag": 2,
+        "fn": 6,
+        "large": 8,
+        "n": 3151,
+        "taken": 39140,
+        "tn": 3143,
+        "tp": 2,
+        "volume": 504794
+      },
+      "bytes_plus_4096": {
+        "flag": 221,
+        "fn": 46,
+        "fp": 13,
+        "large": 254,
+        "n": 3151,
+        "taken": 1557512,
+        "tn": 2884,
+        "tp": 208,
+        "volume": 2019675
+      },
+      "bytes_plus_8192": {
+        "flag": 26,
+        "fn": 16,
+        "fp": 5,
+        "large": 37,
+        "n": 3151,
+        "taken": 237097,
+        "tn": 3109,
+        "tp": 21,
+        "volume": 814845
+      },
+      "tokens_only_16384": {
+        "flag": 0,
+        "fn": 8,
+        "large": 8,
+        "n": 3151,
+        "taken": 0,
+        "tn": 3143,
+        "volume": 504794
+      },
+      "tokens_only_4096": {
+        "flag": 60,
+        "fn": 194,
+        "large": 254,
+        "n": 3151,
+        "taken": 404503,
+        "tn": 2897,
+        "tp": 60,
+        "volume": 2019675
+      },
+      "tokens_only_8192": {
+        "flag": 12,
+        "fn": 25,
+        "large": 37,
+        "n": 3151,
+        "taken": 130134,
+        "tn": 3114,
+        "tp": 12,
+        "volume": 814845
+      },
+      "tokens_plus_16384": {
+        "flag": 2,
+        "fn": 6,
+        "large": 8,
+        "n": 3151,
+        "taken": 39140,
+        "tn": 3143,
+        "tp": 2,
+        "volume": 504794
+      },
+      "tokens_plus_4096": {
+        "flag": 245,
+        "fn": 17,
+        "fp": 8,
+        "large": 254,
+        "n": 3151,
+        "taken": 1704712,
+        "tn": 2889,
+        "tp": 237,
+        "volume": 2019675
+      },
+      "tokens_plus_8192": {
+        "flag": 28,
+        "fn": 10,
+        "fp": 1,
+        "large": 37,
+        "n": 3151,
+        "taken": 304617,
+        "tn": 3113,
+        "tp": 27,
+        "volume": 814845
+      }
+    }
+  },
+  "opus_56": {
+    "dev": {
+      "bytes_only_16384": {
+        "flag": 223,
+        "fn": 147,
+        "fp": 145,
+        "large": 225,
+        "n": 3211,
+        "taken": 2188055,
+        "tn": 2841,
+        "tp": 78,
+        "volume": 10441664
+      },
+      "bytes_only_4096": {
+        "flag": 945,
+        "fn": 748,
+        "fp": 223,
+        "large": 1470,
+        "n": 3211,
+        "taken": 9707869,
+        "tn": 1518,
+        "tp": 722,
+        "volume": 19974807
+      },
+      "bytes_only_8192": {
+        "flag": 461,
+        "fn": 380,
+        "fp": 200,
+        "large": 641,
+        "n": 3211,
+        "taken": 5130839,
+        "tn": 2370,
+        "tp": 261,
+        "volume": 15191270
+      },
+      "bytes_plus_16384": {
+        "flag": 222,
+        "fn": 15,
+        "fp": 12,
+        "large": 225,
+        "n": 3211,
+        "taken": 8324203,
+        "tn": 2974,
+        "tp": 210,
+        "volume": 10441664
+      },
+      "bytes_plus_4096": {
+        "flag": 1404,
+        "fn": 87,
+        "fp": 21,
+        "large": 1470,
+        "n": 3211,
+        "taken": 17876777,
+        "tn": 1720,
+        "tp": 1383,
+        "volume": 19974807
+      },
+      "bytes_plus_8192": {
+        "flag": 637,
+        "fn": 31,
+        "fp": 27,
+        "large": 641,
+        "n": 3211,
+        "taken": 13237540,
+        "tn": 2543,
+        "tp": 610,
+        "volume": 15191270
+      },
+      "tokens_only_16384": {
+        "flag": 135,
+        "fn": 158,
+        "fp": 68,
+        "large": 225,
+        "n": 3211,
+        "taken": 1586924,
+        "tn": 2918,
+        "tp": 67,
+        "volume": 10441664
+      },
+      "tokens_only_4096": {
+        "flag": 778,
+        "fn": 840,
+        "fp": 148,
+        "large": 1470,
+        "n": 3211,
+        "taken": 8068516,
+        "tn": 1593,
+        "tp": 630,
+        "volume": 19974807
+      },
+      "tokens_only_8192": {
+        "flag": 327,
+        "fn": 412,
+        "fp": 98,
+        "large": 641,
+        "n": 3211,
+        "taken": 4146882,
+        "tn": 2472,
+        "tp": 229,
+        "volume": 15191270
+      },
+      "tokens_plus_16384": {
+        "flag": 207,
+        "fn": 20,
+        "fp": 2,
+        "large": 225,
+        "n": 3211,
+        "taken": 8236431,
+        "tn": 2984,
+        "tp": 205,
+        "volume": 10441664
+      },
+      "tokens_plus_4096": {
+        "flag": 1467,
+        "fn": 38,
+        "fp": 35,
+        "large": 1470,
+        "n": 3211,
+        "taken": 18093110,
+        "tn": 1706,
+        "tp": 1432,
+        "volume": 19974807
+      },
+      "tokens_plus_8192": {
+        "flag": 625,
+        "fn": 30,
+        "fp": 14,
+        "large": 641,
+        "n": 3211,
+        "taken": 13249508,
+        "tn": 2556,
+        "tp": 611,
+        "volume": 15191270
+      }
+    },
+    "dev_other": {
+      "bytes_only_16384": {
+        "flag": 2,
+        "fn": 11,
+        "large": 13,
+        "n": 76,
+        "taken": 42221,
+        "tn": 63,
+        "tp": 2,
+        "volume": 828821
+      },
+      "bytes_only_4096": {
+        "flag": 23,
+        "fn": 31,
+        "fp": 5,
+        "large": 49,
+        "n": 76,
+        "taken": 248043,
+        "tn": 22,
+        "tp": 18,
+        "volume": 1247230
+      },
+      "bytes_only_8192": {
+        "flag": 8,
+        "fn": 35,
+        "fp": 2,
+        "large": 41,
+        "n": 76,
+        "taken": 110244,
+        "tn": 33,
+        "tp": 6,
+        "volume": 1205369
+      },
+      "bytes_plus_16384": {
+        "flag": 4,
+        "fn": 10,
+        "fp": 1,
+        "large": 13,
+        "n": 76,
+        "taken": 62731,
+        "tn": 62,
+        "tp": 3,
+        "volume": 828821
+      },
+      "bytes_plus_4096": {
+        "flag": 33,
+        "fn": 16,
+        "large": 49,
+        "n": 76,
+        "taken": 460811,
+        "tn": 27,
+        "tp": 33,
+        "volume": 1247230
+      },
+      "bytes_plus_8192": {
+        "flag": 17,
+        "fn": 24,
+        "large": 41,
+        "n": 76,
+        "taken": 267066,
+        "tn": 35,
+        "tp": 17,
+        "volume": 1205369
+      },
+      "tokens_only_16384": {
+        "flag": 1,
+        "fn": 12,
+        "large": 13,
+        "n": 76,
+        "taken": 25783,
+        "tn": 63,
+        "tp": 1,
+        "volume": 828821
+      },
+      "tokens_only_4096": {
+        "flag": 13,
+        "fn": 37,
+        "fp": 1,
+        "large": 49,
+        "n": 76,
+        "taken": 183805,
+        "tn": 26,
+        "tp": 12,
+        "volume": 1247230
+      },
+      "tokens_only_8192": {
+        "flag": 3,
+        "fn": 38,
+        "large": 41,
+        "n": 76,
+        "taken": 62694,
+        "tn": 35,
+        "tp": 3,
+        "volume": 1205369
+      },
+      "tokens_plus_16384": {
+        "flag": 3,
+        "fn": 11,
+        "fp": 1,
+        "large": 13,
+        "n": 76,
+        "taken": 36948,
+        "tn": 62,
+        "tp": 2,
+        "volume": 828821
+      },
+      "tokens_plus_4096": {
+        "flag": 32,
+        "fn": 17,
+        "large": 49,
+        "n": 76,
+        "taken": 454933,
+        "tn": 27,
+        "tp": 32,
+        "volume": 1247230
+      },
+      "tokens_plus_8192": {
+        "flag": 17,
+        "fn": 24,
+        "large": 41,
+        "n": 76,
+        "taken": 267066,
+        "tn": 35,
+        "tp": 17,
+        "volume": 1205369
+      }
+    },
+    "dev_parts": {
+      "bytes_only_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_only_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_only_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_plus_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_only_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_only_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_only_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_plus_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 1,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      }
+    },
+    "dev_parts_other": {
+      "bytes_only_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "bytes_only_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 4,
+        "taken": 4824,
+        "tn": 3,
+        "tp": 1,
+        "volume": 4824
+      },
+      "bytes_only_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "bytes_plus_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 4,
+        "taken": 4824,
+        "tn": 3,
+        "tp": 1,
+        "volume": 4824
+      },
+      "bytes_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "tokens_only_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "tokens_only_4096": {
+        "flag": 0,
+        "fn": 1,
+        "large": 1,
+        "n": 4,
+        "taken": 0,
+        "tn": 3,
+        "volume": 4824
+      },
+      "tokens_only_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      },
+      "tokens_plus_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 4,
+        "taken": 4824,
+        "tn": 3,
+        "tp": 1,
+        "volume": 4824
+      },
+      "tokens_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 4,
+        "taken": 0,
+        "tn": 4,
+        "volume": 0
+      }
+    },
+    "rules": {
+      "bytes_only": [
+        8192,
+        6123
+      ],
+      "bytes_plus": [
+        280,
+        561
+      ],
+      "tokens_only": [
+        2048,
+        775
+      ],
+      "tokens_plus": [
+        1218,
+        893
+      ]
+    },
+    "test": {
+      "bytes_only_16384": {
+        "flag": 1215,
+        "fn": 456,
+        "fp": 764,
+        "large": 907,
+        "n": 10264,
+        "taken": 12970882,
+        "tn": 8593,
+        "tp": 451,
+        "volume": 41850390
+      },
+      "bytes_only_4096": {
+        "flag": 3910,
+        "fn": 2063,
+        "fp": 791,
+        "large": 5182,
+        "n": 10264,
+        "taken": 42178372,
+        "tn": 4291,
+        "tp": 3119,
+        "volume": 75078048
+      },
+      "bytes_only_8192": {
+        "flag": 2315,
+        "fn": 1066,
+        "fp": 942,
+        "large": 2439,
+        "n": 10264,
+        "taken": 26810566,
+        "tn": 6883,
+        "tp": 1373,
+        "volume": 59281301
+      },
+      "bytes_plus_16384": {
+        "flag": 958,
+        "fn": 53,
+        "fp": 104,
+        "large": 907,
+        "n": 10264,
+        "taken": 37508519,
+        "tn": 9253,
+        "tp": 854,
+        "volume": 41850390
+      },
+      "bytes_plus_4096": {
+        "flag": 4994,
+        "fn": 278,
+        "fp": 90,
+        "large": 5182,
+        "n": 10264,
+        "taken": 71323436,
+        "tn": 4992,
+        "tp": 4904,
+        "volume": 75078048
+      },
+      "bytes_plus_8192": {
+        "flag": 2432,
+        "fn": 109,
+        "fp": 102,
+        "large": 2439,
+        "n": 10264,
+        "taken": 54739752,
+        "tn": 7723,
+        "tp": 2330,
+        "volume": 59281301
+      },
+      "tokens_only_16384": {
+        "flag": 756,
+        "fn": 499,
+        "fp": 348,
+        "large": 907,
+        "n": 10264,
+        "taken": 10989394,
+        "tn": 9009,
+        "tp": 408,
+        "volume": 41850390
+      },
+      "tokens_only_4096": {
+        "flag": 3164,
+        "fn": 2435,
+        "fp": 417,
+        "large": 5182,
+        "n": 10264,
+        "taken": 37193630,
+        "tn": 4665,
+        "tp": 2747,
+        "volume": 75078048
+      },
+      "tokens_only_8192": {
+        "flag": 1665,
+        "fn": 1211,
+        "fp": 437,
+        "large": 2439,
+        "n": 10264,
+        "taken": 23565571,
+        "tn": 7388,
+        "tp": 1228,
+        "volume": 59281301
+      },
+      "tokens_plus_16384": {
+        "flag": 830,
+        "fn": 94,
+        "fp": 17,
+        "large": 907,
+        "n": 10264,
+        "taken": 36793824,
+        "tn": 9340,
+        "tp": 813,
+        "volume": 41850390
+      },
+      "tokens_plus_4096": {
+        "flag": 5062,
+        "fn": 206,
+        "fp": 86,
+        "large": 5182,
+        "n": 10264,
+        "taken": 71651434,
+        "tn": 4996,
+        "tp": 4976,
+        "volume": 75078048
+      },
+      "tokens_plus_8192": {
+        "flag": 2339,
+        "fn": 139,
+        "fp": 39,
+        "large": 2439,
+        "n": 10264,
+        "taken": 54489695,
+        "tn": 7786,
+        "tp": 2300,
+        "volume": 59281301
+      }
+    },
+    "test_other": {
+      "bytes_only_16384": {
+        "flag": 23,
+        "fn": 41,
+        "fp": 5,
+        "large": 59,
+        "n": 215,
+        "taken": 454747,
+        "tn": 151,
+        "tp": 18,
+        "volume": 1300117
+      },
+      "bytes_only_4096": {
+        "flag": 70,
+        "fn": 93,
+        "fp": 4,
+        "large": 159,
+        "n": 215,
+        "taken": 1141805,
+        "tn": 52,
+        "tp": 66,
+        "volume": 2483708
+      },
+      "bytes_only_8192": {
+        "flag": 35,
+        "fn": 108,
+        "fp": 4,
+        "large": 139,
+        "n": 215,
+        "taken": 650556,
+        "tn": 72,
+        "tp": 31,
+        "volume": 2371726
+      },
+      "bytes_plus_16384": {
+        "flag": 25,
+        "fn": 35,
+        "fp": 1,
+        "large": 59,
+        "n": 215,
+        "taken": 637856,
+        "tn": 155,
+        "tp": 24,
+        "volume": 1300117
+      },
+      "bytes_plus_4096": {
+        "flag": 123,
+        "fn": 36,
+        "large": 159,
+        "n": 215,
+        "taken": 2028904,
+        "tn": 56,
+        "tp": 123,
+        "volume": 2483708
+      },
+      "bytes_plus_8192": {
+        "flag": 63,
+        "fn": 76,
+        "large": 139,
+        "n": 215,
+        "taken": 1277699,
+        "tn": 76,
+        "tp": 63,
+        "volume": 2371726
+      },
+      "tokens_only_16384": {
+        "flag": 11,
+        "fn": 49,
+        "fp": 1,
+        "large": 59,
+        "n": 215,
+        "taken": 296388,
+        "tn": 155,
+        "tp": 10,
+        "volume": 1300117
+      },
+      "tokens_only_4096": {
+        "flag": 56,
+        "fn": 105,
+        "fp": 2,
+        "large": 159,
+        "n": 215,
+        "taken": 945822,
+        "tn": 54,
+        "tp": 54,
+        "volume": 2483708
+      },
+      "tokens_only_8192": {
+        "flag": 25,
+        "fn": 117,
+        "fp": 3,
+        "large": 139,
+        "n": 215,
+        "taken": 507742,
+        "tn": 73,
+        "tp": 22,
+        "volume": 2371726
+      },
+      "tokens_plus_16384": {
+        "flag": 24,
+        "fn": 36,
+        "fp": 1,
+        "large": 59,
+        "n": 215,
+        "taken": 603471,
+        "tn": 155,
+        "tp": 23,
+        "volume": 1300117
+      },
+      "tokens_plus_4096": {
+        "flag": 124,
+        "fn": 35,
+        "large": 159,
+        "n": 215,
+        "taken": 2034412,
+        "tn": 56,
+        "tp": 124,
+        "volume": 2483708
+      },
+      "tokens_plus_8192": {
+        "flag": 62,
+        "fn": 77,
+        "large": 139,
+        "n": 215,
+        "taken": 1256015,
+        "tn": 76,
+        "tp": 62,
+        "volume": 2371726
+      }
+    },
+    "test_parts": {
+      "bytes_only_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "bytes_only_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "bytes_only_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "bytes_plus_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "bytes_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_only_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_only_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_only_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_plus_4096": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      }
+    },
+    "test_parts_other": {
+      "bytes_only_16384": {
+        "flag": 0,
+        "fn": 1,
+        "large": 1,
+        "n": 12,
+        "taken": 0,
+        "tn": 11,
+        "volume": 24535
+      },
+      "bytes_only_4096": {
+        "flag": 4,
+        "fn": 5,
+        "large": 9,
+        "n": 12,
+        "taken": 27659,
+        "tn": 3,
+        "tp": 4,
+        "volume": 81009
+      },
+      "bytes_only_8192": {
+        "flag": 1,
+        "fn": 2,
+        "large": 3,
+        "n": 12,
+        "taken": 8728,
+        "tn": 9,
+        "tp": 1,
+        "volume": 47771
+      },
+      "bytes_plus_16384": {
+        "flag": 1,
+        "large": 1,
+        "n": 12,
+        "taken": 24535,
+        "tn": 11,
+        "tp": 1,
+        "volume": 24535
+      },
+      "bytes_plus_4096": {
+        "flag": 9,
+        "large": 9,
+        "n": 12,
+        "taken": 81009,
+        "tn": 3,
+        "tp": 9,
+        "volume": 81009
+      },
+      "bytes_plus_8192": {
+        "flag": 1,
+        "fn": 2,
+        "large": 3,
+        "n": 12,
+        "taken": 24535,
+        "tn": 9,
+        "tp": 1,
+        "volume": 47771
+      },
+      "tokens_only_16384": {
+        "flag": 0,
+        "fn": 1,
+        "large": 1,
+        "n": 12,
+        "taken": 0,
+        "tn": 11,
+        "volume": 24535
+      },
+      "tokens_only_4096": {
+        "flag": 1,
+        "fn": 8,
+        "large": 9,
+        "n": 12,
+        "taken": 8728,
+        "tn": 3,
+        "tp": 1,
+        "volume": 81009
+      },
+      "tokens_only_8192": {
+        "flag": 1,
+        "fn": 2,
+        "large": 3,
+        "n": 12,
+        "taken": 8728,
+        "tn": 9,
+        "tp": 1,
+        "volume": 47771
+      },
+      "tokens_plus_16384": {
+        "flag": 1,
+        "large": 1,
+        "n": 12,
+        "taken": 24535,
+        "tn": 11,
+        "tp": 1,
+        "volume": 24535
+      },
+      "tokens_plus_4096": {
+        "flag": 9,
+        "large": 9,
+        "n": 12,
+        "taken": 81009,
+        "tn": 3,
+        "tp": 9,
+        "volume": 81009
+      },
+      "tokens_plus_8192": {
+        "flag": 2,
+        "fn": 1,
+        "large": 3,
+        "n": 12,
+        "taken": 33263,
+        "tn": 9,
+        "tp": 2,
+        "volume": 47771
+      }
+    }
+  },
+  "sonnet_56": {
+    "dev": {
+      "bytes_only_16384": {
+        "flag": 3677,
+        "fn": 143,
+        "fp": 3297,
+        "large": 523,
+        "n": 4876,
+        "taken": 42242364,
+        "tn": 1056,
+        "tp": 380,
+        "volume": 68798061
+      },
+      "bytes_only_4096": {
+        "flag": 4645,
+        "fn": 50,
+        "fp": 3021,
+        "large": 1674,
+        "n": 4876,
+        "taken": 74541812,
+        "tn": 181,
+        "tp": 1624,
+        "volume": 77157713
+      },
+      "bytes_only_8192": {
+        "flag": 4314,
+        "fn": 68,
+        "fp": 3530,
+        "large": 852,
+        "n": 4876,
+        "taken": 65615478,
+        "tn": 494,
+        "tp": 784,
+        "volume": 72507240
+      },
+      "bytes_plus_16384": {
+        "flag": 152,
+        "fn": 376,
+        "fp": 5,
+        "large": 523,
+        "n": 4876,
+        "taken": 4713677,
+        "tn": 4348,
+        "tp": 147,
+        "volume": 68798061
+      },
+      "bytes_plus_4096": {
+        "flag": 1277,
+        "fn": 418,
+        "fp": 21,
+        "large": 1674,
+        "n": 4876,
+        "taken": 16809728,
+        "tn": 3181,
+        "tp": 1256,
+        "volume": 77157713
+      },
+      "bytes_plus_8192": {
+        "flag": 468,
+        "fn": 395,
+        "fp": 11,
+        "large": 852,
+        "n": 4876,
+        "taken": 8524672,
+        "tn": 4013,
+        "tp": 457,
+        "volume": 72507240
+      },
+      "tokens_only_16384": {
+        "flag": 3467,
+        "fn": 141,
+        "fp": 3085,
+        "large": 523,
+        "n": 4876,
+        "taken": 43806315,
+        "tn": 1268,
+        "tp": 382,
+        "volume": 68798061
+      },
+      "tokens_only_4096": {
+        "flag": 4550,
+        "fn": 86,
+        "fp": 2962,
+        "large": 1674,
+        "n": 4876,
+        "taken": 73230226,
+        "tn": 240,
+        "tp": 1588,
+        "volume": 77157713
+      },
+      "tokens_only_8192": {
+        "flag": 4206,
+        "fn": 81,
+        "fp": 3435,
+        "large": 852,
+        "n": 4876,
+        "taken": 65603349,
+        "tn": 589,
+        "tp": 771,
+        "volume": 72507240
+      },
+      "tokens_plus_16384": {
+        "flag": 153,
+        "fn": 377,
+        "fp": 7,
+        "large": 523,
+        "n": 4876,
+        "taken": 4709581,
+        "tn": 4346,
+        "tp": 146,
+        "volume": 68798061
+      },
+      "tokens_plus_4096": {
+        "flag": 1368,
+        "fn": 366,
+        "fp": 60,
+        "large": 1674,
+        "n": 4876,
+        "taken": 17365039,
+        "tn": 3142,
+        "tp": 1308,
+        "volume": 77157713
+      },
+      "tokens_plus_8192": {
+        "flag": 490,
+        "fn": 373,
+        "fp": 11,
+        "large": 852,
+        "n": 4876,
+        "taken": 8737240,
+        "tn": 4013,
+        "tp": 479,
+        "volume": 72507240
+      }
+    },
+    "dev_other": {
+      "bytes_only_16384": {
+        "flag": 28,
+        "fn": 1,
+        "fp": 23,
+        "large": 6,
+        "n": 39,
+        "taken": 995471,
+        "tn": 10,
+        "tp": 5,
+        "volume": 1014122
+      },
+      "bytes_only_4096": {
+        "flag": 36,
+        "fn": 3,
+        "fp": 7,
+        "large": 32,
+        "n": 39,
+        "taken": 1314930,
+        "tp": 29,
+        "volume": 1355455
+      },
+      "bytes_only_8192": {
+        "flag": 35,
+        "fn": 4,
+        "fp": 7,
+        "large": 32,
+        "n": 39,
+        "taken": 1303185,
+        "tp": 28,
+        "volume": 1355455
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "fn": 6,
+        "large": 6,
+        "n": 39,
+        "taken": 0,
+        "tn": 33,
+        "volume": 1014122
+      },
+      "bytes_plus_4096": {
+        "flag": 13,
+        "fn": 19,
+        "large": 32,
+        "n": 39,
+        "taken": 177785,
+        "tn": 7,
+        "tp": 13,
+        "volume": 1355455
+      },
+      "bytes_plus_8192": {
+        "flag": 6,
+        "fn": 26,
+        "large": 32,
+        "n": 39,
+        "taken": 78400,
+        "tn": 7,
+        "tp": 6,
+        "volume": 1355455
+      },
+      "tokens_only_16384": {
+        "flag": 25,
+        "fn": 1,
+        "fp": 20,
+        "large": 6,
+        "n": 39,
+        "taken": 995471,
+        "tn": 13,
+        "tp": 5,
+        "volume": 1014122
+      },
+      "tokens_only_4096": {
+        "flag": 35,
+        "fn": 4,
+        "fp": 7,
+        "large": 32,
+        "n": 39,
+        "taken": 1296279,
+        "tp": 28,
+        "volume": 1355455
+      },
+      "tokens_only_8192": {
+        "flag": 33,
+        "fn": 5,
+        "fp": 6,
+        "large": 32,
+        "n": 39,
+        "taken": 1284534,
+        "tn": 1,
+        "tp": 27,
+        "volume": 1355455
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "fn": 6,
+        "large": 6,
+        "n": 39,
+        "taken": 0,
+        "tn": 33,
+        "volume": 1014122
+      },
+      "tokens_plus_4096": {
+        "flag": 13,
+        "fn": 19,
+        "large": 32,
+        "n": 39,
+        "taken": 177785,
+        "tn": 7,
+        "tp": 13,
+        "volume": 1355455
+      },
+      "tokens_plus_8192": {
+        "flag": 6,
+        "fn": 26,
+        "large": 32,
+        "n": 39,
+        "taken": 78400,
+        "tn": 7,
+        "tp": 6,
+        "volume": 1355455
+      }
+    },
+    "dev_parts_other": {
+      "bytes_only_16384": {
+        "flag": 2,
+        "fp": 2,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_only_4096": {
+        "flag": 3,
+        "fp": 2,
+        "large": 1,
+        "n": 3,
+        "taken": 8083,
+        "tp": 1,
+        "volume": 8083
+      },
+      "bytes_only_8192": {
+        "flag": 2,
+        "fp": 2,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 3,
+        "volume": 0
+      },
+      "bytes_plus_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 3,
+        "taken": 8083,
+        "tn": 2,
+        "tp": 1,
+        "volume": 8083
+      },
+      "bytes_plus_8192": {
+        "flag": 1,
+        "fp": 1,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_only_16384": {
+        "flag": 2,
+        "fp": 2,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_only_4096": {
+        "flag": 3,
+        "fp": 2,
+        "large": 1,
+        "n": 3,
+        "taken": 8083,
+        "tp": 1,
+        "volume": 8083
+      },
+      "tokens_only_8192": {
+        "flag": 2,
+        "fp": 2,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 1,
+        "volume": 0
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 3,
+        "volume": 0
+      },
+      "tokens_plus_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 3,
+        "taken": 8083,
+        "tn": 2,
+        "tp": 1,
+        "volume": 8083
+      },
+      "tokens_plus_8192": {
+        "flag": 0,
+        "large": 0,
+        "n": 3,
+        "taken": 0,
+        "tn": 3,
+        "volume": 0
+      }
+    },
+    "rules": {
+      "bytes_only": [
+        8192,
+        169
+      ],
+      "bytes_plus": [
+        1076,
+        2297
+      ],
+      "tokens_only": [
+        8192,
+        75
+      ],
+      "tokens_plus": [
+        3853,
+        2552
+      ]
+    },
+    "test": {
+      "bytes_only_16384": {
+        "flag": 9383,
+        "fn": 199,
+        "fp": 8706,
+        "large": 876,
+        "n": 12244,
+        "taken": 71512005,
+        "tn": 2662,
+        "tp": 677,
+        "volume": 95127258
+      },
+      "bytes_only_4096": {
+        "flag": 11526,
+        "fn": 149,
+        "fp": 7768,
+        "large": 3907,
+        "n": 12244,
+        "taken": 108641581,
+        "tn": 569,
+        "tp": 3758,
+        "volume": 117425865
+      },
+      "bytes_only_8192": {
+        "flag": 10737,
+        "fn": 219,
+        "fp": 9168,
+        "large": 1788,
+        "n": 12244,
+        "taken": 89134791,
+        "tn": 1288,
+        "tp": 1569,
+        "volume": 105365777
+      },
+      "bytes_plus_16384": {
+        "flag": 520,
+        "fn": 389,
+        "fp": 33,
+        "large": 876,
+        "n": 12244,
+        "taken": 19176365,
+        "tn": 11335,
+        "tp": 487,
+        "volume": 95127258
+      },
+      "bytes_plus_4096": {
+        "flag": 3444,
+        "fn": 531,
+        "fp": 68,
+        "large": 3907,
+        "n": 12244,
+        "taken": 49385745,
+        "tn": 8269,
+        "tp": 3376,
+        "volume": 117425865
+      },
+      "bytes_plus_8192": {
+        "flag": 1441,
+        "fn": 412,
+        "fp": 65,
+        "large": 1788,
+        "n": 12244,
+        "taken": 32380024,
+        "tn": 10391,
+        "tp": 1376,
+        "volume": 105365777
+      },
+      "tokens_only_16384": {
+        "flag": 8902,
+        "fn": 223,
+        "fp": 8249,
+        "large": 876,
+        "n": 12244,
+        "taken": 70012657,
+        "tn": 3119,
+        "tp": 653,
+        "volume": 95127258
+      },
+      "tokens_only_4096": {
+        "flag": 11201,
+        "fn": 298,
+        "fp": 7592,
+        "large": 3907,
+        "n": 12244,
+        "taken": 105028452,
+        "tn": 745,
+        "tp": 3609,
+        "volume": 117425865
+      },
+      "tokens_only_8192": {
+        "flag": 10388,
+        "fn": 255,
+        "fp": 8855,
+        "large": 1788,
+        "n": 12244,
+        "taken": 87790937,
+        "tn": 1601,
+        "tp": 1533,
+        "volume": 105365777
+      },
+      "tokens_plus_16384": {
+        "flag": 491,
+        "fn": 397,
+        "fp": 12,
+        "large": 876,
+        "n": 12244,
+        "taken": 18940143,
+        "tn": 11356,
+        "tp": 479,
+        "volume": 95127258
+      },
+      "tokens_plus_4096": {
+        "flag": 3667,
+        "fn": 386,
+        "fp": 146,
+        "large": 3907,
+        "n": 12244,
+        "taken": 53068885,
+        "tn": 8191,
+        "tp": 3521,
+        "volume": 117425865
+      },
+      "tokens_plus_8192": {
+        "flag": 1431,
+        "fn": 399,
+        "fp": 42,
+        "large": 1788,
+        "n": 12244,
+        "taken": 32496878,
+        "tn": 10414,
+        "tp": 1389,
+        "volume": 105365777
+      }
+    },
+    "test_other": {
+      "bytes_only_16384": {
+        "flag": 56,
+        "fn": 4,
+        "fp": 38,
+        "large": 22,
+        "n": 77,
+        "taken": 400275,
+        "tn": 17,
+        "tp": 18,
+        "volume": 607569
+      },
+      "bytes_only_4096": {
+        "flag": 69,
+        "fn": 6,
+        "fp": 2,
+        "large": 73,
+        "n": 77,
+        "taken": 1091018,
+        "tn": 2,
+        "tp": 67,
+        "volume": 1280568
+      },
+      "bytes_only_8192": {
+        "flag": 66,
+        "fn": 8,
+        "fp": 2,
+        "large": 72,
+        "n": 77,
+        "taken": 1029109,
+        "tn": 3,
+        "tp": 64,
+        "volume": 1276282
+      },
+      "bytes_plus_16384": {
+        "flag": 5,
+        "fn": 18,
+        "fp": 1,
+        "large": 22,
+        "n": 77,
+        "taken": 133421,
+        "tn": 54,
+        "tp": 4,
+        "volume": 607569
+      },
+      "bytes_plus_4096": {
+        "flag": 40,
+        "fn": 33,
+        "large": 73,
+        "n": 77,
+        "taken": 706855,
+        "tn": 4,
+        "tp": 40,
+        "volume": 1280568
+      },
+      "bytes_plus_8192": {
+        "flag": 21,
+        "fn": 51,
+        "large": 72,
+        "n": 77,
+        "taken": 432547,
+        "tn": 5,
+        "tp": 21,
+        "volume": 1276282
+      },
+      "tokens_only_16384": {
+        "flag": 55,
+        "fn": 5,
+        "fp": 38,
+        "large": 22,
+        "n": 77,
+        "taken": 380817,
+        "tn": 17,
+        "tp": 17,
+        "volume": 607569
+      },
+      "tokens_only_4096": {
+        "flag": 67,
+        "fn": 8,
+        "fp": 2,
+        "large": 73,
+        "n": 77,
+        "taken": 1042617,
+        "tn": 2,
+        "tp": 65,
+        "volume": 1280568
+      },
+      "tokens_only_8192": {
+        "flag": 63,
+        "fn": 11,
+        "fp": 2,
+        "large": 72,
+        "n": 77,
+        "taken": 977738,
+        "tn": 3,
+        "tp": 61,
+        "volume": 1276282
+      },
+      "tokens_plus_16384": {
+        "flag": 5,
+        "fn": 18,
+        "fp": 1,
+        "large": 22,
+        "n": 77,
+        "taken": 133421,
+        "tn": 54,
+        "tp": 4,
+        "volume": 607569
+      },
+      "tokens_plus_4096": {
+        "flag": 41,
+        "fn": 32,
+        "large": 73,
+        "n": 77,
+        "taken": 718880,
+        "tn": 4,
+        "tp": 41,
+        "volume": 1280568
+      },
+      "tokens_plus_8192": {
+        "flag": 21,
+        "fn": 51,
+        "large": 72,
+        "n": 77,
+        "taken": 432547,
+        "tn": 5,
+        "tp": 21,
+        "volume": 1276282
+      }
+    },
+    "test_parts_other": {
+      "bytes_only_16384": {
+        "flag": 2,
+        "fp": 2,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "volume": 0
+      },
+      "bytes_only_4096": {
+        "flag": 2,
+        "fp": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tp": 1,
+        "volume": 10861
+      },
+      "bytes_only_8192": {
+        "flag": 2,
+        "fp": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tp": 1,
+        "volume": 10861
+      },
+      "bytes_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "bytes_plus_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tn": 1,
+        "tp": 1,
+        "volume": 10861
+      },
+      "bytes_plus_8192": {
+        "flag": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tn": 1,
+        "tp": 1,
+        "volume": 10861
+      },
+      "tokens_only_16384": {
+        "flag": 2,
+        "fp": 2,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "volume": 0
+      },
+      "tokens_only_4096": {
+        "flag": 2,
+        "fp": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tp": 1,
+        "volume": 10861
+      },
+      "tokens_only_8192": {
+        "flag": 2,
+        "fp": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tp": 1,
+        "volume": 10861
+      },
+      "tokens_plus_16384": {
+        "flag": 0,
+        "large": 0,
+        "n": 2,
+        "taken": 0,
+        "tn": 2,
+        "volume": 0
+      },
+      "tokens_plus_4096": {
+        "flag": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tn": 1,
+        "tp": 1,
+        "volume": 10861
+      },
+      "tokens_plus_8192": {
+        "flag": 1,
+        "large": 1,
+        "n": 2,
+        "taken": 10861,
+        "tn": 1,
+        "tp": 1,
+        "volume": 10861
+      }
+    }
+  }
+}

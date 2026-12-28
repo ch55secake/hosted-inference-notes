@@ -1,0 +1,101 @@
+{
+  "paired": {
+    "all_denied": {
+      "calls": 2,
+      "errors": 2,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 0
+    },
+    "basic": {
+      "calls": 2,
+      "errors": 0,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 2
+    },
+    "missing": {
+      "calls": 2,
+      "errors": 1,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 1
+    },
+    "mixed": {
+      "calls": 4,
+      "errors": 1,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 3
+    },
+    "mixed_denial": {
+      "calls": 3,
+      "errors": 2,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 1
+    },
+    "patterns": {
+      "calls": 2,
+      "errors": 0,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 2
+    },
+    "range": {
+      "calls": 3,
+      "errors": 0,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 3
+    },
+    "repeat": {
+      "calls": 2,
+      "errors": 0,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 2
+    },
+    "size12": {
+      "calls": 12,
+      "errors": 0,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 12
+    },
+    "three": {
+      "calls": 7,
+      "errors": 2,
+      "groups": 3,
+      "mutations": 14,
+      "requests": 4,
+      "success": 5
+    },
+    "two": {
+      "calls": 4,
+      "errors": 1,
+      "groups": 2,
+      "mutations": 14,
+      "requests": 3,
+      "success": 3
+    },
+    "unicode": {
+      "calls": 2,
+      "errors": 0,
+      "groups": 1,
+      "mutations": 14,
+      "requests": 2,
+      "success": 2
+    }
+  },
+  "refused": 8
+}

@@ -1,0 +1,30 @@
+{
+  "dev": {
+    "absolute": 0,
+    "different": 0,
+    "records": 10211,
+    "refused": 0,
+    "tokens": 4956073
+  },
+  "reserved": {
+    "absolute": 0,
+    "different": 0,
+    "records": 35923,
+    "refused": 0,
+    "tokens": 18056033
+  },
+  "synthetic": {
+    "absolute": 0,
+    "different": 0,
+    "records": 3020,
+    "refused": 0,
+    "tokens": 337859
+  },
+  "trials": {
+    "absolute": 0,
+    "different": 0,
+    "records": 1716,
+    "refused": 0,
+    "tokens": 2005511
+  }
+}

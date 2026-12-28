@@ -1,0 +1,162 @@
+{
+  "edit_guarded": {
+    "calls": 3,
+    "eligible": 3,
+    "equal": 0,
+    "estimates": 3,
+    "requests": 4,
+    "same_events": true
+  },
+  "edit_throw": {
+    "calls": 3,
+    "eligible": 3,
+    "equal": 0,
+    "estimates": 3,
+    "requests": 4,
+    "same_events": true
+  },
+  "edit_variant": {
+    "calls": 3,
+    "eligible": 3,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 4,
+    "same_events": true
+  },
+  "edit_wrong": {
+    "calls": 3,
+    "eligible": 3,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 4,
+    "same_events": true
+  },
+  "errors_guarded": {
+    "calls": 4,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 2,
+    "requests": 5,
+    "same_events": true
+  },
+  "errors_throw": {
+    "calls": 4,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 2,
+    "requests": 5,
+    "same_events": true
+  },
+  "errors_variant": {
+    "calls": 4,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 5,
+    "same_events": true
+  },
+  "errors_wrong": {
+    "calls": 4,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 5,
+    "same_events": true
+  },
+  "large_guarded": {
+    "calls": 32,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 4,
+    "requests": 5,
+    "same_events": true
+  },
+  "large_throw": {
+    "calls": 32,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 4,
+    "requests": 5,
+    "same_events": true
+  },
+  "large_variant": {
+    "calls": 32,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 5,
+    "same_events": true
+  },
+  "large_wrong": {
+    "calls": 32,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 5,
+    "same_events": true
+  },
+  "search_guarded": {
+    "calls": 3,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 2,
+    "requests": 3,
+    "same_events": true
+  },
+  "search_throw": {
+    "calls": 3,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 2,
+    "requests": 3,
+    "same_events": true
+  },
+  "search_variant": {
+    "calls": 3,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 3,
+    "same_events": true
+  },
+  "search_wrong": {
+    "calls": 3,
+    "eligible": 2,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 3,
+    "same_events": true
+  },
+  "small_guarded": {
+    "calls": 8,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 4,
+    "requests": 5,
+    "same_events": true
+  },
+  "small_throw": {
+    "calls": 8,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 4,
+    "requests": 5,
+    "same_events": true
+  },
+  "small_variant": {
+    "calls": 8,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 5,
+    "same_events": true
+  },
+  "small_wrong": {
+    "calls": 8,
+    "eligible": 4,
+    "equal": 0,
+    "estimates": 0,
+    "requests": 5,
+    "same_events": true
+  }
+}

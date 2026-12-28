@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none';object-src 'none'">
+<title>Engineering sessions • Hosted Inference Notes</title>
+<style>
+:root{color-scheme:light;--paper:#f6f6f2;--ink:#182925;--muted:#586763;--line:#d6ddd8;--wash:#edf1ed;--teal:#006951;--tint:#e0f0e9;--navy:#2f5279;--rust:#a04427;--warm:#faebe2;--light:#f0f2ef;--card:#fff;--serif:Georgia,Cambria,"Times New Roman",serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1184px,92vw);margin:auto}a{color:var(--teal);text-underline-offset:.21em}a:hover{color:var(--navy)}button,input,select{font:inherit;color:inherit;accent-color:var(--teal)}button,select{cursor:pointer}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c36b32;outline-offset:4px}
+a,button,select,input{touch-action:manipulation}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.032em;text-wrap:balance}h1{font-size:clamp(36px,4.4vw,62px)}h2{font-size:clamp(29px,3.05vw,43px);max-width:850px}h3{font-size:18px;line-height:1.34;font-weight:620;letter-spacing:-.02em}p{max-width:76ch}code,.mono{font-family:var(--mono);font-size:.93em}code{overflow-wrap:anywhere}
+.top{display:flex;align-items:center;justify-content:space-between;padding:21px 0 18px;gap:16px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;font-weight:660;letter-spacing:-.02em;gap:11px;font-size:17px}.mark{width:29px;height:29px}
+.minor,.meta,.stamp{font:11px/1.5 var(--mono);letter-spacing:.085em;text-transform:uppercase}.meta{color:var(--muted)}.stamp{color:var(--teal);font-weight:600}.dot{display:inline-block;width:7px;height:7px;border-radius:100%;background:var(--teal);margin-right:7px}
+.mast{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:26px 0 24px}
+.headlink,.linebtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #b4c5bd;border-radius:7px;text-decoration:none;white-space:nowrap;padding:10px 15px;font-size:13px;font-weight:620;line-height:1.35;background:transparent}
+.headlink{background:var(--ink);color:white;border-color:var(--ink)}.headlink:hover{background:var(--teal);color:white}.linebtn:hover{background:var(--wash)}
+nav{display:flex;gap:30px;border-bottom:1px solid #bac6bf;flex-wrap:wrap}
+nav a{font-weight:590;color:var(--muted);text-decoration:none;font-size:14px;display:inline-block;border-bottom:3px solid transparent;padding:10px 1px 12px;margin-bottom:-1px}
+nav a[aria-current=page]{color:var(--teal);border-color:var(--teal)}
+section{padding:29px 0 24px}section[hidden],[hidden]{display:none!important}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:23px}.intro p,.lede{margin-top:11px;line-height:1.55;color:var(--muted);font-size:15px}
+.eyebrow{margin-bottom:8px}.tally{display:flex;gap:17px;align-items:center;flex-shrink:0}.tally b{font:36px/1.1 var(--serif)}.tally .meta{font-size:10px}
+.spread{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(310px,1fr);gap:17px}.equal{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:23px 24px;min-width:0;border:1px solid var(--line);background:var(--card);border-radius:12px}.stack{display:grid;align-content:start;gap:17px;min-width:0}.mt{margin-top:17px}.gap{margin-top:12px}.flex{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.switch{display:flex;gap:5px;padding:4px;background:#e6ebe6;border:1px solid #dce2dc;border-radius:10px;flex-wrap:wrap}.switch button{padding:8px 12px;flex:1 1 auto;font-size:14px;font-weight:570;background:transparent;color:#44534e;border:1px solid transparent;border-radius:7px;min-height:38px}.switch button:hover{background:#f2f5f1}.switch button[aria-pressed=true]{background:white;color:#005d48;border-color:#c9d4ce;box-shadow:0 1px 3px #1528250c}.switch button span{font:11px var(--mono);margin-right:9px;opacity:.85}
+.select{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}select,input[type=search]{max-width:100%;border:1px solid #bccbc4;background:white;color:var(--ink);border-radius:7px;font-weight:520;padding:8px 9px}
+.note{font-size:13px;color:var(--muted);line-height:1.55}.note strong{color:var(--ink)}.accent{color:var(--teal)}.rust{color:var(--rust)}
+.chart{margin:24px 0}.rowbar{margin:18px 0}.barlabel{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;font-size:14px;font-weight:560;flex-wrap:wrap}.value{display:flex;align-items:baseline;gap:10px}.value b{font-size:20px;line-height:1.1;font-weight:600;letter-spacing:-.02em}.delta{font:12px var(--mono);border-radius:4px;background:var(--wash);color:var(--muted);min-width:74px;text-align:center;display:inline-block;padding:4px 6px}.down{background:var(--tint);color:#045b45}.up{background:var(--warm);color:#89381f}
+.track{height:15px;background:var(--light);border-radius:4px;overflow:hidden;display:flex}.track i{display:block;height:100%;background:#788a83}.track .b1{background:var(--navy)}.track .b2{background:var(--teal)}.track .b3{background:var(--rust)}
+.rule{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}.tinted{background:#e8f1ec;border-color:#cfded5}.tinted .note{color:#405c51}.tinted h3{font-size:23px;font-family:var(--serif);font-weight:400;line-height:1.24}.facts{display:flex;gap:15px;margin:18px 0 15px;flex-wrap:wrap}.facts>div{flex:1 1 80px}.facts b{display:block;font-size:26px;line-height:1.25;letter-spacing:-.032em;font-weight:550}.facts small{font-size:12px;color:var(--muted)}.facts .lg{font-size:34px;font-family:var(--serif);font-weight:400}
+.linkset{display:flex;gap:9px 20px;flex-wrap:wrap;font-size:13px;font-weight:560}.actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.actions button{color:var(--teal);padding:7px 12px}.tablewrap{overflow:auto;max-width:100%;margin-top:12px}table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;white-space:nowrap}td,th{padding:10px 9px;border-bottom:1px solid #e4e9e5}tr:last-child td{border-bottom:0}th{font-weight:550;color:var(--muted);font-size:12px;background:#f3f6f3}td:first-child,th:first-child{text-align:left}tr.unchecked{color:#7a8680;background:#f6f7f6}.cases label{display:flex;gap:8px;align-items:center;cursor:pointer;min-height:23px}.cases input{width:16px;height:16px;margin:0}td small{color:var(--muted);font-size:11px;padding-left:7px}td.final{font-weight:600}.low{color:var(--teal)}.high{color:var(--rust)}
+summary{cursor:pointer;font-size:14px;font-weight:590;color:var(--teal)}details[open] summary{margin-bottom:12px}details{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+.metricgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:19px 0;margin:16px 0 0;border-top:1px solid var(--line)}.metricgrid>div{min-width:0}.metricgrid>div+div{padding-left:18px;border-left:1px solid var(--line)}.metricgrid b{font-size:30px;line-height:1.17;font-weight:560;letter-spacing:-.025em}.metricgrid p{font-size:12px;color:var(--muted);max-width:95%;margin-top:6px}.smallcaps{font-size:12px;font-weight:560;color:var(--muted)}
+.slider{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:17px 0 10px;font-weight:540;font-size:14px}.slider input{min-width:80px;width:100%;max-width:295px}.slider output{font-family:var(--mono);color:var(--teal);white-space:nowrap}
+.codebox{padding:16px 18px;font:14px/1.7 var(--mono);background:#f4f6f3;border:1px solid var(--line);border-radius:8px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:15px}.rowdemo{display:flex;gap:12px;align-items:center;font-family:var(--mono);padding:7px 11px;font-size:15px;background:#eff4ef;border-bottom:1px solid #fff}.rowdemo em{color:#6b7c74;width:12px;font-size:12px;font-style:normal}.rowdemo s{text-decoration-thickness:1px}.rowdemo.drop{background:#f8ebe3;color:var(--rust)}.rowdemo.keep{color:var(--teal);background:#e4f0eb}.rowdemo small{margin-left:auto;font:11px -apple-system,BlinkMacSystemFont,Arial,sans-serif}.callout{border-left:3px solid var(--teal);padding:2px 0 2px 14px;margin-top:17px}
+.booklist{padding:0 24px}.book{display:grid;grid-template-columns:36px minmax(0,1fr) 84px;gap:16px;padding:19px 0;border-bottom:1px solid var(--line);align-items:start}.book:last-child{border:0}.book .serial{color:var(--muted);font:16px/1.25 var(--mono);padding-top:4px}.book .title{font:22px/1.23 var(--serif);color:var(--ink);text-decoration:none;letter-spacing:-.012em}.book .title:hover{text-decoration:underline}.book .note{margin-top:6px;max-width:none}.book .links{text-align:right;font-size:12px;line-height:1.8;color:var(--muted)}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:21px 0 34px;margin-top:6px;color:var(--muted);font-size:12px}
+@media(max-width:910px){.spread{grid-template-columns:1fr}.wrap{width:92vw}.tally{display:none}.intro{align-items:start;flex-wrap:wrap}.meta{font-size:10px}.card{padding:21px}.booklist{padding:0 20px}nav{gap:21px}.metricgrid b{font-size:27px}}
+@media(max-width:600px){body{font-size:14px}.wrap{width:auto;margin:0 16px}.mast{align-items:start;flex-direction:column;gap:14px;padding:17px 0 10px}.top{padding:16px 0;gap:7px}.top .meta{font-size:9px;letter-spacing:.02em}.logo{font-size:14px;gap:7px}.mark{width:24px;height:24px}.headlink{font-size:12px;padding:7px 10px}nav{gap:0 16px;margin-top:4px;justify-content:flex-start}nav a{font-size:13px;padding:9px 0 7px}section{padding:21px 0}.intro{margin-bottom:17px}.card{padding:16px}.booklist{padding:0 16px}.switch{gap:3px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.switch button{font-size:12px;line-height:1.3;padding:7px 2px;min-height:40px}.switch button span{display:none}.flex{gap:9px}.select{font-size:12px}.facts b{font-size:24px}.value b{font-size:17px}.delta{min-width:61px;font-size:11px}.barlabel{font-size:13px}.rowbar{margin:16px 0}.metricgrid b{font-size:21px}.metricgrid p{font-size:11px}.metricgrid>div+div{padding-left:8px}.chart{margin:17px 0}.book{grid-template-columns:24px 1fr;gap:7px}.book .title{font-size:19px}.book .links{grid-column:2;text-align:left}.book .serial{font-size:13px}.slider{gap:8px;font-size:12px}.rowdemo{gap:8px}.rowdemo small{font-size:10px}.comparison{gap:8px}.intro p{font-size:14px}.stamp,.minor{font-size:10px}.top .meta .dot{display:none}}
+@media(max-width:365px){.top .meta{display:none}.metricgrid{grid-template-columns:1fr;gap:15px}.metricgrid>div+div{padding-left:0;border:0}.value{gap:5px}.select{white-space:normal;flex-wrap:wrap}}
+@media print{body{background:white;color:#000}nav,.headlink,.actions,.switch{display:none}.card{break-inside:avoid}.wrap{width:100%}a{color:inherit}section{padding-top:18px}.track,.rowdemo{print-color-adjust:exact}.spread{display:block}.card{margin:10px 0}.tablewrap{overflow:visible}table{font-size:11px}.top{padding:4px 0}.mast{padding:15px 0}h1{font-size:32px}h2{font-size:28px}}
+button:disabled{opacity:.5;cursor:default}
+h2[tabindex="-1"]:focus:not(:focus-visible){outline:none}
+@media(max-width:600px){#clock,#boundary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.note code{font-size:.95em}.flex h3{max-width:100%}.note+.note{margin-top:9px}
+.card .punch{font-family:var(--serif);font-size:clamp(27px,2.25vw,33px);line-height:1.14;letter-spacing:-.024em;max-width:27ch}
+.metricscap{font-size:12px;color:var(--muted);font-weight:540;margin-top:8px}
+.legend{display:flex;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted);gap:7px 16px;margin-top:16px}
+.key{display:inline-flex;align-items:center;gap:6px}.swatch{width:10px;height:10px;border-radius:2px;display:inline-block}
+.right{margin-left:auto}.good,.track i.good{background:var(--teal)}.bad,.track i.bad{background:var(--rust)}.miss,.track i.miss{background:#dee4df}
+.shade{background:var(--wash);padding:11px 13px;border-radius:6px}.track i{flex:none}.num{letter-spacing:-.04em}.tinted .stamp{color:#175541}
+.footnote{font-size:12px;color:var(--muted);line-height:1.55}.entry{display:block;font:26px/1.14 var(--serif);margin-bottom:9px}
+kbd{display:inline-block;border-radius:4px;border:1px solid #becac2;background:white;padding:1px 5px;font:12px var(--mono)}
+.listplain{list-style:none;padding:0;margin:15px 0 0}.listplain li{border-top:1px solid var(--line);padding:10px 0 2px;font-size:14px}
+.listplain li p{font-size:13px;color:var(--muted);margin-top:4px}
+#history .rowbar{margin:14px 0}#history .chart{margin:16px 0}#history .track{height:17px}
+.histactions{display:flex;gap:14px 24px;flex-wrap:wrap;align-items:center}
+#library{padding-top:16px}.barlabel .compact{font-size:13px}.datahead{margin-top:28px}
+.chip{font:11px var(--mono);background:#e7eee9;color:#265f4d;padding:5px 7px;border-radius:4px}
+.tight{line-height:1.24}.comparison .note{margin:0 0 7px}.comparebox{border-radius:6px;overflow:hidden}.linebtn[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+.live-summary{margin-top:13px;font-size:13px}.note time{font-family:var(--mono)}.chart .rowbar:last-child{margin-bottom:0}
+.rowdemo{min-width:0;flex-wrap:wrap}.rowdemo code{white-space:pre}.separator{background:#f5f6f4;color:var(--muted);font-size:12px;padding:10px 8px}
+.case-note{display:block;margin-top:4px}.smallnums td,.smallnums th{font-size:13px}
+@media(max-width:640px){.histactions{gap:10px}.history-measure{display:block}.histactions .select{min-width:0;flex-wrap:wrap;max-width:100%}.metricgrid b{letter-spacing:-.04em}#history .rowbar .value{margin-left:auto}.card .punch{max-width:none}.rowdemo{font-size:12px;padding:6px}.rowdemo em{width:9px}.rowdemo small{display:none}.value b{font-size:16px}.book .links{display:flex;gap:15px;align-items:baseline}#library input{min-width:0;width:min(100%,275px)}.linebtn{font-size:13px}.intro h2{font-size:30px}.history-measure .select{margin-top:12px}.twoforms{flex-wrap:wrap}.barlabel .compact{font-size:12px}.codebox{font-size:12px}.slider input{min-width:54px;max-width:44%}}
+@media(max-width:400px){.comparison{grid-template-columns:1fr}.logo{font-size:13px}.facts .lg{font-size:28px}.barlabel .value .compact{font-size:11px}.switch button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<div class="logo"><svg class="mark" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" fill="#085c4a"/><path d="M7 7H9.6V14H17V7H19.6V23H17V16.5H9.6V23H7ZM22 7H24V23H22Z" fill="#fff"/></svg>Hosted Inference Notes</div>
+<div class="meta"><span class="dot"></span>27 Dec 2026</div>
+</div>
+<div class="mast"><h1>Engineering sessions</h1><a class="headlink" href="../../pdf/engineering-sessions.pdf">Read all 14 papers <span aria-hidden="true">↗</span></a></div>
+<nav aria-label="Explore results">
+<a href="#trials" aria-current="page">Live trials</a>
+<a href="#history">Edit history</a>
+<a href="#field">Session data</a>
+<a href="#timing">Tool timing</a>
+<a href="#patches">Patch examples</a>
+<a href="#papers">Papers &amp; data</a>
+</nav>
+</header>
+<noscript><p>Open the full volume above, or enable JavaScript to explore the embedded evidence offline.</p></noscript>
+<main>
+<section id="trials" aria-labelledby="trial-heading">
+<div class="intro">
+<div><h2 id="trial-heading">Did fewer decisions save time?</h2>
+<p>Compare three live OpenCode experiments with GPT-6.3 Astra. Each task ran once under each of three policies. All 123 attempts passed their assigned checks.</p></div>
+<div class="tally"><div><b>41</b><div class="meta">Tasks</div></div><div><b>123</b><div class="meta">Attempts</div></div></div>
+</div>
+<div class="switch" role="group" aria-label="Select a live experiment" id="studies">
+<button data-study="56" aria-pressed="true"><span>56</span>Required check</button>
+<button data-study="57" aria-pressed="false"><span>57</span>Optional inspection</button>
+<button data-study="55" aria-pressed="false"><span>55</span>Checkpoint excerpts</button>
+</div>
+<div class="spread mt">
+<article class="card">
+<div class="flex"><h3 id="chart-title">Main decisions</h3>
+<label class="select">Measure <select id="metric"><option value="assistant">Decisions</option><option value="elapsed_s">Seconds</option><option value="input">Fresh input</option><option value="cached">Cached input</option><option value="tools">Tool calls</option><option value="output">Visible output</option><option value="reasoning">Reasoning</option></select></label></div>
+<div class="note gap" id="chart-cap"></div>
+<div id="bars" class="chart" aria-live="polite"></div>
+<div id="unit" class="note rule"></div>
+</article>
+<aside class="card tinted" aria-live="polite" id="takeaway"></aside>
+</div>
+<article class="card mt">
+<div class="flex"><h3>Change the task mix</h3><div class="actions"><label class="select">Group <select id="group"><option>All</option></select></label><label class="select">Compare <select id="compare"></select></label><button class="linebtn" id="omit" type="button">Omit largest time effect</button><button class="linebtn" id="reset" type="button">Reset</button></div></div>
+<div class="note gap" id="sensitivity" aria-live="polite"></div>
+<details id="case-detail" open><summary id="case-caption">Individual tasks</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Paired trial measurements">
+<table class="cases"><thead id="case-head"></thead><tbody id="case-body"></tbody></table>
+</div></details>
+<div class="note rule">P1 to P3 mark the run period. Each row is one paired task. Deselecting it removes all three attempts. Comparisons use totals for the selected tasks. The elapsed interval includes grading. Each paper specifies what else was timed.</div>
+</article>
+</section>
+
+<section id="history" aria-labelledby="history-title">
+<div class="intro">
+<div><h2 id="history-title">Can a final file tell the story of an edit?</h2>
+<p>We simulated loading a session from its last recorded checkout. A change can look right while the surrounding code belongs to a later version. These are offline reconstructions of OpenCode records.</p></div>
+<div class="tally" id="hist-tally"></div>
+</div>
+<div class="spread">
+<article class="card">
+<div class="histactions">
+<label class="select">Sample <select id="panel"><option value="validation">Reserved sessions</option><option value="dev">Development</option><option value="later">Later, same project</option><option value="other">Other projects</option><option value="all">All eligible updates</option></select></label>
+<label class="select">Score <select id="hmetric"><option value="exact">Both full texts</option><option value="signed">Changed rows only</option></select></label>
+</div>
+<div class="legend"><span class="key"><i class="swatch good"></i>Match</span><span class="key"><i class="swatch bad"></i>Mismatch</span><span class="key"><i class="swatch miss"></i>Withheld</span><span class="right">File updates</span></div>
+<div id="hbars" class="chart" aria-live="polite"></div>
+<div class="note rule" id="hcap"></div>
+</article>
+<aside class="card tinted" id="hmessage" aria-live="polite"></aside>
+</div>
+<article class="card mt">
+<div class="flex"><h3>What each reader can recover</h3><span class="chip" id="hpopulation"></span></div>
+<div class="note gap">Every row uses the same updates. Each added or removed string has to agree in order for the last column. A mismatch in surrounding text still counts against the full pair.</div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Full pair and changed-row agreement by method">
+<table class="smallnums"><thead><tr><th>Procedure</th><th>Exact pair</th><th>Wrong pair</th><th>Withheld</th><th>Changed rows match</th></tr></thead>
+<tbody id="hmethods"></tbody></table></div>
+<details><summary>What information is available to each method?</summary>
+<p class="note">Immediate gives the reader the file as it was after that particular edit. Final gives it the last file in the same session and continuous location. A walk starts there and uses each reconstructed original for the next step backwards. The unguarded version continues after a failure without changing its current file.</p>
+<p class="note">The bounded check is a proposed per-file fingerprint with one optional whitespace prefix. The suffix and index instead require both version identifiers. A lossless record includes erased whitespace. An index follows reversible edits between known versions. The two extra passes try the intermediate texts from backward walks as possible starting points. Only matches that pass all version and record checks are released.</p>
+<p class="note">Whole-file agreement is measured against paired snapshots around a successful single-tool step. A snapshot cannot prove exclusive access during the step. The reserved data were used again for the later comparisons. Actual use of the Agent Client Protocol and editor rendering were unobserved.</p></details>
+</article>
+<div class="spread equal mt">
+<article class="card">
+<div class="flex"><h3>Two edits, one misleading comparison</h3></div>
+<p class="note gap">First change the mode to “fast”. Later change the port. The second change is beyond the first edit’s hunk.</p>
+<div id="history-demo" class="actions gap"><button class="linebtn" data-replay="fixed" aria-pressed="true">Use final file</button><button class="linebtn" data-replay="back" aria-pressed="false">Walk back first</button></div>
+<div class="comparison mt" id="hrows"></div><p class="note callout" id="hrow-note" aria-live="polite"></p>
+</article>
+<article class="card">
+<h3>How much extra history would it take?</h3>
+<label class="select gap">Available files <select id="anchor"><option value="none">No checkout</option><option value="end">Exact terminal checkout</option></select></label>
+<div id="costs" class="chart"></div>
+<p class="note rule" id="cost-note"></p>
+</article>
+</div>
+<article class="card mt">
+<div class="flex"><h3>Independent test on public code</h3><span class="chip">Synthetic sequences</span></div>
+<p class="note gap" id="public-replay"></p>
+<div class="linkset rule"><a href="../../pdf/64-session-replay.pdf">Paper 64</a><a href="../../pdf/63-display-diffs.pdf">Paper 63</a><a href="independent/publicreplay/aggregate.json">Public experiment</a><a href="receipts/check.py">Offline reader</a><a href="aggregate/chronological.json">Source proposal</a></div>
+</article>
+</section>
+
+<section id="field" aria-labelledby="field-heading">
+<div class="intro">
+<div><h2 id="field-heading">How often can earlier context help?</h2>
+<p>One workstation, 14 engineering projects and 72 OpenCode 2.5.1 parent sessions. A decision is one primary assistant message. A tool call is one action within a decision.</p></div>
+<div class="tally"><div><b>72</b><div class="meta">Sessions</div></div><div><b>49,145</b><div class="meta">Tool events</div></div></div>
+</div>
+<article class="card">
+<div class="flex"><h3>Opening lookups</h3><label class="select">Sample <select id="workload"><option value="all">All sessions</option><option value="long">At least 100 decisions</option><option value="short">Under 100 decisions</option><option value="dominant">Principal project</option><option value="other">Other projects</option></select></label></div>
+<div class="metricgrid" id="open-numbers"></div>
+<p class="note" id="opening-detail"></p>
+<p class="note rule">The screen counts completed file reads, searches and path lookups with a subsequent decision. It excludes shell tools. A hint still has to contain the right evidence and change the next action. Across the full sample, 51 decisions immediately after a patch consisted entirely of recognizable checks.</p>
+<div class="linkset gap"><a href="../../pdf/51-session-openings.pdf">Paper 51</a><a href="../../pdf/56-checking-edits.pdf">Paper 56</a></div>
+</article>
+<div class="spread equal mt">
+<article class="card">
+<h3>What survives compaction?</h3>
+<p class="note gap">Follow 2,971 later edited lines across 104 checkpoints in the reserved sessions. Count subsequent lookups to see how much evidence returns before the edit.</p>
+<div class="switch mt" role="group" aria-label="Choose evidence boundary" id="boundary">
+<button data-cut="early" aria-pressed="true">At the checkpoint</button>
+<button data-cut="late" aria-pressed="false">At the edit</button>
+</div>
+<div class="chart" id="cut-chart" aria-live="polite"></div><div class="note rule" id="cut-detail"></div>
+<div class="linkset gap"><a href="../../pdf/54-retained-lines.pdf">Paper 54</a><a href="#trials" data-jump="55">Live test</a></div>
+</article>
+<article class="card">
+<h3>Expanding search results</h3>
+<p class="note gap">Test how many of 1,644 later reads would already fit in larger previews. Costs include text sent even when it is never used.</p>
+<label class="slider" for="radius"><span>Nearby lines</span><input type="range" id="radius" min="0" max="6" step="1" value="3"><output id="range-number" for="radius"></output></label>
+<div id="expansion" aria-live="polite"></div>
+<div class="linkset gap"><a href="../../pdf/60-search-expansion.pdf">Paper 60</a><a href="aggregate/search-context.json">Counts</a></div>
+</article>
+</div>
+<div class="spread equal mt">
+<article class="card">
+<h3>How often does the agent see the same output?</h3>
+<p class="note gap">In 587 public Terminal-Bench trajectories, the cost of referring back to earlier text consumes much of the apparent opportunity.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Repeated public tool output"><table><thead><tr><th>Public sample</th><th>Attempts</th><th>Prior-row bytes</th><th>Net bytes saved</th></tr></thead><tbody id="models"></tbody></table></div>
+<p class="note rule">Shares use observed tool-result bytes. The last column charges the reference format in the study. Neither column measures provider tokens or application speed.</p>
+<div class="linkset gap"><a href="../../pdf/53-repeated-evidence.pdf">Paper 53</a><a href="independent/public/aggregate.json">Public sources</a></div>
+</article>
+<article class="card tinted">
+<div class="stamp">Observation across all sessions</div>
+<h3 class="gap">All 35 resumptions after gaps longer than eight hours reported zero cached input.</h3>
+<div id="pause" class="facts"></div>
+<p class="note">New content is included. The records do not tell us how many tokens could have been reused, how the provider charged for them, or what caused the cache behavior.</p>
+<div class="linkset gap"><a href="../../pdf/51-session-openings.pdf">Paper 51</a><a href="aggregate/pauses.json">Resumption data</a></div>
+</article>
+</div>
+<article class="card mt">
+<div class="flex"><h3>Fresh input after a short gap</h3><label class="select">Sample <select id="warm-group"><option value="reserved">Reserved sessions</option><option value="dev">Development</option><option value="later">Later, same project</option><option value="other">Other projects</option><option value="all">All sessions</option></select></label></div>
+<p class="note gap">On adjacent decisions up to 30 minutes apart with a positive cache read, how much fresh input exceeds growth in prompt length? Change the definition of the earlier length to see why counters alone cannot tell us how much text could be reused.</p>
+<div class="switch mt" id="previous" role="group" aria-label="Earlier token count"><button data-prior="residual" aria-pressed="true">Prior input</button><button data-prior="with_previous_visible" aria-pressed="false">Include output</button><button data-prior="with_visible_reason" aria-pressed="false">Include output and reasoning</button></div>
+<div id="warm-numbers" class="metricgrid" aria-live="polite"></div>
+<p class="note rule" id="warm-note"></p>
+<div class="linkset gap"><a href="README.md">Follow-up methods</a><a href="aggregate/overlap-budget.json">Counter details</a></div>
+</article>
+</section>
+
+<section id="timing" aria-labelledby="time-title">
+<div class="intro">
+<div><h2 id="time-title">Which clock is timing the tool?</h2>
+<p>Compare the interval from the first argument with the interval from the recorded call. These are two ways to measure the same events. Changing the clock does not speed up an edit.</p></div>
+<div class="tally"><div><b>47</b><div class="meta">Reserved sessions</div></div></div></div>
+<div class="spread">
+<article class="card">
+<div class="flex"><h3>Time to completion</h3><label class="select">Tool <select id="tool"><option value="patch">Patch</option><option value="read">Read</option><option value="grep">Grep</option><option value="glob">Glob</option><option value="shell">Shell</option><option value="other">Other</option></select></label></div>
+<div class="switch mt" id="clock" role="group" aria-label="Choose timing statistic"><button data-clock="median" aria-pressed="true">Median per call</button><button data-clock="sum" aria-pressed="false">Sum of intervals</button></div>
+<div id="time-bars" class="chart"></div>
+<p class="note rule" id="time-note"></p>
+</article>
+<aside class="card tinted" aria-live="polite" id="time-outcome"></aside>
+</div>
+<article class="card mt">
+<div class="flex"><h3>Which tools cross a second?</h3><span class="chip">Counts of completed events</span></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Intervals exceeding a second">
+<table><thead><tr><th>Tool</th><th>Calls</th><th>From first input</th><th>From dispatch</th><th>Difference</th></tr></thead><tbody id="clock-table"></tbody></table></div>
+<p class="note rule">The call interval can still include permissions, scheduling, remote work and formatting. Parallel intervals overlap. Summing them cannot establish a saving in elapsed session time.</p>
+</article>
+<div class="spread equal mt">
+<article class="card"><h3>If parallel tools all started earlier</h3>
+<p class="note gap" id="batch-detail"></p><p class="note rule" id="settle-detail"></p></article>
+<article class="card"><h3>Reproduce the measurement</h3><p class="note gap">Paper 62 separates a scripted test of the 2.6.7 CLI from stored 2.5.1 histories. The offline inspector takes an export on standard input.</p>
+<div class="linkset rule"><a href="../../pdf/62-tool-clocks.pdf">Paper 62</a><a href="clocks/inspect_export.py">Timing inspector</a><a href="aggregate/tool-clocks.json">Optional CLI fields</a></div></article></div>
+</section>
+
+<section id="patches" aria-labelledby="patch-title">
+<div class="intro">
+<div><h2 id="patch-title">Would another match change the file?</h2>
+<p>Read each letter as a line. Edits use the original source, in order, with no overlap. Choose a case to see every possible result.</p></div>
+<div class="tally"><div><b>917</b><div class="meta">Reserved patches</div></div></div>
+</div>
+<div class="spread">
+<article class="card">
+<div id="examples" class="switch" role="group" aria-label="Choose an example">
+<button data-example="ordered" aria-pressed="true">Order decides</button>
+<button data-example="same" aria-pressed="false">Same file</button>
+<button data-example="different" aria-pressed="false">Hidden alternative</button>
+</div>
+<div id="edit-steps" class="codebox mt"></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="All possible placements"><table><thead><tr><th>Starts, from 1</th><th>Result</th><th>Order</th></tr></thead><tbody id="placements"></tbody></table></div>
+<div id="placement-result" aria-live="polite"></div>
+</article>
+<aside class="card tinted">
+<div class="stamp">Proposed interruption policies</div>
+<h3 class="gap">Count the patches that would raise a question.</h3>
+<div id="warnings" class="chart"></div>
+<p class="note rule">Repeated matches are common. Looking ahead accounts for 42 of the 43 fewer flags relative to the cursor rule. The last removal comes from identical output. The recorded client already picked a match silently, so these figures describe hypothetical warnings.</p>
+<div class="linkset gap"><a href="../../pdf/59-exact-placements.pdf">Paper 59</a><a href="advisor/advisor.py">Read-only advisor</a></div>
+</aside>
+</div>
+<div class="spread equal mt">
+<article class="card">
+<h3>Copying unchanged context</h3>
+<p class="note gap">A tolerant matcher can ignore a difference in indentation and then write the patch’s spacing over an untouched source line. Dots below represent spaces.</p>
+<div class="comparison mt">
+<div><p class="note">Actual file</p><div class="comparebox"><div class="rowdemo keep"><code>····ready</code></div><div class="rowdemo"><code>old</code></div></div></div>
+<div><p class="note">Patch input</p><div class="comparebox"><div class="rowdemo drop"><code>··ready</code></div><div class="rowdemo"><code>−old</code></div><div class="rowdemo"><code>+new</code></div></div></div>
+</div>
+<div id="context-demo" class="actions gap"><button class="linebtn" data-context="patch" aria-pressed="true">Copy patch</button><button class="linebtn" data-context="source" aria-pressed="false">Copy source</button></div>
+<div class="codebox gap" id="context-out" aria-live="polite"></div>
+<p class="note rule" id="context-facts"></p>
+<div class="linkset gap"><a href="../../pdf/58-patch-context.pdf">Paper 58</a><a href="aggregate/acp-replay.json">Forward and reverse tests</a></div>
+</article>
+<article class="card">
+<h3>How much padding does a patch need?</h3>
+<p class="note gap">A compiler with both full versions can try nearby rows until only the intended starts remain. The benefit depends heavily on how much context the starting patch already supplied.</p>
+<div class="facts" id="pad-facts"></div>
+<p class="note rule" id="pad-detail"></p>
+<div class="linkset gap"><a href="../../pdf/61-context-margins.pdf">Paper 61</a><a href="margins/compile_patch.py">Compiler</a></div>
+<h3 class="rule">When a displayed edit loses whitespace</h3>
+<p class="note gap" id="display-facts"></p>
+<div class="linkset gap"><a href="../../pdf/63-display-diffs.pdf">Paper 63</a><a href="#history">Reconstruct a history</a></div>
+</article>
+</div>
+</section>
+
+<section id="papers" aria-labelledby="library-heading">
+<div class="intro"><div><h2 id="library-heading">Papers &amp; supporting data</h2>
+<p>Open a paper or follow its measurements back to the evidence. This copy runs offline. Private session histories, repository contents and account details are excluded.</p></div>
+<div class="tally"><div><b>119</b><div class="meta">Pages</div></div></div></div>
+<article class="card">
+<h3>From a number to the underlying test</h3>
+<div class="linkset gap"><a href="README.md">Reproduction guide</a><a href="scorecard.json">14 study summaries</a><a href="../verify.py">Verification script</a><a href="../SHA256SUMS">Checksums</a></div>
+<p class="note rule">Session counts describe one workstation. Live attempts used isolated tasks on public packages or fictional projects. Historical replay and source tests are separate from live experiments. Evidence links below open their corresponding aggregate or procedure.</p>
+</article>
+<div class="flex" id="library"><label class="select">Find <input type="search" id="find-paper" placeholder="Title, topic or number" autocomplete="off"></label><span class="note" id="found" aria-live="polite"></span></div>
+<div class="card booklist mt" id="book-rows"></div>
+</section>
+</main>
+<footer><span>ch55secake <span aria-hidden="true"> · </span> Research assistance from Codex</span><span>Engineering sessions &nbsp; / &nbsp; <a href="README.md">Methods &amp; limits</a></span></footer>
+</div>
+<script id="data" type="application/json">@@NUMBERS@@</script>
+<script>@@LOGIC@@</script>
+</body>
+</html>

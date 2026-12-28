@@ -1,0 +1,25 @@
+<section id="traffic" hidden>
+<div class="row controls wireFilters">
+<label>Test <select id="scenario">
+<option value="direct">Direct answer</option>
+<option value="edit">Read, edit, answer</option>
+<option value="fast">Server lifetime · 0 ms</option>
+<option value="slow">Server lifetime · 600 ms</option>
+</select></label>
+<label><input type="checkbox" id="follow"> Include one follow-up</label>
+</div>
+<p id="outcome" aria-live="polite"></p>
+<div class="panel">
+<div class="caption"><div><h2>Requests received</h2><p id="wireScope"></p></div>
+<div class="legend"><span>Coding</span><span>Title</span></div></div>
+<div class="summary" tabindex="0" aria-label="Scripted comparisons">
+<table class="wireTable"><thead><tr><th>Launch and title</th><th>Total requests</th><th>Coding</th><th>Title</th><th>All</th><th>Body bytes</th><th>Named</th></tr></thead><tbody id="wireRows"></tbody></table>
+</div></div>
+<section class="note"><p id="wireNote"></p><p><b>What the counts mean.</b> Each request has a complete body at the local receiver. Coding bodies matched within comparisons. Named counts sessions with the expected title at the final selected export. Bytes exclude headers and responses.</p></section>
+<div class="panel">
+<div class="caption"><div><h2>What reached the title route?</h2><p>Separate delivery test with automatic naming. The coding request contained every indicated marker. Each input was tested twice.</p></div></div>
+<div class="summary" tabindex="0" aria-label="Text markers in two requests"><table class="wireTable"><thead><tr><th>Input</th><th>Evidence checked</th><th>Coding bytes</th><th>Title bytes</th><th>In title</th></tr></thead><tbody id="wireInputs"></tbody></table></div>
+</div>
+<section class="note"><p><b>Two lines, two paths.</b> With <code>--file</code>, the source line reached both routes. A native file part sent it only to the coding route in this test. The file name in the original prompt still reached both. Both routes used the same local machine.</p><p><b>For a new task.</b> Pass a known name using <code>opencode run --title task-314 "Check subtotal"</code>. Giving up automatic titles trades away a descriptive summary. Archiving alone still allowed the extra request.</p></section>
+<footer>OpenCode 2.6.7 · Scripted local responses · No learned model. These counts cannot establish billing, latency or a production retry rate.</footer>
+</section>

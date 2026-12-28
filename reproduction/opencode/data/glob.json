@@ -1,0 +1,155 @@
+{
+  "cg": {
+    "api": {
+      "Glob": {
+        "agreement": 106,
+        "total": 106
+      },
+      "Match": {
+        "agreement": 1595,
+        "total": 1595
+      },
+      "MatchUnvalidated": {
+        "agreement": 1587,
+        "total": 1587
+      },
+      "ValidatePattern": {
+        "agreement": 106,
+        "total": 106
+      }
+    },
+    "groups": {
+      "both_different_other": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 0,
+        "total": 0
+      },
+      "both_same_other": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 32,
+        "total": 32
+      },
+      "reference_fix": {
+        "agrees_with_reference": 1287,
+        "agrees_with_rule": 1287,
+        "total": 1287
+      },
+      "reference_loss": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 0,
+        "total": 0
+      },
+      "stable_correct": {
+        "agrees_with_reference": 2075,
+        "agrees_with_rule": 2075,
+        "total": 2075
+      }
+    },
+    "observations": 3394,
+    "patterns": 106,
+    "patterns_with_disagreement": 0,
+    "rule_disagreements": 0
+  },
+  "locations": {
+    "api": {
+      "Glob": {
+        "agreement": 106,
+        "total": 106
+      },
+      "Match": {
+        "agreement": 1595,
+        "total": 1595
+      },
+      "MatchUnvalidated": {
+        "agreement": 1587,
+        "total": 1587
+      },
+      "ValidatePattern": {
+        "agreement": 106,
+        "total": 106
+      }
+    },
+    "groups": {
+      "both_different_other": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 0,
+        "total": 0
+      },
+      "both_same_other": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 32,
+        "total": 32
+      },
+      "reference_fix": {
+        "agrees_with_reference": 1287,
+        "agrees_with_rule": 1287,
+        "total": 1287
+      },
+      "reference_loss": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 0,
+        "total": 0
+      },
+      "stable_correct": {
+        "agrees_with_reference": 2075,
+        "agrees_with_rule": 2075,
+        "total": 2075
+      }
+    },
+    "observations": 3394,
+    "patterns": 106,
+    "patterns_with_disagreement": 0,
+    "rule_disagreements": 0
+  },
+  "stock": {
+    "api": {
+      "Glob": {
+        "agreement": 106,
+        "total": 106
+      },
+      "Match": {
+        "agreement": 1595,
+        "total": 1595
+      },
+      "MatchUnvalidated": {
+        "agreement": 1587,
+        "total": 1587
+      },
+      "ValidatePattern": {
+        "agreement": 106,
+        "total": 106
+      }
+    },
+    "groups": {
+      "both_different_other": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 0,
+        "total": 0
+      },
+      "both_same_other": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 32,
+        "total": 32
+      },
+      "reference_fix": {
+        "agrees_with_reference": 1287,
+        "agrees_with_rule": 1287,
+        "total": 1287
+      },
+      "reference_loss": {
+        "agrees_with_reference": 0,
+        "agrees_with_rule": 0,
+        "total": 0
+      },
+      "stable_correct": {
+        "agrees_with_reference": 2075,
+        "agrees_with_rule": 2075,
+        "total": 2075
+      }
+    },
+    "observations": 3394,
+    "patterns": 106,
+    "patterns_with_disagreement": 0,
+    "rule_disagreements": 0
+  }
+}

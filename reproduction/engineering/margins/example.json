@@ -1,0 +1,15 @@
+{
+  "path": "unit.txt",
+  "source_sha256": "9bba9c1d17710f9a390614eca98d79fd4949f0632831fb81a123728effe500e0",
+  "source": "item\ngroup\nitem\n",
+  "edits": [
+    {
+      "start": 2,
+      "delete": 1,
+      "lines": [
+        "new"
+      ]
+    }
+  ],
+  "cap": 8
+}

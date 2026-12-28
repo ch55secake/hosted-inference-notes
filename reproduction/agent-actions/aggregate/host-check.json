@@ -1,0 +1,625 @@
+{
+  "edit_cases": [
+    {
+      "accepted": true,
+      "calls": 2,
+      "case": "native",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "tools": [
+        "read",
+        "patch"
+      ]
+    },
+    {
+      "accepted": true,
+      "calls": 2,
+      "case": "positive",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": true,
+      "calls": 2,
+      "case": "grouped",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "tools": [
+        "reads",
+        "revise"
+      ]
+    },
+    {
+      "accepted": true,
+      "calls": 2,
+      "case": "context",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": true,
+      "calls": 3,
+      "case": "retired",
+      "expected_files": 4,
+      "outputs": 3,
+      "requests": 4,
+      "statuses": [
+        "completed",
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise",
+        "revise"
+      ]
+    },
+    {
+      "accepted": true,
+      "calls": 2,
+      "case": "marker",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "duplicate",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "blank",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "wrong",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "denied",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "stale",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "other_file",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "malformed",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "raw",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "overshoot",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "unbound",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "gap",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    },
+    {
+      "accepted": false,
+      "calls": 2,
+      "case": "multifile",
+      "expected_files": 4,
+      "outputs": 2,
+      "requests": 3,
+      "statuses": [
+        "completed",
+        "error"
+      ],
+      "tools": [
+        "read",
+        "revise"
+      ]
+    }
+  ],
+  "executable": "c9590fb67689521185e5f7d640c34ac40a7bde4a4cd5bc11aefb5c73d78e2edc",
+  "read_cases": [
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 0,
+      "matching_text": 2,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "completed",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "basic"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 0,
+      "matching_text": 2,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "completed",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "range"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 0,
+      "matching_text": 2,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "completed",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "repeated"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 0,
+      "matching_text": 2,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "completed",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "blank"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 1,
+      "matching_text": 1,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "error",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "mixed"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 1,
+      "matching_text": 1,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "error",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "missing"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "error"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 2,
+      "matching_text": 0,
+      "native": {
+        "calls": 2,
+        "case": "native",
+        "outputs": 2,
+        "requests": 2,
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "tools": [
+          "read",
+          "read"
+        ]
+      },
+      "pair": "denied"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "completed"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "matching_errors": 0,
+      "matching_text": 12,
+      "native": {
+        "calls": 12,
+        "case": "native",
+        "outputs": 12,
+        "requests": 2,
+        "statuses": [
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "tools": [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ]
+      },
+      "pair": "twelve"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "error"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "pair": "escape"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "error"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "pair": "no_shell"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "error"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "pair": "bad_size"
+    },
+    {
+      "group": {
+        "calls": 1,
+        "case": "reads",
+        "outputs": 1,
+        "requests": 2,
+        "statuses": [
+          "error"
+        ],
+        "tools": [
+          "reads"
+        ]
+      },
+      "pair": "zero"
+    }
+  ]
+}

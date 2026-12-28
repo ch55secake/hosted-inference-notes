@@ -1,0 +1,11 @@
+{
+  "info":{"id":"fiction"},
+  "messages":[
+    {"id":"m1","type":"assistant","time":{"created":100,"firstToken":110,"streamed":2350,"completed":2400},
+     "content":[{"type":"tool","name":"patch","time":{"created":150,"ran":2340,"completed":2352},"state":{"status":"completed"}}]},
+    {"id":"m2","type":"assistant","time":{"created":2401,"firstToken":2450,"streamed":3300,"completed":4200},
+     "content":[{"type":"tool","name":"read","time":{"created":2500,"ran":2800,"completed":2820},"state":{"status":"completed"}},
+                {"type":"tool","name":"shell","time":{"created":2900,"ran":3200,"completed":4100},"state":{"status":"completed"}}]},
+    {"id":"m3","type":"assistant","time":{"created":4210,"firstToken":4300,"streamed":4500,"completed":4501},"content":[]}
+  ]
+}

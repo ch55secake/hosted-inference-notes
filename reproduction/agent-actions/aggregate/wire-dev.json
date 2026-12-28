@@ -1,0 +1,189 @@
+{
+  "dev": {
+    "distribution": {
+      "file.dictionary.independent": {
+        "equal": 0.48169152,
+        "pooled": 0.56850593,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.dictionary.stream3": {
+        "equal": -0.02194756,
+        "pooled": 0.05981417,
+        "positive": 5,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.repeat.independent": {
+        "equal": 0.37748869,
+        "pooled": 0.43730456,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.repeat_stream3.stream3": {
+        "equal": 0.07865994,
+        "pooled": 0.15145109,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.stream3.independent": {
+        "equal": 0.49767599,
+        "pooled": 0.54105449,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.stream9.stream3": {
+        "equal": 0.12889972,
+        "pooled": 0.15037408,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.dictionary.independent": {
+        "equal": 0.11279529,
+        "pooled": 0.16372002,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.dictionary.stream3": {
+        "equal": -0.25777145,
+        "pooled": -0.35630655,
+        "positive": 0,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.repeat.independent": {
+        "equal": 0.00974898,
+        "pooled": 0.02151724,
+        "positive": 6,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.repeat_stream3.stream3": {
+        "equal": 8.441e-05,
+        "pooled": 0.00241187,
+        "positive": 4,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.stream3.independent": {
+        "equal": 0.28276239,
+        "pooled": 0.38341374,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.stream9.stream3": {
+        "equal": 0.10158896,
+        "pooled": 0.12230918,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.dictionary.independent": {
+        "equal": 0.11520391,
+        "pooled": 0.16346818,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.dictionary.stream3": {
+        "equal": -0.25758439,
+        "pooled": -0.34317614,
+        "positive": 0,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.repeat.independent": {
+        "equal": 0.0094418,
+        "pooled": 0.0209181,
+        "positive": 6,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.repeat_stream3.stream3": {
+        "equal": 0.00043931,
+        "pooled": 0.00120658,
+        "positive": 15,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.stream3.independent": {
+        "equal": 0.28719614,
+        "pooled": 0.37719871,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.stream9.stream3": {
+        "equal": 0.08761719,
+        "pooled": 0.10701025,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      }
+    },
+    "totals": {
+      "file": {
+        "backref": 291,
+        "dictionary": 4790810,
+        "dictionary_with_key": 4827418,
+        "equal": 853,
+        "equal_bytes": 18251186,
+        "framed": 41107661,
+        "has_prior": 1144,
+        "independent": 11102841,
+        "items": 2300,
+        "plain": 41098461,
+        "repeat": 6247518,
+        "repeat_stream3": 4323865,
+        "stream3": 5095599,
+        "stream9": 4329353,
+        "streams": 21,
+        "zstd3": 11100549
+      },
+      "page": {
+        "backref": 1179,
+        "dictionary": 2287628,
+        "dictionary_with_key": 2327148,
+        "equal": 46,
+        "equal_bytes": 164192,
+        "framed": 7846890,
+        "has_prior": 1235,
+        "independent": 2735481,
+        "items": 2300,
+        "plain": 7837690,
+        "repeat": 2676621,
+        "repeat_stream3": 1682592,
+        "stream3": 1686660,
+        "stream9": 1480366,
+        "streams": 21,
+        "zstd3": 2733213
+      },
+      "rendered": {
+        "backref": 1188,
+        "dictionary": 2909932,
+        "dictionary_with_key": 2949452,
+        "equal": 46,
+        "equal_bytes": 185558,
+        "framed": 9045042,
+        "has_prior": 1235,
+        "independent": 3478567,
+        "items": 2300,
+        "plain": 9035842,
+        "repeat": 3405802,
+        "repeat_stream3": 2163842,
+        "stream3": 2166456,
+        "stream9": 1934623,
+        "streams": 21,
+        "zstd3": 3476269
+      }
+    }
+  },
+  "zstd": "1.6.0"
+}

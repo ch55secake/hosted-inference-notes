@@ -1,0 +1,82 @@
+{
+  "dev": {
+    "file": {
+      "items": 2300,
+      "repeat_stream9": 3701210,
+      "stream9": 4329353,
+      "streams": 21
+    },
+    "page": {
+      "items": 2300,
+      "repeat_stream9": 1477587,
+      "stream9": 1480366,
+      "streams": 21
+    },
+    "rendered": {
+      "items": 2300,
+      "repeat_stream9": 1932009,
+      "stream9": 1934623,
+      "streams": 21
+    }
+  },
+  "later": {
+    "file": {
+      "items": 4704,
+      "repeat_stream9": 6625694,
+      "stream9": 8977404,
+      "streams": 26
+    },
+    "page": {
+      "items": 4704,
+      "repeat_stream9": 2972668,
+      "stream9": 2977970,
+      "streams": 26
+    },
+    "rendered": {
+      "items": 4704,
+      "repeat_stream9": 4067488,
+      "stream9": 4075719,
+      "streams": 26
+    }
+  },
+  "other": {
+    "file": {
+      "items": 2284,
+      "repeat_stream9": 1211162,
+      "stream9": 1955112,
+      "streams": 20
+    },
+    "page": {
+      "items": 2284,
+      "repeat_stream9": 925665,
+      "stream9": 944205,
+      "streams": 20
+    },
+    "rendered": {
+      "items": 2284,
+      "repeat_stream9": 1247785,
+      "stream9": 1276598,
+      "streams": 20
+    }
+  },
+  "reserved": {
+    "file": {
+      "items": 6988,
+      "repeat_stream9": 7836856,
+      "stream9": 10932516,
+      "streams": 46
+    },
+    "page": {
+      "items": 6988,
+      "repeat_stream9": 3898333,
+      "stream9": 3922175,
+      "streams": 46
+    },
+    "rendered": {
+      "items": 6988,
+      "repeat_stream9": 5315273,
+      "stream9": 5352317,
+      "streams": 46
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "archived": 54,
+  "child_or_fork": 185,
+  "counts_by_partition": {
+    "dev": 25,
+    "later": 26,
+    "other": 21
+  },
+  "dev_updated_after_first_later_start": 7,
+  "distinct_links": 411,
+  "empty": 7,
+  "included": 72,
+  "linked_with_repeats": 423,
+  "matched_v2": 390,
+  "mixed_including_target": 6,
+  "other_model": 84,
+  "outside_frame": 36,
+  "projects": 14,
+  "unmatched_v2": 21,
+  "versions": {
+    "2.5.1": 72
+  },
+  "worktrees": 47
+}

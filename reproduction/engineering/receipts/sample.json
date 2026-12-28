@@ -1,0 +1,11 @@
+{
+  "record": {
+    "file": "example.txt",
+    "status": "modified",
+    "additions": 1,
+    "deletions": 1,
+    "patch": "Index: example.txt\n===================================================================\n--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n-start\n+wait\n done\n"
+  },
+  "before": "    start\n    done\n",
+  "after": "    wait\n    done\n"
+}

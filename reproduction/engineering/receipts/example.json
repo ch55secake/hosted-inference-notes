@@ -1,0 +1,46 @@
+{
+  "packets": [
+    {
+      "v": 1,
+      "before": "00e74d9b1eb6991c62234b8cc2226a9835a4ffbae6dc281f3c2a7c114dca74de",
+      "after": "420366e63fdd5650bbf76366a2c443731dcf186454289b06d35fec7593466318",
+      "record": {
+        "file": "example.txt",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "patch": "Index: example.txt\n===================================================================\n--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n-start\n+wait\n done\n"
+      },
+      "restore": 4
+    },
+    {
+      "v": 1,
+      "before": "717a20f4dbefb0e11c191cbaa4025d110143ed6c5344203de74be0f9da4779ee",
+      "after": "53cb81ae85ad8ebd32c07814247522201fa94b8c82befe6d8b45e696d1ab23d1",
+      "record": {
+        "file": "example.txt",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "patch": "Index: example.txt\n===================================================================\n--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n-outside\n+update\n done\n"
+      },
+      "restore": 4
+    },
+    {
+      "v": 1,
+      "before": "420366e63fdd5650bbf76366a2c443731dcf186454289b06d35fec7593466318",
+      "after": "185c599e495eab36b1d36dfbd78987a1d76abc61b595461ddc36b5c8caf93535",
+      "record": {
+        "file": "example.txt",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "patch": "Index: example.txt\n===================================================================\n--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n-wait\n+end\n done\n"
+      },
+      "restore": 4
+    }
+  ],
+  "anchors": [
+    "    end\n    done\n"
+  ]
+}

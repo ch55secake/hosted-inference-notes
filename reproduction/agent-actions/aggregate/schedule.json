@@ -1,0 +1,60 @@
+{
+  "args": {
+    "calls": 230,
+    "changed_exit": 13,
+    "comparable_exit": 151,
+    "decisions": 213,
+    "early_ms": 340000,
+    "matched_text": 26,
+    "positive": 96,
+    "service_ms": 2931671,
+    "upper_ms": 2520198
+  },
+  "check": {
+    "calls": 658,
+    "decisions": 609,
+    "early_ms": 1004861,
+    "positive": 253,
+    "service_ms": 9662422,
+    "upper_ms": 8630611
+  },
+  "primary": {
+    "calls": 4,
+    "changed_exit": 0,
+    "comparable_exit": 4,
+    "decisions": 4,
+    "early_ms": 5280,
+    "matched_text": 1,
+    "positive": 1,
+    "service_ms": 30488,
+    "upper_ms": 5398
+  },
+  "same_reply": {
+    "calls": 1,
+    "changed_exit": 0,
+    "comparable_exit": 1,
+    "decisions": 1,
+    "early_ms": 0,
+    "matched_text": 1,
+    "positive": 0,
+    "service_ms": 70,
+    "upper_ms": 0
+  },
+  "same_snapshot": {
+    "calls": 17,
+    "changed_exit": 2,
+    "comparable_exit": 7,
+    "decisions": 17,
+    "early_ms": 30222,
+    "matched_text": 1,
+    "positive": 4,
+    "service_ms": 501206,
+    "upper_ms": 475469
+  },
+  "scope": {
+    "fit": 10895,
+    "message_ms": 280292307,
+    "steps": 11077,
+    "timed": 11068
+  }
+}

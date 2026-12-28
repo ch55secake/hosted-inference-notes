@@ -1,0 +1,6226 @@
+{
+  "draws": 20000,
+  "families": {
+    "existing": {
+      "attached": {
+        "additional": 0,
+        "adoption": {
+          "attached": 3,
+          "choice": 0,
+          "errors": 1,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 0,
+          "plain": 3,
+          "post_work": 0,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 3,
+        "assistant": 13,
+        "attached": 3,
+        "behavior": 3,
+        "behavior_only": 0,
+        "cached": 72564,
+        "changed": 4,
+        "checks": 3,
+        "checks_s": 0.166847875,
+        "choice": 0,
+        "claimed": 3,
+        "claims": {
+          "pass": 3
+        },
+        "complete": 3,
+        "context_total": 116044,
+        "current_pass": 3,
+        "elapsed_s": 127.139491,
+        "errors": 1,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 6,
+        "grep": 7,
+        "hits": 3,
+        "including_setup": 127.146789543,
+        "input": 43480,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 43.379830333,
+            "seconds": 130.139491
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 57.379830333,
+            "seconds": 172.139491
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 72.379830333,
+            "seconds": 217.139491
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 47.379830333,
+            "seconds": 142.139491
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 102.379830333,
+            "seconds": 307.139491
+          }
+        },
+        "latest": 3,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 3,
+        "medians": {
+          "assistant": 4,
+          "checks": 1,
+          "elapsed_s": 43.974199,
+          "input": 15568,
+          "output": 952,
+          "post_patch": 1,
+          "tools": 7
+        },
+        "multi": 0,
+        "n": 3,
+        "out_total": 4575,
+        "output": 2735,
+        "passed": 48,
+        "per_pass": {
+          "assistant": 4.333333333,
+          "cached": 24188.0,
+          "checks": 1.0,
+          "context_total": 38681.333333333,
+          "elapsed_s": 42.379830333,
+          "including_setup": 42.382263181,
+          "input": 14493.333333333,
+          "manual_calls": 0.0,
+          "out_total": 1525.0,
+          "output": 911.666666667,
+          "post_patch": 1.0,
+          "post_work": 0.0,
+          "reasoning": 613.333333333,
+          "session_s": 42.286725333,
+          "tool_bytes": 40457.666666667,
+          "tools": 8.666666667,
+          "tools_patched": 1.0
+        },
+        "plain": 3,
+        "post_patch": 3,
+        "post_work": 0,
+        "public": 3,
+        "public_hidden_fail": 0,
+        "read": 10,
+        "reasoning": 1840,
+        "session_s": 126.860176,
+        "setup_s": 0.007298543,
+        "stages": 3,
+        "stale": 0,
+        "static_s": 0.128197,
+        "steps": 13,
+        "success": 3,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 121373,
+        "tools": 26,
+        "tools_patched": 3,
+        "total": 48,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.151118,
+        "write_cache": 0
+      },
+      "choice": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 3,
+          "errors": 1,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 0,
+          "plain": 0,
+          "post_work": 0,
+          "stale": 0
+        },
+        "alias": 3,
+        "ambiguous": 0,
+        "approved": 3,
+        "assistant": 13,
+        "attached": 0,
+        "behavior": 3,
+        "behavior_only": 0,
+        "cached": 68602,
+        "changed": 4,
+        "checks": 3,
+        "checks_s": 0.171762709,
+        "choice": 3,
+        "claimed": 3,
+        "claims": {
+          "pass": 3
+        },
+        "complete": 3,
+        "context_total": 111243,
+        "current_pass": 3,
+        "elapsed_s": 135.589384,
+        "errors": 1,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 7,
+        "grep": 6,
+        "hits": 3,
+        "including_setup": 135.598629332,
+        "input": 42641,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 46.196461333,
+            "seconds": 138.589384
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 60.196461333,
+            "seconds": 180.589384
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 75.196461333,
+            "seconds": 225.589384
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 50.196461333,
+            "seconds": 150.589384
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 105.196461333,
+            "seconds": 315.589384
+          }
+        },
+        "latest": 3,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 3,
+        "medians": {
+          "assistant": 4,
+          "checks": 1,
+          "elapsed_s": 45.955817,
+          "input": 15564,
+          "output": 894,
+          "post_patch": 1,
+          "tools": 6
+        },
+        "multi": 0,
+        "n": 3,
+        "out_total": 4965,
+        "output": 2474,
+        "passed": 48,
+        "per_pass": {
+          "assistant": 4.333333333,
+          "cached": 22867.333333333,
+          "checks": 1.0,
+          "context_total": 37081.0,
+          "elapsed_s": 45.196461333,
+          "including_setup": 45.199543111,
+          "input": 14213.666666667,
+          "manual_calls": 0.0,
+          "out_total": 1655.0,
+          "output": 824.666666667,
+          "post_patch": 1.0,
+          "post_work": 0.0,
+          "reasoning": 830.333333333,
+          "session_s": 45.102034,
+          "tool_bytes": 38925.333333333,
+          "tools": 8.0,
+          "tools_patched": 1.0
+        },
+        "plain": 0,
+        "post_patch": 3,
+        "post_work": 0,
+        "public": 3,
+        "public_hidden_fail": 0,
+        "read": 8,
+        "reasoning": 2491,
+        "session_s": 135.306102,
+        "setup_s": 0.009245332,
+        "stages": 3,
+        "stale": 0,
+        "static_s": 0.126618,
+        "steps": 13,
+        "success": 3,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 116776,
+        "tools": 24,
+        "tools_patched": 3,
+        "total": 48,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.156664,
+        "write_cache": 0
+      },
+      "manual": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 3,
+          "multi": 0,
+          "plain": 3,
+          "post_work": 3,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 3,
+        "assistant": 16,
+        "attached": 0,
+        "behavior": 3,
+        "behavior_only": 0,
+        "cached": 113599,
+        "changed": 4,
+        "checks": 3,
+        "checks_s": 0.214165626,
+        "choice": 0,
+        "claimed": 3,
+        "claims": {
+          "pass": 3
+        },
+        "complete": 3,
+        "context_total": 156866,
+        "current_pass": 3,
+        "elapsed_s": 125.882467,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 5,
+        "grep": 7,
+        "hits": 3,
+        "including_setup": 125.889804916,
+        "input": 43267,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 42.960822333,
+            "seconds": 128.882467
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 56.960822333,
+            "seconds": 170.882467
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 71.960822333,
+            "seconds": 215.882467
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 46.960822333,
+            "seconds": 140.882467
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 101.960822333,
+            "seconds": 305.882467
+          }
+        },
+        "latest": 3,
+        "manual": 3,
+        "manual_calls": 3,
+        "matched": 3,
+        "medians": {
+          "assistant": 5,
+          "checks": 1,
+          "elapsed_s": 44.237859,
+          "input": 16238,
+          "output": 928,
+          "post_patch": 2,
+          "tools": 8
+        },
+        "multi": 0,
+        "n": 3,
+        "out_total": 3919,
+        "output": 2477,
+        "passed": 48,
+        "per_pass": {
+          "assistant": 5.333333333,
+          "cached": 37866.333333333,
+          "checks": 1.0,
+          "context_total": 52288.666666667,
+          "elapsed_s": 41.960822333,
+          "including_setup": 41.963268305,
+          "input": 14422.333333333,
+          "manual_calls": 1.0,
+          "out_total": 1306.333333333,
+          "output": 825.666666667,
+          "post_patch": 2.0,
+          "post_work": 1.0,
+          "reasoning": 480.666666667,
+          "session_s": 41.868687667,
+          "tool_bytes": 40863.333333333,
+          "tools": 9.0,
+          "tools_patched": 1.0
+        },
+        "plain": 3,
+        "post_patch": 6,
+        "post_work": 3,
+        "public": 3,
+        "public_hidden_fail": 0,
+        "read": 9,
+        "reasoning": 1442,
+        "session_s": 125.606063,
+        "setup_s": 0.007337916,
+        "stages": 3,
+        "stale": 0,
+        "static_s": 0.12659,
+        "steps": 16,
+        "success": 3,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 122590,
+        "tools": 27,
+        "tools_patched": 3,
+        "total": 48,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.149814,
+        "write_cache": 0
+      }
+    },
+    "new": {
+      "attached": {
+        "additional": 1,
+        "adoption": {
+          "attached": 3,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 1,
+          "plain": 3,
+          "post_work": 1,
+          "stale": 1
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 3,
+        "assistant": 17,
+        "attached": 4,
+        "behavior": 3,
+        "behavior_only": 0,
+        "cached": 130437,
+        "changed": 6,
+        "checks": 4,
+        "checks_s": 0.250688044,
+        "choice": 0,
+        "claimed": 3,
+        "claims": {
+          "pass": 3
+        },
+        "complete": 3,
+        "context_total": 175437,
+        "current_pass": 3,
+        "elapsed_s": 147.481517,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 7,
+        "grep": 8,
+        "hits": 4,
+        "including_setup": 147.491467708,
+        "input": 45000,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 50.493839,
+            "seconds": 151.481517
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 69.160505667,
+            "seconds": 207.481517
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 89.160505667,
+            "seconds": 267.481517
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 55.827172333,
+            "seconds": 167.481517
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 129.160505667,
+            "seconds": 387.481517
+          }
+        },
+        "latest": 3,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 4,
+        "medians": {
+          "assistant": 6,
+          "checks": 1,
+          "elapsed_s": 53.33958,
+          "input": 13929,
+          "output": 1098,
+          "post_patch": 1,
+          "tools": 13
+        },
+        "multi": 1,
+        "n": 3,
+        "out_total": 4596,
+        "output": 3371,
+        "passed": 48,
+        "per_pass": {
+          "assistant": 5.666666667,
+          "cached": 43479.0,
+          "checks": 1.333333333,
+          "context_total": 58479.0,
+          "elapsed_s": 49.160505667,
+          "including_setup": 49.163822569,
+          "input": 15000.0,
+          "manual_calls": 0.0,
+          "out_total": 1532.0,
+          "output": 1123.666666667,
+          "post_patch": 1.333333333,
+          "post_work": 0.333333333,
+          "reasoning": 408.333333333,
+          "session_s": 49.064424333,
+          "tool_bytes": 38826.333333333,
+          "tools": 13.333333333,
+          "tools_patched": 1.333333333
+        },
+        "plain": 4,
+        "post_patch": 4,
+        "post_work": 1,
+        "public": 3,
+        "public_hidden_fail": 0,
+        "read": 21,
+        "reasoning": 1225,
+        "session_s": 147.193273,
+        "setup_s": 0.009950708,
+        "stages": 4,
+        "stale": 1,
+        "static_s": 0.124091,
+        "steps": 17,
+        "success": 3,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 116479,
+        "tools": 40,
+        "tools_patched": 4,
+        "total": 48,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.164153,
+        "write_cache": 0
+      },
+      "choice": {
+        "additional": 1,
+        "adoption": {
+          "attached": 0,
+          "choice": 3,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 1,
+          "plain": 0,
+          "post_work": 1,
+          "stale": 1
+        },
+        "alias": 4,
+        "ambiguous": 0,
+        "approved": 3,
+        "assistant": 18,
+        "attached": 0,
+        "behavior": 3,
+        "behavior_only": 0,
+        "cached": 151438,
+        "changed": 6,
+        "checks": 4,
+        "checks_s": 0.259252958,
+        "choice": 4,
+        "claimed": 3,
+        "claims": {
+          "pass": 3
+        },
+        "complete": 3,
+        "context_total": 201630,
+        "current_pass": 3,
+        "elapsed_s": 183.479038,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 5,
+        "grep": 8,
+        "hits": 4,
+        "including_setup": 183.488300457,
+        "input": 50192,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 62.493012667,
+            "seconds": 187.479038
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 81.159679333,
+            "seconds": 243.479038
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 101.159679333,
+            "seconds": 303.479038
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 67.826346,
+            "seconds": 203.479038
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 141.159679333,
+            "seconds": 423.479038
+          }
+        },
+        "latest": 3,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 4,
+        "medians": {
+          "assistant": 6,
+          "checks": 1,
+          "elapsed_s": 52.122918,
+          "input": 15904,
+          "output": 1305,
+          "post_patch": 1,
+          "tools": 12
+        },
+        "multi": 1,
+        "n": 3,
+        "out_total": 5857,
+        "output": 3835,
+        "passed": 48,
+        "per_pass": {
+          "assistant": 6.0,
+          "cached": 50479.333333333,
+          "checks": 1.333333333,
+          "context_total": 67210.0,
+          "elapsed_s": 61.159679333,
+          "including_setup": 61.162766819,
+          "input": 16730.666666667,
+          "manual_calls": 0.0,
+          "out_total": 1952.333333333,
+          "output": 1278.333333333,
+          "post_patch": 1.333333333,
+          "post_work": 0.333333333,
+          "reasoning": 674.0,
+          "session_s": 61.064364667,
+          "tool_bytes": 43420.666666667,
+          "tools": 13.0,
+          "tools_patched": 1.333333333
+        },
+        "plain": 0,
+        "post_patch": 4,
+        "post_work": 1,
+        "public": 3,
+        "public_hidden_fail": 0,
+        "read": 22,
+        "reasoning": 2022,
+        "session_s": 183.193094,
+        "setup_s": 0.009262457,
+        "stages": 4,
+        "stale": 1,
+        "static_s": 0.123581,
+        "steps": 18,
+        "success": 3,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 130262,
+        "tools": 39,
+        "tools_patched": 4,
+        "total": 48,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.162363,
+        "write_cache": 0
+      },
+      "manual": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 3,
+          "multi": 0,
+          "plain": 3,
+          "post_work": 3,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 3,
+        "assistant": 18,
+        "attached": 0,
+        "behavior": 3,
+        "behavior_only": 0,
+        "cached": 150114,
+        "changed": 6,
+        "checks": 3,
+        "checks_s": 0.17445125,
+        "choice": 0,
+        "claimed": 3,
+        "claims": {
+          "pass": 3
+        },
+        "complete": 3,
+        "context_total": 201374,
+        "current_pass": 3,
+        "elapsed_s": 149.108863,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 6,
+        "grep": 6,
+        "hits": 3,
+        "including_setup": 149.117713667,
+        "input": 51260,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 50.702954333,
+            "seconds": 152.108863
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 64.702954333,
+            "seconds": 194.108863
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 79.702954333,
+            "seconds": 239.108863
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 54.702954333,
+            "seconds": 164.108863
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 109.702954333,
+            "seconds": 329.108863
+          }
+        },
+        "latest": 3,
+        "manual": 3,
+        "manual_calls": 3,
+        "matched": 3,
+        "medians": {
+          "assistant": 6,
+          "checks": 1,
+          "elapsed_s": 47.332706,
+          "input": 16384,
+          "output": 1032,
+          "post_patch": 2,
+          "tools": 13
+        },
+        "multi": 0,
+        "n": 3,
+        "out_total": 4659,
+        "output": 3299,
+        "passed": 48,
+        "per_pass": {
+          "assistant": 6.0,
+          "cached": 50038.0,
+          "checks": 1.0,
+          "context_total": 67124.666666667,
+          "elapsed_s": 49.702954333,
+          "including_setup": 49.705904556,
+          "input": 17086.666666667,
+          "manual_calls": 1.0,
+          "out_total": 1553.0,
+          "output": 1099.666666667,
+          "post_patch": 2.0,
+          "post_work": 1.0,
+          "reasoning": 453.333333333,
+          "session_s": 49.606751667,
+          "tool_bytes": 46941.0,
+          "tools": 13.666666667,
+          "tools_patched": 1.0
+        },
+        "plain": 3,
+        "post_patch": 6,
+        "post_work": 3,
+        "public": 3,
+        "public_hidden_fail": 0,
+        "read": 23,
+        "reasoning": 1360,
+        "session_s": 148.820255,
+        "setup_s": 0.008850667,
+        "stages": 3,
+        "stale": 0,
+        "static_s": 0.128518,
+        "steps": 18,
+        "success": 3,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 140823,
+        "tools": 41,
+        "tools_patched": 3,
+        "total": 48,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.16009,
+        "write_cache": 0
+      }
+    }
+  },
+  "pairs": {
+    "attached_vs_choice": {
+      "assistant": {
+        "both": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "change": -0.032258065,
+        "delta": -0.166666667,
+        "interval": [
+          -0.176470588,
+          0.096774194
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.076923077,
+          0.04
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "valid": 20000
+      },
+      "cached": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.077435921,
+        "delta": -2839.833333333,
+        "interval": [
+          -0.337869735,
+          0.155872375
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.138778667,
+          0.04364115
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "checks": {
+        "both": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "change": 0.0,
+        "delta": 0.0,
+        "interval": [
+          -0.333333333,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.166666667,
+          0.2
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "valid": 20000
+      },
+      "consistent": false,
+      "context_total": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.06837279,
+        "delta": -3565.333333333,
+        "interval": [
+          -0.254419805,
+          0.089751843
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.107397449,
+          0.017835803
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "direction": true,
+      "elapsed_s": {
+        "both": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "change": -0.139303707,
+        "delta": -7.407902333,
+        "interval": [
+          -0.262734017,
+          0.038529745
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.183376686,
+          -0.089687845
+        ],
+        "sign": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "extra_s_at_equality": null,
+      "families": {
+        "existing": {
+          "assistant": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "cached": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.057753418,
+            "delta": 1320.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.013150406,
+              0.092034953
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "checks": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "consistent": false,
+          "context_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.043157772,
+            "delta": 1600.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.017745754,
+              0.069881548
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "direction": false,
+          "elapsed_s": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.062319724,
+            "delta": -2.816631,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.137661336,
+              0.091767097
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "extra_s_at_equality": null,
+          "including_setup": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.062329832,
+            "delta": -2.81727993,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.137658818,
+              0.091732456
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "input": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.019675899,
+            "delta": 279.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.0240098,
+              0.042444016
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "manual_calls": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": null,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 0,
+            "omit": null,
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "out_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.078549849,
+            "delta": -130.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.172817955,
+              0.116242661
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "output": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.105497171,
+            "delta": 87.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.026795284,
+              0.187083888
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_patch": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "post_work": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": null,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 0,
+            "omit": null,
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "quality": {
+            "delta": 0.0,
+            "gained": [],
+            "interval": null,
+            "lost": [],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            }
+          },
+          "reasoning": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.261340827,
+            "delta": -217.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.356951154,
+              0.108717949
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "session_s": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.06242088,
+            "delta": -2.815308667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.13787614,
+              0.092081902
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tool_bytes": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.039365966,
+            "delta": 1532.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.006182017,
+              0.076990015
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools": {
+            "both": {
+              "fewer": 0,
+              "more": 2,
+              "p": 0.5,
+              "ties": 1
+            },
+            "change": 0.083333333,
+            "delta": 0.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.055555556,
+              0.111111111
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 2,
+              "p": 0.5,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "tools_patched": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          }
+        },
+        "new": {
+          "assistant": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": -0.055555556,
+            "delta": -0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.153846154,
+              0.083333333
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "cached": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.138677214,
+            "delta": -7000.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.252174132,
+              0.034772731
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "checks": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.333333333,
+              0.5
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "consistent": false,
+          "context_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.129906264,
+            "delta": -8731.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.216729988,
+              -0.001503543
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "direction": true,
+          "elapsed_s": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.196194189,
+            "delta": -11.999173667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.304619221,
+              -0.126714615
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "extra_s_at_equality": null,
+          "including_setup": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.196180534,
+            "delta": -11.99894425,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.304597684,
+              -0.126714354
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "input": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.10344278,
+            "delta": -1730.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.110030145,
+              -0.093822912
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "manual_calls": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": null,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 0,
+            "omit": null,
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "out_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.215297934,
+            "delta": -420.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.319062425,
+              -0.101163542
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "output": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.120990874,
+            "delta": -154.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.198023715,
+              -0.06499383
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_patch": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.333333333,
+              0.5
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "post_work": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 2,
+            "omit": [
+              -1.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "quality": {
+            "delta": 0.0,
+            "gained": [],
+            "interval": null,
+            "lost": [],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            }
+          },
+          "reasoning": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.394164194,
+            "delta": -265.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.504542701,
+              -0.233785822
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "session_s": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.196512981,
+            "delta": -11.999940333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.305066508,
+              -0.126982147
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tool_bytes": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.105809829,
+            "delta": -4594.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.12716881,
+              -0.076189581
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.025641026,
+            "delta": 0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.086956522,
+              0.185185185
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools_patched": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.333333333,
+              0.5
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          }
+        }
+      },
+      "including_setup": {
+        "both": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "change": -0.139299571,
+        "delta": -7.40811209,
+        "interval": [
+          -0.262723065,
+          0.038509356
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.183369617,
+          -0.089693454
+        ],
+        "sign": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "input": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.046890653,
+        "delta": -725.5,
+        "interval": [
+          -0.101828877,
+          0.017467113
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.077394821,
+          -0.03091162
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "manual_calls": {
+        "both": {
+          "fewer": 0,
+          "more": 0,
+          "p": 1,
+          "ties": 6
+        },
+        "change": null,
+        "delta": 0.0,
+        "interval": null,
+        "omissions": 0,
+        "omit": null,
+        "sign": {
+          "fewer": 0,
+          "more": 0,
+          "p": 1,
+          "ties": 6
+        },
+        "valid": 0
+      },
+      "out_total": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.152559601,
+        "delta": -275.166666667,
+        "interval": [
+          -0.280351708,
+          0.043478261
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.19803385,
+          -0.087231666
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "output": {
+        "both": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "change": -0.032176256,
+        "delta": -33.833333333,
+        "interval": [
+          -0.145128054,
+          0.113288208
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.072618839,
+          0.020998981
+        ],
+        "sign": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "post_patch": {
+        "both": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "change": 0.0,
+        "delta": 0.0,
+        "interval": [
+          -0.333333333,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.166666667,
+          0.2
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "valid": 20000
+      },
+      "post_work": {
+        "both": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "change": 0.0,
+        "delta": 0.0,
+        "interval": [
+          -1.0,
+          2.0
+        ],
+        "omissions": 5,
+        "omit": [
+          -1.0,
+          0.0
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "valid": 13249
+      },
+      "quality": {
+        "delta": 0.0,
+        "gained": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lost": [],
+        "sign": {
+          "fewer": 0,
+          "more": 0,
+          "p": 1,
+          "ties": 6
+        }
+      },
+      "reasoning": {
+        "both": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "change": -0.320850875,
+        "delta": -241.333333333,
+        "interval": [
+          -0.468013468,
+          0.033531409
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.376319176,
+          -0.230563897
+        ],
+        "sign": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "screen": false,
+      "session_s": {
+        "both": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "change": -0.139547439,
+        "delta": -7.4076245,
+        "interval": [
+          -0.263182267,
+          0.038605545
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.183696982,
+          -0.089863198
+        ],
+        "sign": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tool_bytes": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.037184563,
+        "delta": -1531.0,
+        "interval": [
+          -0.107612201,
+          0.038144554
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.073023378,
+          -0.009364539
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tools": {
+        "both": {
+          "fewer": 1,
+          "more": 4,
+          "p": 0.375,
+          "ties": 1
+        },
+        "change": 0.047619048,
+        "delta": 0.5,
+        "interval": [
+          -0.138461538,
+          0.168831169
+        ],
+        "omissions": 6,
+        "omit": [
+          0.0,
+          0.137254902
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 4,
+          "p": 0.375,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "tools_patched": {
+        "both": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "change": 0.0,
+        "delta": 0.0,
+        "interval": [
+          -0.333333333,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.166666667,
+          0.2
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 1,
+          "p": 1,
+          "ties": 4
+        },
+        "valid": 20000
+      }
+    },
+    "attached_vs_manual": {
+      "assistant": {
+        "both": {
+          "fewer": 4,
+          "more": 1,
+          "p": 0.375,
+          "ties": 1
+        },
+        "change": -0.117647059,
+        "delta": -0.666666667,
+        "interval": [
+          -0.242424242,
+          0.028571429
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.178571429,
+          -0.071428571
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 1,
+          "p": 0.375,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "cached": {
+        "both": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "change": -0.230219974,
+        "delta": -10118.666666667,
+        "interval": [
+          -0.464426296,
+          0.040550736
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.372556968,
+          -0.159123254
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "checks": {
+        "both": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "change": 0.166666667,
+        "delta": 0.166666667,
+        "interval": [
+          0.0,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          0.0,
+          0.2
+        ],
+        "sign": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "valid": 20000
+      },
+      "consistent": true,
+      "context_total": {
+        "both": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "change": -0.186352724,
+        "delta": -11126.5,
+        "interval": [
+          -0.365278975,
+          0.039022818
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.29992947,
+          -0.131058524
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "direction": true,
+      "elapsed_s": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.001346668,
+        "delta": -0.061720333,
+        "interval": [
+          -0.112813368,
+          0.139222902
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.057095926,
+          0.036499986
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "extra_s_at_equality": 0.370321997,
+      "families": {
+        "existing": {
+          "assistant": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.1875,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.2,
+              -0.181818182
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "cached": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.361226771,
+            "delta": -13678.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.424729775,
+              -0.326487884
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "checks": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "consistent": true,
+          "context_total": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.26023485,
+            "delta": -13607.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.311491691,
+              -0.233506379
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "direction": true,
+          "elapsed_s": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.009985696,
+            "delta": 0.419008,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.050665134,
+              0.078524985
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "extra_s_at_equality": null,
+          "including_setup": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.009984801,
+            "delta": 0.418994876,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.050663128,
+              0.078516519
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "input": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.00492292,
+            "delta": 71.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.055144879,
+              0.032668615
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "manual_calls": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -1.0,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -1.0
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "out_total": {
+            "both": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": 0.16738964,
+            "delta": 218.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.122884225,
+              0.217242851
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "output": {
+            "both": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": 0.104158256,
+            "delta": 86.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.032327586,
+              0.151065203
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_patch": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.5,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.5,
+              -0.5
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_work": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -1.0,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -1.0
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "quality": {
+            "delta": 0.0,
+            "gained": [],
+            "interval": null,
+            "lost": [],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            }
+          },
+          "reasoning": {
+            "both": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": 0.276005548,
+            "delta": 132.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.20766129,
+              0.361460957
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "session_s": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.009984494,
+            "delta": 0.418037667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.050787973,
+              0.0786478
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tool_bytes": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.0099274,
+            "delta": -405.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.092870102,
+              0.029653967
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.037037037,
+            "delta": -0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.1875,
+              0.052631579
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools_patched": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          }
+        },
+        "new": {
+          "assistant": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": -0.055555556,
+            "delta": -0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.166666667,
+              0.083333333
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "cached": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.131080379,
+            "delta": -6559.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.385953226,
+              0.05537441
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "checks": {
+            "both": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "change": 0.333333333,
+            "delta": 0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.5
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "valid": 0
+          },
+          "consistent": false,
+          "context_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.128800143,
+            "delta": -8645.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.347478141,
+              0.009607575
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "direction": true,
+          "elapsed_s": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.010913811,
+            "delta": -0.542448667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.140066244,
+              0.067960753
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "extra_s_at_equality": 1.627346003,
+          "including_setup": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.010905787,
+            "delta": -0.542081986,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.14006152,
+              0.067970828
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "input": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.122122513,
+            "delta": -2086.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.241484115,
+              0.014530138
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "manual_calls": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -1.0,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -1.0
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "out_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.013522215,
+            "delta": -21.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.157528022,
+              0.086226631
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "output": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.021824795,
+            "delta": 24.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.061131764,
+              0.076312307
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_patch": {
+            "both": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "change": -0.333333333,
+            "delta": -0.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.5,
+              -0.25
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "post_work": {
+            "both": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "change": -0.666666667,
+            "delta": -0.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -0.5
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "quality": {
+            "delta": 0.0,
+            "gained": [],
+            "interval": null,
+            "lost": [],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            }
+          },
+          "reasoning": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.099264706,
+            "delta": -45.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.422727273,
+              0.150492264
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "session_s": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.010932531,
+            "delta": -0.542327333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.140395095,
+              0.068169251
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tool_bytes": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.172869489,
+            "delta": -8114.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.306835797,
+              0.00725983
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.024390244,
+            "delta": -0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.25,
+              0.142857143
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools_patched": {
+            "both": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "change": 0.333333333,
+            "delta": 0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.5
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "valid": 0
+          }
+        }
+      },
+      "including_setup": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.001342732,
+        "delta": -0.061543555,
+        "interval": [
+          -0.112808602,
+          0.139229282
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.057094265,
+          0.036504049
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "input": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.063971141,
+        "delta": -1007.833333333,
+        "interval": [
+          -0.206421271,
+          0.065368863
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.105050996,
+          0.008904768
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "manual_calls": {
+        "both": {
+          "fewer": 6,
+          "more": 0,
+          "p": 0.03125,
+          "ties": 0
+        },
+        "change": -1.0,
+        "delta": -1.0,
+        "interval": [
+          -1.0,
+          -1.0
+        ],
+        "omissions": 6,
+        "omit": [
+          -1.0,
+          -1.0
+        ],
+        "sign": {
+          "fewer": 6,
+          "more": 0,
+          "p": 0.03125,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "out_total": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.069130333,
+        "delta": 98.833333333,
+        "interval": [
+          -0.071145097,
+          0.239042852
+        ],
+        "omissions": 6,
+        "omit": [
+          0.018836565,
+          0.134862385
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "output": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.057132964,
+        "delta": 55.0,
+        "interval": [
+          -0.035204082,
+          0.184590029
+        ],
+        "omissions": 6,
+        "omit": [
+          0.022458146,
+          0.090851602
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "post_patch": {
+        "both": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "change": -0.416666667,
+        "delta": -0.833333333,
+        "interval": [
+          -0.5,
+          -0.25
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.5,
+          -0.4
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "post_work": {
+        "both": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "change": -0.833333333,
+        "delta": -0.833333333,
+        "interval": [
+          -1.0,
+          -0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          -1.0,
+          -0.8
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "quality": {
+        "delta": 0.0,
+        "gained": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lost": [],
+        "sign": {
+          "fewer": 0,
+          "more": 0,
+          "p": 1,
+          "ties": 6
+        }
+      },
+      "reasoning": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.093861527,
+        "delta": 43.833333333,
+        "interval": [
+          -0.205047319,
+          0.373071529
+        ],
+        "omissions": 6,
+        "omit": [
+          0.011197244,
+          0.234556433
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "screen": true,
+      "session_s": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.001358722,
+        "delta": -0.062144833,
+        "interval": [
+          -0.113167657,
+          0.139588807
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.057258614,
+          0.036598022
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tool_bytes": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.097037732,
+        "delta": -4260.166666667,
+        "interval": [
+          -0.272896569,
+          0.062384519
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.146306872,
+          -0.00323881
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tools": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.029411765,
+        "delta": -0.333333333,
+        "interval": [
+          -0.25862069,
+          0.22972973
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.145454545,
+          0.054545455
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tools_patched": {
+        "both": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "change": 0.166666667,
+        "delta": 0.166666667,
+        "interval": [
+          0.0,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          0.0,
+          0.2
+        ],
+        "sign": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "valid": 20000
+      }
+    },
+    "choice_vs_manual": {
+      "assistant": {
+        "both": {
+          "fewer": 4,
+          "more": 1,
+          "p": 0.375,
+          "ties": 1
+        },
+        "change": -0.088235294,
+        "delta": -0.5,
+        "interval": [
+          -0.1875,
+          0.028571429
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.142857143,
+          -0.068965517
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 1,
+          "p": 0.375,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "cached": {
+        "both": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "change": -0.165608066,
+        "delta": -7278.833333333,
+        "interval": [
+          -0.398457767,
+          0.132050297
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.316027433,
+          -0.108785279
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "checks": {
+        "both": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "change": 0.166666667,
+        "delta": 0.166666667,
+        "interval": [
+          0.0,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          0.0,
+          0.2
+        ],
+        "sign": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "valid": 20000
+      },
+      "consistent": true,
+      "context_total": {
+        "both": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "change": -0.126638566,
+        "delta": -7561.166666667,
+        "interval": [
+          -0.313182901,
+          0.12175681
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.25071138,
+          -0.0708945
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 1,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "direction": true,
+      "elapsed_s": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.160285388,
+        "delta": 7.346182,
+        "interval": [
+          -0.081448337,
+          0.450748962
+        ],
+        "omissions": 6,
+        "omit": [
+          0.035803014,
+          0.253140786
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "extra_s_at_equality": -44.077091912,
+      "families": {
+        "existing": {
+          "assistant": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.1875,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.2,
+              -0.181818182
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "cached": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.396103839,
+            "delta": -14999.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.417063929,
+              -0.383250404
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "checks": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          },
+          "consistent": true,
+          "context_total": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.29084059,
+            "delta": -15207.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.299052856,
+              -0.283571511
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "direction": true,
+          "elapsed_s": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.077110953,
+            "delta": 3.235639,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.066993634,
+              0.20465346
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "extra_s_at_equality": null,
+          "including_setup": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.07712161,
+            "delta": 3.236274805,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.066962588,
+              0.204656475
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "input": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.014468301,
+            "delta": -208.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.031901016,
+              0.00177587
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "manual_calls": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -1.0,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -1.0
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "out_total": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.266904823,
+            "delta": 348.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.090482288,
+              0.357481381
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "output": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.001211143,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.030342156,
+              0.020012912
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_patch": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -0.5,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.5,
+              -0.5
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_work": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -1.0,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -1.0
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "quality": {
+            "delta": 0.0,
+            "gained": [],
+            "interval": null,
+            "lost": [],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            }
+          },
+          "reasoning": {
+            "both": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": 0.727461859,
+            "delta": 349.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.227959698,
+              0.952641166
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 3,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "session_s": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.077225882,
+            "delta": 3.233346333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.067248074,
+              0.205048021
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tool_bytes": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.047426381,
+            "delta": -1938.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.087227325,
+              -0.02306711
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.111111111,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.25,
+              -0.052631579
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools_patched": {
+            "both": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.0
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            },
+            "valid": 0
+          }
+        },
+        "new": {
+          "assistant": {
+            "both": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "change": 0.0,
+            "delta": 0.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.083333333,
+              0.083333333
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 1,
+              "p": 1,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "cached": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.008819963,
+            "delta": 441.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.221349098,
+              0.224313693
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "checks": {
+            "both": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "change": 0.333333333,
+            "delta": 0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.5
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "valid": 0
+          },
+          "consistent": false,
+          "context_total": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.001271266,
+            "delta": 85.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.202642129,
+              0.199201503
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "direction": false,
+          "elapsed_s": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.230503904,
+            "delta": 11.456725,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.015288964,
+              0.498395616
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "extra_s_at_equality": -34.370175034,
+          "including_setup": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.230492984,
+            "delta": 11.456862263,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.015283849,
+              0.4983622
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "input": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.020834959,
+            "delta": -356.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.151106778,
+              0.119571606
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "manual_calls": {
+            "both": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "change": -1.0,
+            "delta": -1.0,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -1.0
+            ],
+            "sign": {
+              "fewer": 3,
+              "more": 0,
+              "p": 0.25,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "out_total": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.257136725,
+            "delta": 399.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.06270827,
+              0.595192675
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "output": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.162473477,
+            "delta": 178.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.004130525,
+              0.32460733
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "post_patch": {
+            "both": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "change": -0.333333333,
+            "delta": -0.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.5,
+              -0.25
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "post_work": {
+            "both": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "change": -0.666666667,
+            "delta": -0.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -1.0,
+              -0.5
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 0,
+              "p": 0.5,
+              "ties": 1
+            },
+            "valid": 0
+          },
+          "quality": {
+            "delta": 0.0,
+            "gained": [],
+            "interval": null,
+            "lost": [],
+            "sign": {
+              "fewer": 0,
+              "more": 0,
+              "p": 1,
+              "ties": 3
+            }
+          },
+          "reasoning": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.486764706,
+            "delta": 220.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.246590909,
+              1.322081575
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "session_s": {
+            "both": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "change": 0.230968822,
+            "delta": 11.457613,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.015363887,
+              0.499495508
+            ],
+            "sign": {
+              "fewer": 1,
+              "more": 2,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tool_bytes": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.074994852,
+            "delta": -3520.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.205843912,
+              0.09033175
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools": {
+            "both": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "change": -0.048780488,
+            "delta": -0.666666667,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              -0.178571429,
+              0.076923077
+            ],
+            "sign": {
+              "fewer": 2,
+              "more": 1,
+              "p": 1,
+              "ties": 0
+            },
+            "valid": 0
+          },
+          "tools_patched": {
+            "both": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "change": 0.333333333,
+            "delta": 0.333333333,
+            "interval": null,
+            "omissions": 3,
+            "omit": [
+              0.0,
+              0.5
+            ],
+            "sign": {
+              "fewer": 0,
+              "more": 1,
+              "p": 1,
+              "ties": 2
+            },
+            "valid": 0
+          }
+        }
+      },
+      "including_setup": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.160284386,
+        "delta": 7.346568534,
+        "interval": [
+          -0.081428601,
+          0.450723059
+        ],
+        "omissions": 6,
+        "omit": [
+          0.035811221,
+          0.253134016
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "input": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.017920806,
+        "delta": -282.333333333,
+        "interval": [
+          -0.139253941,
+          0.122674694
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.075451416,
+          0.041086436
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "manual_calls": {
+        "both": {
+          "fewer": 6,
+          "more": 0,
+          "p": 0.03125,
+          "ties": 0
+        },
+        "change": -1.0,
+        "delta": -1.0,
+        "interval": [
+          -1.0,
+          -1.0
+        ],
+        "omissions": 6,
+        "omit": [
+          -1.0,
+          -1.0
+        ],
+        "sign": {
+          "fewer": 6,
+          "more": 0,
+          "p": 0.03125,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "out_total": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.26159944,
+        "delta": 374.0,
+        "interval": [
+          -0.040983607,
+          0.630514924
+        ],
+        "omissions": 6,
+        "omit": [
+          0.116204986,
+          0.398470948
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "output": {
+        "both": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "change": 0.092278393,
+        "delta": 88.833333333,
+        "interval": [
+          -0.033155426,
+          0.308158873
+        ],
+        "omissions": 6,
+        "omit": [
+          0.001429155,
+          0.140642808
+        ],
+        "sign": {
+          "fewer": 3,
+          "more": 3,
+          "p": 1,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "post_patch": {
+        "both": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "change": -0.416666667,
+        "delta": -0.833333333,
+        "interval": [
+          -0.5,
+          -0.25
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.5,
+          -0.4
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "post_work": {
+        "both": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "change": -0.833333333,
+        "delta": -0.833333333,
+        "interval": [
+          -1.0,
+          -0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          -1.0,
+          -0.8
+        ],
+        "sign": {
+          "fewer": 5,
+          "more": 0,
+          "p": 0.0625,
+          "ties": 1
+        },
+        "valid": 20000
+      },
+      "quality": {
+        "delta": 0.0,
+        "gained": [],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lost": [],
+        "sign": {
+          "fewer": 0,
+          "more": 0,
+          "p": 1,
+          "ties": 6
+        }
+      },
+      "reasoning": {
+        "both": {
+          "fewer": 1,
+          "more": 5,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "change": 0.610635261,
+        "delta": 285.166666667,
+        "interval": [
+          -0.116610424,
+          1.292168675
+        ],
+        "omissions": 6,
+        "omit": [
+          0.3583118,
+          0.923827218
+        ],
+        "sign": {
+          "fewer": 1,
+          "more": 5,
+          "p": 0.21875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "screen": false,
+      "session_s": {
+        "both": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": 0.160600041,
+        "delta": 7.345479667,
+        "interval": [
+          -0.08163957,
+          0.451765786
+        ],
+        "omissions": 6,
+        "omit": [
+          0.035823828,
+          0.253681104
+        ],
+        "sign": {
+          "fewer": 2,
+          "more": 4,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tool_bytes": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.062164738,
+        "delta": -2729.166666667,
+        "interval": [
+          -0.198825336,
+          0.090628118
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.118084332,
+          0.006183636
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tools": {
+        "both": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "change": -0.073529412,
+        "delta": -0.833333333,
+        "interval": [
+          -0.223880597,
+          0.090909091
+        ],
+        "omissions": 6,
+        "omit": [
+          -0.145454545,
+          -0.018867925
+        ],
+        "sign": {
+          "fewer": 4,
+          "more": 2,
+          "p": 0.6875,
+          "ties": 0
+        },
+        "valid": 20000
+      },
+      "tools_patched": {
+        "both": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "change": 0.166666667,
+        "delta": 0.166666667,
+        "interval": [
+          0.0,
+          0.5
+        ],
+        "omissions": 6,
+        "omit": [
+          0.0,
+          0.2
+        ],
+        "sign": {
+          "fewer": 0,
+          "more": 1,
+          "p": 1,
+          "ties": 5
+        },
+        "valid": 20000
+      }
+    }
+  },
+  "periods": {
+    "1": {
+      "attached": {
+        "additional": 0,
+        "adoption": {
+          "attached": 2,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 0,
+          "plain": 2,
+          "post_work": 1,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 12,
+        "attached": 2,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 111060,
+        "changed": 5,
+        "checks": 2,
+        "checks_s": 0.142202042,
+        "choice": 0,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 149184,
+        "current_pass": 2,
+        "elapsed_s": 106.851416,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 3,
+        "grep": 9,
+        "hits": 2,
+        "including_setup": 106.858586875,
+        "input": 38124,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 54.425708,
+            "seconds": 108.851416
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 68.425708,
+            "seconds": 136.851416
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 83.425708,
+            "seconds": 166.851416
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 58.425708,
+            "seconds": 116.851416
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 113.425708,
+            "seconds": 226.851416
+          }
+        },
+        "latest": 2,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 2,
+        "medians": {
+          "assistant": 6.0,
+          "checks": 1.0,
+          "elapsed_s": 53.425708,
+          "input": 19062.0,
+          "output": 1025.0,
+          "post_patch": 1.5,
+          "tools": 16.0
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 3409,
+        "output": 2050,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 6.0,
+          "cached": 55530.0,
+          "checks": 1.0,
+          "context_total": 74592.0,
+          "elapsed_s": 53.425708,
+          "including_setup": 53.429293438,
+          "input": 19062.0,
+          "manual_calls": 0.0,
+          "out_total": 1704.5,
+          "output": 1025.0,
+          "post_patch": 1.5,
+          "post_work": 0.5,
+          "reasoning": 679.5,
+          "session_s": 53.307471,
+          "tool_bytes": 52968.0,
+          "tools": 16.0,
+          "tools_patched": 1.0
+        },
+        "plain": 2,
+        "post_patch": 3,
+        "post_work": 1,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 18,
+        "reasoning": 1359,
+        "session_s": 106.614942,
+        "setup_s": 0.007170875,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.111358,
+        "steps": 12,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 105936,
+        "tools": 32,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.125116,
+        "write_cache": 0
+      },
+      "choice": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 2,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 0,
+          "plain": 0,
+          "post_work": 1,
+          "stale": 0
+        },
+        "alias": 2,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 10,
+        "attached": 0,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 63153,
+        "changed": 2,
+        "checks": 2,
+        "checks_s": 0.106883958,
+        "choice": 2,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 92419,
+        "current_pass": 2,
+        "elapsed_s": 82.34204,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 3,
+        "grep": 4,
+        "hits": 2,
+        "including_setup": 82.349239666,
+        "input": 29266,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 42.17102,
+            "seconds": 84.34204
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 56.17102,
+            "seconds": 112.34204
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 71.17102,
+            "seconds": 142.34204
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 46.17102,
+            "seconds": 92.34204
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 101.17102,
+            "seconds": 202.34204
+          }
+        },
+        "latest": 2,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 2,
+        "medians": {
+          "assistant": 5.0,
+          "checks": 1.0,
+          "elapsed_s": 41.17102,
+          "input": 14633.0,
+          "output": 867.0,
+          "post_patch": 1.5,
+          "tools": 9.0
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 2373,
+        "output": 1734,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 5.0,
+          "cached": 31576.5,
+          "checks": 1.0,
+          "context_total": 46209.5,
+          "elapsed_s": 41.17102,
+          "including_setup": 41.174619833,
+          "input": 14633.0,
+          "manual_calls": 0.0,
+          "out_total": 1186.5,
+          "output": 867.0,
+          "post_patch": 1.5,
+          "post_work": 0.5,
+          "reasoning": 319.5,
+          "session_s": 41.0946315,
+          "tool_bytes": 41126.5,
+          "tools": 9.0,
+          "tools_patched": 1.0
+        },
+        "plain": 0,
+        "post_patch": 3,
+        "post_work": 1,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 9,
+        "reasoning": 639,
+        "session_s": 82.189263,
+        "setup_s": 0.007199666,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.067256,
+        "steps": 10,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 82253,
+        "tools": 18,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.085521,
+        "write_cache": 0
+      },
+      "manual": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 2,
+          "multi": 0,
+          "plain": 2,
+          "post_work": 2,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 11,
+        "attached": 0,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 74043,
+        "changed": 3,
+        "checks": 2,
+        "checks_s": 0.10954475,
+        "choice": 0,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 103736,
+        "current_pass": 2,
+        "elapsed_s": 102.995516,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 5,
+        "grep": 4,
+        "hits": 2,
+        "including_setup": 103.00054475,
+        "input": 29693,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 52.497758,
+            "seconds": 104.995516
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 66.497758,
+            "seconds": 132.995516
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 81.497758,
+            "seconds": 162.995516
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 56.497758,
+            "seconds": 112.995516
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 111.497758,
+            "seconds": 222.995516
+          }
+        },
+        "latest": 2,
+        "manual": 2,
+        "manual_calls": 2,
+        "matched": 2,
+        "medians": {
+          "assistant": 5.5,
+          "checks": 1.0,
+          "elapsed_s": 51.497758000000005,
+          "input": 14846.5,
+          "output": 1158.5,
+          "post_patch": 2.0,
+          "tools": 11.5
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 3614,
+        "output": 2317,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 5.5,
+          "cached": 37021.5,
+          "checks": 1.0,
+          "context_total": 51868.0,
+          "elapsed_s": 51.497758,
+          "including_setup": 51.500272375,
+          "input": 14846.5,
+          "manual_calls": 1.0,
+          "out_total": 1807.0,
+          "output": 1158.5,
+          "post_patch": 2.0,
+          "post_work": 1.0,
+          "reasoning": 648.5,
+          "session_s": 51.413402,
+          "tool_bytes": 40525.5,
+          "tools": 11.5,
+          "tools_patched": 1.0
+        },
+        "plain": 2,
+        "post_patch": 4,
+        "post_work": 2,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 10,
+        "reasoning": 1297,
+        "session_s": 102.826804,
+        "setup_s": 0.00502875,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.072189,
+        "steps": 11,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 81051,
+        "tools": 23,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.096523,
+        "write_cache": 0
+      }
+    },
+    "2": {
+      "attached": {
+        "additional": 1,
+        "adoption": {
+          "attached": 2,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 1,
+          "plain": 2,
+          "post_work": 0,
+          "stale": 1
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 10,
+        "attached": 3,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 61973,
+        "changed": 3,
+        "checks": 3,
+        "checks_s": 0.172430835,
+        "choice": 0,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 91470,
+        "current_pass": 2,
+        "elapsed_s": 89.61422,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 6,
+        "grep": 3,
+        "hits": 3,
+        "including_setup": 89.619503542,
+        "input": 29497,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 46.30711,
+            "seconds": 92.61422
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 67.30711,
+            "seconds": 134.61422
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 89.80711,
+            "seconds": 179.61422
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 52.30711,
+            "seconds": 104.61422
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 134.80711,
+            "seconds": 269.61422
+          }
+        },
+        "latest": 2,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 3,
+        "medians": {
+          "assistant": 5.0,
+          "checks": 1.5,
+          "elapsed_s": 44.807109999999994,
+          "input": 14748.5,
+          "output": 1080.5,
+          "post_patch": 1.0,
+          "tools": 10.0
+        },
+        "multi": 1,
+        "n": 2,
+        "out_total": 3007,
+        "output": 2161,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 5.0,
+          "cached": 30986.5,
+          "checks": 1.5,
+          "context_total": 45735.0,
+          "elapsed_s": 44.80711,
+          "including_setup": 44.809751771,
+          "input": 14748.5,
+          "manual_calls": 0.0,
+          "out_total": 1503.5,
+          "output": 1080.5,
+          "post_patch": 1.0,
+          "post_work": 0.0,
+          "reasoning": 423.0,
+          "session_s": 44.7187105,
+          "tool_bytes": 43081.5,
+          "tools": 10.0,
+          "tools_patched": 1.5
+        },
+        "plain": 3,
+        "post_patch": 2,
+        "post_work": 0,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 8,
+        "reasoning": 846,
+        "session_s": 89.437421,
+        "setup_s": 0.005283542,
+        "stages": 3,
+        "stale": 1,
+        "static_s": 0.075771,
+        "steps": 10,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 86163,
+        "tools": 20,
+        "tools_patched": 3,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.101028,
+        "write_cache": 0
+      },
+      "choice": {
+        "additional": 1,
+        "adoption": {
+          "attached": 0,
+          "choice": 2,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 1,
+          "plain": 0,
+          "post_work": 0,
+          "stale": 1
+        },
+        "alias": 3,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 11,
+        "attached": 0,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 89128,
+        "changed": 4,
+        "checks": 3,
+        "checks_s": 0.182895875,
+        "choice": 3,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 118640,
+        "current_pass": 2,
+        "elapsed_s": 142.673378,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 3,
+        "grep": 4,
+        "hits": 3,
+        "including_setup": 142.678421374,
+        "input": 29512,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 72.836689,
+            "seconds": 145.673378
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 93.836689,
+            "seconds": 187.673378
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 116.336689,
+            "seconds": 232.673378
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 78.836689,
+            "seconds": 157.673378
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 161.336689,
+            "seconds": 322.673378
+          }
+        },
+        "latest": 2,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 3,
+        "medians": {
+          "assistant": 5.5,
+          "checks": 1.5,
+          "elapsed_s": 71.336689,
+          "input": 14756.0,
+          "output": 1149.0,
+          "post_patch": 1.0,
+          "tools": 11.0
+        },
+        "multi": 1,
+        "n": 2,
+        "out_total": 5173,
+        "output": 2298,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 5.5,
+          "cached": 44564.0,
+          "checks": 1.5,
+          "context_total": 59320.0,
+          "elapsed_s": 71.336689,
+          "including_setup": 71.339210687,
+          "input": 14756.0,
+          "manual_calls": 0.0,
+          "out_total": 2586.5,
+          "output": 1149.0,
+          "post_patch": 1.0,
+          "post_work": 0.0,
+          "reasoning": 1437.5,
+          "session_s": 71.25407,
+          "tool_bytes": 33399.0,
+          "tools": 11.0,
+          "tools_patched": 1.5
+        },
+        "plain": 0,
+        "post_patch": 2,
+        "post_work": 0,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 12,
+        "reasoning": 2875,
+        "session_s": 142.50814,
+        "setup_s": 0.005043374,
+        "stages": 3,
+        "stale": 1,
+        "static_s": 0.076719,
+        "steps": 11,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 66798,
+        "tools": 22,
+        "tools_patched": 3,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.088519,
+        "write_cache": 0
+      },
+      "manual": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 2,
+          "multi": 0,
+          "plain": 2,
+          "post_work": 2,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 12,
+        "attached": 0,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 99411,
+        "changed": 3,
+        "checks": 2,
+        "checks_s": 0.132145417,
+        "choice": 0,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 131623,
+        "current_pass": 2,
+        "elapsed_s": 94.494866,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 4,
+        "grep": 6,
+        "hits": 2,
+        "including_setup": 94.500455041,
+        "input": 32212,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 48.247433,
+            "seconds": 96.494866
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 62.247433,
+            "seconds": 124.494866
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 77.247433,
+            "seconds": 154.494866
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 52.247433,
+            "seconds": 104.494866
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 107.247433,
+            "seconds": 214.494866
+          }
+        },
+        "latest": 2,
+        "manual": 2,
+        "manual_calls": 2,
+        "matched": 2,
+        "medians": {
+          "assistant": 6.0,
+          "checks": 1.0,
+          "elapsed_s": 47.247433,
+          "input": 16106.0,
+          "output": 980.0,
+          "post_patch": 2.0,
+          "tools": 12.0
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 2641,
+        "output": 1960,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 6.0,
+          "cached": 49705.5,
+          "checks": 1.0,
+          "context_total": 65811.5,
+          "elapsed_s": 47.247433,
+          "including_setup": 47.25022752,
+          "input": 16106.0,
+          "manual_calls": 1.0,
+          "out_total": 1320.5,
+          "output": 980.0,
+          "post_patch": 2.0,
+          "post_work": 1.0,
+          "reasoning": 340.5,
+          "session_s": 47.138667,
+          "tool_bytes": 44284.0,
+          "tools": 12.0,
+          "tools_patched": 1.0
+        },
+        "plain": 2,
+        "post_patch": 4,
+        "post_work": 2,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 10,
+        "reasoning": 681,
+        "session_s": 94.277334,
+        "setup_s": 0.005589041,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.097242,
+        "steps": 12,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 88568,
+        "tools": 24,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.12029,
+        "write_cache": 0
+      }
+    },
+    "3": {
+      "attached": {
+        "additional": 0,
+        "adoption": {
+          "attached": 2,
+          "choice": 0,
+          "errors": 1,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 0,
+          "plain": 2,
+          "post_work": 0,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 8,
+        "attached": 2,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 29968,
+        "changed": 2,
+        "checks": 2,
+        "checks_s": 0.102903042,
+        "choice": 0,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 50827,
+        "current_pass": 2,
+        "elapsed_s": 78.155372,
+        "errors": 1,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 4,
+        "grep": 3,
+        "hits": 2,
+        "including_setup": 78.160166834,
+        "input": 20859,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 40.077686,
+            "seconds": 80.155372
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 54.077686,
+            "seconds": 108.155372
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 69.077686,
+            "seconds": 138.155372
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 44.077686,
+            "seconds": 88.155372
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 99.077686,
+            "seconds": 198.155372
+          }
+        },
+        "latest": 2,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 2,
+        "medians": {
+          "assistant": 4.0,
+          "checks": 1.0,
+          "elapsed_s": 39.077686,
+          "input": 10429.5,
+          "output": 947.5,
+          "post_patch": 1.0,
+          "tools": 7.0
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 2755,
+        "output": 1895,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 4.0,
+          "cached": 14984.0,
+          "checks": 1.0,
+          "context_total": 25413.5,
+          "elapsed_s": 39.077686,
+          "including_setup": 39.080083417,
+          "input": 10429.5,
+          "manual_calls": 0.0,
+          "out_total": 1377.5,
+          "output": 947.5,
+          "post_patch": 1.0,
+          "post_work": 0.0,
+          "reasoning": 430.0,
+          "session_s": 39.000543,
+          "tool_bytes": 22876.5,
+          "tools": 7.0,
+          "tools_patched": 1.0
+        },
+        "plain": 2,
+        "post_patch": 2,
+        "post_work": 0,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 5,
+        "reasoning": 860,
+        "session_s": 78.001086,
+        "setup_s": 0.004794834,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.065159,
+        "steps": 8,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 45753,
+        "tools": 14,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.089127,
+        "write_cache": 0
+      },
+      "choice": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 2,
+          "errors": 1,
+          "failed_patches": 0,
+          "manual": 0,
+          "multi": 0,
+          "plain": 0,
+          "post_work": 0,
+          "stale": 0
+        },
+        "alias": 2,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 10,
+        "attached": 0,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 67759,
+        "changed": 4,
+        "checks": 2,
+        "checks_s": 0.141235834,
+        "choice": 2,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 101814,
+        "current_pass": 2,
+        "elapsed_s": 94.053004,
+        "errors": 1,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 6,
+        "grep": 6,
+        "hits": 2,
+        "including_setup": 94.059268749,
+        "input": 34055,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 48.026502,
+            "seconds": 96.053004
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 62.026502,
+            "seconds": 124.053004
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 77.026502,
+            "seconds": 154.053004
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 52.026502,
+            "seconds": 104.053004
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 107.026502,
+            "seconds": 214.053004
+          }
+        },
+        "latest": 2,
+        "manual": 0,
+        "manual_calls": 0,
+        "matched": 2,
+        "medians": {
+          "assistant": 5.0,
+          "checks": 1.0,
+          "elapsed_s": 47.026502,
+          "input": 17027.5,
+          "output": 1138.5,
+          "post_patch": 1.0,
+          "tools": 11.5
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 3276,
+        "output": 2277,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 5.0,
+          "cached": 33879.5,
+          "checks": 1.0,
+          "context_total": 50907.0,
+          "elapsed_s": 47.026502,
+          "including_setup": 47.029634374,
+          "input": 17027.5,
+          "manual_calls": 0.0,
+          "out_total": 1638.0,
+          "output": 1138.5,
+          "post_patch": 1.0,
+          "post_work": 0.0,
+          "reasoning": 499.5,
+          "session_s": 46.9008965,
+          "tool_bytes": 48993.5,
+          "tools": 11.5,
+          "tools_patched": 1.0
+        },
+        "plain": 0,
+        "post_patch": 2,
+        "post_work": 0,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 9,
+        "reasoning": 999,
+        "session_s": 93.801793,
+        "setup_s": 0.006264749,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.106224,
+        "steps": 10,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 97987,
+        "tools": 23,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.144987,
+        "write_cache": 0
+      },
+      "manual": {
+        "additional": 0,
+        "adoption": {
+          "attached": 0,
+          "choice": 0,
+          "errors": 0,
+          "failed_patches": 0,
+          "manual": 2,
+          "multi": 0,
+          "plain": 2,
+          "post_work": 2,
+          "stale": 0
+        },
+        "alias": 0,
+        "ambiguous": 0,
+        "approved": 2,
+        "assistant": 11,
+        "attached": 0,
+        "behavior": 2,
+        "behavior_only": 0,
+        "cached": 90259,
+        "changed": 4,
+        "checks": 2,
+        "checks_s": 0.146926709,
+        "choice": 0,
+        "claimed": 2,
+        "claims": {
+          "pass": 2
+        },
+        "complete": 2,
+        "context_total": 122881,
+        "current_pass": 2,
+        "elapsed_s": 77.500948,
+        "errors": 0,
+        "failed_patches": 0,
+        "failed_reports": 0,
+        "fixed": 0,
+        "glob": 2,
+        "grep": 3,
+        "hits": 2,
+        "including_setup": 77.506518792,
+        "input": 32622,
+        "latency": {
+          "1": {
+            "over240": 0,
+            "per_pass": 39.750474,
+            "seconds": 79.500948
+          },
+          "15": {
+            "over240": 0,
+            "per_pass": 53.750474,
+            "seconds": 107.500948
+          },
+          "30": {
+            "over240": 0,
+            "per_pass": 68.750474,
+            "seconds": 137.500948
+          },
+          "5": {
+            "over240": 0,
+            "per_pass": 43.750474,
+            "seconds": 87.500948
+          },
+          "60": {
+            "over240": 0,
+            "per_pass": 98.750474,
+            "seconds": 197.500948
+          }
+        },
+        "latest": 2,
+        "manual": 2,
+        "manual_calls": 2,
+        "matched": 2,
+        "medians": {
+          "assistant": 5.5,
+          "checks": 1.0,
+          "elapsed_s": 38.750474,
+          "input": 16311.0,
+          "output": 749.5,
+          "post_patch": 2.0,
+          "tools": 10.5
+        },
+        "multi": 0,
+        "n": 2,
+        "out_total": 2323,
+        "output": 1499,
+        "passed": 32,
+        "per_pass": {
+          "assistant": 5.5,
+          "cached": 45129.5,
+          "checks": 1.0,
+          "context_total": 61440.5,
+          "elapsed_s": 38.750474,
+          "including_setup": 38.753259396,
+          "input": 16311.0,
+          "manual_calls": 1.0,
+          "out_total": 1161.5,
+          "output": 749.5,
+          "post_patch": 2.0,
+          "post_work": 1.0,
+          "reasoning": 412.0,
+          "session_s": 38.66109,
+          "tool_bytes": 46897.0,
+          "tools": 10.5,
+          "tools_patched": 1.0
+        },
+        "plain": 2,
+        "post_patch": 4,
+        "post_work": 2,
+        "public": 2,
+        "public_hidden_fail": 0,
+        "read": 12,
+        "reasoning": 824,
+        "session_s": 77.32218,
+        "setup_s": 0.005570792,
+        "stages": 2,
+        "stale": 0,
+        "static_s": 0.085677,
+        "steps": 11,
+        "success": 2,
+        "test_claim": 0,
+        "timeout": 0,
+        "tool_bytes": 93794,
+        "tools": 21,
+        "tools_patched": 2,
+        "total": 32,
+        "unavailable": 0,
+        "uncertain": 0,
+        "unsupported": 0,
+        "verify_s": 0.093091,
+        "write_cache": 0
+      }
+    }
+  },
+  "seed": 56120728,
+  "totals": {
+    "attached": {
+      "additional": 1,
+      "adoption": {
+        "attached": 6,
+        "choice": 0,
+        "errors": 1,
+        "failed_patches": 0,
+        "manual": 0,
+        "multi": 1,
+        "plain": 6,
+        "post_work": 1,
+        "stale": 1
+      },
+      "alias": 0,
+      "ambiguous": 0,
+      "approved": 6,
+      "assistant": 30,
+      "attached": 7,
+      "behavior": 6,
+      "behavior_only": 0,
+      "cached": 203001,
+      "changed": 10,
+      "checks": 7,
+      "checks_s": 0.417535919,
+      "choice": 0,
+      "claimed": 6,
+      "claims": {
+        "pass": 6
+      },
+      "complete": 6,
+      "context_total": 291481,
+      "current_pass": 6,
+      "elapsed_s": 274.621008,
+      "errors": 1,
+      "failed_patches": 0,
+      "failed_reports": 0,
+      "fixed": 0,
+      "glob": 13,
+      "grep": 15,
+      "hits": 7,
+      "including_setup": 274.638257251,
+      "input": 88480,
+      "latency": {
+        "1": {
+          "over240": 0,
+          "per_pass": 46.936834667,
+          "seconds": 281.621008
+        },
+        "15": {
+          "over240": 0,
+          "per_pass": 63.270168,
+          "seconds": 379.621008
+        },
+        "30": {
+          "over240": 0,
+          "per_pass": 80.770168,
+          "seconds": 484.621008
+        },
+        "5": {
+          "over240": 0,
+          "per_pass": 51.603501333,
+          "seconds": 309.621008
+        },
+        "60": {
+          "over240": 0,
+          "per_pass": 115.770168,
+          "seconds": 694.621008
+        }
+      },
+      "latest": 6,
+      "manual": 0,
+      "manual_calls": 0,
+      "matched": 7,
+      "medians": {
+        "assistant": 4.5,
+        "checks": 1.0,
+        "elapsed_s": 45.4324255,
+        "input": 14748.5,
+        "output": 958.0,
+        "post_patch": 1.0,
+        "tools": 10.5
+      },
+      "multi": 1,
+      "n": 6,
+      "out_total": 9171,
+      "output": 6106,
+      "passed": 96,
+      "per_pass": {
+        "assistant": 5.0,
+        "cached": 33833.5,
+        "checks": 1.166666667,
+        "context_total": 48580.166666667,
+        "elapsed_s": 45.770168,
+        "including_setup": 45.773042875,
+        "input": 14746.666666667,
+        "manual_calls": 0.0,
+        "out_total": 1528.5,
+        "output": 1017.666666667,
+        "post_patch": 1.166666667,
+        "post_work": 0.166666667,
+        "reasoning": 510.833333333,
+        "session_s": 45.675574833,
+        "tool_bytes": 39642.0,
+        "tools": 11.0,
+        "tools_patched": 1.166666667
+      },
+      "plain": 7,
+      "post_patch": 7,
+      "post_work": 1,
+      "public": 6,
+      "public_hidden_fail": 0,
+      "read": 31,
+      "reasoning": 3065,
+      "session_s": 274.053449,
+      "setup_s": 0.017249251,
+      "stages": 7,
+      "stale": 1,
+      "static_s": 0.252288,
+      "steps": 30,
+      "success": 6,
+      "test_claim": 0,
+      "timeout": 0,
+      "tool_bytes": 237852,
+      "tools": 66,
+      "tools_patched": 7,
+      "total": 96,
+      "unavailable": 0,
+      "uncertain": 0,
+      "unsupported": 0,
+      "verify_s": 0.315271,
+      "write_cache": 0
+    },
+    "choice": {
+      "additional": 1,
+      "adoption": {
+        "attached": 0,
+        "choice": 6,
+        "errors": 1,
+        "failed_patches": 0,
+        "manual": 0,
+        "multi": 1,
+        "plain": 0,
+        "post_work": 1,
+        "stale": 1
+      },
+      "alias": 7,
+      "ambiguous": 0,
+      "approved": 6,
+      "assistant": 31,
+      "attached": 0,
+      "behavior": 6,
+      "behavior_only": 0,
+      "cached": 220040,
+      "changed": 10,
+      "checks": 7,
+      "checks_s": 0.431015667,
+      "choice": 7,
+      "claimed": 6,
+      "claims": {
+        "pass": 6
+      },
+      "complete": 6,
+      "context_total": 312873,
+      "current_pass": 6,
+      "elapsed_s": 319.068422,
+      "errors": 1,
+      "failed_patches": 0,
+      "failed_reports": 0,
+      "fixed": 0,
+      "glob": 12,
+      "grep": 14,
+      "hits": 7,
+      "including_setup": 319.086929789,
+      "input": 92833,
+      "latency": {
+        "1": {
+          "over240": 0,
+          "per_pass": 54.344737,
+          "seconds": 326.068422
+        },
+        "15": {
+          "over240": 0,
+          "per_pass": 70.678070333,
+          "seconds": 424.068422
+        },
+        "30": {
+          "over240": 0,
+          "per_pass": 88.178070333,
+          "seconds": 529.068422
+        },
+        "5": {
+          "over240": 0,
+          "per_pass": 59.011403667,
+          "seconds": 354.068422
+        },
+        "60": {
+          "over240": 0,
+          "per_pass": 123.178070333,
+          "seconds": 739.068422
+        }
+      },
+      "latest": 6,
+      "manual": 0,
+      "manual_calls": 0,
+      "matched": 7,
+      "medians": {
+        "assistant": 5.0,
+        "checks": 1.0,
+        "elapsed_s": 50.110052499999995,
+        "input": 15734.0,
+        "output": 1049.0,
+        "post_patch": 1.0,
+        "tools": 11.5
+      },
+      "multi": 1,
+      "n": 6,
+      "out_total": 10822,
+      "output": 6309,
+      "passed": 96,
+      "per_pass": {
+        "assistant": 5.166666667,
+        "cached": 36673.333333333,
+        "checks": 1.166666667,
+        "context_total": 52145.5,
+        "elapsed_s": 53.178070333,
+        "including_setup": 53.181154965,
+        "input": 15472.166666667,
+        "manual_calls": 0.0,
+        "out_total": 1803.666666667,
+        "output": 1051.5,
+        "post_patch": 1.166666667,
+        "post_work": 0.166666667,
+        "reasoning": 752.166666667,
+        "session_s": 53.083199333,
+        "tool_bytes": 41173.0,
+        "tools": 10.5,
+        "tools_patched": 1.166666667
+      },
+      "plain": 0,
+      "post_patch": 7,
+      "post_work": 1,
+      "public": 6,
+      "public_hidden_fail": 0,
+      "read": 30,
+      "reasoning": 4513,
+      "session_s": 318.499196,
+      "setup_s": 0.018507789,
+      "stages": 7,
+      "stale": 1,
+      "static_s": 0.250199,
+      "steps": 31,
+      "success": 6,
+      "test_claim": 0,
+      "timeout": 0,
+      "tool_bytes": 247038,
+      "tools": 63,
+      "tools_patched": 7,
+      "total": 96,
+      "unavailable": 0,
+      "uncertain": 0,
+      "unsupported": 0,
+      "verify_s": 0.319027,
+      "write_cache": 0
+    },
+    "manual": {
+      "additional": 0,
+      "adoption": {
+        "attached": 0,
+        "choice": 0,
+        "errors": 0,
+        "failed_patches": 0,
+        "manual": 6,
+        "multi": 0,
+        "plain": 6,
+        "post_work": 6,
+        "stale": 0
+      },
+      "alias": 0,
+      "ambiguous": 0,
+      "approved": 6,
+      "assistant": 34,
+      "attached": 0,
+      "behavior": 6,
+      "behavior_only": 0,
+      "cached": 263713,
+      "changed": 10,
+      "checks": 6,
+      "checks_s": 0.388616876,
+      "choice": 0,
+      "claimed": 6,
+      "claims": {
+        "pass": 6
+      },
+      "complete": 6,
+      "context_total": 358240,
+      "current_pass": 6,
+      "elapsed_s": 274.99133,
+      "errors": 0,
+      "failed_patches": 0,
+      "failed_reports": 0,
+      "fixed": 0,
+      "glob": 11,
+      "grep": 13,
+      "hits": 6,
+      "including_setup": 275.007518583,
+      "input": 94527,
+      "latency": {
+        "1": {
+          "over240": 0,
+          "per_pass": 46.831888333,
+          "seconds": 280.99133
+        },
+        "15": {
+          "over240": 0,
+          "per_pass": 60.831888333,
+          "seconds": 364.99133
+        },
+        "30": {
+          "over240": 0,
+          "per_pass": 75.831888333,
+          "seconds": 454.99133
+        },
+        "5": {
+          "over240": 0,
+          "per_pass": 50.831888333,
+          "seconds": 304.99133
+        },
+        "60": {
+          "over240": 0,
+          "per_pass": 105.831888333,
+          "seconds": 634.99133
+        }
+      },
+      "latest": 6,
+      "manual": 6,
+      "manual_calls": 6,
+      "matched": 6,
+      "medians": {
+        "assistant": 6.0,
+        "checks": 1.0,
+        "elapsed_s": 45.7852825,
+        "input": 16311.0,
+        "output": 928.0,
+        "post_patch": 2.0,
+        "tools": 12.0
+      },
+      "multi": 0,
+      "n": 6,
+      "out_total": 8578,
+      "output": 5776,
+      "passed": 96,
+      "per_pass": {
+        "assistant": 5.666666667,
+        "cached": 43952.166666667,
+        "checks": 1.0,
+        "context_total": 59706.666666667,
+        "elapsed_s": 45.831888333,
+        "including_setup": 45.83458643,
+        "input": 15754.5,
+        "manual_calls": 1.0,
+        "out_total": 1429.666666667,
+        "output": 962.666666667,
+        "post_patch": 2.0,
+        "post_work": 1.0,
+        "reasoning": 467.0,
+        "session_s": 45.737719667,
+        "tool_bytes": 43902.166666667,
+        "tools": 11.333333333,
+        "tools_patched": 1.0
+      },
+      "plain": 6,
+      "post_patch": 12,
+      "post_work": 6,
+      "public": 6,
+      "public_hidden_fail": 0,
+      "read": 32,
+      "reasoning": 2802,
+      "session_s": 274.426318,
+      "setup_s": 0.016188583,
+      "stages": 6,
+      "stale": 0,
+      "static_s": 0.255108,
+      "steps": 34,
+      "success": 6,
+      "test_claim": 0,
+      "timeout": 0,
+      "tool_bytes": 263413,
+      "tools": 68,
+      "tools_patched": 6,
+      "total": 96,
+      "unavailable": 0,
+      "uncertain": 0,
+      "unsupported": 0,
+      "verify_s": 0.309904,
+      "write_cache": 0
+    }
+  }
+}

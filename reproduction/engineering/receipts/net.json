@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "file": "example.txt",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "Index: example.txt\n===================================================================\n--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n-start\n+end\n done\n"
+    },
+    {
+      "file": "example.txt",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "patch": "Index: example.txt\n===================================================================\n--- example.txt\n+++ example.txt\n@@ -1,2 +1,2 @@\n-wait\n+end\n done\n"
+    }
+  ],
+  "starts": [
+    "    start\n    done\n",
+    "    wait\n    done\n"
+  ],
+  "final": "    end\n    done\n"
+}

@@ -1,0 +1,1362 @@
+[
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 1,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_specifier_inputs",
+    "tested": 36
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 2,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_zip_broadcast",
+    "tested": 36
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 3,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_env_hint",
+    "tested": 36
+  },
+  {
+    "arm": "eight",
+    "misses": [],
+    "order": 4,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_replace_arguments",
+    "tested": 36
+  },
+  {
+    "arm": "short",
+    "misses": [],
+    "order": 5,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_value_chain",
+    "tested": 36
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 6,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_conversion",
+    "tested": 36
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 7,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_replace_arguments",
+    "tested": 36
+  },
+  {
+    "arm": "eight",
+    "misses": [],
+    "order": 8,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_value_chain",
+    "tested": 36
+  },
+  {
+    "arm": "short",
+    "misses": [],
+    "order": 9,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_zip_broadcast",
+    "tested": 36
+  },
+  {
+    "arm": "short",
+    "misses": [],
+    "order": 10,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_specifier_inputs",
+    "tested": 36
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 11,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_conversion",
+    "tested": 36
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 12,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_env_hint",
+    "tested": 36
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 13,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_value_chain",
+    "tested": 36
+  },
+  {
+    "arm": "eight",
+    "misses": [],
+    "order": 14,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_zip_broadcast",
+    "tested": 36
+  },
+  {
+    "arm": "short",
+    "misses": [],
+    "order": 15,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_conversion",
+    "tested": 36
+  },
+  {
+    "arm": "eight",
+    "misses": [],
+    "order": 16,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_specifier_inputs",
+    "tested": 36
+  },
+  {
+    "arm": "short",
+    "misses": [],
+    "order": 17,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_env_hint",
+    "tested": 36
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 18,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_replace_arguments",
+    "tested": 36
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 19,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_value_chain",
+    "tested": 36
+  },
+  {
+    "arm": "eight",
+    "misses": [],
+    "order": 20,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_conversion",
+    "tested": 36
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 21,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "i_zip_broadcast",
+    "tested": 36
+  },
+  {
+    "arm": "short",
+    "misses": [],
+    "order": 22,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_replace_arguments",
+    "tested": 36
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 23,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "v_specifier_inputs",
+    "tested": 36
+  },
+  {
+    "arm": "eight",
+    "misses": [],
+    "order": 24,
+    "passed": 36,
+    "repeated": true,
+    "study": "pilot",
+    "task": "c_env_hint",
+    "tested": 36
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 1,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_wrapper",
+    "tested": 16
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 2,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_increment",
+    "tested": 16
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 3,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_headers",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 4,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_timers",
+    "tested": 12
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 5,
+    "passed": 20,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_braces",
+    "tested": 20
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 6,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_flags",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 7,
+    "passed": 20,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_precision",
+    "tested": 20
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 8,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_ranges",
+    "tested": 12
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 9,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_schedule",
+    "tested": 16
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 10,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_columns",
+    "tested": 12
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 11,
+    "passed": 24,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_sizes",
+    "tested": 24
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 12,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_source",
+    "tested": 12
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 13,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_wrapper",
+    "tested": 16
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 14,
+    "passed": 20,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_braces",
+    "tested": 20
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 15,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_timers",
+    "tested": 12
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 16,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_source",
+    "tested": 12
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 17,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_increment",
+    "tested": 16
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 18,
+    "passed": 20,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_precision",
+    "tested": 20
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 19,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_schedule",
+    "tested": 16
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 20,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_headers",
+    "tested": 12
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 21,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_flags",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 22,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_columns",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 23,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_ranges",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 24,
+    "passed": 24,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_sizes",
+    "tested": 24
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 25,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_timers",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 26,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_wrapper",
+    "tested": 16
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 27,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_schedule",
+    "tested": 16
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 28,
+    "passed": 20,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_precision",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 29,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_flags",
+    "tested": 12
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 30,
+    "passed": 24,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_sizes",
+    "tested": 24
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 31,
+    "passed": 16,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_increment",
+    "tested": 16
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 32,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_columns",
+    "tested": 12
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 33,
+    "passed": 20,
+    "repeated": true,
+    "study": "transfer",
+    "task": "go_braces",
+    "tested": 20
+  },
+  {
+    "arm": "cg",
+    "misses": [],
+    "order": 34,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_ranges",
+    "tested": 12
+  },
+  {
+    "arm": "locations",
+    "misses": [],
+    "order": 35,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_headers",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 36,
+    "passed": 12,
+    "repeated": true,
+    "study": "transfer",
+    "task": "rs_source",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 1,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_variadic",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 2,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_quantities",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 3,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_defaults",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 4,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_separator",
+    "tested": 20
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 5,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_aliases",
+    "tested": 12
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 6,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_config",
+    "tested": 12
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 7,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_offsets",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 8,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_prefix",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 9,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_clock",
+    "tested": 20
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 10,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_query",
+    "tested": 12
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 11,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_extrema",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 12,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_segments",
+    "tested": 20
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 13,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_query",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 14,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_config",
+    "tested": 12
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 15,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_variadic",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 16,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_segments",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 17,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_prefix",
+    "tested": 20
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 18,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_clock",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 19,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_aliases",
+    "tested": 12
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 20,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_defaults",
+    "tested": 12
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 21,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_separator",
+    "tested": 20
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 22,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_offsets",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 23,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_quantities",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 24,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_extrema",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 25,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_separator",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 26,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_variadic",
+    "tested": 20
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 27,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_prefix",
+    "tested": 20
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 28,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_segments",
+    "tested": 20
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 29,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_clock",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 30,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_extrema",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 31,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_config",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 32,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_query",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 33,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_quantities",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 34,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_aliases",
+    "tested": 12
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 35,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_defaults",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 36,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_offsets",
+    "tested": 12
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 37,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_aliases",
+    "tested": 12
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 38,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_prefix",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 39,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_offsets",
+    "tested": 12
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 40,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_quantities",
+    "tested": 12
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 41,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_clock",
+    "tested": 20
+  },
+  {
+    "arm": "excerpts",
+    "misses": [],
+    "order": 42,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_separator",
+    "tested": 20
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 43,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_config",
+    "tested": 12
+  },
+  {
+    "arm": "stock",
+    "misses": [],
+    "order": 44,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_variadic",
+    "tested": 20
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 45,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_segments",
+    "tested": 20
+  },
+  {
+    "arm": "bridge",
+    "misses": [],
+    "order": 46,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_query",
+    "tested": 12
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 47,
+    "passed": 20,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "js_extrema",
+    "tested": 20
+  },
+  {
+    "arm": "addresses",
+    "misses": [],
+    "order": 48,
+    "passed": 12,
+    "repeated": true,
+    "study": "excerpts",
+    "task": "py_defaults",
+    "tested": 12
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 1,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_input_types",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [
+      6,
+      13,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      27,
+      28,
+      29,
+      30,
+      34,
+      35,
+      36
+    ],
+    "order": 2,
+    "passed": 19,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_short_help",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 3,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_seekable",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 4,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_literal_prerelease",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [
+      21
+    ],
+    "order": 5,
+    "passed": 35,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_usage",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 6,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_literal_equality",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 7,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_palette",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 8,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_bucket",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 9,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_subclass_repr",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 10,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_split",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 11,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_ichunked",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 12,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_defaults",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 13,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_input_types",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 14,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_ichunked",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [
+      21
+    ],
+    "order": 15,
+    "passed": 35,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_usage",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 16,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_bucket",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 17,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_literal_prerelease",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 18,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_subclass_repr",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 19,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "v_literal_equality",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 20,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_defaults",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [
+      6,
+      13,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      27,
+      28,
+      29,
+      30,
+      34,
+      35,
+      36
+    ],
+    "order": 21,
+    "passed": 19,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_short_help",
+    "tested": 36
+  },
+  {
+    "arm": "full",
+    "misses": [],
+    "order": 22,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_seekable",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 23,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "c_palette",
+    "tested": 36
+  },
+  {
+    "arm": "compact",
+    "misses": [],
+    "order": 24,
+    "passed": 36,
+    "repeated": true,
+    "study": "guide",
+    "task": "i_split",
+    "tested": 36
+  }
+]

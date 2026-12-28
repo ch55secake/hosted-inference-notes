@@ -1,0 +1,439 @@
+{
+  "all": {
+    "combined": {
+      "ceiling": 0.0077774,
+      "delta": 12477,
+      "generated_ceiling": 50217,
+      "share": 0.00193239,
+      "time_ceiling": 1639708
+    },
+    "totals": {
+      "quote": {
+        "changed": 9,
+        "contributors": 8,
+        "delta": 2267,
+        "extra_read": 12210,
+        "first_ms": 22916,
+        "generated": 8952,
+        "items": 9,
+        "json_net": 1565,
+        "net": 2267,
+        "original": 8271,
+        "post_ms": 516,
+        "quoted_body": 6004,
+        "stream_ms": 208802,
+        "timed": 9,
+        "total_ms": 209318,
+        "visible": 8377
+      },
+      "read_group": {
+        "contributors": 43,
+        "correct": 161,
+        "delta": 10210,
+        "first_ms": 516191,
+        "generated": 41265,
+        "impossible": 0,
+        "items": 161,
+        "output_text": 82,
+        "post_ms": 8911,
+        "return_cost": 1684,
+        "stream_ms": 1421479,
+        "timed": 161,
+        "tools": 814,
+        "total_ms": 1430390,
+        "visible": 25695
+      },
+      "scope": {
+        "cache_read": 1812006982,
+        "cache_write": 0,
+        "complete": 1466,
+        "contributors": 0,
+        "current": 266,
+        "decisions": 14556,
+        "first_ms": 50977446,
+        "fresh": 44450303,
+        "generated": 6456783,
+        "group_candidates": 3678,
+        "header_match": 1675,
+        "label": 5864,
+        "mixed": 3289,
+        "patches": 2461,
+        "post_ms": 126045836,
+        "prior": 476,
+        "reason": 1414831,
+        "sessions": 72,
+        "stream_ms": 231832031,
+        "timed": 14541,
+        "tools": 49145,
+        "total_ms": 357877867,
+        "visible": 5041952,
+        "within_width": 389
+      },
+      "syntax": {
+        "contributors": 43,
+        "generated": 42013,
+        "items": 162,
+        "tools": 820,
+        "visible": 25858
+      }
+    }
+  },
+  "dev": {
+    "combined": {
+      "ceiling": 0.00560159,
+      "delta": 2036,
+      "generated_ceiling": 6127,
+      "share": 0.00186141,
+      "time_ceiling": 270575
+    },
+    "totals": {
+      "quote": {
+        "contributors": 0
+      },
+      "read_group": {
+        "contributors": 14,
+        "correct": 43,
+        "delta": 2036,
+        "first_ms": 152887,
+        "generated": 6127,
+        "impossible": 0,
+        "items": 43,
+        "output_text": 21,
+        "post_ms": 1407,
+        "return_cost": 317,
+        "stream_ms": 269168,
+        "timed": 43,
+        "tools": 156,
+        "total_ms": 270575,
+        "visible": 5005
+      },
+      "scope": {
+        "cache_read": 378860388,
+        "cache_write": 0,
+        "complete": 169,
+        "contributors": 0,
+        "current": 27,
+        "decisions": 3479,
+        "first_ms": 13481891,
+        "fresh": 10230154,
+        "generated": 1093796,
+        "group_candidates": 918,
+        "header_match": 413,
+        "label": 676,
+        "mixed": 806,
+        "patches": 492,
+        "post_ms": 38137957,
+        "prior": 44,
+        "reason": 160081,
+        "sessions": 25,
+        "stream_ms": 39447603,
+        "timed": 3473,
+        "tools": 11042,
+        "total_ms": 77585560,
+        "visible": 933715,
+        "within_width": 112
+      },
+      "syntax": {
+        "contributors": 14,
+        "generated": 6127,
+        "items": 43,
+        "tools": 156,
+        "visible": 5005
+      }
+    }
+  },
+  "later": {
+    "combined": {
+      "ceiling": 0.01963348,
+      "delta": 7099,
+      "generated_ceiling": 31404,
+      "share": 0.00443823,
+      "time_ceiling": 965487
+    },
+    "totals": {
+      "quote": {
+        "changed": 2,
+        "contributors": 2,
+        "delta": 633,
+        "extra_read": 6438,
+        "first_ms": 4473,
+        "generated": 4967,
+        "items": 2,
+        "json_net": 23,
+        "net": 633,
+        "original": 4636,
+        "post_ms": 114,
+        "quoted_body": 4003,
+        "stream_ms": 107069,
+        "timed": 2,
+        "total_ms": 107183,
+        "visible": 4660
+      },
+      "read_group": {
+        "contributors": 21,
+        "correct": 94,
+        "delta": 6466,
+        "first_ms": 294857,
+        "generated": 26437,
+        "impossible": 0,
+        "items": 94,
+        "output_text": 37,
+        "post_ms": 7109,
+        "return_cost": 852,
+        "stream_ms": 851195,
+        "timed": 94,
+        "tools": 530,
+        "total_ms": 858304,
+        "visible": 17346
+      },
+      "scope": {
+        "cache_read": 389464594,
+        "cache_write": 0,
+        "complete": 498,
+        "contributors": 0,
+        "current": 107,
+        "decisions": 2817,
+        "first_ms": 9545213,
+        "fresh": 14163713,
+        "generated": 1599513,
+        "group_candidates": 1538,
+        "header_match": 441,
+        "label": 1992,
+        "mixed": 1362,
+        "patches": 525,
+        "post_ms": 12634589,
+        "prior": 170,
+        "reason": 511976,
+        "sessions": 26,
+        "stream_ms": 78220291,
+        "timed": 2816,
+        "tools": 12668,
+        "total_ms": 90854880,
+        "visible": 1087537,
+        "within_width": 176
+      },
+      "syntax": {
+        "contributors": 21,
+        "generated": 26437,
+        "items": 94,
+        "tools": 530,
+        "visible": 17346
+      }
+    }
+  },
+  "other": {
+    "combined": {
+      "ceiling": 0.00337082,
+      "delta": 3342,
+      "generated_ceiling": 12686,
+      "share": 0.00088801,
+      "time_ceiling": 403646
+    },
+    "totals": {
+      "quote": {
+        "changed": 7,
+        "contributors": 6,
+        "delta": 1634,
+        "extra_read": 5772,
+        "first_ms": 18443,
+        "generated": 3985,
+        "items": 7,
+        "json_net": 1542,
+        "net": 1634,
+        "original": 3635,
+        "post_ms": 402,
+        "quoted_body": 2001,
+        "stream_ms": 101733,
+        "timed": 7,
+        "total_ms": 102135,
+        "visible": 3717
+      },
+      "read_group": {
+        "contributors": 8,
+        "correct": 24,
+        "delta": 1708,
+        "first_ms": 68447,
+        "generated": 8701,
+        "impossible": 0,
+        "items": 24,
+        "output_text": 24,
+        "post_ms": 395,
+        "return_cost": 515,
+        "stream_ms": 301116,
+        "timed": 24,
+        "tools": 128,
+        "total_ms": 301511,
+        "visible": 3344
+      },
+      "scope": {
+        "cache_read": 1043682000,
+        "cache_write": 0,
+        "complete": 799,
+        "contributors": 0,
+        "current": 132,
+        "decisions": 8260,
+        "first_ms": 27950342,
+        "fresh": 20056436,
+        "generated": 3763474,
+        "group_candidates": 1222,
+        "header_match": 821,
+        "label": 3196,
+        "mixed": 1121,
+        "patches": 1444,
+        "post_ms": 75273290,
+        "prior": 262,
+        "reason": 742774,
+        "sessions": 21,
+        "stream_ms": 114164137,
+        "timed": 8252,
+        "tools": 25435,
+        "total_ms": 189437427,
+        "visible": 3020700,
+        "within_width": 101
+      },
+      "syntax": {
+        "contributors": 8,
+        "generated": 9449,
+        "items": 25,
+        "tools": 134,
+        "visible": 3507
+      }
+    }
+  },
+  "reserved": {
+    "combined": {
+      "ceiling": 0.00822116,
+      "delta": 10441,
+      "generated_ceiling": 44090,
+      "share": 0.00194686,
+      "time_ceiling": 1369133
+    },
+    "totals": {
+      "quote": {
+        "changed": 9,
+        "contributors": 8,
+        "delta": 2267,
+        "extra_read": 12210,
+        "first_ms": 22916,
+        "generated": 8952,
+        "items": 9,
+        "json_net": 1565,
+        "net": 2267,
+        "original": 8271,
+        "post_ms": 516,
+        "quoted_body": 6004,
+        "stream_ms": 208802,
+        "timed": 9,
+        "total_ms": 209318,
+        "visible": 8377
+      },
+      "read_group": {
+        "contributors": 29,
+        "correct": 118,
+        "delta": 8174,
+        "first_ms": 363304,
+        "generated": 35138,
+        "impossible": 0,
+        "items": 118,
+        "output_text": 61,
+        "post_ms": 7504,
+        "return_cost": 1367,
+        "stream_ms": 1152311,
+        "timed": 118,
+        "tools": 658,
+        "total_ms": 1159815,
+        "visible": 20690
+      },
+      "scope": {
+        "cache_read": 1433146594,
+        "cache_write": 0,
+        "complete": 1297,
+        "contributors": 0,
+        "current": 239,
+        "decisions": 11077,
+        "first_ms": 37495555,
+        "fresh": 34220149,
+        "generated": 5362987,
+        "group_candidates": 2760,
+        "header_match": 1262,
+        "label": 5188,
+        "mixed": 2483,
+        "patches": 1969,
+        "post_ms": 87907879,
+        "prior": 432,
+        "reason": 1254750,
+        "sessions": 47,
+        "stream_ms": 192384428,
+        "timed": 11068,
+        "tools": 38103,
+        "total_ms": 280292307,
+        "visible": 4108237,
+        "within_width": 277
+      },
+      "syntax": {
+        "contributors": 29,
+        "generated": 35886,
+        "items": 119,
+        "tools": 664,
+        "visible": 20853
+      }
+    }
+  },
+  "retained": {
+    "combined": {
+      "ceiling": 0.09130453,
+      "delta": 6301,
+      "generated_ceiling": 23929,
+      "share": 0.02404237,
+      "time_ceiling": 909859
+    },
+    "totals": {
+      "quote": {
+        "contributors": 0
+      },
+      "read_group": {
+        "contributors": 112,
+        "correct": 137,
+        "delta": 6301,
+        "first_ms": 440627,
+        "generated": 23929,
+        "impossible": 0,
+        "items": 137,
+        "output_text": 0,
+        "post_ms": 525,
+        "stream_ms": 909334,
+        "timed": 137,
+        "tools": 483,
+        "total_ms": 909859,
+        "visible": 12826
+      },
+      "scope": {
+        "cache_read": 8164417,
+        "cache_write": 0,
+        "contributors": 0,
+        "decisions": 1097,
+        "first_ms": 2922052,
+        "fresh": 3431770,
+        "generated": 262079,
+        "group_candidates": 294,
+        "mixed": 145,
+        "post_ms": 9145,
+        "reason": 87894,
+        "sessions": 255,
+        "stream_ms": 8242324,
+        "timed": 1097,
+        "tools": 1842,
+        "total_ms": 8251469,
+        "visible": 174185,
+        "within_width": 149
+      },
+      "syntax": {
+        "contributors": 112,
+        "generated": 23929,
+        "items": 137,
+        "tools": 483,
+        "visible": 12826
+      }
+    }
+  }
+}

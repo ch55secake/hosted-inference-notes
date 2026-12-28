@@ -1,0 +1,25 @@
+{
+  "fixed": 9,
+  "random": {
+    "cases": 1218,
+    "cheaper": 93,
+    "checks": 2436,
+    "insertion_cases": 780,
+    "layouts": 35041,
+    "optimal": 1918,
+    "ordering_required": 158,
+    "vectors": 873858,
+    "zero_width": 422
+  },
+  "tiny": {
+    "cases": 13101,
+    "cheaper": 1091,
+    "checks": 26202,
+    "insertion_cases": 8583,
+    "layouts": 44934,
+    "optimal": 10870,
+    "ordering_required": 4166,
+    "vectors": 92090,
+    "zero_width": 8583
+  }
+}

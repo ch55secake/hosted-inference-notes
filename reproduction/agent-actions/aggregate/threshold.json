@@ -1,0 +1,88 @@
+{
+  "reserved": {
+    "blocks": 62,
+    "cases": 7925,
+    "startup_us": 80631,
+    "summary": {
+      "16384": {
+        "above": 88,
+        "full": 891,
+        "loaded": 39,
+        "matches": 7925,
+        "sessions": 47,
+        "unknown": 0
+      },
+      "4096": {
+        "above": 1200,
+        "full": 2599,
+        "loaded": 46,
+        "matches": 7925,
+        "sessions": 47,
+        "unknown": 0
+      },
+      "8192": {
+        "above": 424,
+        "full": 1771,
+        "loaded": 45,
+        "matches": 7925,
+        "sessions": 47,
+        "unknown": 0
+      }
+    },
+    "totals_us": {
+      "bounded": [
+        1537260,
+        1515197,
+        1520132
+      ],
+      "full": [
+        1843760,
+        1836850,
+        1829536
+      ]
+    }
+  },
+  "trials": {
+    "blocks": 6,
+    "cases": 723,
+    "startup_us": 73793,
+    "summary": {
+      "16384": {
+        "above": 34,
+        "full": 113,
+        "loaded": 106,
+        "matches": 723,
+        "sessions": 255,
+        "unknown": 0
+      },
+      "4096": {
+        "above": 135,
+        "full": 283,
+        "loaded": 197,
+        "matches": 723,
+        "sessions": 255,
+        "unknown": 0
+      },
+      "8192": {
+        "above": 63,
+        "full": 206,
+        "loaded": 160,
+        "matches": 723,
+        "sessions": 255,
+        "unknown": 0
+      }
+    },
+    "totals_us": {
+      "bounded": [
+        142811,
+        138992,
+        139906
+      ],
+      "full": [
+        164755,
+        163705,
+        161368
+      ]
+    }
+  }
+}

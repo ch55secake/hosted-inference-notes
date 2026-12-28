@@ -1,0 +1,243 @@
+{
+  "summary": {
+    "all": {
+      "default": {
+        "cases": 602,
+        "clean": 602,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 602,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 602,
+        "clean": 601,
+        "conflict": 1,
+        "conflict_regions": 1,
+        "correct": 601,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 602,
+        "clean": 602,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 602,
+        "different": 0
+      },
+      "patience": {
+        "cases": 602,
+        "clean": 585,
+        "conflict": 17,
+        "conflict_regions": 17,
+        "correct": 585,
+        "different": 0
+      }
+    },
+    "body": {
+      "default": {
+        "cases": 485,
+        "clean": 485,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 485,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 485,
+        "clean": 484,
+        "conflict": 1,
+        "conflict_regions": 1,
+        "correct": 484,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 485,
+        "clean": 485,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 485,
+        "different": 0
+      },
+      "patience": {
+        "cases": 485,
+        "clean": 468,
+        "conflict": 17,
+        "conflict_regions": 17,
+        "correct": 468,
+        "different": 0
+      }
+    },
+    "early": {
+      "default": {
+        "cases": 398,
+        "clean": 398,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 398,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 398,
+        "clean": 397,
+        "conflict": 1,
+        "conflict_regions": 1,
+        "correct": 397,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 398,
+        "clean": 398,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 398,
+        "different": 0
+      },
+      "patience": {
+        "cases": 398,
+        "clean": 381,
+        "conflict": 17,
+        "conflict_regions": 17,
+        "correct": 381,
+        "different": 0
+      }
+    },
+    "go": {
+      "default": {
+        "cases": 367,
+        "clean": 367,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 367,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 367,
+        "clean": 366,
+        "conflict": 1,
+        "conflict_regions": 1,
+        "correct": 366,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 367,
+        "clean": 367,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 367,
+        "different": 0
+      },
+      "patience": {
+        "cases": 367,
+        "clean": 350,
+        "conflict": 17,
+        "conflict_regions": 17,
+        "correct": 350,
+        "different": 0
+      }
+    },
+    "insertions": {
+      "default": {
+        "cases": 117,
+        "clean": 117,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 117,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 117,
+        "clean": 117,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 117,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 117,
+        "clean": 117,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 117,
+        "different": 0
+      },
+      "patience": {
+        "cases": 117,
+        "clean": 117,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 117,
+        "different": 0
+      }
+    },
+    "late": {
+      "default": {
+        "cases": 204,
+        "clean": 204,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 204,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 204,
+        "clean": 204,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 204,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 204,
+        "clean": 204,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 204,
+        "different": 0
+      },
+      "patience": {
+        "cases": 204,
+        "clean": 204,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 204,
+        "different": 0
+      }
+    },
+    "rust": {
+      "default": {
+        "cases": 235,
+        "clean": 235,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 235,
+        "different": 0
+      },
+      "histogram": {
+        "cases": 235,
+        "clean": 235,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 235,
+        "different": 0
+      },
+      "minimal": {
+        "cases": 235,
+        "clean": 235,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 235,
+        "different": 0
+      },
+      "patience": {
+        "cases": 235,
+        "clean": 235,
+        "conflict": 0,
+        "conflict_regions": 0,
+        "correct": 235,
+        "different": 0
+      }
+    }
+  },
+  "version": "git version 2.54.0 (Apple Git-157)"
+}

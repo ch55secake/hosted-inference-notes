@@ -1,0 +1,27 @@
+{
+  "abstentions": {
+    "invalid_input": 12,
+    "label_mismatch": 1,
+    "no_exact_placement": 9,
+    "size_limit": 6,
+    "unsupported_label": 10,
+    "unsupported_patch": 13,
+    "unsupported_text": 5
+  },
+  "exhaustive": {
+    "ambiguous": 4907,
+    "first_vector_not_greedy": 840,
+    "mobile_single_output": 2887,
+    "no_exact_placement": 70543,
+    "requests": 91054,
+    "unique_result": 15604,
+    "vectors": 38209
+  },
+  "standalone_processes": 5,
+  "targeted": {
+    "abstain": 1,
+    "ambiguous": 8,
+    "unique_result": 19
+  },
+  "unexpected_io": 0
+}

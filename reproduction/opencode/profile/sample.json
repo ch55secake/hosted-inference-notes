@@ -1,0 +1,56 @@
+{
+  "info": {
+    "id": "example",
+    "outcome": "succeeded"
+  },
+  "messages": [
+    {
+      "type": "user",
+      "text": "Check the subtotal."
+    },
+    {
+      "id": "1",
+      "type": "assistant",
+      "finish": "tool-calls",
+      "content": [
+        {
+          "type": "tool",
+          "name": "read",
+          "state": {
+            "status": "completed"
+          }
+        },
+        {
+          "type": "tool",
+          "name": "glob",
+          "state": {
+            "status": "completed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "type": "assistant",
+      "finish": "tool-calls",
+      "content": [
+        {
+          "type": "tool",
+          "name": "patch",
+          "state": {
+            "status": "completed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "type": "assistant",
+      "finish": "stop",
+      "content": []
+    },
+    {
+      "type": "idle"
+    }
+  ]
+}

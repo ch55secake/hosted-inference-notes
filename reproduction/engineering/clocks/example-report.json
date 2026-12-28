@@ -1,0 +1,52 @@
+{
+  "decisions": 3,
+  "included": 3,
+  "multi_tool": {
+    "ideal_advance_ms": 400,
+    "message_ms": 1799,
+    "n": 1,
+    "overlap_ms": 100,
+    "tail_ms": 800,
+    "tools": 2
+  },
+  "omitted_clock": 0,
+  "omitted_incomplete": 0,
+  "phases": {
+    "patch": {
+      "before_call_ms": 2190,
+      "call_to_end_ms": 12,
+      "combined_ms": 2202,
+      "median_before_call_ms": 2190,
+      "median_call_to_end_ms": 12,
+      "median_combined_ms": 2202,
+      "n": 1,
+      "over_1s_from_call": 0,
+      "over_1s_from_input": 1
+    },
+    "read": {
+      "before_call_ms": 300,
+      "call_to_end_ms": 20,
+      "combined_ms": 320,
+      "median_before_call_ms": 300,
+      "median_call_to_end_ms": 20,
+      "median_combined_ms": 320,
+      "n": 1,
+      "over_1s_from_call": 0,
+      "over_1s_from_input": 0
+    },
+    "shell": {
+      "before_call_ms": 300,
+      "call_to_end_ms": 900,
+      "combined_ms": 1200,
+      "median_before_call_ms": 300,
+      "median_call_to_end_ms": 900,
+      "median_combined_ms": 1200,
+      "n": 1,
+      "over_1s_from_call": 0,
+      "over_1s_from_input": 1
+    }
+  },
+  "timed_decisions": 3,
+  "tool_events": 3,
+  "unit": "ms"
+}

@@ -1,0 +1,100 @@
+{
+  "bun": "1.4.2",
+  "controls": {
+    "fixed": 51,
+    "manual": 5,
+    "rejected": 14,
+    "unchanged": 5
+  },
+  "counts": {
+    "combined": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    },
+    "crlf": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    },
+    "exact": {
+      "afterLostContext": 0,
+      "beforeLostContext": 0,
+      "scenarios": 1364
+    },
+    "nfc": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    },
+    "quotes": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    },
+    "rstrip": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    },
+    "spacing": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    },
+    "trim": {
+      "afterLostContext": 0,
+      "beforeLostContext": 1302,
+      "scenarios": 1364
+    }
+  },
+  "demo": {
+    "after": "  echo\r\necho\ntail \r\n",
+    "before": "echo\necho\ntail\n",
+    "patchBody": [
+      "@@",
+      " echo",
+      "-echo",
+      "+echo",
+      " tail"
+    ],
+    "source": "  echo\r\n\techo\r\ntail \r\n"
+  },
+  "diff_sha256": "9b59175b35875819cf1bdea7c20a10ddfc3d6e7a263f6475918e78dfcf259857",
+  "focused_types": {
+    "after": "pass",
+    "before": "pass"
+  },
+  "generated": {
+    "afterLostContext": 0,
+    "beforeLostContext": 9114,
+    "scenarios": 10912
+  },
+  "node": "v24.22.3",
+  "paired": [
+    " x\r\nx\n",
+    "x\nx\t\n"
+  ],
+  "pinned_source": "74c7444c12efcb372acd2e99139eb3c084645b367fcfae74f6d32dd7377bc836",
+  "retries": {
+    "afterIncorrect": 0,
+    "beforeIncorrect": 852,
+    "scenarios": 1008
+  },
+  "source_after": "06ef9cfb6e4ad73b1c71d0b48fabb0048e78fef1dfef60989942d74caf07db5c",
+  "tests": {
+    "after": {
+      "failed": 0,
+      "passed": 51
+    },
+    "before": {
+      "failed": 0,
+      "passed": 46
+    },
+    "original_under_new_suite": {
+      "failed": 8,
+      "passed": 43
+    }
+  },
+  "tsc": "Version 7.0.2"
+}

@@ -1,0 +1,173 @@
+{
+  "astra_63": {
+    "attempts": 200,
+    "bytes": 25991848,
+    "common_pct": 1.21178,
+    "control": {
+      "any_identical_lookup": 0,
+      "recent_identical_lookup": 0,
+      "same_coordinates": 0,
+      "uninterrupted": 0,
+      "validated_reads": 0
+    },
+    "coverage_pct": 84.80814,
+    "diagnostics": {
+      "bytes": 13200278,
+      "calls": 3050,
+      "net": 204919,
+      "share_pct": 1.55238
+    },
+    "errors": [
+      455,
+      509
+    ],
+    "errors_excluding_terminal": [
+      44,
+      51
+    ],
+    "long_pct": 1.11443,
+    "main_calls": 12885,
+    "main_decisions": 9612,
+    "media": {
+      "active": 0,
+      "repeated": 0,
+      "singleton_image_results": 0
+    },
+    "opportunities_pct": {
+      "connected_same": 1.84224,
+      "connected_single": 2.8027,
+      "full_same": 4.92384,
+      "full_single": 7.38594,
+      "recent_same": 1.60597,
+      "recent_single": 2.49375
+    },
+    "output_pct": {
+      "ablated_bytes": 0.40589,
+      "active_whole_bytes": 0.02404,
+      "either_row_bytes": 13.75951,
+      "first_uncached_proxy_pct": 0.4746,
+      "later_cached_proxy_pct": 0.1062,
+      "local_bytes": 0.45355,
+      "local_row_bytes": 5.04298,
+      "output_proxy_pct": 1.14311,
+      "prior_bytes": 1.36199,
+      "prior_row_bytes": 10.46024,
+      "whole_bytes": 0.13177
+    },
+    "scalar": 12130
+  },
+  "opus_56": {
+    "attempts": 187,
+    "bytes": 60663878,
+    "common_pct": 0.68511,
+    "control": {
+      "any_identical_lookup": 1,
+      "recent_identical_lookup": 0,
+      "same_coordinates": 0,
+      "uninterrupted": 0,
+      "validated_reads": 152
+    },
+    "coverage_pct": 91.62763,
+    "diagnostics": {
+      "bytes": 26437821,
+      "calls": 4383,
+      "net": 185825,
+      "share_pct": 0.70288
+    },
+    "errors": [
+      38,
+      39
+    ],
+    "errors_excluding_terminal": [
+      38,
+      39
+    ],
+    "long_pct": 0.61381,
+    "main_calls": 15954,
+    "main_decisions": 11128,
+    "media": {
+      "active": 0,
+      "repeated": 39,
+      "singleton_image_results": 944
+    },
+    "opportunities_pct": {
+      "connected_same": 1.18559,
+      "connected_single": 2.35723,
+      "full_same": 9.44631,
+      "full_single": 11.39389,
+      "recent_same": 0.73763,
+      "recent_single": 1.6879
+    },
+    "output_pct": {
+      "ablated_bytes": 0.30338,
+      "active_whole_bytes": 0.00264,
+      "either_row_bytes": 18.98751,
+      "first_uncached_proxy_pct": 0.14335,
+      "later_cached_proxy_pct": 0.11234,
+      "local_bytes": 1.25858,
+      "local_row_bytes": 6.59996,
+      "output_proxy_pct": 0.66347,
+      "prior_bytes": 0.67587,
+      "prior_row_bytes": 14.40779,
+      "whole_bytes": 0.25229
+    },
+    "scalar": 14958
+  },
+  "sonnet_56": {
+    "attempts": 200,
+    "bytes": 38726142,
+    "common_pct": 0.79986,
+    "control": {
+      "any_identical_lookup": 3,
+      "recent_identical_lookup": 1,
+      "same_coordinates": 36,
+      "uninterrupted": 0,
+      "validated_reads": 964
+    },
+    "coverage_pct": 87.04038,
+    "diagnostics": {
+      "bytes": 14246681,
+      "calls": 2836,
+      "net": 97710,
+      "share_pct": 0.68584
+    },
+    "errors": [
+      26,
+      40
+    ],
+    "errors_excluding_terminal": [
+      26,
+      40
+    ],
+    "long_pct": 0.60814,
+    "main_calls": 16349,
+    "main_decisions": 13041,
+    "media": {
+      "active": 1,
+      "repeated": 19,
+      "singleton_image_results": 907
+    },
+    "opportunities_pct": {
+      "connected_same": 1.20601,
+      "connected_single": 2.31704,
+      "full_same": 4.3476,
+      "full_single": 6.07927,
+      "recent_same": 0.86372,
+      "recent_single": 1.73095
+    },
+    "output_pct": {
+      "ablated_bytes": 0.3184,
+      "active_whole_bytes": 0.02595,
+      "either_row_bytes": 12.32076,
+      "first_uncached_proxy_pct": 0.07866,
+      "later_cached_proxy_pct": 0.11819,
+      "local_bytes": 0.95963,
+      "local_row_bytes": 4.97958,
+      "output_proxy_pct": 0.862,
+      "prior_bytes": 0.75178,
+      "prior_row_bytes": 8.65338,
+      "whole_bytes": 0.35877
+    },
+    "scalar": 15410
+  }
+}

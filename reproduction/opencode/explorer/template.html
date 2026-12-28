@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>OpenCode repair evidence · Hosted Inference Notes</title>
+<style>
+:root{color-scheme:light;--ink:#172321;--muted:#536562;--line:#cfdad6;--bg:#f7f9f7;--good:#09644e;--bad:#9b4422;--tint:#e7f2ee;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;width:94%;margin:0 auto;padding:28px 0 42px}
+header,nav,.row,.buttons,.toggles,.caption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:14px;letter-spacing:.08em;font-size:12px;text-transform:uppercase;font-weight:700}
+header strong{display:flex;align-items:center;gap:9px}
+header strong:before{content:"";display:block;width:14px;height:14px;background:linear-gradient(90deg,var(--good) 0 28%,transparent 28% 40%,var(--good) 40% 69%,transparent 69% 80%,var(--good) 80%)}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(32px,4.2vw,51px);letter-spacing:-.03em;margin:26px 0 9px}h2{font-size:25px}
+p{max-width:83ch}.muted,small{color:var(--muted)}
+nav{margin:24px 0 16px;border-bottom:1px solid var(--line);padding-bottom:16px}
+select,button{font:inherit;color:inherit;border:1px solid #b5c6c1;border-radius:6px;padding:7px 12px;background:var(--paper);cursor:pointer}
+button:hover,select:hover{border-color:var(--good)}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #288569;outline-offset:2px}
+.toggles{justify-content:start;gap:24px;font-size:14px}.toggles label{display:flex;align-items:center;gap:6px}
+input{accent-color:var(--good);width:16px;height:16px;cursor:pointer;margin:0;vertical-align:middle}
+label{cursor:pointer}.buttons{gap:5px}
+#headline{font-size:17px;margin:12px 0 18px;max-width:105ch}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:18px}
+.summary{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}
+th,td{border-bottom:1px solid #e3eae7;padding:11px 14px}
+th{font-size:12px;font-weight:600;color:var(--muted)}th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:none}td:first-child{font-weight:600}
+.summary td{font-size:17px}.summary td:first-child{font-size:15px}
+.summary tr.picked td{background:var(--tint)}
+td small{display:block;font-size:12px}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.caption{margin:20px 19px 12px;align-items:baseline}.caption p{font-size:13px;color:var(--muted);margin-top:4px}
+.controls{margin:0 19px 12px;font-size:14px}
+.controls select{font-size:14px}
+#rows{min-width:720px}
+#rows td{padding:7px 14px;font-size:14px}#rows td:first-child{width:195px}#rows td label{display:flex;align-items:center;gap:9px}
+#rows td:nth-child(2){text-align:left;font-size:12px;color:var(--muted)}
+#rows td:nth-child(5){width:32%;position:relative}
+.track{display:flex;height:12px;width:100%;position:relative;background:linear-gradient(to right,transparent calc(50% - 1px),#a3b4af calc(50% - 1px),#a3b4af calc(50% + 1px),transparent calc(50% + 1px))}
+.bar{height:10px;position:absolute;top:1px;border-radius:3px;background:var(--good)}
+.bar.worse{background:#c1633e}
+#rows tr.off{opacity:.58}
+#rows tbody tr:hover{background:#f2f6f4}
+#rows th:nth-child(5){padding-left:12px;padding-right:12px}
+#rows th:nth-child(5) div{display:flex;justify-content:space-between;gap:8px;font-size:11px}
+#rows th:nth-child(2){text-align:left}
+.flag{padding-left:5px;color:var(--bad);font-size:12px}
+#scope{font-size:14px;font-weight:600;align-self:center}
+section.note{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:23px 0;font-size:14px;color:var(--muted)}
+.note b{color:var(--ink)}footer{padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:730px){main{width:93%;padding:17px 0}header{font-size:10px}h1{margin-top:18px}.summary td{font-size:15px}th,td{padding:9px 11px}.controls,.caption{margin-left:12px;margin-right:12px}.controls label{display:flex;flex-wrap:wrap;gap:5px;align-items:center}.toggles{gap:9px}section.note{grid-template-columns:1fr;gap:12px}nav button{font-size:13px}#headline{font-size:16px}h2{font-size:23px}.summary{overscroll-behavior-x:contain}#rows td{font-size:13px}}
+.wireFilters{margin:20px 0 8px}#outcome{font-size:17px;margin-top:18px;max-width:95ch}
+.wirebar{display:flex;gap:1px;width:100%;min-width:155px}.wirebar span{height:12px;background:var(--good);border-radius:2px}.wirebar span:last-child{background:#c1633e}.wireTable th:nth-child(2),.wireTable td:nth-child(2){text-align:left}
+#wireRows td:nth-child(2){width:26%}.wireTable td{font-size:15px}
+.legend{display:flex;gap:20px;font-size:13px}.legend span:before{display:inline-block;content:"";width:.8em;height:.8em;background:var(--good);margin-right:7px;border-radius:2px}.legend span:last-child:before{background:#c1633e}
+code{font-size:.95em;color:var(--ink);word-break:break-word}.wireFilters select{max-width:100%}
+@media print{body{background:white}nav,.buttons{display:none}main{width:100%}td{font-size:10px!important}.summary{overflow:visible}#rows{min-width:0}.panel{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><strong>Hosted Inference Notes</strong><span>ch55secake · 27 Dec 2026</span></header>
+<h1 id="pageTitle">Which repairs drive the result?</h1>
+<p class="muted" id="pageDesc">Compare fresh OpenCode sessions on the same issues. Omit an issue to see how much it changes the result. Each attempt counts toward the work spent, including failures.</p>
+<nav aria-label="Experiment and settings"><div class="buttons">
+<button id="transfer" aria-pressed="true">45 · Go and Rust</button>
+<button id="excerpts" aria-pressed="false">47 · JavaScript and Python</button>
+<button id="guide" aria-pressed="false">49 · CodeGraph guide</button>
+<button id="wire" aria-pressed="false">50 · Title requests</button></div>
+<div class="toggles" id="repairToggles"><label><input type="checkbox" id="cold">Include index setup</label><label id="extraBox" hidden><input type="checkbox" id="extra">Require both test panels</label></div></nav>
+<div id="repairs">
+<div class="row"><span id="scope"></span><div class="buttons"><button id="omit">Omit doublestar</button><button id="reset">Restore all issues</button></div></div>
+<p id="headline" aria-live="polite"></p>
+<div class="panel summary" tabindex="0" aria-label="Comparison totals, scroll horizontally if needed">
+<table><thead><tr><th>Approach</th><th>Passes</th><th>Seconds / pass</th><th>Steps / pass</th><th>Tool calls</th><th>Fresh / pass</th><th>Fresh input</th><th>Cached input</th></tr></thead><tbody id="totals"></tbody></table></div>
+<section class="panel">
+<div class="caption"><div><h2>Paired attempts</h2><p id="desc">Each row compares the same repair with stock OpenCode. Times include verification. Scroll across the table on small screens.</p></div></div>
+<div class="row controls"><label>Compare <select id="arm" aria-label="Approach"></select></label>
+<label>Measure <select id="metric"><option value="elapsed_s">Seconds</option><option value="steps">Model steps</option><option value="tools">Tool calls</option><option value="completed_lookup_only_decisions">Lookup decisions</option><option value="initial">First-step input</option><option value="input">Fresh input</option><option value="cached">Cache reads</option><option value="output">Visible output</option><option value="reasoning">Reasoning tokens</option><option value="peak_in">Peak input</option></select></label>
+<label><span id="category">Language</span> <select id="lang" aria-label="Language"></select></label></div>
+<div class="summary" tabindex="0" aria-label="Project-level measurements, scroll horizontally if needed">
+<table id="rows"><thead><tr><th id="included">Include project</th><th id="groupName">Language</th><th id="baseName">Stock</th><th id="chosen"></th><th><div><span>← Lower</span><span>Higher →</span></div></th><th>Difference</th></tr></thead><tbody id="projects"></tbody></table>
+</div></section>
+<section class="note"><p id="about"></p><p><b>Reading the results.</b> A step can contain several tool calls. Fresh input excludes cache reads. Fresh / pass divides the total by verified repairs. Measured seconds add setup when selected, CLI time and the original verifier. Additional test time is excluded. A failed attempt adds work and no pass.</p></section>
+<footer>GPT-6.3 Astra · OpenCode 2.6.7 Build · One attempt per condition on each issue. Shell and test feedback disabled. Filters are descriptive only. No data leaves this page.</footer>
+</div>
+<!--WIREVIEW-->
+</main><script>
+const sets=/*__DATA__*/
+const wireData=/*__WIRE__*/
+
+const el=id=>document.getElementById(id)
+const names={stock:'Stock',locations:'Three pointers',cg:'CodeGraph MCP',bridge:'CodeGraph hook',addresses:'Addresses',excerpts:'Excerpts',full:'Full guide',compact:'Compact guide'}
+const langs={go:'Go',rust:'Rust',js:'JavaScript',pynew:'Python',Click:'Click',packaging:'packaging','more-itertools':'more-itertools'}
+const num=(n,d=0)=>Number.isFinite(n)?n.toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d}):'—'
+const sign=(n,d=0)=>(n>0?'+':n<0?'−':'')+num(Math.abs(n),d)
+const sum=(a,k)=>a.reduce((v,x)=>v+x[k],0)
+const klass=n=>Math.abs(n)<0.00001?'':n<0?'good':'bad'
+const pct=(v,u)=>u>0 && Number.isFinite(v)?100*(v/u-1):NaN
+const percent=(v,u)=>Number.isFinite(pct(v,u))?'<small class="'+klass(v-u)+'">'+sign(pct(v,u),1)+'%</small>':''
+let phase='transfer', baseline='stock', skipped=new Set(), all=[], choices=[], ordered=[]
+function option(id,values,labels){el(id).replaceChildren(...values.map(k=>new Option(labels[k],k)))}
+function setup(value){
+ if(!sets[value])return
+ switchView(false)
+ phase=value
+ skipped.clear()
+ el('extra').checked=false
+ const t=phase==='transfer', g=phase==='guide'
+ baseline=g?'full':'stock'
+ el('cold').checked=false
+ el('extraBox').hidden=phase!=='excerpts'
+ el('category').textContent=el('groupName').textContent=g?'Package':'Language'
+ el('lang').setAttribute('aria-label',g?'Package':'Language')
+ el('included').textContent=g?'Include issue':'Include project'
+ el('baseName').textContent=names[baseline]
+ el('desc').textContent='Each row compares the same repair with '+(g?'the full guide.':'stock OpenCode.')+' Times include verification. Scroll across the table on small screens.'
+ el('transfer').setAttribute('aria-pressed',String(t))
+ el('excerpts').setAttribute('aria-pressed',String(phase==='excerpts'))
+ el('guide').setAttribute('aria-pressed',String(g))
+ el('guide').hidden=!sets.guide
+ el('excerpts').hidden=!sets.excerpts
+ all=sets[phase]
+ choices=g?['full','compact']:t?['stock','locations','cg']:['stock','excerpts','addresses','bridge']
+ ordered=all.filter(r=>r.arm===baseline).sort((a,b)=>a.language.localeCompare(b.language)||a.project.localeCompare(b.project))
+ option('arm',choices.slice(1),names)
+ option('lang',['all',...new Set(ordered.map(x=>x.language))],{all:'All',...langs})
+ el('metric').value=g?'input':t?'elapsed_s':'steps'
+ el('about').innerHTML=g?'<b>Study 49.</b> Both arms used the same indexed search tool. Only its startup instructions changed. The same two Click repairs failed the broader tests. Each paired task still counts toward the input total.':t?'<b>Study 45.</b> Pointers add up to three suggested locations. The indexed comparison adds a retrieval tool and a preference for using it. One long Go repair accounts for 83.7% of the total time saved by pointers.':'<b>Study 47.</b> Addresses and excerpts select the same source ranges. The separate CodeGraph integration runs its automatic hook once. The second test panel was designed after the study began, without viewing the patches.'
+ render()
+}
+function render(){
+ const filter=el('lang').value
+ const list=ordered.filter(r=>filter==='all'||r.language===filter)
+ const ids=new Set(list.filter(r=>!skipped.has(r.task)).map(r=>r.task))
+ if(!ids.size){list.forEach(r=>skipped.delete(r.task));return render()}
+ const cold=el('cold').checked
+ const sec=cold?'cold_s':'elapsed_s'
+ const pass=phase==='excerpts'&&el('extra').checked?'both':'success'
+ const metric=el('metric').value==='elapsed_s'?sec:el('metric').value
+ const chosen=el('arm').value
+ el('chosen').textContent=names[chosen]
+ el('scope').textContent=ids.size+' of '+ordered.length+' issues included'+(filter==='all'&&ids.size===ordered.length&&!cold&&pass==='success'?' · Original sample':' · Sensitivity check')
+ el('omit').hidden=phase!=='transfer'||filter==='rust'
+ el('omit').textContent=skipped.has('go_braces')?'Include doublestar':'Omit doublestar'
+ el('omit').disabled=ids.size===1&&ids.has('go_braces')
+ el('reset').disabled=skipped.size===0&&filter==='all'
+ const stats={}
+ choices.forEach(arm=>{
+    const rs=all.filter(x=>x.arm===arm&&ids.has(x.task))
+    const n=sum(rs,pass)
+    stats[arm]={n,t:n?sum(rs,sec)/n:NaN,s:n?sum(rs,'steps')/n:NaN,u:n?sum(rs,'input')/n:NaN,tools:sum(rs,'tools'),fresh:sum(rs,'input'),cached:sum(rs,'cached')}
+ })
+ const control=stats[baseline],treatment=stats[chosen]
+ const effect=(k,unit)=>{
+   const a=treatment[k],b=control[k]
+   if(!Number.isFinite(pct(a,b)))return 'no defined '+unit+' comparison'
+   if(Math.abs(a-b)<1e-7)return k==='s'?'the same number of steps':k==='u'?'the same fresh input':'the same time'
+   return num(Math.abs(pct(a,b)),1)+'% '+(a<b?(k==='s'?'fewer ':'less '):'more ')+unit
+ }
+ el('headline').textContent=(!treatment.n||!control.n?'A per-pass comparison needs at least one verified repair in each condition. ':names[chosen]+' vs '+names[baseline].toLowerCase()+' — '+(phase==='guide'?effect('u','fresh input'):effect('t','time'))+' and '+effect('s','model steps')+' per verified repair. ')+treatment.n+' passes vs '+control.n+'.'
+ el('totals').innerHTML=choices.map(arm=>{
+    const a=stats[arm]
+    const cells=['t','s','tools','u','fresh','cached'].map(k=>'<td>'+num(a[k],['t','s'].includes(k)?2:k==='u'?1:0)+(arm===baseline?'':percent(a[k],control[k]))+'</td>').join('')
+    return '<tr class="'+(arm===chosen?'picked':'')+'"><td>'+names[arm]+'</td><td>'+a.n+' / '+ids.size+'</td>'+cells+'</tr>'
+ }).join('')
+ const series=list.map(x=>{
+  const y=all.find(z=>z.task===x.task&&z.arm===chosen)
+  return [x,y,y[metric]-x[metric]]
+ })
+ const max=Math.max(.0001,...series.map(s=>Math.abs(s[2])))
+ const digits=metric.endsWith('_s')?2:0
+ function cell(r){
+  return '<td>'+num(r[metric],digits)+(r[pass]?'':'<span class="flag">Fail</span>')+'</td>'
+ }
+ el('projects').innerHTML=series.map(([a,b,d])=>{
+   const on=ids.has(a.task)
+   const item='<label><input data-task="'+a.task+'" type="checkbox" '+(on?'checked ':'')+(on&&ids.size===1?'disabled':'')+'>'+a.project+'</label>'
+   const bar='<div aria-hidden="true" class="track"><span class="bar '+(d>0?'worse':'')+'" style="width:'+Math.abs(d)/max*49+'%;'+(d>0?'left':'right')+':50%"></span></div>'
+   return '<tr class="'+(on?'':'off')+'"><td>'+item+'</td><td>'+langs[a.language]+'</td>'+cell(a)+cell(b)+'<td>'+bar+'</td><td class="'+klass(d)+'">'+sign(d,digits)+'</td></tr>'
+ }).join('')
+}
+el('projects').addEventListener('change',e=>{
+ const task=e.target.dataset.task
+ if(!task)return
+ if(e.target.checked)skipped.delete(task)
+ else skipped.add(task)
+ render()
+ const input=document.querySelector('input[data-task="'+task+'"]')
+ if(input)input.focus({preventScroll:true})
+})
+for(const name of ['lang','metric','arm','cold','extra'])el(name).addEventListener('change',render)
+el('guide').addEventListener('click',()=>setup('guide'))
+el('transfer').addEventListener('click',()=>setup('transfer'))
+el('excerpts').addEventListener('click',()=>setup('excerpts'))
+el('omit').addEventListener('click',()=>{const k='go_braces';if(skipped.has(k))skipped.delete(k);else skipped.add(k); render()})
+el('reset').addEventListener('click',()=>{skipped.clear();el('lang').value='all';render()})
+/*WIRELOGIC*/
+setup('transfer')
+</script>
+</body></html>

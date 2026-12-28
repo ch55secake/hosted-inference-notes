@@ -1,0 +1,42 @@
+{
+  "additive_equalities": 1104,
+  "quantile_marginals": 750,
+  "renderer": {
+    "cases": 990,
+    "changed": 300,
+    "source_reconstructed": true
+  },
+  "validation": {
+    "accepted_in_incomplete_decisions": 721,
+    "all": {
+      "denominator_ms": 280292307,
+      "dispatch_share": 0.000200773,
+      "first_ms": 56275,
+      "multi": 6796,
+      "observed_tail_ms": 64003143,
+      "overlap_ms": 272094,
+      "patch_count": 1969,
+      "patch_input_ms": 30512035,
+      "patch_share": 0.999181322,
+      "patch_total_ms": 30537035,
+      "selected_check_ms": 353407,
+      "slack_ms": 52559,
+      "window_ms": 380928
+    },
+    "short": {
+      "denominator_ms": 144469019,
+      "dispatch_share": 0.000382338,
+      "first_ms": 55236,
+      "multi": 6454,
+      "observed_tail_ms": 11019385,
+      "overlap_ms": 256188,
+      "patch_count": 1838,
+      "patch_input_ms": 24883740,
+      "patch_share": 0.999076154,
+      "patch_total_ms": 24906750,
+      "selected_check_ms": 309877,
+      "slack_ms": 51965,
+      "window_ms": 363389
+    }
+  }
+}

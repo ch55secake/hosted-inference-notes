@@ -1,0 +1,652 @@
+{
+  "dev": {
+    "combined": {
+      "any_read": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.14298025,
+          "median": 0.13505568,
+          "omit": [
+            0.1262966,
+            0.13653578
+          ],
+          "omit_project": [],
+          "pooled": 0.12874979,
+          "total": 140826
+        },
+        "json_delta": {
+          "above10": 16,
+          "mean": 0.11860186,
+          "median": 0.11279462,
+          "omit": [
+            0.09979524,
+            0.11056989
+          ],
+          "omit_project": [],
+          "pooled": 0.10292779,
+          "total": 112582
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.15328725,
+          "median": 0.14666589,
+          "omit": [
+            0.13762091,
+            0.14883558
+          ],
+          "omit_project": [],
+          "pooled": 0.14056277,
+          "total": 153747
+        },
+        "sessions": 21,
+        "top_share": 0.13180825
+      },
+      "current": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.14224052,
+          "median": 0.13242824,
+          "omit": [
+            0.125,
+            0.13520293
+          ],
+          "omit_project": [],
+          "pooled": 0.12747715,
+          "total": 139434
+        },
+        "json_delta": {
+          "above10": 15,
+          "mean": 0.11660202,
+          "median": 0.11206289,
+          "omit": [
+            0.09697486,
+            0.10761302
+          ],
+          "omit_project": [],
+          "pooled": 0.1001439,
+          "total": 109537
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.15164771,
+          "median": 0.14343974,
+          "omit": [
+            0.13527487,
+            0.1463877
+          ],
+          "omit_project": [],
+          "pooled": 0.13824881,
+          "total": 151216
+        },
+        "sessions": 21,
+        "top_share": 0.14057539
+      },
+      "current_latest_implicit": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.13875297,
+          "median": 0.13170124,
+          "omit": [
+            0.12186117,
+            0.13176187
+          ],
+          "omit_project": [],
+          "pooled": 0.12381285,
+          "total": 135426
+        },
+        "json_delta": {
+          "above10": 13,
+          "mean": 0.11079014,
+          "median": 0.10819791,
+          "omit": [
+            0.09138251,
+            0.10232689
+          ],
+          "omit_project": [],
+          "pooled": 0.09429638,
+          "total": 103141
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.14690736,
+          "median": 0.1400204,
+          "omit": [
+            0.13106948,
+            0.14211739
+          ],
+          "omit_project": [],
+          "pooled": 0.13348924,
+          "total": 146010
+        },
+        "sessions": 20,
+        "top_share": 0.13862042
+      },
+      "delete": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.13724871,
+          "median": 0.13169371,
+          "omit": [
+            0.12074898,
+            0.13004404
+          ],
+          "omit_project": [],
+          "pooled": 0.12282821,
+          "total": 134349
+        },
+        "json_delta": {
+          "above10": 15,
+          "mean": 0.11064994,
+          "median": 0.10297771,
+          "omit": [
+            0.09187782,
+            0.1016087
+          ],
+          "omit_project": [],
+          "pooled": 0.09463465,
+          "total": 103511
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.14686681,
+          "median": 0.14117021,
+          "omit": [
+            0.13122823,
+            0.1416235
+          ],
+          "omit_project": [],
+          "pooled": 0.13386043,
+          "total": 146416
+        },
+        "sessions": 21,
+        "top_share": 0.14586051
+      },
+      "header_only": {
+        "json_best": {
+          "above10": 21,
+          "mean": 0.1277614,
+          "median": 0.11881439,
+          "omit": [
+            0.10795099,
+            0.11611375
+          ],
+          "omit_project": [],
+          "pooled": 0.1100708,
+          "total": 120395
+        },
+        "json_delta": {
+          "above10": 7,
+          "mean": 0.09456559,
+          "median": 0.08008853,
+          "omit": [
+            0.07074355,
+            0.07840989
+          ],
+          "omit_project": [],
+          "pooled": 0.07325223,
+          "total": 80123
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 22,
+          "mean": 0.13405089,
+          "median": 0.12264595,
+          "omit": [
+            0.11426241,
+            0.12275323
+          ],
+          "omit_project": [],
+          "pooled": 0.11654093,
+          "total": 127472
+        },
+        "sessions": 21,
+        "top_share": 0.1558551
+      },
+      "latest": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.13742126,
+          "median": 0.13117009,
+          "omit": [
+            0.12067199,
+            0.13037402
+          ],
+          "omit_project": [],
+          "pooled": 0.12254296,
+          "total": 134037
+        },
+        "json_delta": {
+          "above10": 13,
+          "mean": 0.1097878,
+          "median": 0.10599392,
+          "omit": [
+            0.09103468,
+            0.10174134
+          ],
+          "omit_project": [],
+          "pooled": 0.09369572,
+          "total": 102484
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.14583185,
+          "median": 0.14001197,
+          "omit": [
+            0.13041263,
+            0.14133342
+          ],
+          "omit_project": [],
+          "pooled": 0.13271945,
+          "total": 145168
+        },
+        "sessions": 20,
+        "top_share": 0.1372391
+      },
+      "single": {
+        "json_best": {
+          "above10": 22,
+          "mean": 0.13568422,
+          "median": 0.12737408,
+          "omit": [
+            0.11740702,
+            0.12583196
+          ],
+          "omit_project": [],
+          "pooled": 0.11904688,
+          "total": 130213
+        },
+        "json_delta": {
+          "above10": 13,
+          "mean": 0.11053756,
+          "median": 0.10334508,
+          "omit": [
+            0.09048902,
+            0.09899906
+          ],
+          "omit_project": [],
+          "pooled": 0.09238469,
+          "total": 101050
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.14616158,
+          "median": 0.13891274,
+          "omit": [
+            0.12948011,
+            0.13866555
+          ],
+          "omit_project": [],
+          "pooled": 0.13130785,
+          "total": 143624
+        },
+        "sessions": 21,
+        "top_share": 0.13276618
+      },
+      "two": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.13629315,
+          "median": 0.12853185,
+          "omit": [
+            0.11905124,
+            0.12845238
+          ],
+          "omit_project": [],
+          "pooled": 0.12107468,
+          "total": 132431
+        },
+        "json_delta": {
+          "above10": 14,
+          "mean": 0.10896704,
+          "median": 0.10494532,
+          "omit": [
+            0.08979129,
+            0.09989518
+          ],
+          "omit_project": [],
+          "pooled": 0.09251725,
+          "total": 101195
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.14526045,
+          "median": 0.13893876,
+          "omit": [
+            0.12920349,
+            0.13988518
+          ],
+          "omit_project": [],
+          "pooled": 0.13180246,
+          "total": 144165
+        },
+        "sessions": 20,
+        "top_share": 0.15431451
+      },
+      "with_added": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.14613556,
+          "median": 0.13774846,
+          "omit": [
+            0.12946109,
+            0.13993155
+          ],
+          "omit_project": [],
+          "pooled": 0.13210324,
+          "total": 144494
+        },
+        "json_delta": {
+          "above10": 16,
+          "mean": 0.12366021,
+          "median": 0.11621199,
+          "omit": [
+            0.10470026,
+            0.11559614
+          ],
+          "omit_project": [],
+          "pooled": 0.10795523,
+          "total": 118081
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 23,
+          "mean": 0.15729196,
+          "median": 0.15004813,
+          "omit": [
+            0.14160291,
+            0.15289023
+          ],
+          "omit_project": [],
+          "pooled": 0.14464123,
+          "total": 158208
+        },
+        "sessions": 21,
+        "top_share": 0.12684241
+      },
+      "with_header": {
+        "json_best": {
+          "above10": 23,
+          "mean": 0.14721248,
+          "median": 0.13988839,
+          "omit": [
+            0.130694,
+            0.14136145
+          ],
+          "omit_project": [],
+          "pooled": 0.13334113,
+          "total": 145848
+        },
+        "json_delta": {
+          "above10": 17,
+          "mean": 0.12493642,
+          "median": 0.11867564,
+          "omit": [
+            0.10617177,
+            0.11724496
+          ],
+          "omit_project": [],
+          "pooled": 0.10943905,
+          "total": 119704
+        },
+        "projects": 1,
+        "raw_net": {
+          "above10": 24,
+          "mean": 0.1596218,
+          "median": 0.15304012,
+          "omit": [
+            0.14399744,
+            0.15551065
+          ],
+          "omit_project": [],
+          "pooled": 0.14707404,
+          "total": 160869
+        },
+        "sessions": 21,
+        "top_share": 0.129865
+      }
+    },
+    "totals": {
+      "any_read": {
+        "accepted": 490,
+        "changed": 241,
+        "context": 1155,
+        "deleted": 2925,
+        "expanded": 0,
+        "json_best": 20476,
+        "json_changed": 154,
+        "json_delta": -7768,
+        "patches": 492,
+        "quoted": 4080,
+        "quotes": 1804,
+        "raw_bytes": 158924,
+        "raw_net": 33397,
+        "raw_signed": 33397,
+        "refused": 2,
+        "replaced": 241,
+        "signed_bytes": 158924,
+        "used": 169557,
+        "work": 7025
+      },
+      "current": {
+        "accepted": 490,
+        "changed": 197,
+        "context": 1027,
+        "deleted": 2699,
+        "expanded": 0,
+        "json_best": 19084,
+        "json_changed": 134,
+        "json_delta": -10813,
+        "patches": 492,
+        "quoted": 3726,
+        "quotes": 1613,
+        "raw_bytes": 145432,
+        "raw_net": 30866,
+        "raw_signed": 30866,
+        "refused": 2,
+        "replaced": 197,
+        "signed_bytes": 145432,
+        "used": 153873,
+        "work": 5657
+      },
+      "current_latest_implicit": {
+        "accepted": 490,
+        "changed": 189,
+        "context": 896,
+        "deleted": 2074,
+        "expanded": 0,
+        "json_best": 15076,
+        "json_changed": 110,
+        "json_delta": -17209,
+        "patches": 492,
+        "quoted": 2970,
+        "quotes": 1310,
+        "raw_bytes": 114141,
+        "raw_net": 25660,
+        "raw_signed": 25660,
+        "refused": 2,
+        "replaced": 189,
+        "signed_bytes": 114141,
+        "used": 147704,
+        "work": 4328
+      },
+      "delete": {
+        "accepted": 490,
+        "changed": 200,
+        "deleted": 2925,
+        "expanded": 0,
+        "json_best": 13999,
+        "json_changed": 120,
+        "json_delta": -16839,
+        "patches": 492,
+        "quoted": 2925,
+        "quotes": 1119,
+        "raw_bytes": 116094,
+        "raw_net": 26066,
+        "raw_signed": 26066,
+        "refused": 2,
+        "replaced": 200,
+        "signed_bytes": 116094,
+        "used": 151848,
+        "work": 3891
+      },
+      "header_only": {
+        "accepted": 490,
+        "changed": 272,
+        "expanded": 0,
+        "headers": 658,
+        "json_best": 45,
+        "json_changed": 10,
+        "json_delta": -40227,
+        "patches": 492,
+        "raw_bytes": 33932,
+        "raw_net": 7122,
+        "raw_signed": 7122,
+        "refused": 2,
+        "replaced": 272,
+        "signed_bytes": 33932,
+        "used": 179456
+      },
+      "latest": {
+        "accepted": 490,
+        "changed": 215,
+        "context": 879,
+        "deleted": 2196,
+        "expanded": 0,
+        "json_best": 13687,
+        "json_changed": 116,
+        "json_delta": -17866,
+        "patches": 492,
+        "quoted": 3075,
+        "quotes": 1311,
+        "raw_bytes": 117500,
+        "raw_net": 24818,
+        "raw_signed": 24818,
+        "refused": 2,
+        "replaced": 215,
+        "signed_bytes": 117500,
+        "used": 155947,
+        "work": 4834
+      },
+      "scope": {
+        "decisions": 3479,
+        "fresh": 10230154,
+        "generated": 1093796,
+        "group_eligible": 2187,
+        "group_simple": 100983,
+        "grouping": 120350,
+        "lookup": 30304,
+        "patch_actual": 374511,
+        "patch_correct": 492,
+        "patch_error": 0,
+        "patch_payload": 1339507,
+        "patch_proxy": 365596,
+        "patches": 492,
+        "plain_json_delta": -47349,
+        "prior_paths": 661,
+        "reached_proxy": 182188,
+        "reaches": 273,
+        "reason": 160081,
+        "sessions": 25,
+        "submitted": 499,
+        "view_bytes": 8982,
+        "view_delta": 4600,
+        "view_lines": 213270,
+        "views": 2300,
+        "visible": 933715
+      },
+      "single": {
+        "accepted": 490,
+        "changed": 240,
+        "context": 849,
+        "deleted": 2106,
+        "expanded": 0,
+        "json_best": 9863,
+        "json_changed": 126,
+        "json_delta": -19300,
+        "patches": 492,
+        "quoted": 2955,
+        "quotes": 2955,
+        "raw_bytes": 131119,
+        "raw_net": 23274,
+        "raw_signed": 23274,
+        "refused": 2,
+        "replaced": 240,
+        "signed_bytes": 131119,
+        "used": 169033,
+        "work": 4588
+      },
+      "two": {
+        "accepted": 490,
+        "changed": 197,
+        "context": 757,
+        "deleted": 2221,
+        "expanded": 0,
+        "json_best": 12081,
+        "json_changed": 113,
+        "json_delta": -19155,
+        "patches": 492,
+        "quoted": 2978,
+        "quotes": 702,
+        "raw_bytes": 106537,
+        "raw_net": 23815,
+        "raw_signed": 23815,
+        "refused": 2,
+        "replaced": 197,
+        "signed_bytes": 106537,
+        "used": 149254,
+        "work": 7025
+      },
+      "with_added": {
+        "accepted": 490,
+        "added": 718,
+        "changed": 247,
+        "context": 1155,
+        "deleted": 2925,
+        "expanded": 0,
+        "json_best": 24144,
+        "json_changed": 172,
+        "json_delta": -2269,
+        "patches": 492,
+        "quoted": 4798,
+        "quotes": 2249,
+        "raw_bytes": 178925,
+        "raw_net": 37858,
+        "raw_signed": 37858,
+        "refused": 2,
+        "replaced": 247,
+        "signed_bytes": 178925,
+        "used": 173221,
+        "work": 15013
+      },
+      "with_header": {
+        "accepted": 490,
+        "changed": 272,
+        "context": 1155,
+        "deleted": 2925,
+        "expanded": 0,
+        "headers": 658,
+        "json_best": 25498,
+        "json_changed": 187,
+        "json_delta": -646,
+        "patches": 492,
+        "quoted": 4080,
+        "quotes": 1804,
+        "raw_bytes": 192856,
+        "raw_net": 40519,
+        "raw_signed": 40519,
+        "refused": 2,
+        "replaced": 272,
+        "signed_bytes": 192856,
+        "used": 179456,
+        "work": 7025
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{"type":"step_start","sessionID":"demo","part":{"sessionID":"demo","messageID":"one"}}
+{"type":"tool_use","sessionID":"demo","part":{"sessionID":"demo","messageID":"one","tool":"read","state":{"input":{"path":"example.txt"},"output":"a","status":"completed"}}}
+{"type":"tool_use","sessionID":"demo","part":{"sessionID":"demo","messageID":"one","tool":"grep","state":{"input":{"pattern":"value"},"output":"b","status":"completed"}}}
+{"type":"step_finish","sessionID":"demo","part":{"sessionID":"demo","messageID":"one","tokens":{"input":1000,"cache":{"read":0,"write":0},"output":33,"reasoning":7}}}
+{"type":"step_start","sessionID":"demo","part":{"sessionID":"demo","messageID":"two"}}
+{"type":"text","sessionID":"demo","part":{"sessionID":"demo","messageID":"two","text":"Complete."}}
+{"type":"step_finish","sessionID":"demo","part":{"sessionID":"demo","messageID":"two","tokens":{"input":64,"cache":{"read":997,"write":0},"output":3,"reasoning":0}}}

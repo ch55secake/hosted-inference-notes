@@ -1,0 +1,9 @@
+{
+  "archive_series": 48,
+  "bidirectional_pairs": 2959,
+  "bom_cases": 5,
+  "cli_checks": 14,
+  "dictionary_cases": 400,
+  "expected_refusals": 477,
+  "graph_cases": 1024
+}

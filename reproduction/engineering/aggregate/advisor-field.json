@@ -1,0 +1,30 @@
+{
+  "all": {
+    "abstain": 1,
+    "abstain_unsupported_patch": 1,
+    "ambiguous": 124,
+    "definite": 3606,
+    "expected_warning": 124,
+    "files": 3607,
+    "unique": 3482,
+    "witnesses": 124
+  },
+  "dev": {
+    "abstain": 1,
+    "abstain_unsupported_patch": 1,
+    "ambiguous": 23,
+    "definite": 981,
+    "expected_warning": 23,
+    "files": 982,
+    "unique": 958,
+    "witnesses": 23
+  },
+  "validation": {
+    "ambiguous": 101,
+    "definite": 2625,
+    "expected_warning": 101,
+    "files": 2625,
+    "unique": 2524,
+    "witnesses": 101
+  }
+}

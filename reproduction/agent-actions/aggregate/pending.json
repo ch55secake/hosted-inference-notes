@@ -1,0 +1,6407 @@
+{
+  "controls": {
+    "equal_endpoints": true,
+    "nonminimum_counterexample": true,
+    "synthetic": 4
+  },
+  "files": {
+    "all": {
+      "align_minimal": {
+        "affected": 49,
+        "all_forced": 68,
+        "ambiguous": 157,
+        "ambiguous_nonempty": 107,
+        "both_unique_agree": 37681,
+        "both_unique_any_different": 5,
+        "both_unique_different": 107,
+        "both_unique_emitted": 37788,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 18007,
+        "both_unique_removed": 107,
+        "cells": 283441,
+        "chosen_agree": 70532,
+        "chosen_any_different": 19,
+        "chosen_different": 41,
+        "chosen_emitted": 70573,
+        "chosen_misplaced": 11,
+        "chosen_moved": 35061,
+        "chosen_removed": 30,
+        "extra": 0,
+        "files": 117,
+        "forced_agree": 70416,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 70416,
+        "forced_misplaced": 0,
+        "forced_moved": 34944,
+        "forced_moved_agree": 34944,
+        "forced_nonempty": 62746,
+        "forced_outside_both_unique": 32735,
+        "forced_removed": 0,
+        "matches": 70573,
+        "moved_file": 98,
+        "new": 72686,
+        "observed_matches": 70573,
+        "observed_moved": 35050,
+        "old": 71850,
+        "probes": 708356,
+        "same_agree": 35523,
+        "same_any_different": 67,
+        "same_different": 759,
+        "same_emitted": 36282,
+        "same_misplaced": 750,
+        "same_moved": 0,
+        "same_removed": 9,
+        "unique_agree": 37700,
+        "unique_any_different": 17,
+        "unique_different": 130,
+        "unique_emitted": 37830,
+        "unique_misplaced": 0,
+        "unique_moved": 18040,
+        "unique_removed": 130,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_nonminimal": {
+        "affected": 2,
+        "all_forced": 0,
+        "ambiguous": 17,
+        "ambiguous_nonempty": 10,
+        "both_unique_agree": 166,
+        "both_unique_any_different": 0,
+        "both_unique_different": 0,
+        "both_unique_emitted": 166,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 78,
+        "both_unique_removed": 0,
+        "cells": 6042,
+        "chosen_agree": 296,
+        "chosen_any_different": 2,
+        "chosen_different": 13,
+        "chosen_emitted": 309,
+        "chosen_misplaced": 9,
+        "chosen_moved": 145,
+        "chosen_removed": 4,
+        "extra": 3,
+        "files": 2,
+        "forced_agree": 292,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 292,
+        "forced_misplaced": 0,
+        "forced_moved": 128,
+        "forced_moved_agree": 128,
+        "forced_nonempty": 245,
+        "forced_outside_both_unique": 127,
+        "forced_removed": 0,
+        "matches": 309,
+        "moved_file": 2,
+        "new": 436,
+        "observed_matches": 306,
+        "observed_moved": 142,
+        "old": 428,
+        "probes": 12747,
+        "same_agree": 164,
+        "same_any_different": 2,
+        "same_different": 5,
+        "same_emitted": 169,
+        "same_misplaced": 3,
+        "same_moved": 0,
+        "same_removed": 2,
+        "unique_agree": 166,
+        "unique_any_different": 0,
+        "unique_different": 0,
+        "unique_emitted": 166,
+        "unique_misplaced": 0,
+        "unique_moved": 78,
+        "unique_removed": 0,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_scope": {
+        "files": 119,
+        "missing_old": 1399,
+        "new": 73122,
+        "new_rows": 2243,
+        "observed_matches": 70879,
+        "observed_moved": 35192,
+        "old": 72278,
+        "same_file": 0
+      },
+      "align_tested": {
+        "affected": 51,
+        "all_forced": 68,
+        "ambiguous": 174,
+        "ambiguous_nonempty": 117,
+        "both_unique_agree": 37847,
+        "both_unique_any_different": 5,
+        "both_unique_different": 107,
+        "both_unique_emitted": 37954,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 18085,
+        "both_unique_removed": 107,
+        "cells": 289483,
+        "chosen_agree": 70828,
+        "chosen_any_different": 21,
+        "chosen_different": 54,
+        "chosen_emitted": 70882,
+        "chosen_misplaced": 20,
+        "chosen_moved": 35206,
+        "chosen_removed": 34,
+        "extra": 3,
+        "files": 119,
+        "forced_agree": 70708,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 70708,
+        "forced_misplaced": 0,
+        "forced_moved": 35072,
+        "forced_moved_agree": 35072,
+        "forced_nonempty": 62991,
+        "forced_outside_both_unique": 32862,
+        "forced_removed": 0,
+        "matches": 70882,
+        "moved_file": 100,
+        "new": 73122,
+        "observed_matches": 70879,
+        "observed_moved": 35192,
+        "old": 72278,
+        "probes": 721103,
+        "same_agree": 35687,
+        "same_any_different": 69,
+        "same_different": 764,
+        "same_emitted": 36451,
+        "same_misplaced": 753,
+        "same_moved": 0,
+        "same_removed": 11,
+        "unique_agree": 37866,
+        "unique_any_different": 17,
+        "unique_different": 130,
+        "unique_emitted": 37996,
+        "unique_misplaced": 0,
+        "unique_moved": 18118,
+        "unique_removed": 130,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "changes": {
+        "multiple": 74,
+        "pieces": 647,
+        "single": 45
+      }
+    },
+    "early": {
+      "align_minimal": {
+        "affected": 19,
+        "all_forced": 33,
+        "ambiguous": 67,
+        "ambiguous_nonempty": 45,
+        "both_unique_agree": 16057,
+        "both_unique_any_different": 2,
+        "both_unique_different": 104,
+        "both_unique_emitted": 16161,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 7289,
+        "both_unique_removed": 104,
+        "cells": 266441,
+        "chosen_agree": 28932,
+        "chosen_any_different": 5,
+        "chosen_different": 13,
+        "chosen_emitted": 28945,
+        "chosen_misplaced": 8,
+        "chosen_moved": 13704,
+        "chosen_removed": 5,
+        "extra": 0,
+        "files": 52,
+        "forced_agree": 28878,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 28878,
+        "forced_misplaced": 0,
+        "forced_moved": 13661,
+        "forced_moved_agree": 13661,
+        "forced_nonempty": 25792,
+        "forced_outside_both_unique": 12821,
+        "forced_removed": 0,
+        "matches": 28945,
+        "moved_file": 43,
+        "new": 30080,
+        "observed_matches": 28945,
+        "observed_moved": 13704,
+        "old": 29756,
+        "probes": 591113,
+        "same_agree": 15241,
+        "same_any_different": 27,
+        "same_different": 368,
+        "same_emitted": 15609,
+        "same_misplaced": 363,
+        "same_moved": 0,
+        "same_removed": 5,
+        "unique_agree": 16067,
+        "unique_any_different": 8,
+        "unique_different": 114,
+        "unique_emitted": 16181,
+        "unique_misplaced": 0,
+        "unique_moved": 7305,
+        "unique_removed": 114,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_nonminimal": {
+        "affected": 1,
+        "all_forced": 0,
+        "ambiguous": 14,
+        "ambiguous_nonempty": 8,
+        "both_unique_agree": 59,
+        "both_unique_any_different": 0,
+        "both_unique_different": 0,
+        "both_unique_emitted": 59,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 56,
+        "both_unique_removed": 0,
+        "cells": 3774,
+        "chosen_agree": 97,
+        "chosen_any_different": 1,
+        "chosen_different": 11,
+        "chosen_emitted": 108,
+        "chosen_misplaced": 8,
+        "chosen_moved": 104,
+        "chosen_removed": 3,
+        "extra": 2,
+        "files": 1,
+        "forced_agree": 94,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 94,
+        "forced_misplaced": 0,
+        "forced_moved": 90,
+        "forced_moved_agree": 90,
+        "forced_nonempty": 82,
+        "forced_outside_both_unique": 36,
+        "forced_removed": 0,
+        "matches": 108,
+        "moved_file": 1,
+        "new": 209,
+        "observed_matches": 106,
+        "observed_moved": 102,
+        "old": 144,
+        "probes": 7795,
+        "same_agree": 4,
+        "same_any_different": 1,
+        "same_different": 4,
+        "same_emitted": 8,
+        "same_misplaced": 3,
+        "same_moved": 0,
+        "same_removed": 1,
+        "unique_agree": 59,
+        "unique_any_different": 0,
+        "unique_different": 0,
+        "unique_emitted": 59,
+        "unique_misplaced": 0,
+        "unique_moved": 56,
+        "unique_removed": 0,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_scope": {
+        "files": 53,
+        "missing_old": 849,
+        "new": 30289,
+        "new_rows": 1238,
+        "observed_matches": 29051,
+        "observed_moved": 13806,
+        "old": 29900,
+        "same_file": 0
+      },
+      "align_tested": {
+        "affected": 20,
+        "all_forced": 33,
+        "ambiguous": 81,
+        "ambiguous_nonempty": 53,
+        "both_unique_agree": 16116,
+        "both_unique_any_different": 2,
+        "both_unique_different": 104,
+        "both_unique_emitted": 16220,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 7345,
+        "both_unique_removed": 104,
+        "cells": 270215,
+        "chosen_agree": 29029,
+        "chosen_any_different": 6,
+        "chosen_different": 24,
+        "chosen_emitted": 29053,
+        "chosen_misplaced": 16,
+        "chosen_moved": 13808,
+        "chosen_removed": 8,
+        "extra": 2,
+        "files": 53,
+        "forced_agree": 28972,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 28972,
+        "forced_misplaced": 0,
+        "forced_moved": 13751,
+        "forced_moved_agree": 13751,
+        "forced_nonempty": 25874,
+        "forced_outside_both_unique": 12857,
+        "forced_removed": 0,
+        "matches": 29053,
+        "moved_file": 44,
+        "new": 30289,
+        "observed_matches": 29051,
+        "observed_moved": 13806,
+        "old": 29900,
+        "probes": 598908,
+        "same_agree": 15245,
+        "same_any_different": 28,
+        "same_different": 372,
+        "same_emitted": 15617,
+        "same_misplaced": 366,
+        "same_moved": 0,
+        "same_removed": 6,
+        "unique_agree": 16126,
+        "unique_any_different": 8,
+        "unique_different": 114,
+        "unique_emitted": 16240,
+        "unique_misplaced": 0,
+        "unique_moved": 7361,
+        "unique_removed": 114,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "changes": {
+        "multiple": 32,
+        "pieces": 419,
+        "single": 21
+      }
+    },
+    "go": {
+      "align_minimal": {
+        "affected": 23,
+        "all_forced": 31,
+        "ambiguous": 78,
+        "ambiguous_nonempty": 55,
+        "both_unique_agree": 21690,
+        "both_unique_any_different": 2,
+        "both_unique_different": 85,
+        "both_unique_emitted": 21775,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 10367,
+        "both_unique_removed": 85,
+        "cells": 267573,
+        "chosen_agree": 40472,
+        "chosen_any_different": 8,
+        "chosen_different": 17,
+        "chosen_emitted": 40489,
+        "chosen_misplaced": 7,
+        "chosen_moved": 20274,
+        "chosen_removed": 10,
+        "extra": 0,
+        "files": 54,
+        "forced_agree": 40411,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 40411,
+        "forced_misplaced": 0,
+        "forced_moved": 20217,
+        "forced_moved_agree": 20217,
+        "forced_nonempty": 35636,
+        "forced_outside_both_unique": 18721,
+        "forced_removed": 0,
+        "matches": 40489,
+        "moved_file": 46,
+        "new": 41612,
+        "observed_matches": 40489,
+        "observed_moved": 20270,
+        "old": 41288,
+        "probes": 616565,
+        "same_agree": 20219,
+        "same_any_different": 35,
+        "same_different": 472,
+        "same_emitted": 20691,
+        "same_misplaced": 465,
+        "same_moved": 0,
+        "same_removed": 7,
+        "unique_agree": 21694,
+        "unique_any_different": 5,
+        "unique_different": 91,
+        "unique_emitted": 21785,
+        "unique_misplaced": 0,
+        "unique_moved": 10376,
+        "unique_removed": 91,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_nonminimal": {
+        "affected": 1,
+        "all_forced": 0,
+        "ambiguous": 3,
+        "ambiguous_nonempty": 2,
+        "both_unique_agree": 107,
+        "both_unique_any_different": 0,
+        "both_unique_different": 0,
+        "both_unique_emitted": 107,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 22,
+        "both_unique_removed": 0,
+        "cells": 2268,
+        "chosen_agree": 199,
+        "chosen_any_different": 1,
+        "chosen_different": 2,
+        "chosen_emitted": 201,
+        "chosen_misplaced": 1,
+        "chosen_moved": 41,
+        "chosen_removed": 1,
+        "extra": 1,
+        "files": 1,
+        "forced_agree": 198,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 198,
+        "forced_misplaced": 0,
+        "forced_moved": 38,
+        "forced_moved_agree": 38,
+        "forced_nonempty": 163,
+        "forced_outside_both_unique": 91,
+        "forced_removed": 0,
+        "matches": 201,
+        "moved_file": 1,
+        "new": 227,
+        "observed_matches": 200,
+        "observed_moved": 40,
+        "old": 284,
+        "probes": 4952,
+        "same_agree": 160,
+        "same_any_different": 1,
+        "same_different": 1,
+        "same_emitted": 161,
+        "same_misplaced": 0,
+        "same_moved": 0,
+        "same_removed": 1,
+        "unique_agree": 107,
+        "unique_any_different": 0,
+        "unique_different": 0,
+        "unique_emitted": 107,
+        "unique_misplaced": 0,
+        "unique_moved": 22,
+        "unique_removed": 0,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_scope": {
+        "files": 55,
+        "missing_old": 883,
+        "new": 41839,
+        "new_rows": 1150,
+        "observed_matches": 40689,
+        "observed_moved": 20310,
+        "old": 41572,
+        "same_file": 0
+      },
+      "align_tested": {
+        "affected": 24,
+        "all_forced": 31,
+        "ambiguous": 81,
+        "ambiguous_nonempty": 57,
+        "both_unique_agree": 21797,
+        "both_unique_any_different": 2,
+        "both_unique_different": 85,
+        "both_unique_emitted": 21882,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 10389,
+        "both_unique_removed": 85,
+        "cells": 269841,
+        "chosen_agree": 40671,
+        "chosen_any_different": 9,
+        "chosen_different": 19,
+        "chosen_emitted": 40690,
+        "chosen_misplaced": 8,
+        "chosen_moved": 20315,
+        "chosen_removed": 11,
+        "extra": 1,
+        "files": 55,
+        "forced_agree": 40609,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 40609,
+        "forced_misplaced": 0,
+        "forced_moved": 20255,
+        "forced_moved_agree": 20255,
+        "forced_nonempty": 35799,
+        "forced_outside_both_unique": 18812,
+        "forced_removed": 0,
+        "matches": 40690,
+        "moved_file": 47,
+        "new": 41839,
+        "observed_matches": 40689,
+        "observed_moved": 20310,
+        "old": 41572,
+        "probes": 621517,
+        "same_agree": 20379,
+        "same_any_different": 36,
+        "same_different": 473,
+        "same_emitted": 20852,
+        "same_misplaced": 465,
+        "same_moved": 0,
+        "same_removed": 8,
+        "unique_agree": 21801,
+        "unique_any_different": 5,
+        "unique_different": 91,
+        "unique_emitted": 21892,
+        "unique_misplaced": 0,
+        "unique_moved": 10398,
+        "unique_removed": 91,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "changes": {
+        "multiple": 31,
+        "pieces": 391,
+        "single": 24
+      }
+    },
+    "late": {
+      "align_minimal": {
+        "affected": 30,
+        "all_forced": 35,
+        "ambiguous": 90,
+        "ambiguous_nonempty": 62,
+        "both_unique_agree": 21624,
+        "both_unique_any_different": 3,
+        "both_unique_different": 3,
+        "both_unique_emitted": 21627,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 10718,
+        "both_unique_removed": 3,
+        "cells": 17000,
+        "chosen_agree": 41600,
+        "chosen_any_different": 14,
+        "chosen_different": 28,
+        "chosen_emitted": 41628,
+        "chosen_misplaced": 3,
+        "chosen_moved": 21357,
+        "chosen_removed": 25,
+        "extra": 0,
+        "files": 65,
+        "forced_agree": 41538,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 41538,
+        "forced_misplaced": 0,
+        "forced_moved": 21283,
+        "forced_moved_agree": 21283,
+        "forced_nonempty": 36954,
+        "forced_outside_both_unique": 19914,
+        "forced_removed": 0,
+        "matches": 41628,
+        "moved_file": 55,
+        "new": 42606,
+        "observed_matches": 41628,
+        "observed_moved": 21346,
+        "old": 42094,
+        "probes": 117243,
+        "same_agree": 20282,
+        "same_any_different": 40,
+        "same_different": 391,
+        "same_emitted": 20673,
+        "same_misplaced": 387,
+        "same_moved": 0,
+        "same_removed": 4,
+        "unique_agree": 21633,
+        "unique_any_different": 9,
+        "unique_different": 16,
+        "unique_emitted": 21649,
+        "unique_misplaced": 0,
+        "unique_moved": 10735,
+        "unique_removed": 16,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_nonminimal": {
+        "affected": 1,
+        "all_forced": 0,
+        "ambiguous": 3,
+        "ambiguous_nonempty": 2,
+        "both_unique_agree": 107,
+        "both_unique_any_different": 0,
+        "both_unique_different": 0,
+        "both_unique_emitted": 107,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 22,
+        "both_unique_removed": 0,
+        "cells": 2268,
+        "chosen_agree": 199,
+        "chosen_any_different": 1,
+        "chosen_different": 2,
+        "chosen_emitted": 201,
+        "chosen_misplaced": 1,
+        "chosen_moved": 41,
+        "chosen_removed": 1,
+        "extra": 1,
+        "files": 1,
+        "forced_agree": 198,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 198,
+        "forced_misplaced": 0,
+        "forced_moved": 38,
+        "forced_moved_agree": 38,
+        "forced_nonempty": 163,
+        "forced_outside_both_unique": 91,
+        "forced_removed": 0,
+        "matches": 201,
+        "moved_file": 1,
+        "new": 227,
+        "observed_matches": 200,
+        "observed_moved": 40,
+        "old": 284,
+        "probes": 4952,
+        "same_agree": 160,
+        "same_any_different": 1,
+        "same_different": 1,
+        "same_emitted": 161,
+        "same_misplaced": 0,
+        "same_moved": 0,
+        "same_removed": 1,
+        "unique_agree": 107,
+        "unique_any_different": 0,
+        "unique_different": 0,
+        "unique_emitted": 107,
+        "unique_misplaced": 0,
+        "unique_moved": 22,
+        "unique_removed": 0,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_scope": {
+        "files": 66,
+        "missing_old": 550,
+        "new": 42833,
+        "new_rows": 1005,
+        "observed_matches": 41828,
+        "observed_moved": 21386,
+        "old": 42378,
+        "same_file": 0
+      },
+      "align_tested": {
+        "affected": 31,
+        "all_forced": 35,
+        "ambiguous": 93,
+        "ambiguous_nonempty": 64,
+        "both_unique_agree": 21731,
+        "both_unique_any_different": 3,
+        "both_unique_different": 3,
+        "both_unique_emitted": 21734,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 10740,
+        "both_unique_removed": 3,
+        "cells": 19268,
+        "chosen_agree": 41799,
+        "chosen_any_different": 15,
+        "chosen_different": 30,
+        "chosen_emitted": 41829,
+        "chosen_misplaced": 4,
+        "chosen_moved": 21398,
+        "chosen_removed": 26,
+        "extra": 1,
+        "files": 66,
+        "forced_agree": 41736,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 41736,
+        "forced_misplaced": 0,
+        "forced_moved": 21321,
+        "forced_moved_agree": 21321,
+        "forced_nonempty": 37117,
+        "forced_outside_both_unique": 20005,
+        "forced_removed": 0,
+        "matches": 41829,
+        "moved_file": 56,
+        "new": 42833,
+        "observed_matches": 41828,
+        "observed_moved": 21386,
+        "old": 42378,
+        "probes": 122195,
+        "same_agree": 20442,
+        "same_any_different": 41,
+        "same_different": 392,
+        "same_emitted": 20834,
+        "same_misplaced": 387,
+        "same_moved": 0,
+        "same_removed": 5,
+        "unique_agree": 21740,
+        "unique_any_different": 9,
+        "unique_different": 16,
+        "unique_emitted": 21756,
+        "unique_misplaced": 0,
+        "unique_moved": 10757,
+        "unique_removed": 16,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "changes": {
+        "multiple": 42,
+        "pieces": 228,
+        "single": 24
+      }
+    },
+    "rust": {
+      "align_minimal": {
+        "affected": 26,
+        "all_forced": 37,
+        "ambiguous": 79,
+        "ambiguous_nonempty": 52,
+        "both_unique_agree": 15991,
+        "both_unique_any_different": 3,
+        "both_unique_different": 22,
+        "both_unique_emitted": 16013,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 7640,
+        "both_unique_removed": 22,
+        "cells": 15868,
+        "chosen_agree": 30060,
+        "chosen_any_different": 11,
+        "chosen_different": 24,
+        "chosen_emitted": 30084,
+        "chosen_misplaced": 4,
+        "chosen_moved": 14787,
+        "chosen_removed": 20,
+        "extra": 0,
+        "files": 63,
+        "forced_agree": 30005,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 30005,
+        "forced_misplaced": 0,
+        "forced_moved": 14727,
+        "forced_moved_agree": 14727,
+        "forced_nonempty": 27110,
+        "forced_outside_both_unique": 14014,
+        "forced_removed": 0,
+        "matches": 30084,
+        "moved_file": 52,
+        "new": 31074,
+        "observed_matches": 30084,
+        "observed_moved": 14780,
+        "old": 30562,
+        "probes": 91791,
+        "same_agree": 15304,
+        "same_any_different": 32,
+        "same_different": 287,
+        "same_emitted": 15591,
+        "same_misplaced": 285,
+        "same_moved": 0,
+        "same_removed": 2,
+        "unique_agree": 16006,
+        "unique_any_different": 12,
+        "unique_different": 39,
+        "unique_emitted": 16045,
+        "unique_misplaced": 0,
+        "unique_moved": 7664,
+        "unique_removed": 39,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_nonminimal": {
+        "affected": 1,
+        "all_forced": 0,
+        "ambiguous": 14,
+        "ambiguous_nonempty": 8,
+        "both_unique_agree": 59,
+        "both_unique_any_different": 0,
+        "both_unique_different": 0,
+        "both_unique_emitted": 59,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 56,
+        "both_unique_removed": 0,
+        "cells": 3774,
+        "chosen_agree": 97,
+        "chosen_any_different": 1,
+        "chosen_different": 11,
+        "chosen_emitted": 108,
+        "chosen_misplaced": 8,
+        "chosen_moved": 104,
+        "chosen_removed": 3,
+        "extra": 2,
+        "files": 1,
+        "forced_agree": 94,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 94,
+        "forced_misplaced": 0,
+        "forced_moved": 90,
+        "forced_moved_agree": 90,
+        "forced_nonempty": 82,
+        "forced_outside_both_unique": 36,
+        "forced_removed": 0,
+        "matches": 108,
+        "moved_file": 1,
+        "new": 209,
+        "observed_matches": 106,
+        "observed_moved": 102,
+        "old": 144,
+        "probes": 7795,
+        "same_agree": 4,
+        "same_any_different": 1,
+        "same_different": 4,
+        "same_emitted": 8,
+        "same_misplaced": 3,
+        "same_moved": 0,
+        "same_removed": 1,
+        "unique_agree": 59,
+        "unique_any_different": 0,
+        "unique_different": 0,
+        "unique_emitted": 59,
+        "unique_misplaced": 0,
+        "unique_moved": 56,
+        "unique_removed": 0,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "align_scope": {
+        "files": 64,
+        "missing_old": 516,
+        "new": 31283,
+        "new_rows": 1093,
+        "observed_matches": 30190,
+        "observed_moved": 14882,
+        "old": 30706,
+        "same_file": 0
+      },
+      "align_tested": {
+        "affected": 27,
+        "all_forced": 37,
+        "ambiguous": 93,
+        "ambiguous_nonempty": 60,
+        "both_unique_agree": 16050,
+        "both_unique_any_different": 3,
+        "both_unique_different": 22,
+        "both_unique_emitted": 16072,
+        "both_unique_misplaced": 0,
+        "both_unique_moved": 7696,
+        "both_unique_removed": 22,
+        "cells": 19642,
+        "chosen_agree": 30157,
+        "chosen_any_different": 12,
+        "chosen_different": 35,
+        "chosen_emitted": 30192,
+        "chosen_misplaced": 12,
+        "chosen_moved": 14891,
+        "chosen_removed": 23,
+        "extra": 2,
+        "files": 64,
+        "forced_agree": 30099,
+        "forced_any_different": 0,
+        "forced_different": 0,
+        "forced_emitted": 30099,
+        "forced_misplaced": 0,
+        "forced_moved": 14817,
+        "forced_moved_agree": 14817,
+        "forced_nonempty": 27192,
+        "forced_outside_both_unique": 14050,
+        "forced_removed": 0,
+        "matches": 30192,
+        "moved_file": 53,
+        "new": 31283,
+        "observed_matches": 30190,
+        "observed_moved": 14882,
+        "old": 30706,
+        "probes": 99586,
+        "same_agree": 15308,
+        "same_any_different": 33,
+        "same_different": 291,
+        "same_emitted": 15599,
+        "same_misplaced": 288,
+        "same_moved": 0,
+        "same_removed": 3,
+        "unique_agree": 16065,
+        "unique_any_different": 12,
+        "unique_different": 39,
+        "unique_emitted": 16104,
+        "unique_misplaced": 0,
+        "unique_moved": 7720,
+        "unique_removed": 39,
+        "whole_agree": 0,
+        "whole_any_different": 0,
+        "whole_different": 0,
+        "whole_emitted": 0,
+        "whole_misplaced": 0,
+        "whole_moved": 0,
+        "whole_removed": 0
+      },
+      "changes": {
+        "multiple": 43,
+        "pieces": 256,
+        "single": 21
+      }
+    }
+  },
+  "pending": {
+    "all.body": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.35088535,
+          "largest": 0.32432432,
+          "omit_project": [
+            0.11627907,
+            0.28888889
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99833333,
+          "largest": 0.53719008,
+          "omit_project": [
+            0.99555556,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.53608247,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.94851913,
+          "largest": 0.52903226,
+          "omit_project": [
+            0.9543379,
+            0.97333333
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.70400506,
+          "largest": 0.24742268,
+          "omit_project": [
+            0.33953488,
+            0.68
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.53608247,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.35088535,
+          "largest": 0.32432432,
+          "omit_project": [
+            0.11627907,
+            0.28888889
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.53608247,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.9098103,
+          "largest": 0.46173469,
+          "omit_project": [
+            0.79069767,
+            0.93777778
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 404,
+        "absolute_correct": 74,
+        "absolute_pass": 6,
+        "absolute_result": 75,
+        "absolute_wrong": 405,
+        "added": 1192,
+        "ambiguous": 391,
+        "cases": 485,
+        "empty": 0,
+        "first_bad": 81,
+        "first_correct": 404,
+        "first_pass": 0,
+        "first_result": 404,
+        "first_wrong": 81,
+        "forced_bad": 0,
+        "forced_correct": 484,
+        "forced_over_margin1": 20,
+        "forced_over_margin3": 290,
+        "forced_over_single": 0,
+        "forced_over_unique": 93,
+        "forced_pass": 1,
+        "forced_result": 484,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 485,
+        "hybrid_pass": 0,
+        "hybrid_result": 485,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 465,
+        "margin1_pass": 20,
+        "margin1_result": 465,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 194,
+        "margin3_pass": 291,
+        "margin3_result": 194,
+        "margin3_wrong": 0,
+        "minimal": 471,
+        "multiple": 93,
+        "nonminimal": 14,
+        "noop": 0,
+        "old": 1335,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 485,
+        "record_pass": 0,
+        "record_result": 485,
+        "record_wrong": 0,
+        "reverse_comparisons": 62481371,
+        "same_bad": 3,
+        "same_correct": 74,
+        "same_pass": 408,
+        "same_result": 74,
+        "same_wrong": 3,
+        "shifted": 411,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 485,
+        "single_pass": 0,
+        "single_result": 485,
+        "single_wrong": 0,
+        "surplus": 22,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 485,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 392,
+        "unique_pass": 93,
+        "unique_result": 392,
+        "unique_wrong": 0,
+        "work": 124962593
+      },
+      "files": 64,
+      "issues": 50,
+      "projects": 12
+    },
+    "all.body_fixed": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32432432,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32432432,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32432432,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.97058824,
+          "largest": 0.31944444,
+          "omit_project": [
+            0.96923077,
+            0.98550725
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.77485994,
+          "largest": 0.42857143,
+          "omit_project": [
+            0.64,
+            0.78873239
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32432432,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32432432,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32432432,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.92156863,
+          "largest": 0.33333333,
+          "omit_project": [
+            0.92,
+            0.95652174
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 0,
+        "absolute_correct": 74,
+        "absolute_pass": 0,
+        "absolute_result": 74,
+        "absolute_wrong": 0,
+        "added": 216,
+        "ambiguous": 40,
+        "cases": 74,
+        "empty": 0,
+        "first_bad": 4,
+        "first_correct": 70,
+        "first_pass": 0,
+        "first_result": 70,
+        "first_wrong": 4,
+        "forced_bad": 0,
+        "forced_correct": 74,
+        "forced_over_margin1": 2,
+        "forced_over_margin3": 18,
+        "forced_over_single": 0,
+        "forced_over_unique": 5,
+        "forced_pass": 0,
+        "forced_result": 74,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 74,
+        "hybrid_pass": 0,
+        "hybrid_result": 74,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 72,
+        "margin1_pass": 2,
+        "margin1_result": 72,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 56,
+        "margin3_pass": 18,
+        "margin3_result": 56,
+        "margin3_wrong": 0,
+        "minimal": 70,
+        "multiple": 5,
+        "nonminimal": 4,
+        "noop": 0,
+        "old": 279,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 74,
+        "record_pass": 0,
+        "record_result": 74,
+        "record_wrong": 0,
+        "reverse_comparisons": 1822266,
+        "same_bad": 0,
+        "same_correct": 74,
+        "same_pass": 0,
+        "same_result": 74,
+        "same_wrong": 0,
+        "shifted": 0,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 74,
+        "single_pass": 0,
+        "single_result": 74,
+        "single_wrong": 0,
+        "surplus": 6,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 74,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 69,
+        "unique_pass": 5,
+        "unique_result": 69,
+        "unique_wrong": 0,
+        "work": 3644377
+      },
+      "files": 43,
+      "issues": 34,
+      "projects": 12
+    },
+    "all.body_shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99603175,
+          "largest": 0.61219512,
+          "omit_project": [
+            0.99375,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.6107056,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.93113321,
+          "largest": 0.60305344,
+          "omit_project": [
+            0.95148248,
+            0.975
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.64718213,
+          "largest": 0.26086957,
+          "omit_project": [
+            0.3,
+            0.6375
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.6107056,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.6107056,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.88988095,
+          "largest": 0.53250774,
+          "omit_project": [
+            0.76549865,
+            0.94375
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 404,
+        "absolute_correct": 0,
+        "absolute_pass": 6,
+        "absolute_result": 1,
+        "absolute_wrong": 405,
+        "added": 976,
+        "ambiguous": 351,
+        "cases": 411,
+        "empty": 0,
+        "first_bad": 77,
+        "first_correct": 334,
+        "first_pass": 0,
+        "first_result": 334,
+        "first_wrong": 77,
+        "forced_bad": 0,
+        "forced_correct": 410,
+        "forced_over_margin1": 18,
+        "forced_over_margin3": 272,
+        "forced_over_single": 0,
+        "forced_over_unique": 88,
+        "forced_pass": 1,
+        "forced_result": 410,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 411,
+        "hybrid_pass": 0,
+        "hybrid_result": 411,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 393,
+        "margin1_pass": 18,
+        "margin1_result": 393,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 138,
+        "margin3_pass": 273,
+        "margin3_result": 138,
+        "margin3_wrong": 0,
+        "minimal": 401,
+        "multiple": 88,
+        "nonminimal": 10,
+        "noop": 0,
+        "old": 1056,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 411,
+        "record_pass": 0,
+        "record_result": 411,
+        "record_wrong": 0,
+        "reverse_comparisons": 60659105,
+        "same_bad": 3,
+        "same_correct": 0,
+        "same_pass": 408,
+        "same_result": 0,
+        "same_wrong": 3,
+        "shifted": 411,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 411,
+        "single_pass": 0,
+        "single_result": 411,
+        "single_wrong": 0,
+        "surplus": 16,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 411,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 323,
+        "unique_pass": 88,
+        "unique_result": 323,
+        "unique_wrong": 0,
+        "work": 121318216
+      },
+      "files": 50,
+      "issues": 42,
+      "projects": 11
+    },
+    "all.fixed": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25225225,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25225225,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25225225,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.93859649,
+          "largest": 0.25471698,
+          "omit_project": [
+            0.94736842,
+            0.97087379
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.78174603,
+          "largest": 0.32183908,
+          "omit_project": [
+            0.71084337,
+            0.80769231
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25225225,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25225225,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25225225,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.46177945,
+          "largest": 0.33333333,
+          "omit_project": [
+            0.55421687,
+            0.6407767
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 0,
+        "absolute_correct": 111,
+        "absolute_pass": 0,
+        "absolute_result": 111,
+        "absolute_wrong": 0,
+        "added": 402,
+        "ambiguous": 56,
+        "cases": 111,
+        "empty": 37,
+        "first_bad": 41,
+        "first_correct": 70,
+        "first_pass": 0,
+        "first_result": 70,
+        "first_wrong": 41,
+        "forced_bad": 0,
+        "forced_correct": 111,
+        "forced_over_margin1": 5,
+        "forced_over_margin3": 24,
+        "forced_over_single": 0,
+        "forced_over_unique": 42,
+        "forced_pass": 0,
+        "forced_result": 111,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 111,
+        "hybrid_pass": 0,
+        "hybrid_result": 111,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 106,
+        "margin1_pass": 5,
+        "margin1_result": 106,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 87,
+        "margin3_pass": 24,
+        "margin3_result": 87,
+        "margin3_wrong": 0,
+        "minimal": 107,
+        "multiple": 42,
+        "nonminimal": 4,
+        "noop": 0,
+        "old": 279,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 111,
+        "record_pass": 0,
+        "record_result": 111,
+        "record_wrong": 0,
+        "reverse_comparisons": 1858590,
+        "same_bad": 0,
+        "same_correct": 111,
+        "same_pass": 0,
+        "same_result": 111,
+        "same_wrong": 0,
+        "shifted": 0,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 111,
+        "single_pass": 0,
+        "single_result": 111,
+        "single_wrong": 0,
+        "surplus": 6,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 111,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 69,
+        "unique_pass": 42,
+        "unique_result": 69,
+        "unique_wrong": 0,
+        "work": 3716994
+      },
+      "files": 74,
+      "issues": 57,
+      "projects": 12
+    },
+    "all.insert_fixed": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.18918919,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.18918919,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.18918919,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.91666667,
+          "largest": 0.20588235,
+          "omit_project": [
+            0.9,
+            0.94285714
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.83333333,
+          "largest": 0.19354839,
+          "omit_project": [
+            0.81818182,
+            0.86111111
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.18918919,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.18918919,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.18918919,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 0,
+        "absolute_correct": 37,
+        "absolute_pass": 0,
+        "absolute_result": 37,
+        "absolute_wrong": 0,
+        "added": 186,
+        "ambiguous": 16,
+        "cases": 37,
+        "empty": 37,
+        "first_bad": 37,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 37,
+        "forced_bad": 0,
+        "forced_correct": 37,
+        "forced_over_margin1": 3,
+        "forced_over_margin3": 6,
+        "forced_over_single": 0,
+        "forced_over_unique": 37,
+        "forced_pass": 0,
+        "forced_result": 37,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 37,
+        "hybrid_pass": 0,
+        "hybrid_result": 37,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 34,
+        "margin1_pass": 3,
+        "margin1_result": 34,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 31,
+        "margin3_pass": 6,
+        "margin3_result": 31,
+        "margin3_wrong": 0,
+        "minimal": 37,
+        "multiple": 37,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 37,
+        "record_pass": 0,
+        "record_result": 37,
+        "record_wrong": 0,
+        "reverse_comparisons": 36324,
+        "same_bad": 0,
+        "same_correct": 37,
+        "same_pass": 0,
+        "same_result": 37,
+        "same_wrong": 0,
+        "shifted": 0,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 37,
+        "single_pass": 0,
+        "single_result": 37,
+        "single_wrong": 0,
+        "surplus": 0,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 37,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 37,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 72617
+      },
+      "files": 37,
+      "issues": 36,
+      "projects": 12
+    },
+    "all.insert_shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.96875,
+          "largest": 0.18181818,
+          "omit_project": [
+            0.95454545,
+            0.98717949
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.96875,
+          "largest": 0.18181818,
+          "omit_project": [
+            0.95454545,
+            0.98717949
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.80763889,
+          "largest": 0.18461538,
+          "omit_project": [
+            0.78571429,
+            0.84722222
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.72152778,
+          "largest": 0.17241379,
+          "omit_project": [
+            0.68571429,
+            0.76
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.175,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 11,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99375,
+          "largest": 0.17721519,
+          "omit_project": [
+            0.98484848,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 80,
+        "absolute_correct": 0,
+        "absolute_pass": 0,
+        "absolute_result": 0,
+        "absolute_wrong": 80,
+        "added": 689,
+        "ambiguous": 56,
+        "cases": 80,
+        "empty": 80,
+        "first_bad": 80,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 80,
+        "forced_bad": 0,
+        "forced_correct": 77,
+        "forced_over_margin1": 13,
+        "forced_over_margin3": 19,
+        "forced_over_single": 0,
+        "forced_over_unique": 77,
+        "forced_pass": 3,
+        "forced_result": 77,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 77,
+        "hybrid_pass": 3,
+        "hybrid_result": 77,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 65,
+        "margin1_pass": 15,
+        "margin1_result": 65,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 58,
+        "margin3_pass": 22,
+        "margin3_result": 58,
+        "margin3_wrong": 0,
+        "minimal": 76,
+        "multiple": 80,
+        "nonminimal": 4,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 80,
+        "record_pass": 0,
+        "record_result": 80,
+        "record_wrong": 0,
+        "reverse_comparisons": 360304,
+        "same_bad": 80,
+        "same_correct": 0,
+        "same_pass": 0,
+        "same_result": 0,
+        "same_wrong": 80,
+        "shifted": 80,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 79,
+        "single_pass": 1,
+        "single_result": 79,
+        "single_wrong": 0,
+        "surplus": 6,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 80,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 80,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 720485
+      },
+      "files": 45,
+      "issues": 40,
+      "projects": 11
+    },
+    "all.insertion": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.42061158,
+          "largest": 0.18918919,
+          "omit_project": [
+            0.30434783,
+            0.35294118
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.97647059,
+          "largest": 0.16666667,
+          "omit_project": [
+            0.96938776,
+            0.99122807
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.97647059,
+          "largest": 0.16666667,
+          "omit_project": [
+            0.96938776,
+            0.99122807
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.84273265,
+          "largest": 0.17171717,
+          "omit_project": [
+            0.82692308,
+            0.86666667
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.73252412,
+          "largest": 0.17977528,
+          "omit_project": [
+            0.73076923,
+            0.78703704
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.16239316,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 11,
+          "equal_task": 0.42061158,
+          "largest": 0.18918919,
+          "omit_project": [
+            0.30434783,
+            0.35294118
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99607843,
+          "largest": 0.1637931,
+          "omit_project": [
+            0.98979592,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 80,
+        "absolute_correct": 37,
+        "absolute_pass": 0,
+        "absolute_result": 37,
+        "absolute_wrong": 80,
+        "added": 875,
+        "ambiguous": 72,
+        "cases": 117,
+        "empty": 117,
+        "first_bad": 117,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 117,
+        "forced_bad": 0,
+        "forced_correct": 114,
+        "forced_over_margin1": 16,
+        "forced_over_margin3": 25,
+        "forced_over_single": 0,
+        "forced_over_unique": 114,
+        "forced_pass": 3,
+        "forced_result": 114,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 114,
+        "hybrid_pass": 3,
+        "hybrid_result": 114,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 99,
+        "margin1_pass": 18,
+        "margin1_result": 99,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 89,
+        "margin3_pass": 28,
+        "margin3_result": 89,
+        "margin3_wrong": 0,
+        "minimal": 113,
+        "multiple": 117,
+        "nonminimal": 4,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 117,
+        "record_pass": 0,
+        "record_result": 117,
+        "record_wrong": 0,
+        "reverse_comparisons": 396628,
+        "same_bad": 80,
+        "same_correct": 37,
+        "same_pass": 0,
+        "same_result": 37,
+        "same_wrong": 80,
+        "shifted": 80,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 116,
+        "single_pass": 1,
+        "single_result": 116,
+        "single_wrong": 0,
+        "surplus": 6,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 117,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 117,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 793102
+      },
+      "files": 58,
+      "issues": 51,
+      "projects": 12
+    },
+    "all.minimal": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 12,
+          "equal_task": 0.39273699,
+          "largest": 0.24299065,
+          "omit_project": [
+            0.15340909,
+            0.30546624
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99298246,
+          "largest": 0.46907216,
+          "omit_project": [
+            0.99356913,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.99298246,
+          "largest": 0.46907216,
+          "omit_project": [
+            0.99356913,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.91785008,
+          "largest": 0.4689781,
+          "omit_project": [
+            0.93155894,
+            0.94493783
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.73820272,
+          "largest": 0.18613139,
+          "omit_project": [
+            0.42234848,
+            0.7170418
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46746575,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 11,
+          "equal_task": 0.39273699,
+          "largest": 0.24299065,
+          "omit_project": [
+            0.15340909,
+            0.30546624
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46746575,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.50942464,
+          "largest": 0.47883598,
+          "omit_project": [
+            0.63307985,
+            0.6589698
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 472,
+        "absolute_correct": 107,
+        "absolute_pass": 4,
+        "absolute_result": 108,
+        "absolute_wrong": 473,
+        "added": 1961,
+        "ambiguous": 445,
+        "cases": 584,
+        "empty": 113,
+        "first_bad": 194,
+        "first_correct": 390,
+        "first_pass": 0,
+        "first_result": 390,
+        "first_wrong": 194,
+        "forced_bad": 0,
+        "forced_correct": 582,
+        "forced_over_margin1": 35,
+        "forced_over_margin3": 308,
+        "forced_over_single": 0,
+        "forced_over_unique": 204,
+        "forced_pass": 2,
+        "forced_result": 582,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 582,
+        "hybrid_pass": 2,
+        "hybrid_result": 582,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 548,
+        "margin1_pass": 36,
+        "margin1_result": 548,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 274,
+        "margin3_pass": 310,
+        "margin3_result": 274,
+        "margin3_wrong": 0,
+        "minimal": 584,
+        "multiple": 206,
+        "noop": 0,
+        "old": 1268,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 584,
+        "record_pass": 0,
+        "record_result": 584,
+        "record_wrong": 0,
+        "reverse_comparisons": 62824616,
+        "same_bad": 79,
+        "same_correct": 107,
+        "same_pass": 398,
+        "same_result": 107,
+        "same_wrong": 79,
+        "shifted": 477,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 584,
+        "single_pass": 0,
+        "single_result": 584,
+        "single_wrong": 0,
+        "surplus": 0,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 584,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 378,
+        "unique_pass": 206,
+        "unique_result": 378,
+        "unique_wrong": 0,
+        "work": 125649106
+      },
+      "files": 74,
+      "issues": 57,
+      "projects": 12
+    },
+    "all.multiple": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.42360737,
+          "largest": 0.16666667,
+          "omit_project": [
+            0.18324607,
+            0.33050847
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.98427673,
+          "largest": 0.44444444,
+          "omit_project": [
+            0.97457627,
+            0.99514563
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.98427673,
+          "largest": 0.44444444,
+          "omit_project": [
+            0.97457627,
+            0.99514563
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.80511381,
+          "largest": 0.44186047,
+          "omit_project": [
+            0.8071066,
+            0.83333333
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.71360812,
+          "largest": 0.16494845,
+          "omit_project": [
+            0.42346939,
+            0.73728814
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.43809524,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 11,
+          "equal_task": 0.42360737,
+          "largest": 0.16666667,
+          "omit_project": [
+            0.18324607,
+            0.33050847
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99685535,
+          "largest": 0.44019139,
+          "omit_project": [
+            0.99152542,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 168,
+        "absolute_correct": 42,
+        "absolute_pass": 0,
+        "absolute_result": 42,
+        "absolute_wrong": 168,
+        "added": 995,
+        "ambiguous": 157,
+        "cases": 210,
+        "empty": 117,
+        "first_bad": 198,
+        "first_correct": 12,
+        "first_pass": 0,
+        "first_result": 12,
+        "first_wrong": 198,
+        "forced_bad": 0,
+        "forced_correct": 207,
+        "forced_over_margin1": 36,
+        "forced_over_margin3": 110,
+        "forced_over_single": 0,
+        "forced_over_unique": 207,
+        "forced_pass": 3,
+        "forced_result": 207,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 207,
+        "hybrid_pass": 3,
+        "hybrid_result": 207,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 172,
+        "margin1_pass": 38,
+        "margin1_result": 172,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 97,
+        "margin3_pass": 113,
+        "margin3_result": 97,
+        "margin3_wrong": 0,
+        "minimal": 206,
+        "multiple": 210,
+        "nonminimal": 4,
+        "noop": 0,
+        "old": 104,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 210,
+        "record_pass": 0,
+        "record_result": 210,
+        "record_wrong": 0,
+        "reverse_comparisons": 20592518,
+        "same_bad": 83,
+        "same_correct": 42,
+        "same_pass": 85,
+        "same_result": 42,
+        "same_wrong": 83,
+        "shifted": 168,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 209,
+        "single_pass": 1,
+        "single_result": 209,
+        "single_wrong": 0,
+        "surplus": 6,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 210,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 210,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 41185062
+      },
+      "files": 61,
+      "issues": 53,
+      "projects": 12
+    },
+    "all.nonminimal": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 2,
+          "equal_task": 0.23376623,
+          "largest": 0.5,
+          "omit_project": [
+            0.18181818,
+            0.28571429
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 0.6875,
+          "omit_project": [
+            0.71428571,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.92857143,
+          "largest": 0.64705882,
+          "omit_project": [
+            0.85714286,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.88311688,
+          "largest": 0.625,
+          "omit_project": [
+            0.85714286,
+            0.90909091
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.48701299,
+          "largest": 0.66666667,
+          "omit_project": [
+            0.42857143,
+            0.54545455
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.61111111,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 2,
+          "equal_task": 0.23376623,
+          "largest": 0.5,
+          "omit_project": [
+            0.18181818,
+            0.28571429
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.92857143,
+          "largest": 0.64705882,
+          "omit_project": [
+            0.85714286,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.76623377,
+          "largest": 0.64285714,
+          "omit_project": [
+            0.71428571,
+            0.81818182
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 12,
+        "absolute_correct": 4,
+        "absolute_pass": 2,
+        "absolute_result": 4,
+        "absolute_wrong": 12,
+        "added": 106,
+        "ambiguous": 18,
+        "cases": 18,
+        "empty": 4,
+        "first_bad": 4,
+        "first_correct": 14,
+        "first_pass": 0,
+        "first_result": 14,
+        "first_wrong": 4,
+        "forced_bad": 0,
+        "forced_correct": 16,
+        "forced_over_margin1": 1,
+        "forced_over_margin3": 7,
+        "forced_over_single": 0,
+        "forced_over_unique": 3,
+        "forced_pass": 2,
+        "forced_result": 16,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 17,
+        "hybrid_pass": 1,
+        "hybrid_result": 17,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 16,
+        "margin1_pass": 2,
+        "margin1_result": 16,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 9,
+        "margin3_pass": 9,
+        "margin3_result": 9,
+        "margin3_wrong": 0,
+        "multiple": 4,
+        "nonminimal": 18,
+        "noop": 0,
+        "old": 67,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 18,
+        "record_pass": 0,
+        "record_result": 18,
+        "record_wrong": 0,
+        "reverse_comparisons": 53383,
+        "same_bad": 4,
+        "same_correct": 4,
+        "same_pass": 10,
+        "same_result": 4,
+        "same_wrong": 4,
+        "shifted": 14,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 17,
+        "single_pass": 1,
+        "single_result": 17,
+        "single_wrong": 0,
+        "surplus": 28,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 18,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 14,
+        "unique_pass": 4,
+        "unique_result": 14,
+        "unique_wrong": 0,
+        "work": 106589
+      },
+      "files": 2,
+      "issues": 2,
+      "projects": 2
+    },
+    "all.pending": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 12,
+          "equal_task": 0.38879666,
+          "largest": 0.25225225,
+          "omit_project": [
+            0.15514019,
+            0.30091185
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99091847,
+          "largest": 0.45652174,
+          "omit_project": [
+            0.98784195,
+            0.996633
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.99195046,
+          "largest": 0.4557596,
+          "omit_project": [
+            0.99088146,
+            0.9983165
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.91674304,
+          "largest": 0.45567376,
+          "omit_project": [
+            0.93014706,
+            0.94320138
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.73160735,
+          "largest": 0.20141343,
+          "omit_project": [
+            0.42242991,
+            0.70516717
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.45348837,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 11,
+          "equal_task": 0.38879666,
+          "largest": 0.25225225,
+          "omit_project": [
+            0.15514019,
+            0.30091185
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99896801,
+          "largest": 0.45424293,
+          "omit_project": [
+            0.99696049,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.50865533,
+          "largest": 0.46173469,
+          "omit_project": [
+            0.63551402,
+            0.6626506
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 484,
+        "absolute_correct": 111,
+        "absolute_pass": 6,
+        "absolute_result": 112,
+        "absolute_wrong": 485,
+        "added": 2067,
+        "ambiguous": 463,
+        "cases": 602,
+        "empty": 117,
+        "first_bad": 198,
+        "first_correct": 404,
+        "first_pass": 0,
+        "first_result": 404,
+        "first_wrong": 198,
+        "forced_bad": 0,
+        "forced_correct": 598,
+        "forced_over_margin1": 36,
+        "forced_over_margin3": 315,
+        "forced_over_single": 0,
+        "forced_over_unique": 207,
+        "forced_pass": 4,
+        "forced_result": 598,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 599,
+        "hybrid_pass": 3,
+        "hybrid_result": 599,
+        "hybrid_wrong": 0,
+        "margin1_alone": 2,
+        "margin1_bad": 0,
+        "margin1_correct": 564,
+        "margin1_pass": 38,
+        "margin1_result": 564,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 283,
+        "margin3_pass": 319,
+        "margin3_result": 283,
+        "margin3_wrong": 0,
+        "minimal": 584,
+        "multiple": 210,
+        "nonminimal": 18,
+        "noop": 0,
+        "old": 1335,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 602,
+        "record_pass": 0,
+        "record_result": 602,
+        "record_wrong": 0,
+        "reverse_comparisons": 62877999,
+        "same_bad": 83,
+        "same_correct": 111,
+        "same_pass": 408,
+        "same_result": 111,
+        "same_wrong": 83,
+        "shifted": 491,
+        "single_alone": 3,
+        "single_bad": 0,
+        "single_correct": 601,
+        "single_pass": 1,
+        "single_result": 601,
+        "single_wrong": 0,
+        "surplus": 28,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 602,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 392,
+        "unique_pass": 210,
+        "unique_result": 392,
+        "unique_wrong": 0,
+        "work": 125755695
+      },
+      "files": 74,
+      "issues": 57,
+      "projects": 12
+    },
+    "all.shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 12,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.98727273,
+          "largest": 0.53593429,
+          "omit_project": [
+            0.9826087,
+            0.99587629
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.98909091,
+          "largest": 0.53483607,
+          "omit_project": [
+            0.98695652,
+            0.99793814
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.90992304,
+          "largest": 0.5349345,
+          "omit_project": [
+            0.92567568,
+            0.93920335
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.68938208,
+          "largest": 0.21938776,
+          "omit_project": [
+            0.36946903,
+            0.66521739
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.53156823,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 11,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99818182,
+          "largest": 0.53265306,
+          "omit_project": [
+            0.99565217,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.53717596,
+          "largest": 0.53250774,
+          "omit_project": [
+            0.63963964,
+            0.67085954
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 484,
+        "absolute_correct": 0,
+        "absolute_pass": 6,
+        "absolute_result": 1,
+        "absolute_wrong": 485,
+        "added": 1665,
+        "ambiguous": 407,
+        "cases": 491,
+        "empty": 80,
+        "first_bad": 157,
+        "first_correct": 334,
+        "first_pass": 0,
+        "first_result": 334,
+        "first_wrong": 157,
+        "forced_bad": 0,
+        "forced_correct": 487,
+        "forced_over_margin1": 31,
+        "forced_over_margin3": 291,
+        "forced_over_single": 0,
+        "forced_over_unique": 165,
+        "forced_pass": 4,
+        "forced_result": 487,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 488,
+        "hybrid_pass": 3,
+        "hybrid_result": 488,
+        "hybrid_wrong": 0,
+        "margin1_alone": 2,
+        "margin1_bad": 0,
+        "margin1_correct": 458,
+        "margin1_pass": 33,
+        "margin1_result": 458,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 196,
+        "margin3_pass": 295,
+        "margin3_result": 196,
+        "margin3_wrong": 0,
+        "minimal": 477,
+        "multiple": 168,
+        "nonminimal": 14,
+        "noop": 0,
+        "old": 1056,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 491,
+        "record_pass": 0,
+        "record_result": 491,
+        "record_wrong": 0,
+        "reverse_comparisons": 61019409,
+        "same_bad": 83,
+        "same_correct": 0,
+        "same_pass": 408,
+        "same_result": 0,
+        "same_wrong": 83,
+        "shifted": 491,
+        "single_alone": 3,
+        "single_bad": 0,
+        "single_correct": 490,
+        "single_pass": 1,
+        "single_result": 490,
+        "single_wrong": 0,
+        "surplus": 22,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 491,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 323,
+        "unique_pass": 168,
+        "unique_result": 323,
+        "unique_wrong": 0,
+        "work": 122038701
+      },
+      "files": 67,
+      "issues": 55,
+      "projects": 12
+    },
+    "all.unique": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.36753015,
+          "largest": 0.33333333,
+          "omit_project": [
+            0.13529412,
+            0.28436019
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99814471,
+          "largest": 0.4629156,
+          "omit_project": [
+            0.99526066,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46173469,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46173469,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.71144683,
+          "largest": 0.24193548,
+          "omit_project": [
+            0.41470588,
+            0.68720379
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46173469,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 0,
+          "equal_task": 0.36753015,
+          "largest": 0.33333333,
+          "omit_project": [
+            0.13529412,
+            0.28436019
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46173469,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.46173469,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 316,
+        "absolute_correct": 69,
+        "absolute_pass": 6,
+        "absolute_result": 70,
+        "absolute_wrong": 317,
+        "added": 1072,
+        "ambiguous": 306,
+        "cases": 392,
+        "empty": 0,
+        "first_bad": 0,
+        "first_correct": 392,
+        "first_pass": 0,
+        "first_result": 392,
+        "first_wrong": 0,
+        "forced_bad": 0,
+        "forced_correct": 391,
+        "forced_over_margin1": 0,
+        "forced_over_margin3": 205,
+        "forced_over_single": 0,
+        "forced_over_unique": 0,
+        "forced_pass": 1,
+        "forced_result": 391,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 392,
+        "hybrid_pass": 0,
+        "hybrid_result": 392,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 392,
+        "margin1_pass": 0,
+        "margin1_result": 392,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 186,
+        "margin3_pass": 206,
+        "margin3_result": 186,
+        "margin3_wrong": 0,
+        "minimal": 378,
+        "multiple": 0,
+        "nonminimal": 14,
+        "noop": 0,
+        "old": 1231,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 392,
+        "record_pass": 0,
+        "record_result": 392,
+        "record_wrong": 0,
+        "reverse_comparisons": 42285481,
+        "same_bad": 0,
+        "same_correct": 69,
+        "same_pass": 323,
+        "same_result": 69,
+        "same_wrong": 0,
+        "shifted": 323,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 392,
+        "single_pass": 0,
+        "single_result": 392,
+        "single_wrong": 0,
+        "surplus": 22,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 392,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 392,
+        "unique_pass": 0,
+        "unique_result": 392,
+        "unique_wrong": 0,
+        "work": 84570633
+      },
+      "files": 62,
+      "issues": 49,
+      "projects": 12
+    },
+    "early.body": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 9,
+          "equal_task": 0.36292019,
+          "largest": 0.29411765,
+          "omit_project": [
+            0.07594937,
+            0.27272727
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.7122093,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.7122093,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.9208768,
+          "largest": 0.70858896,
+          "omit_project": [
+            0.94409938,
+            0.95959596
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.67937986,
+          "largest": 0.33663366,
+          "omit_project": [
+            0.25,
+            0.67676768
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.7122093,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.36292019,
+          "largest": 0.29411765,
+          "omit_project": [
+            0.07594937,
+            0.27272727
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.7122093,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.89513164,
+          "largest": 0.64092664,
+          "omit_project": [
+            0.73417722,
+            0.93939394
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 308,
+        "absolute_correct": 34,
+        "absolute_pass": 2,
+        "absolute_result": 34,
+        "absolute_wrong": 308,
+        "added": 835,
+        "ambiguous": 304,
+        "cases": 344,
+        "empty": 0,
+        "first_bad": 77,
+        "first_correct": 267,
+        "first_pass": 0,
+        "first_result": 267,
+        "first_wrong": 77,
+        "forced_bad": 0,
+        "forced_correct": 344,
+        "forced_over_margin1": 18,
+        "forced_over_margin3": 243,
+        "forced_over_single": 0,
+        "forced_over_unique": 85,
+        "forced_pass": 0,
+        "forced_result": 344,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 344,
+        "hybrid_pass": 0,
+        "hybrid_result": 344,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 326,
+        "margin1_pass": 18,
+        "margin1_result": 326,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 101,
+        "margin3_pass": 243,
+        "margin3_result": 101,
+        "margin3_wrong": 0,
+        "minimal": 335,
+        "multiple": 85,
+        "nonminimal": 9,
+        "noop": 0,
+        "old": 833,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 344,
+        "record_pass": 0,
+        "record_result": 344,
+        "record_wrong": 0,
+        "reverse_comparisons": 62279826,
+        "same_bad": 3,
+        "same_correct": 34,
+        "same_pass": 307,
+        "same_result": 34,
+        "same_wrong": 3,
+        "shifted": 310,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 344,
+        "single_pass": 0,
+        "single_result": 344,
+        "single_wrong": 0,
+        "surplus": 17,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 344,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 259,
+        "unique_pass": 85,
+        "unique_result": 259,
+        "unique_wrong": 0,
+        "work": 124559581
+      },
+      "files": 27,
+      "issues": 22,
+      "projects": 11
+    },
+    "early.insertion": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 10,
+          "equal_task": 0.38695652,
+          "largest": 0.25,
+          "omit_project": [
+            0.27906977,
+            0.375
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.95652174,
+          "largest": 0.26923077,
+          "omit_project": [
+            0.95,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.95652174,
+          "largest": 0.26923077,
+          "omit_project": [
+            0.95,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.85603865,
+          "largest": 0.26086957,
+          "omit_project": [
+            0.83333333,
+            0.86792453
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.77584541,
+          "largest": 0.2195122,
+          "omit_project": [
+            0.72916667,
+            0.8
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25925926,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 10,
+          "equal_task": 0.38695652,
+          "largest": 0.25,
+          "omit_project": [
+            0.27906977,
+            0.375
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.25925926,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 38,
+        "absolute_correct": 16,
+        "absolute_pass": 0,
+        "absolute_result": 16,
+        "absolute_wrong": 38,
+        "added": 316,
+        "ambiguous": 31,
+        "cases": 54,
+        "empty": 54,
+        "first_bad": 54,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 54,
+        "forced_bad": 0,
+        "forced_correct": 52,
+        "forced_over_margin1": 7,
+        "forced_over_margin3": 11,
+        "forced_over_single": 0,
+        "forced_over_unique": 52,
+        "forced_pass": 2,
+        "forced_result": 52,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 52,
+        "hybrid_pass": 2,
+        "hybrid_result": 52,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 46,
+        "margin1_pass": 8,
+        "margin1_result": 46,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 41,
+        "margin3_pass": 13,
+        "margin3_result": 41,
+        "margin3_wrong": 0,
+        "minimal": 52,
+        "multiple": 54,
+        "nonminimal": 2,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 54,
+        "record_pass": 0,
+        "record_result": 54,
+        "record_wrong": 0,
+        "reverse_comparisons": 320860,
+        "same_bad": 38,
+        "same_correct": 16,
+        "same_pass": 0,
+        "same_result": 16,
+        "same_wrong": 38,
+        "shifted": 38,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 54,
+        "single_pass": 0,
+        "single_result": 54,
+        "single_wrong": 0,
+        "surplus": 4,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 54,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 54,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 641690
+      },
+      "files": 26,
+      "issues": 23,
+      "projects": 12
+    },
+    "early.nonminimal": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 1,
+          "equal_task": 0.18181818,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.90909091,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.54545455,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.18181818,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.81818182,
+          "largest": 1.0,
+          "omit_project": []
+        }
+      },
+      "counts": {
+        "absolute_bad": 9,
+        "absolute_correct": 2,
+        "absolute_pass": 0,
+        "absolute_result": 2,
+        "absolute_wrong": 9,
+        "added": 92,
+        "ambiguous": 11,
+        "cases": 11,
+        "empty": 2,
+        "first_bad": 2,
+        "first_correct": 9,
+        "first_pass": 0,
+        "first_result": 9,
+        "first_wrong": 2,
+        "forced_bad": 0,
+        "forced_correct": 11,
+        "forced_over_margin1": 1,
+        "forced_over_margin3": 5,
+        "forced_over_single": 0,
+        "forced_over_unique": 2,
+        "forced_pass": 0,
+        "forced_result": 11,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 11,
+        "hybrid_pass": 0,
+        "hybrid_result": 11,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 10,
+        "margin1_pass": 1,
+        "margin1_result": 10,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 6,
+        "margin3_pass": 5,
+        "margin3_result": 6,
+        "margin3_wrong": 0,
+        "multiple": 2,
+        "nonminimal": 11,
+        "noop": 0,
+        "old": 14,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 11,
+        "record_pass": 0,
+        "record_result": 11,
+        "record_wrong": 0,
+        "reverse_comparisons": 38315,
+        "same_bad": 2,
+        "same_correct": 2,
+        "same_pass": 7,
+        "same_result": 2,
+        "same_wrong": 2,
+        "shifted": 9,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 11,
+        "single_pass": 0,
+        "single_result": 11,
+        "single_wrong": 0,
+        "surplus": 21,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 11,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 9,
+        "unique_pass": 2,
+        "unique_result": 9,
+        "unique_wrong": 0,
+        "work": 76484
+      },
+      "files": 1,
+      "issues": 1,
+      "projects": 1
+    },
+    "early.pending": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.38037123,
+          "largest": 0.22,
+          "omit_project": [
+            0.10655738,
+            0.27702703
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.98461538,
+          "largest": 0.63131313,
+          "omit_project": [
+            0.98648649,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.98461538,
+          "largest": 0.63131313,
+          "omit_project": [
+            0.98648649,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.90774482,
+          "largest": 0.6344086,
+          "omit_project": [
+            0.91891892,
+            0.9389313
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.73788062,
+          "largest": 0.27464789,
+          "omit_project": [
+            0.32162162,
+            0.69594595
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.6281407,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 10,
+          "equal_task": 0.38037123,
+          "largest": 0.22,
+          "omit_project": [
+            0.10655738,
+            0.27702703
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.6281407,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.48309163,
+          "largest": 0.64092664,
+          "omit_project": [
+            0.62837838,
+            0.65482234
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 346,
+        "absolute_correct": 50,
+        "absolute_pass": 2,
+        "absolute_result": 50,
+        "absolute_wrong": 346,
+        "added": 1151,
+        "ambiguous": 335,
+        "cases": 398,
+        "empty": 54,
+        "first_bad": 131,
+        "first_correct": 267,
+        "first_pass": 0,
+        "first_result": 267,
+        "first_wrong": 131,
+        "forced_bad": 0,
+        "forced_correct": 396,
+        "forced_over_margin1": 25,
+        "forced_over_margin3": 254,
+        "forced_over_single": 0,
+        "forced_over_unique": 137,
+        "forced_pass": 2,
+        "forced_result": 396,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 396,
+        "hybrid_pass": 2,
+        "hybrid_result": 396,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 372,
+        "margin1_pass": 26,
+        "margin1_result": 372,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 142,
+        "margin3_pass": 256,
+        "margin3_result": 142,
+        "margin3_wrong": 0,
+        "minimal": 387,
+        "multiple": 139,
+        "nonminimal": 11,
+        "noop": 0,
+        "old": 833,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 398,
+        "record_pass": 0,
+        "record_result": 398,
+        "record_wrong": 0,
+        "reverse_comparisons": 62600686,
+        "same_bad": 41,
+        "same_correct": 50,
+        "same_pass": 307,
+        "same_result": 50,
+        "same_wrong": 41,
+        "shifted": 348,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 398,
+        "single_pass": 0,
+        "single_result": 398,
+        "single_wrong": 0,
+        "surplus": 21,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 398,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 259,
+        "unique_pass": 139,
+        "unique_result": 259,
+        "unique_wrong": 0,
+        "work": 125201271
+      },
+      "files": 32,
+      "issues": 26,
+      "projects": 12
+    },
+    "early.shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.98,
+          "largest": 0.69653179,
+          "omit_project": [
+            0.98130841,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.98,
+          "largest": 0.69653179,
+          "omit_project": [
+            0.98130841,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.91293595,
+          "largest": 0.69846154,
+          "omit_project": [
+            0.91588785,
+            0.93895349
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.73315352,
+          "largest": 0.32075472,
+          "omit_project": [
+            0.26433121,
+            0.6728972
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.69252874,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 10,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.69252874,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.50738695,
+          "largest": 0.70044053,
+          "omit_project": [
+            0.63551402,
+            0.65697674
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 346,
+        "absolute_correct": 0,
+        "absolute_pass": 2,
+        "absolute_result": 0,
+        "absolute_wrong": 346,
+        "added": 960,
+        "ambiguous": 311,
+        "cases": 348,
+        "empty": 38,
+        "first_bad": 113,
+        "first_correct": 235,
+        "first_pass": 0,
+        "first_result": 235,
+        "first_wrong": 113,
+        "forced_bad": 0,
+        "forced_correct": 346,
+        "forced_over_margin1": 22,
+        "forced_over_margin3": 240,
+        "forced_over_single": 0,
+        "forced_over_unique": 119,
+        "forced_pass": 2,
+        "forced_result": 346,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 346,
+        "hybrid_pass": 2,
+        "hybrid_result": 346,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 325,
+        "margin1_pass": 23,
+        "margin1_result": 325,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 106,
+        "margin3_pass": 242,
+        "margin3_result": 106,
+        "margin3_wrong": 0,
+        "minimal": 339,
+        "multiple": 121,
+        "nonminimal": 9,
+        "noop": 0,
+        "old": 687,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 348,
+        "record_pass": 0,
+        "record_result": 348,
+        "record_wrong": 0,
+        "reverse_comparisons": 60805633,
+        "same_bad": 41,
+        "same_correct": 0,
+        "same_pass": 307,
+        "same_result": 0,
+        "same_wrong": 41,
+        "shifted": 348,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 348,
+        "single_pass": 0,
+        "single_result": 348,
+        "single_wrong": 0,
+        "surplus": 17,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 348,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 227,
+        "unique_pass": 121,
+        "unique_result": 227,
+        "unique_wrong": 0,
+        "work": 121611222
+      },
+      "files": 29,
+      "issues": 25,
+      "projects": 11
+    },
+    "go.body": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 4,
+          "equal_task": 0.3324301,
+          "largest": 0.32142857,
+          "omit_project": [
+            0.0652921,
+            0.32758621
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99583333,
+          "largest": 0.82018927,
+          "omit_project": [
+            0.98275862,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.81761006,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.98046448,
+          "largest": 0.81188119,
+          "omit_project": [
+            0.94845361,
+            0.98275862
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.70243329,
+          "largest": 0.50617284,
+          "omit_project": [
+            0.2116041,
+            0.68965517
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.81761006,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.3324301,
+          "largest": 0.32142857,
+          "omit_project": [
+            0.0652921,
+            0.32758621
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.81761006,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.96297814,
+          "largest": 0.76371308,
+          "omit_project": [
+            0.72164948,
+            0.96551724
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 286,
+        "absolute_correct": 28,
+        "absolute_pass": 4,
+        "absolute_result": 28,
+        "absolute_wrong": 286,
+        "added": 676,
+        "ambiguous": 294,
+        "cases": 318,
+        "empty": 0,
+        "first_bad": 74,
+        "first_correct": 244,
+        "first_pass": 0,
+        "first_result": 244,
+        "first_wrong": 74,
+        "forced_bad": 0,
+        "forced_correct": 317,
+        "forced_over_margin1": 15,
+        "forced_over_margin3": 236,
+        "forced_over_single": 0,
+        "forced_over_unique": 81,
+        "forced_pass": 1,
+        "forced_result": 317,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 318,
+        "hybrid_pass": 0,
+        "hybrid_result": 318,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 303,
+        "margin1_pass": 15,
+        "margin1_result": 303,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 81,
+        "margin3_pass": 237,
+        "margin3_result": 81,
+        "margin3_wrong": 0,
+        "minimal": 313,
+        "multiple": 81,
+        "nonminimal": 5,
+        "noop": 0,
+        "old": 870,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 318,
+        "record_pass": 0,
+        "record_result": 318,
+        "record_wrong": 0,
+        "reverse_comparisons": 62206928,
+        "same_bad": 3,
+        "same_correct": 28,
+        "same_pass": 287,
+        "same_result": 28,
+        "same_wrong": 3,
+        "shifted": 290,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 318,
+        "single_pass": 0,
+        "single_result": 318,
+        "single_wrong": 0,
+        "surplus": 5,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 318,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 237,
+        "unique_pass": 81,
+        "unique_result": 237,
+        "unique_wrong": 0,
+        "work": 124413814
+      },
+      "files": 25,
+      "issues": 20,
+      "projects": 5
+    },
+    "go.insertion": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 5,
+          "equal_task": 0.37164502,
+          "largest": 0.4375,
+          "omit_project": [
+            0.3,
+            0.36111111
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.94545455,
+          "largest": 0.41304348,
+          "omit_project": [
+            0.9,
+            0.97826087
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.94545455,
+          "largest": 0.41304348,
+          "omit_project": [
+            0.9,
+            0.97826087
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.88441558,
+          "largest": 0.4047619,
+          "omit_project": [
+            0.83333333,
+            0.87804878
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.75822511,
+          "largest": 0.41025641,
+          "omit_project": [
+            0.76666667,
+            0.82608696
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.3877551,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 5,
+          "equal_task": 0.37164502,
+          "largest": 0.4375,
+          "omit_project": [
+            0.3,
+            0.36111111
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99090909,
+          "largest": 0.39583333,
+          "omit_project": [
+            0.96666667,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 33,
+        "absolute_correct": 16,
+        "absolute_pass": 0,
+        "absolute_result": 16,
+        "absolute_wrong": 33,
+        "added": 389,
+        "ambiguous": 27,
+        "cases": 49,
+        "empty": 49,
+        "first_bad": 49,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 49,
+        "forced_bad": 0,
+        "forced_correct": 46,
+        "forced_over_margin1": 5,
+        "forced_over_margin3": 7,
+        "forced_over_single": 0,
+        "forced_over_unique": 46,
+        "forced_pass": 3,
+        "forced_result": 46,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 46,
+        "hybrid_pass": 3,
+        "hybrid_result": 46,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 42,
+        "margin1_pass": 7,
+        "margin1_result": 42,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 39,
+        "margin3_pass": 10,
+        "margin3_result": 39,
+        "margin3_wrong": 0,
+        "minimal": 47,
+        "multiple": 49,
+        "nonminimal": 2,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 49,
+        "record_pass": 0,
+        "record_result": 49,
+        "record_wrong": 0,
+        "reverse_comparisons": 327104,
+        "same_bad": 33,
+        "same_correct": 16,
+        "same_pass": 0,
+        "same_result": 16,
+        "same_wrong": 33,
+        "shifted": 33,
+        "single_alone": 2,
+        "single_bad": 0,
+        "single_correct": 48,
+        "single_pass": 1,
+        "single_result": 48,
+        "single_wrong": 0,
+        "surplus": 2,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 49,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 49,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 654104
+      },
+      "files": 26,
+      "issues": 22,
+      "projects": 5
+    },
+    "go.nonminimal": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 1,
+          "equal_task": 0.28571429,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.71428571,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.42857143,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.28571429,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.71428571,
+          "largest": 1.0,
+          "omit_project": []
+        }
+      },
+      "counts": {
+        "absolute_bad": 3,
+        "absolute_correct": 2,
+        "absolute_pass": 2,
+        "absolute_result": 2,
+        "absolute_wrong": 3,
+        "added": 14,
+        "ambiguous": 7,
+        "cases": 7,
+        "empty": 2,
+        "first_bad": 2,
+        "first_correct": 5,
+        "first_pass": 0,
+        "first_result": 5,
+        "first_wrong": 2,
+        "forced_bad": 0,
+        "forced_correct": 5,
+        "forced_over_margin1": 0,
+        "forced_over_margin3": 2,
+        "forced_over_single": 0,
+        "forced_over_unique": 1,
+        "forced_pass": 2,
+        "forced_result": 5,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 6,
+        "hybrid_pass": 1,
+        "hybrid_result": 6,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 6,
+        "margin1_pass": 1,
+        "margin1_result": 6,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 3,
+        "margin3_pass": 4,
+        "margin3_result": 3,
+        "margin3_wrong": 0,
+        "multiple": 2,
+        "nonminimal": 7,
+        "noop": 0,
+        "old": 53,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 7,
+        "record_pass": 0,
+        "record_result": 7,
+        "record_wrong": 0,
+        "reverse_comparisons": 15068,
+        "same_bad": 2,
+        "same_correct": 2,
+        "same_pass": 3,
+        "same_result": 2,
+        "same_wrong": 2,
+        "shifted": 5,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 6,
+        "single_pass": 1,
+        "single_result": 6,
+        "single_wrong": 0,
+        "surplus": 7,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 7,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 5,
+        "unique_pass": 2,
+        "unique_result": 5,
+        "unique_wrong": 0,
+        "work": 30105
+      },
+      "files": 1,
+      "issues": 1,
+      "projects": 1
+    },
+    "go.pending": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 5,
+          "equal_task": 0.35302903,
+          "largest": 0.36363636,
+          "omit_project": [
+            0.08722741,
+            0.34042553
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.97929412,
+          "largest": 0.75206612,
+          "omit_project": [
+            0.95744681,
+            0.99442897
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.98164706,
+          "largest": 0.75,
+          "omit_project": [
+            0.96808511,
+            0.99721448
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.94510364,
+          "largest": 0.74492754,
+          "omit_project": [
+            0.93617021,
+            0.94428969
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.7407993,
+          "largest": 0.425,
+          "omit_project": [
+            0.26791277,
+            0.73404255
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.74386921,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 5,
+          "equal_task": 0.35302903,
+          "largest": 0.36363636,
+          "omit_project": [
+            0.08722741,
+            0.34042553
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99764706,
+          "largest": 0.74590164,
+          "omit_project": [
+            0.9893617,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.47882113,
+          "largest": 0.76371308,
+          "omit_project": [
+            0.59574468,
+            0.65555556
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 319,
+        "absolute_correct": 44,
+        "absolute_pass": 4,
+        "absolute_result": 44,
+        "absolute_wrong": 319,
+        "added": 1065,
+        "ambiguous": 321,
+        "cases": 367,
+        "empty": 49,
+        "first_bad": 123,
+        "first_correct": 244,
+        "first_pass": 0,
+        "first_result": 244,
+        "first_wrong": 123,
+        "forced_bad": 0,
+        "forced_correct": 363,
+        "forced_over_margin1": 20,
+        "forced_over_margin3": 243,
+        "forced_over_single": 0,
+        "forced_over_unique": 127,
+        "forced_pass": 4,
+        "forced_result": 363,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 364,
+        "hybrid_pass": 3,
+        "hybrid_result": 364,
+        "hybrid_wrong": 0,
+        "margin1_alone": 2,
+        "margin1_bad": 0,
+        "margin1_correct": 345,
+        "margin1_pass": 22,
+        "margin1_result": 345,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 120,
+        "margin3_pass": 247,
+        "margin3_result": 120,
+        "margin3_wrong": 0,
+        "minimal": 360,
+        "multiple": 130,
+        "nonminimal": 7,
+        "noop": 0,
+        "old": 870,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 367,
+        "record_pass": 0,
+        "record_result": 367,
+        "record_wrong": 0,
+        "reverse_comparisons": 62534032,
+        "same_bad": 36,
+        "same_correct": 44,
+        "same_pass": 287,
+        "same_result": 44,
+        "same_wrong": 36,
+        "shifted": 323,
+        "single_alone": 3,
+        "single_bad": 0,
+        "single_correct": 366,
+        "single_pass": 1,
+        "single_result": 366,
+        "single_wrong": 0,
+        "surplus": 7,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 367,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 237,
+        "unique_pass": 130,
+        "unique_result": 237,
+        "unique_wrong": 0,
+        "work": 125067918
+      },
+      "files": 31,
+      "issues": 25,
+      "projects": 5
+    },
+    "go.shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 5,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.972,
+          "largest": 0.81818182,
+          "omit_project": [
+            0.93548387,
+            0.99369085
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.976,
+          "largest": 0.815625,
+          "omit_project": [
+            0.9516129,
+            0.99684543
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.9115418,
+          "largest": 0.81395349,
+          "omit_project": [
+            0.90322581,
+            0.93690852
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.73393523,
+          "largest": 0.49425287,
+          "omit_project": [
+            0.22525597,
+            0.70967742
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.80804954,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 5,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.996,
+          "largest": 0.81055901,
+          "omit_project": [
+            0.98387097,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.48392304,
+          "largest": 0.81904762,
+          "omit_project": [
+            0.61290323,
+            0.65830721
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 319,
+        "absolute_correct": 0,
+        "absolute_pass": 4,
+        "absolute_result": 0,
+        "absolute_wrong": 319,
+        "added": 896,
+        "ambiguous": 294,
+        "cases": 323,
+        "empty": 33,
+        "first_bad": 106,
+        "first_correct": 217,
+        "first_pass": 0,
+        "first_result": 217,
+        "first_wrong": 106,
+        "forced_bad": 0,
+        "forced_correct": 319,
+        "forced_over_margin1": 20,
+        "forced_over_margin3": 232,
+        "forced_over_single": 0,
+        "forced_over_unique": 110,
+        "forced_pass": 4,
+        "forced_result": 319,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 320,
+        "hybrid_pass": 3,
+        "hybrid_result": 320,
+        "hybrid_wrong": 0,
+        "margin1_alone": 2,
+        "margin1_bad": 0,
+        "margin1_correct": 301,
+        "margin1_pass": 22,
+        "margin1_result": 301,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 87,
+        "margin3_pass": 236,
+        "margin3_result": 87,
+        "margin3_wrong": 0,
+        "minimal": 318,
+        "multiple": 113,
+        "nonminimal": 5,
+        "noop": 0,
+        "old": 719,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 323,
+        "record_pass": 0,
+        "record_result": 323,
+        "record_wrong": 0,
+        "reverse_comparisons": 60738206,
+        "same_bad": 36,
+        "same_correct": 0,
+        "same_pass": 287,
+        "same_result": 0,
+        "same_wrong": 36,
+        "shifted": 323,
+        "single_alone": 3,
+        "single_bad": 0,
+        "single_correct": 322,
+        "single_pass": 1,
+        "single_result": 322,
+        "single_wrong": 0,
+        "surplus": 5,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 323,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 210,
+        "unique_pass": 113,
+        "unique_result": 210,
+        "unique_wrong": 0,
+        "work": 121476362
+      },
+      "files": 29,
+      "issues": 25,
+      "projects": 5
+    },
+    "late.body": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 11,
+          "equal_task": 0.3414294,
+          "largest": 0.35,
+          "omit_project": [
+            0.22807018,
+            0.33653846
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99702381,
+          "largest": 0.26428571,
+          "omit_project": [
+            0.99038462,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.26241135,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.9702381,
+          "largest": 0.26618705,
+          "omit_project": [
+            0.98076923,
+            0.99259259
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.72335343,
+          "largest": 0.27956989,
+          "omit_project": [
+            0.5877193,
+            0.69230769
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.26241135,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 0,
+          "equal_task": 0.3414294,
+          "largest": 0.35,
+          "omit_project": [
+            0.22807018,
+            0.33653846
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.26241135,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.92134354,
+          "largest": 0.26315789,
+          "omit_project": [
+            0.93650794,
+            0.94852941
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 96,
+        "absolute_correct": 40,
+        "absolute_pass": 4,
+        "absolute_result": 41,
+        "absolute_wrong": 97,
+        "added": 357,
+        "ambiguous": 87,
+        "cases": 141,
+        "empty": 0,
+        "first_bad": 4,
+        "first_correct": 137,
+        "first_pass": 0,
+        "first_result": 137,
+        "first_wrong": 4,
+        "forced_bad": 0,
+        "forced_correct": 140,
+        "forced_over_margin1": 2,
+        "forced_over_margin3": 47,
+        "forced_over_single": 0,
+        "forced_over_unique": 8,
+        "forced_pass": 1,
+        "forced_result": 140,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 141,
+        "hybrid_pass": 0,
+        "hybrid_result": 141,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 139,
+        "margin1_pass": 2,
+        "margin1_result": 139,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 93,
+        "margin3_pass": 48,
+        "margin3_result": 93,
+        "margin3_wrong": 0,
+        "minimal": 136,
+        "multiple": 8,
+        "nonminimal": 5,
+        "noop": 0,
+        "old": 502,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 141,
+        "record_pass": 0,
+        "record_result": 141,
+        "record_wrong": 0,
+        "reverse_comparisons": 201545,
+        "same_bad": 0,
+        "same_correct": 40,
+        "same_pass": 101,
+        "same_result": 40,
+        "same_wrong": 0,
+        "shifted": 101,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 141,
+        "single_pass": 0,
+        "single_result": 141,
+        "single_wrong": 0,
+        "surplus": 5,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 141,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 133,
+        "unique_pass": 8,
+        "unique_result": 133,
+        "unique_wrong": 0,
+        "work": 403012
+      },
+      "files": 37,
+      "issues": 28,
+      "projects": 12
+    },
+    "late.insertion": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 10,
+          "equal_task": 0.4482568,
+          "largest": 0.14285714,
+          "omit_project": [
+            0.31666667,
+            0.36363636
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99285714,
+          "largest": 0.16129032,
+          "omit_project": [
+            0.98113208,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.99285714,
+          "largest": 0.16129032,
+          "omit_project": [
+            0.98113208,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.83180272,
+          "largest": 0.18867925,
+          "omit_project": [
+            0.81132075,
+            0.87272727
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.69693878,
+          "largest": 0.20833333,
+          "omit_project": [
+            0.71698113,
+            0.80357143
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.15873016,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 10,
+          "equal_task": 0.4482568,
+          "largest": 0.14285714,
+          "omit_project": [
+            0.31666667,
+            0.36363636
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99285714,
+          "largest": 0.16129032,
+          "omit_project": [
+            0.98113208,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 42,
+        "absolute_correct": 21,
+        "absolute_pass": 0,
+        "absolute_result": 21,
+        "absolute_wrong": 42,
+        "added": 559,
+        "ambiguous": 41,
+        "cases": 63,
+        "empty": 63,
+        "first_bad": 63,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 63,
+        "forced_bad": 0,
+        "forced_correct": 62,
+        "forced_over_margin1": 9,
+        "forced_over_margin3": 14,
+        "forced_over_single": 0,
+        "forced_over_unique": 62,
+        "forced_pass": 1,
+        "forced_result": 62,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 62,
+        "hybrid_pass": 1,
+        "hybrid_result": 62,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 53,
+        "margin1_pass": 10,
+        "margin1_result": 53,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 48,
+        "margin3_pass": 15,
+        "margin3_result": 48,
+        "margin3_wrong": 0,
+        "minimal": 61,
+        "multiple": 63,
+        "nonminimal": 2,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 63,
+        "record_pass": 0,
+        "record_result": 63,
+        "record_wrong": 0,
+        "reverse_comparisons": 75768,
+        "same_bad": 42,
+        "same_correct": 21,
+        "same_pass": 0,
+        "same_result": 21,
+        "same_wrong": 42,
+        "shifted": 42,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 62,
+        "single_pass": 1,
+        "single_result": 62,
+        "single_wrong": 0,
+        "surplus": 2,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 63,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 63,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 151412
+      },
+      "files": 32,
+      "issues": 28,
+      "projects": 12
+    },
+    "late.nonminimal": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 1,
+          "equal_task": 0.28571429,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.71428571,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.42857143,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.28571429,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.85714286,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.71428571,
+          "largest": 1.0,
+          "omit_project": []
+        }
+      },
+      "counts": {
+        "absolute_bad": 3,
+        "absolute_correct": 2,
+        "absolute_pass": 2,
+        "absolute_result": 2,
+        "absolute_wrong": 3,
+        "added": 14,
+        "ambiguous": 7,
+        "cases": 7,
+        "empty": 2,
+        "first_bad": 2,
+        "first_correct": 5,
+        "first_pass": 0,
+        "first_result": 5,
+        "first_wrong": 2,
+        "forced_bad": 0,
+        "forced_correct": 5,
+        "forced_over_margin1": 0,
+        "forced_over_margin3": 2,
+        "forced_over_single": 0,
+        "forced_over_unique": 1,
+        "forced_pass": 2,
+        "forced_result": 5,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 6,
+        "hybrid_pass": 1,
+        "hybrid_result": 6,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 6,
+        "margin1_pass": 1,
+        "margin1_result": 6,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 3,
+        "margin3_pass": 4,
+        "margin3_result": 3,
+        "margin3_wrong": 0,
+        "multiple": 2,
+        "nonminimal": 7,
+        "noop": 0,
+        "old": 53,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 7,
+        "record_pass": 0,
+        "record_result": 7,
+        "record_wrong": 0,
+        "reverse_comparisons": 15068,
+        "same_bad": 2,
+        "same_correct": 2,
+        "same_pass": 3,
+        "same_result": 2,
+        "same_wrong": 2,
+        "shifted": 5,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 6,
+        "single_pass": 1,
+        "single_result": 6,
+        "single_wrong": 0,
+        "surplus": 7,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 7,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 5,
+        "unique_pass": 2,
+        "unique_result": 5,
+        "unique_wrong": 0,
+        "work": 30105
+      },
+      "files": 1,
+      "issues": 1,
+      "projects": 1
+    },
+    "late.pending": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 12,
+          "equal_task": 0.39586314,
+          "largest": 0.27868852,
+          "omit_project": [
+            0.26035503,
+            0.33333333
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99620493,
+          "largest": 0.20792079,
+          "omit_project": [
+            0.98765432,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.99810247,
+          "largest": 0.20689655,
+          "omit_project": [
+            0.99382716,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.92428993,
+          "largest": 0.21875,
+          "omit_project": [
+            0.92592593,
+            0.95287958
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.7263459,
+          "largest": 0.23404255,
+          "omit_project": [
+            0.63905325,
+            0.72222222
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.20588235,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 10,
+          "equal_task": 0.39586314,
+          "largest": 0.27868852,
+          "omit_project": [
+            0.26035503,
+            0.33333333
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99810247,
+          "largest": 0.20689655,
+          "omit_project": [
+            0.99382716,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.53009586,
+          "largest": 0.26315789,
+          "omit_project": [
+            0.60493827,
+            0.67914439
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 138,
+        "absolute_correct": 61,
+        "absolute_pass": 4,
+        "absolute_result": 62,
+        "absolute_wrong": 139,
+        "added": 916,
+        "ambiguous": 128,
+        "cases": 204,
+        "empty": 63,
+        "first_bad": 67,
+        "first_correct": 137,
+        "first_pass": 0,
+        "first_result": 137,
+        "first_wrong": 67,
+        "forced_bad": 0,
+        "forced_correct": 202,
+        "forced_over_margin1": 11,
+        "forced_over_margin3": 61,
+        "forced_over_single": 0,
+        "forced_over_unique": 70,
+        "forced_pass": 2,
+        "forced_result": 202,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 203,
+        "hybrid_pass": 1,
+        "hybrid_result": 203,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 192,
+        "margin1_pass": 12,
+        "margin1_result": 192,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 141,
+        "margin3_pass": 63,
+        "margin3_result": 141,
+        "margin3_wrong": 0,
+        "minimal": 197,
+        "multiple": 71,
+        "nonminimal": 7,
+        "noop": 0,
+        "old": 502,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 204,
+        "record_pass": 0,
+        "record_result": 204,
+        "record_wrong": 0,
+        "reverse_comparisons": 277313,
+        "same_bad": 42,
+        "same_correct": 61,
+        "same_pass": 101,
+        "same_result": 61,
+        "same_wrong": 42,
+        "shifted": 143,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 203,
+        "single_pass": 1,
+        "single_result": 203,
+        "single_wrong": 0,
+        "surplus": 7,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 204,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 133,
+        "unique_pass": 71,
+        "unique_result": 133,
+        "unique_wrong": 0,
+        "work": 554424
+      },
+      "files": 42,
+      "issues": 31,
+      "projects": 12
+    },
+    "late.shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 12,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 0.99333333,
+          "largest": 0.24822695,
+          "omit_project": [
+            0.98148148,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 0.99666667,
+          "largest": 0.24647887,
+          "omit_project": [
+            0.99074074,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.90741228,
+          "largest": 0.26315789,
+          "omit_project": [
+            0.90740741,
+            0.944
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.65290588,
+          "largest": 0.21111111,
+          "omit_project": [
+            0.592,
+            0.65853659
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.24475524,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 10,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 0.99666667,
+          "largest": 0.24647887,
+          "omit_project": [
+            0.99074074,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.56200014,
+          "largest": 0.32291667,
+          "omit_project": [
+            0.60185185,
+            0.70992366
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 138,
+        "absolute_correct": 0,
+        "absolute_pass": 4,
+        "absolute_result": 1,
+        "absolute_wrong": 139,
+        "added": 705,
+        "ambiguous": 96,
+        "cases": 143,
+        "empty": 42,
+        "first_bad": 44,
+        "first_correct": 99,
+        "first_pass": 0,
+        "first_result": 99,
+        "first_wrong": 44,
+        "forced_bad": 0,
+        "forced_correct": 141,
+        "forced_over_margin1": 9,
+        "forced_over_margin3": 51,
+        "forced_over_single": 0,
+        "forced_over_unique": 46,
+        "forced_pass": 2,
+        "forced_result": 141,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 142,
+        "hybrid_pass": 1,
+        "hybrid_result": 142,
+        "hybrid_wrong": 0,
+        "margin1_alone": 1,
+        "margin1_bad": 0,
+        "margin1_correct": 133,
+        "margin1_pass": 10,
+        "margin1_result": 133,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 90,
+        "margin3_pass": 53,
+        "margin3_result": 90,
+        "margin3_wrong": 0,
+        "minimal": 138,
+        "multiple": 47,
+        "nonminimal": 5,
+        "noop": 0,
+        "old": 369,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 143,
+        "record_pass": 0,
+        "record_result": 143,
+        "record_wrong": 0,
+        "reverse_comparisons": 213776,
+        "same_bad": 42,
+        "same_correct": 0,
+        "same_pass": 101,
+        "same_result": 0,
+        "same_wrong": 42,
+        "shifted": 143,
+        "single_alone": 1,
+        "single_bad": 0,
+        "single_correct": 142,
+        "single_pass": 1,
+        "single_result": 142,
+        "single_wrong": 0,
+        "surplus": 5,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 143,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 1,
+        "unique_bad": 0,
+        "unique_correct": 96,
+        "unique_pass": 47,
+        "unique_result": 96,
+        "unique_wrong": 0,
+        "work": 427479
+      },
+      "files": 38,
+      "issues": 30,
+      "projects": 12
+    },
+    "rust.body": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 7,
+          "equal_task": 0.36318885,
+          "largest": 0.52173913,
+          "omit_project": [
+            0.19642857,
+            0.325
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32934132,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32934132,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.92722222,
+          "largest": 0.33333333,
+          "omit_project": [
+            0.95833333,
+            0.98064516
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.70505291,
+          "largest": 0.42477876,
+          "omit_project": [
+            0.58035714,
+            0.725
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32934132,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 0,
+          "equal_task": 0.36318885,
+          "largest": 0.52173913,
+          "omit_project": [
+            0.19642857,
+            0.325
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.32934132,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.87436508,
+          "largest": 0.33548387,
+          "omit_project": [
+            0.91366906,
+            0.94193548
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 118,
+        "absolute_correct": 46,
+        "absolute_pass": 2,
+        "absolute_result": 47,
+        "absolute_wrong": 119,
+        "added": 516,
+        "ambiguous": 97,
+        "cases": 167,
+        "empty": 0,
+        "first_bad": 7,
+        "first_correct": 160,
+        "first_pass": 0,
+        "first_result": 160,
+        "first_wrong": 7,
+        "forced_bad": 0,
+        "forced_correct": 167,
+        "forced_over_margin1": 5,
+        "forced_over_margin3": 54,
+        "forced_over_single": 0,
+        "forced_over_unique": 12,
+        "forced_pass": 0,
+        "forced_result": 167,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 167,
+        "hybrid_pass": 0,
+        "hybrid_result": 167,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 162,
+        "margin1_pass": 5,
+        "margin1_result": 162,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 113,
+        "margin3_pass": 54,
+        "margin3_result": 113,
+        "margin3_wrong": 0,
+        "minimal": 158,
+        "multiple": 12,
+        "nonminimal": 9,
+        "noop": 0,
+        "old": 465,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 167,
+        "record_pass": 0,
+        "record_result": 167,
+        "record_wrong": 0,
+        "reverse_comparisons": 274443,
+        "same_bad": 0,
+        "same_correct": 46,
+        "same_pass": 121,
+        "same_result": 46,
+        "same_wrong": 0,
+        "shifted": 121,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 167,
+        "single_pass": 0,
+        "single_result": 167,
+        "single_wrong": 0,
+        "surplus": 17,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 167,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 155,
+        "unique_pass": 12,
+        "unique_result": 155,
+        "unique_wrong": 0,
+        "work": 548779
+      },
+      "files": 39,
+      "issues": 30,
+      "projects": 7
+    },
+    "rust.insertion": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 6,
+          "equal_task": 0.45775862,
+          "largest": 0.19047619,
+          "omit_project": [
+            0.28787879,
+            0.37735849
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.22058824,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.22058824,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.81111111,
+          "largest": 0.22807018,
+          "omit_project": [
+            0.8,
+            0.875
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.71302682,
+          "largest": 0.26,
+          "omit_project": [
+            0.67272727,
+            0.77966102
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.22058824,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 6,
+          "equal_task": 0.45775862,
+          "largest": 0.19047619,
+          "omit_project": [
+            0.28787879,
+            0.37735849
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.22058824,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 47,
+        "absolute_correct": 21,
+        "absolute_pass": 0,
+        "absolute_result": 21,
+        "absolute_wrong": 47,
+        "added": 486,
+        "ambiguous": 45,
+        "cases": 68,
+        "empty": 68,
+        "first_bad": 68,
+        "first_correct": 0,
+        "first_pass": 0,
+        "first_result": 0,
+        "first_wrong": 68,
+        "forced_bad": 0,
+        "forced_correct": 68,
+        "forced_over_margin1": 11,
+        "forced_over_margin3": 18,
+        "forced_over_single": 0,
+        "forced_over_unique": 68,
+        "forced_pass": 0,
+        "forced_result": 68,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 68,
+        "hybrid_pass": 0,
+        "hybrid_result": 68,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 57,
+        "margin1_pass": 11,
+        "margin1_result": 57,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 50,
+        "margin3_pass": 18,
+        "margin3_result": 50,
+        "margin3_wrong": 0,
+        "minimal": 66,
+        "multiple": 68,
+        "nonminimal": 2,
+        "noop": 0,
+        "old": 0,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 68,
+        "record_pass": 0,
+        "record_result": 68,
+        "record_wrong": 0,
+        "reverse_comparisons": 69524,
+        "same_bad": 47,
+        "same_correct": 21,
+        "same_pass": 0,
+        "same_result": 21,
+        "same_wrong": 47,
+        "shifted": 47,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 68,
+        "single_pass": 0,
+        "single_result": 68,
+        "single_wrong": 0,
+        "surplus": 4,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 68,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 0,
+        "unique_pass": 68,
+        "unique_result": 0,
+        "unique_wrong": 0,
+        "work": 138998
+      },
+      "files": 32,
+      "issues": 29,
+      "projects": 7
+    },
+    "rust.nonminimal": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 1,
+          "equal_task": 0.18181818,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.90909091,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.54545455,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "same": {
+          "affected_projects": 1,
+          "equal_task": 0.18181818,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 1.0,
+          "omit_project": []
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.81818182,
+          "largest": 1.0,
+          "omit_project": []
+        }
+      },
+      "counts": {
+        "absolute_bad": 9,
+        "absolute_correct": 2,
+        "absolute_pass": 0,
+        "absolute_result": 2,
+        "absolute_wrong": 9,
+        "added": 92,
+        "ambiguous": 11,
+        "cases": 11,
+        "empty": 2,
+        "first_bad": 2,
+        "first_correct": 9,
+        "first_pass": 0,
+        "first_result": 9,
+        "first_wrong": 2,
+        "forced_bad": 0,
+        "forced_correct": 11,
+        "forced_over_margin1": 1,
+        "forced_over_margin3": 5,
+        "forced_over_single": 0,
+        "forced_over_unique": 2,
+        "forced_pass": 0,
+        "forced_result": 11,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 11,
+        "hybrid_pass": 0,
+        "hybrid_result": 11,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 10,
+        "margin1_pass": 1,
+        "margin1_result": 10,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 6,
+        "margin3_pass": 5,
+        "margin3_result": 6,
+        "margin3_wrong": 0,
+        "multiple": 2,
+        "nonminimal": 11,
+        "noop": 0,
+        "old": 14,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 11,
+        "record_pass": 0,
+        "record_result": 11,
+        "record_wrong": 0,
+        "reverse_comparisons": 38315,
+        "same_bad": 2,
+        "same_correct": 2,
+        "same_pass": 7,
+        "same_result": 2,
+        "same_wrong": 2,
+        "shifted": 9,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 11,
+        "single_pass": 0,
+        "single_result": 11,
+        "single_wrong": 0,
+        "surplus": 21,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 11,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 9,
+        "unique_pass": 2,
+        "unique_result": 9,
+        "unique_wrong": 0,
+        "work": 76484
+      },
+      "files": 1,
+      "issues": 1,
+      "projects": 1
+    },
+    "rust.pending": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 7,
+          "equal_task": 0.41674012,
+          "largest": 0.41791045,
+          "omit_project": [
+            0.23214286,
+            0.33333333
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.28510638,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.28510638,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.89458632,
+          "largest": 0.28310502,
+          "omit_project": [
+            0.90960452,
+            0.94859813
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.72442614,
+          "largest": 0.34969325,
+          "omit_project": [
+            0.63095238,
+            0.72429907
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.28510638,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 6,
+          "equal_task": 0.41674012,
+          "largest": 0.41791045,
+          "omit_project": [
+            0.23214286,
+            0.33333333
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.28510638,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.53196331,
+          "largest": 0.33548387,
+          "omit_project": [
+            0.61309524,
+            0.69158879
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 165,
+        "absolute_correct": 67,
+        "absolute_pass": 2,
+        "absolute_result": 68,
+        "absolute_wrong": 166,
+        "added": 1002,
+        "ambiguous": 142,
+        "cases": 235,
+        "empty": 68,
+        "first_bad": 75,
+        "first_correct": 160,
+        "first_pass": 0,
+        "first_result": 160,
+        "first_wrong": 75,
+        "forced_bad": 0,
+        "forced_correct": 235,
+        "forced_over_margin1": 16,
+        "forced_over_margin3": 72,
+        "forced_over_single": 0,
+        "forced_over_unique": 80,
+        "forced_pass": 0,
+        "forced_result": 235,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 235,
+        "hybrid_pass": 0,
+        "hybrid_result": 235,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 219,
+        "margin1_pass": 16,
+        "margin1_result": 219,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 163,
+        "margin3_pass": 72,
+        "margin3_result": 163,
+        "margin3_wrong": 0,
+        "minimal": 224,
+        "multiple": 80,
+        "nonminimal": 11,
+        "noop": 0,
+        "old": 465,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 235,
+        "record_pass": 0,
+        "record_result": 235,
+        "record_wrong": 0,
+        "reverse_comparisons": 343967,
+        "same_bad": 47,
+        "same_correct": 67,
+        "same_pass": 121,
+        "same_result": 67,
+        "same_wrong": 47,
+        "shifted": 168,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 235,
+        "single_pass": 0,
+        "single_result": 235,
+        "single_wrong": 0,
+        "surplus": 21,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 235,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 155,
+        "unique_pass": 80,
+        "unique_result": 155,
+        "unique_wrong": 0,
+        "work": 687777
+      },
+      "files": 43,
+      "issues": 32,
+      "projects": 7
+    },
+    "rust.shifted": {
+      "concentration": {
+        "absolute": {
+          "affected_projects": 7,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "forced": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.2797619,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "hybrid": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.2797619,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "margin1": {
+          "affected_projects": 0,
+          "equal_task": 0.90857407,
+          "largest": 0.29936306,
+          "omit_project": [
+            0.90909091,
+            0.95454545
+          ]
+        },
+        "margin3": {
+          "affected_projects": 0,
+          "equal_task": 0.65225445,
+          "largest": 0.26605505,
+          "omit_project": [
+            0.62015504,
+            0.67768595
+          ]
+        },
+        "record": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.2797619,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "same": {
+          "affected_projects": 6,
+          "equal_task": 0.0,
+          "largest": 0,
+          "omit_project": [
+            0.0,
+            0.0
+          ]
+        },
+        "single": {
+          "affected_projects": 0,
+          "equal_task": 1.0,
+          "largest": 0.2797619,
+          "omit_project": [
+            1.0,
+            1.0
+          ]
+        },
+        "unique": {
+          "affected_projects": 0,
+          "equal_task": 0.58155339,
+          "largest": 0.34513274,
+          "omit_project": [
+            0.61157025,
+            0.71428571
+          ]
+        }
+      },
+      "counts": {
+        "absolute_bad": 165,
+        "absolute_correct": 0,
+        "absolute_pass": 2,
+        "absolute_result": 1,
+        "absolute_wrong": 166,
+        "added": 769,
+        "ambiguous": 113,
+        "cases": 168,
+        "empty": 47,
+        "first_bad": 51,
+        "first_correct": 117,
+        "first_pass": 0,
+        "first_result": 117,
+        "first_wrong": 51,
+        "forced_bad": 0,
+        "forced_correct": 168,
+        "forced_over_margin1": 11,
+        "forced_over_margin3": 59,
+        "forced_over_single": 0,
+        "forced_over_unique": 55,
+        "forced_pass": 0,
+        "forced_result": 168,
+        "forced_wrong": 0,
+        "hybrid_bad": 0,
+        "hybrid_correct": 168,
+        "hybrid_pass": 0,
+        "hybrid_result": 168,
+        "hybrid_wrong": 0,
+        "margin1_alone": 0,
+        "margin1_bad": 0,
+        "margin1_correct": 157,
+        "margin1_pass": 11,
+        "margin1_result": 157,
+        "margin1_wrong": 0,
+        "margin3_alone": 0,
+        "margin3_bad": 0,
+        "margin3_correct": 109,
+        "margin3_pass": 59,
+        "margin3_result": 109,
+        "margin3_wrong": 0,
+        "minimal": 159,
+        "multiple": 55,
+        "nonminimal": 9,
+        "noop": 0,
+        "old": 337,
+        "prior_unchanged": 0,
+        "record_bad": 0,
+        "record_correct": 168,
+        "record_pass": 0,
+        "record_result": 168,
+        "record_wrong": 0,
+        "reverse_comparisons": 281203,
+        "same_bad": 47,
+        "same_correct": 0,
+        "same_pass": 121,
+        "same_result": 0,
+        "same_wrong": 47,
+        "shifted": 168,
+        "single_alone": 0,
+        "single_bad": 0,
+        "single_correct": 168,
+        "single_pass": 0,
+        "single_result": 168,
+        "single_wrong": 0,
+        "surplus": 17,
+        "unchanged_bad": 0,
+        "unchanged_correct": 0,
+        "unchanged_pass": 168,
+        "unchanged_result": 0,
+        "unchanged_wrong": 0,
+        "unique_alone": 0,
+        "unique_bad": 0,
+        "unique_correct": 113,
+        "unique_pass": 55,
+        "unique_result": 113,
+        "unique_wrong": 0,
+        "work": 562339
+      },
+      "files": 38,
+      "issues": 30,
+      "projects": 7
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "file_details": {
+    "all": {
+      "any": [
+        19,
+        19
+      ],
+      "complete": [
+        12,
+        17
+      ],
+      "n": 46
+    },
+    "bytes_total": [
+      10863,
+      5710
+    ],
+    "distinct_files": [
+      102,
+      134
+    ],
+    "exact_pair": {
+      "arm_only": 0,
+      "both": 2,
+      "delta_pp": -4.3478,
+      "leave_repo_out_max_pp": -2.381,
+      "leave_repo_out_min_pp": -4.878,
+      "macro_delta_pp": -3.2738,
+      "n": 46,
+      "neither": 42,
+      "other_only": 2,
+      "projects": 12
+    },
+    "many": {
+      "any": [
+        8,
+        3
+      ],
+      "complete": [
+        1,
+        1
+      ],
+      "n": 11
+    },
+    "near_and_strict": 3,
+    "near_pair": {
+      "arm_only": 0,
+      "both": 4,
+      "delta_pp": -4.3478,
+      "leave_repo_out_max_pp": -2.381,
+      "leave_repo_out_min_pp": -4.878,
+      "macro_delta_pp": -3.2738,
+      "n": 46,
+      "neither": 40,
+      "other_only": 2,
+      "projects": 12
+    },
+    "one": {
+      "any": [
+        11,
+        16
+      ],
+      "complete": [
+        11,
+        16
+      ],
+      "n": 34
+    },
+    "paired_selector_paths": {
+      "arm_only": 8,
+      "both": 11,
+      "delta_pp": 0.0,
+      "leave_repo_out_max_pp": 4.6512,
+      "leave_repo_out_min_pp": -7.1429,
+      "macro_delta_pp": -8.5317,
+      "n": 46,
+      "neither": 19,
+      "other_only": 8,
+      "projects": 12
+    },
+    "repeated_file_count": 26,
+    "shorter_paths": 45,
+    "shorter_without_heading": 43
+  },
+  "files_checked": 24,
+  "flow": {
+    "early": {
+      "aligned": 38,
+      "any_old_rows": 29,
+      "any_paths": 37,
+      "any_reachable": 27,
+      "assigned": 39,
+      "byte_cap": 28,
+      "capped": 29,
+      "checked_rows": 2529,
+      "eligible_file_instances": 17340,
+      "file_cap": 28,
+      "hunks": 148,
+      "languages": {
+        "go": 20,
+        "rust": 19
+      },
+      "parse_error_files": 10,
+      "paths": {
+        "0": 1,
+        "1": 27,
+        "2": 5,
+        "3": 3,
+        "5": 1,
+        "6": 1
+      },
+      "ranked": 39,
+      "sum_old_rows": 886,
+      "sum_paths": 57,
+      "sum_reachable": 27
+    },
+    "late": {
+      "aligned": 45,
+      "any_old_rows": 37,
+      "any_paths": 45,
+      "any_reachable": 33,
+      "assigned": 46,
+      "byte_cap": 34,
+      "capped": 37,
+      "checked_rows": 1673,
+      "eligible_file_instances": 24461,
+      "file_cap": 36,
+      "hunks": 158,
+      "languages": {
+        "go": 22,
+        "rust": 24
+      },
+      "parse_error_files": 16,
+      "paths": {
+        "1": 34,
+        "2": 6,
+        "3": 4,
+        "8": 1
+      },
+      "ranked": 45,
+      "sum_old_rows": 512,
+      "sum_paths": 66,
+      "sum_reachable": 33
+    }
+  },
+  "manifest_sha256": "123d1328b008b531208922e6879c3593ee980b47839eee06741ceb476984f918",
+  "other": {
+    "calibration": {
+      "by_language": {
+        "go": [
+          76,
+          76,
+          140
+        ],
+        "rust": [
+          41,
+          26,
+          10854
+        ]
+      },
+      "elig_files": 250,
+      "elig_lines": 41975,
+      "fixture_medians": [
+        7.0,
+        1977.0,
+        91.0
+      ],
+      "input_files": 117,
+      "input_lines": 30074,
+      "lang_files": 317,
+      "lang_lines": 60181,
+      "matches": 12,
+      "upstream_medians": [
+        11.0,
+        2515.0
+      ]
+    },
+    "capped_original": 0,
+    "capped_selector_extra": 8,
+    "later_projects": {
+      "astral-sh/ruff": [
+        4,
+        0,
+        0,
+        1,
+        2
+      ],
+      "burntsushi/ripgrep": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "caddyserver/caddy": [
+        7,
+        1,
+        2,
+        2,
+        1
+      ],
+      "gin-gonic/gin": [
+        4,
+        1,
+        1,
+        2,
+        2
+      ],
+      "gohugoio/hugo": [
+        4,
+        1,
+        0,
+        2,
+        2
+      ],
+      "hashicorp/terraform": [
+        3,
+        1,
+        0,
+        1,
+        1
+      ],
+      "nushell/nushell": [
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      "prometheus/prometheus": [
+        4,
+        2,
+        1,
+        2,
+        3
+      ],
+      "sharkdp/bat": [
+        4,
+        0,
+        1,
+        1,
+        0
+      ],
+      "tokio-rs/axum": [
+        4,
+        1,
+        2,
+        4,
+        1
+      ],
+      "tokio-rs/tokio": [
+        5,
+        2,
+        1,
+        4,
+        4
+      ],
+      "uutils/coreutils": [
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "later_size_medians": [
+      346,
+      106010,
+      5572
+    ],
+    "later_three": {
+      "bm25_three": {
+        "all_files": 10,
+        "eligible_cost_cases": 45,
+        "exact": 4,
+        "file": 14,
+        "files_reached": 15,
+        "gap_or_strict": 9,
+        "median_allow": 3,
+        "median_bytes": 226,
+        "median_hints": 3,
+        "median_rows": 83,
+        "n": 46,
+        "near": 6,
+        "offered": 45,
+        "old_rows_reached": 55,
+        "relocated_file": 14,
+        "relocated_strict": 8,
+        "scored": 45,
+        "strict": 8
+      },
+      "lifted_three": {
+        "all_files": 12,
+        "eligible_cost_cases": 45,
+        "exact": 2,
+        "file": 19,
+        "files_reached": 20,
+        "gap_or_strict": 10,
+        "median_allow": 3,
+        "median_bytes": 239,
+        "median_hints": 3,
+        "median_rows": 58,
+        "n": 46,
+        "near": 4,
+        "offered": 45,
+        "old_rows_reached": 44,
+        "relocated_file": 19,
+        "relocated_strict": 9,
+        "scored": 45,
+        "strict": 9
+      },
+      "name_three": {
+        "all_files": 12,
+        "eligible_cost_cases": 45,
+        "exact": 0,
+        "file": 16,
+        "files_reached": 18,
+        "gap_or_strict": 7,
+        "median_allow": 3,
+        "median_bytes": 235,
+        "median_hints": 3,
+        "median_rows": 37,
+        "n": 46,
+        "near": 1,
+        "offered": 45,
+        "old_rows_reached": 13,
+        "relocated_file": 16,
+        "relocated_strict": 7,
+        "scored": 45,
+        "strict": 7
+      },
+      "original_three": {
+        "all_files": 2,
+        "eligible_cost_cases": 45,
+        "exact": 0,
+        "file": 3,
+        "files_reached": 3,
+        "gap_or_strict": 1,
+        "median_allow": 3,
+        "median_bytes": 0,
+        "median_hints": 0,
+        "median_rows": 0,
+        "n": 46,
+        "near": 0,
+        "offered": 8,
+        "old_rows_reached": 1,
+        "relocated_file": 3,
+        "relocated_strict": 1,
+        "scored": 45,
+        "strict": 1
+      },
+      "paths_three": {
+        "all_files": 17,
+        "eligible_cost_cases": 45,
+        "exact": null,
+        "file": 19,
+        "files_reached": 20,
+        "gap_or_strict": null,
+        "median_allow": 3,
+        "median_bytes": 114,
+        "median_hints": 3,
+        "median_rows": null,
+        "n": 46,
+        "near": null,
+        "offered": 45,
+        "old_rows_reached": null,
+        "relocated_file": 19,
+        "relocated_strict": null,
+        "scored": 45,
+        "strict": null
+      }
+    }
+  },
+  "selector_vs_bm25": {
+    "read": {
+      "leave_one_issue_row_delta": [
+        -40,
+        14
+      ],
+      "mean_pct_changed_per_issue": [
+        31.5532,
+        24.508
+      ],
+      "median_read": [
+        1061,
+        1061
+      ],
+      "most_favorable_omission": "hashicorp/terraform",
+      "n_positive": 37,
+      "reached": [
+        102,
+        127
+      ],
+      "strict": {
+        "arm_only": 4,
+        "both": 13,
+        "delta_pp": 4.3478,
+        "leave_repo_out_max_pp": 7.6923,
+        "leave_repo_out_min_pp": 2.3256,
+        "macro_delta_pp": 5.0595,
+        "n": 46,
+        "neither": 27,
+        "other_only": 2,
+        "projects": 12
+      },
+      "total_read": [
+        56248,
+        56247
+      ]
+    },
+    "scale": {
+      "leave_one_issue_row_delta": [
+        -115,
+        -27
+      ],
+      "mean_pct_changed_per_issue": [
+        33.6487,
+        39.0998
+      ],
+      "median_read": [
+        1018,
+        1895
+      ],
+      "most_favorable_omission": "hashicorp/terraform",
+      "n_positive": 37,
+      "reached": [
+        104,
+        207
+      ],
+      "strict": {
+        "arm_only": 2,
+        "both": 15,
+        "delta_pp": -8.6957,
+        "leave_repo_out_max_pp": -4.6512,
+        "leave_repo_out_min_pp": -14.2857,
+        "macro_delta_pp": -7.9365,
+        "n": 46,
+        "neither": 23,
+        "other_only": 6,
+        "projects": 12
+      },
+      "total_read": [
+        71571,
+        116898
+      ]
+    },
+    "three": {
+      "leave_one_issue_row_delta": [
+        -33,
+        11
+      ],
+      "mean_pct_changed_per_issue": [
+        18.3459,
+        14.5123
+      ],
+      "median_read": [
+        58,
+        83
+      ],
+      "most_favorable_omission": "tokio-rs/axum",
+      "n_positive": 37,
+      "reached": [
+        44,
+        55
+      ],
+      "strict": {
+        "arm_only": 5,
+        "both": 4,
+        "delta_pp": 2.1739,
+        "leave_repo_out_max_pp": 5.1282,
+        "leave_repo_out_min_pp": 0.0,
+        "macro_delta_pp": 3.254,
+        "n": 46,
+        "neither": 33,
+        "other_only": 4,
+        "projects": 12
+      },
+      "total_read": [
+        5932,
+        5396
+      ]
+    }
+  },
+  "split": {
+    "benchmark_repos": 12,
+    "calibration_overlap": 0,
+    "calibration_repos": 12,
+    "cross_stage_lifted_overlap": 0,
+    "distinct_bases": 85,
+    "distinct_digests": {
+      "archive_sha": 84,
+      "inventory_sha": 84,
+      "lifted": 83,
+      "pred_sha": 84,
+      "questions_sha": 84,
+      "targets_sha": 84
+    },
+    "ranked": 84,
+    "repeat_strict": 0,
+    "repeated_lifted": {
+      "late astral-sh/ruff": 2
+    },
+    "shared_projects": 12
+  },
+  "summary_rows_matched": {
+    "comparisons": 42,
+    "paired": 60,
+    "strata": 882
+  }
+}

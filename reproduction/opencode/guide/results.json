@@ -1,0 +1,186 @@
+{
+  "compact": {
+    "any_cg": 12,
+    "first_cg": 12,
+    "medians": {
+      "elapsed_s": 16.7311005,
+      "index_bytes": 1359874.0,
+      "init_s": 0.44507549999999996,
+      "initial": 3727.5,
+      "peak_in": 8658.0
+    },
+    "per_pass": {
+      "cached": 25553.3,
+      "cg": 1.7,
+      "cold_s": 28.265276899999996,
+      "context_total": 37560.9,
+      "elapsed_s": 27.7168927,
+      "errors": 0.0,
+      "glob": 0.0,
+      "grep": 0.1,
+      "index_bytes": 1915701.6,
+      "init_s": 0.5483842,
+      "initial": 4479.0,
+      "input": 12007.6,
+      "output": 418.2,
+      "passed": 41.4,
+      "read": 0.2,
+      "reasoning": 224.3,
+      "session_s": 27.554610500000003,
+      "steps": 4.5,
+      "success": 1.0,
+      "tools": 3.3,
+      "total": 43.2,
+      "write_cache": 0.0
+    },
+    "totals": {
+      "cached": 255533,
+      "cg": 17,
+      "cold_s": 282.652769,
+      "context_total": 375609,
+      "elapsed_s": 277.168927,
+      "errors": 0,
+      "glob": 0,
+      "grep": 1,
+      "index_bytes": 19157016,
+      "init_s": 5.483842,
+      "initial": 44790,
+      "input": 120076,
+      "output": 4182,
+      "passed": 414,
+      "read": 2,
+      "reasoning": 2243,
+      "session_s": 275.546105,
+      "steps": 45,
+      "success": 10,
+      "tools": 33,
+      "total": 432,
+      "write_cache": 0
+    }
+  },
+  "difference": -614.7,
+  "extreme": 74,
+  "full": {
+    "any_cg": 12,
+    "first_cg": 12,
+    "medians": {
+      "elapsed_s": 16.7167335,
+      "index_bytes": 1359874.0,
+      "init_s": 0.4503355,
+      "initial": 4679.5,
+      "peak_in": 9719.0
+    },
+    "per_pass": {
+      "cached": 26767.6,
+      "cg": 1.7,
+      "cold_s": 28.1854716,
+      "context_total": 39389.9,
+      "elapsed_s": 27.6302149,
+      "errors": 0.0,
+      "glob": 0.0,
+      "grep": 0.1,
+      "index_bytes": 1915701.6,
+      "init_s": 0.5552566999999999,
+      "initial": 5621.4,
+      "input": 12622.3,
+      "output": 413.1,
+      "passed": 41.4,
+      "read": 0.0,
+      "reasoning": 274.7,
+      "session_s": 27.468588999999998,
+      "steps": 4.4,
+      "success": 1.0,
+      "tools": 3.3,
+      "total": 43.2,
+      "write_cache": 0.0
+    },
+    "totals": {
+      "cached": 267676,
+      "cg": 17,
+      "cold_s": 281.854716,
+      "context_total": 393899,
+      "elapsed_s": 276.302149,
+      "errors": 0,
+      "glob": 0,
+      "grep": 1,
+      "index_bytes": 19157016,
+      "init_s": 5.552567,
+      "initial": 56214,
+      "input": 126223,
+      "output": 4131,
+      "passed": 414,
+      "read": 0,
+      "reasoning": 2747,
+      "session_s": 274.68589,
+      "steps": 44,
+      "success": 10,
+      "tools": 33,
+      "total": 432,
+      "write_cache": 0
+    }
+  },
+  "initial_change": [
+    -961,
+    -952.0,
+    -943
+  ],
+  "interval": [
+    -11.628165064077951,
+    3.950969140404695
+  ],
+  "p": 0.3425925925925926,
+  "percent": -4.869952385856768,
+  "period_order": {
+    "1": -11.141951542717976,
+    "2": 0.10656436487639365
+  },
+  "project": {
+    "Click": 0.8681192380114,
+    "more-itertools": -5.082551842557126,
+    "packaging": -9.64296998420221
+  },
+  "quality": {
+    "00": 2,
+    "11": 10
+  },
+  "total": 216,
+  "undefined": 0,
+  "undefined_bootstrap": 0,
+  "wins": {
+    "cg": [
+      2,
+      2
+    ],
+    "elapsed_s": [
+      7,
+      5
+    ],
+    "input": [
+      9,
+      3
+    ],
+    "steps": [
+      1,
+      1
+    ]
+  },
+  "without_issue": {
+    "c_defaults": -8.93089616832623,
+    "c_palette": -4.212011459148823,
+    "c_short_help": -4.365661714854574,
+    "c_usage": -4.089219330855009,
+    "i_bucket": -4.365931141066371,
+    "i_ichunked": -4.5020324337222135,
+    "i_seekable": -6.116734869696316,
+    "i_split": -4.435528618378937,
+    "v_input_types": -4.411440210472728,
+    "v_literal_equality": -5.328475269203469,
+    "v_literal_prerelease": -3.2112355285632943,
+    "v_subclass_repr": -4.431825932746736
+  },
+  "without_project": {
+    "Click": -7.619828899566395,
+    "more-itertools": -4.778879232301292,
+    "packaging": -1.9924315538172421
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "astra_63": {
+    "distribution": {
+      "arg_delta": {
+        "drop_one": [
+          -0.00067929,
+          -0.00040803
+        ],
+        "equal": -0.00098179,
+        "median": -0.00056424,
+        "pooled": -0.00054123,
+        "positive": 2
+      },
+      "excess": {
+        "drop_one": [
+          0.10454297,
+          0.16162602
+        ],
+        "equal": 0.21159307,
+        "median": 0.21935484,
+        "pooled": 0.12667509,
+        "positive": 11
+      },
+      "hypothetical": {
+        "units_per_excess": 561.823368,
+        "units_plus_six": 565.713895
+      },
+      "multi": {
+        "drop_one": [
+          0.07856713,
+          0.1194825
+        ],
+        "equal": 0.1815868,
+        "median": 0.15492958,
+        "pooled": 0.09033913,
+        "positive": 11
+      },
+      "named_delta": {
+        "drop_one": [
+          0.0053465,
+          0.0067358
+        ],
+        "equal": 0.00837746,
+        "median": 0.00735768,
+        "pooled": 0.00598836,
+        "positive": 11
+      },
+      "supported": {
+        "drop_one": [
+          0.07676099,
+          0.11605784
+        ],
+        "equal": 0.17939126,
+        "median": 0.15492958,
+        "pooled": 0.08777429,
+        "positive": 11
+      },
+      "wrapped_delta": {
+        "drop_one": [
+          0.00720844,
+          0.0091049
+        ],
+        "equal": 0.01140322,
+        "median": 0.0101822,
+        "pooled": 0.00809724,
+        "positive": 11
+      }
+    },
+    "totals": {
+      "all_bytes": 3325708,
+      "all_tokens": 1034674,
+      "arg_bytes": 373631,
+      "arg_delta": -560,
+      "arg_delta_bytes": 1747,
+      "arg_negative": 207,
+      "arg_tokens": 113329,
+      "calls": 3955,
+      "d": 3509,
+      "deviation": 101775,
+      "exact": 71,
+      "excess": 501,
+      "fallback": 9,
+      "multi": 317,
+      "multi_bytes": 420769,
+      "multi_calls": 818,
+      "multi_out": 280752,
+      "multi_tokens": 128817,
+      "named_bytes": 406665,
+      "named_delta": 6196,
+      "named_delta_bytes": 34781,
+      "named_negative": 0,
+      "named_tokens": 120085,
+      "new_bytes": 371884,
+      "new_tokens": 113889,
+      "output": 2663061,
+      "predicted": 130366,
+      "reason": 0,
+      "residual": 101709,
+      "sessions": 55,
+      "supported": 308,
+      "supported_calls": 783,
+      "supported_excess": 475,
+      "supported_out": 232075,
+      "tasks": 11,
+      "text": 3509,
+      "within_two": 71,
+      "wrapped_bytes": 423557,
+      "wrapped_delta": 8378,
+      "wrapped_delta_bytes": 51673,
+      "wrapped_negative": 0,
+      "wrapped_tokens": 122267
+    }
+  },
+  "astra_63_common": {
+    "distribution": {
+      "arg_delta": {
+        "drop_one": [
+          -0.00076748,
+          -0.00030904
+        ],
+        "equal": -0.00099875,
+        "median": -0.00106057,
+        "pooled": -0.00053007,
+        "positive": 2
+      },
+      "excess": {
+        "drop_one": [
+          0.14364919,
+          0.23752495
+        ],
+        "equal": 0.25535378,
+        "median": 0.29787234,
+        "pooled": 0.17680525,
+        "positive": 7
+      },
+      "hypothetical": {
+        "units_per_excess": 427.774868,
+        "units_plus_six": 431.632011
+      },
+      "multi": {
+        "drop_one": [
+          0.11336032,
+          0.18452381
+        ],
+        "equal": 0.22256946,
+        "median": 0.22535211,
+        "pooled": 0.13152401,
+        "positive": 7
+      },
+      "named_delta": {
+        "drop_one": [
+          0.0067285,
+          0.00935863
+        ],
+        "equal": 0.00988314,
+        "median": 0.00898024,
+        "pooled": 0.00755834,
+        "positive": 7
+      },
+      "supported": {
+        "drop_one": [
+          0.10989011,
+          0.18197279
+        ],
+        "equal": 0.21911933,
+        "median": 0.22535211,
+        "pooled": 0.12682672,
+        "positive": 7
+      },
+      "wrapped_delta": {
+        "drop_one": [
+          0.00901422,
+          0.01262416
+        ],
+        "equal": 0.01339263,
+        "median": 0.01200821,
+        "pooled": 0.0101679,
+        "positive": 7
+      }
+    },
+    "totals": {
+      "all_bytes": 2099496,
+      "all_tokens": 662182,
+      "arg_bytes": 295338,
+      "arg_delta": -351,
+      "arg_delta_bytes": 1789,
+      "arg_negative": 154,
+      "arg_tokens": 89242,
+      "calls": 2285,
+      "d": 1916,
+      "deviation": 80557,
+      "exact": 44,
+      "excess": 404,
+      "fallback": 9,
+      "multi": 252,
+      "multi_bytes": 342476,
+      "multi_calls": 656,
+      "multi_out": 231821,
+      "multi_tokens": 104730,
+      "named_bytes": 321502,
+      "named_delta": 5005,
+      "named_delta_bytes": 27953,
+      "named_negative": 0,
+      "named_tokens": 94598,
+      "new_bytes": 293549,
+      "new_tokens": 89593,
+      "output": 1613479,
+      "predicted": 102653,
+      "reason": 0,
+      "residual": 80491,
+      "sessions": 35,
+      "supported": 243,
+      "supported_calls": 621,
+      "supported_excess": 378,
+      "supported_out": 183144,
+      "tasks": 7,
+      "text": 1916,
+      "within_two": 44,
+      "wrapped_bytes": 334894,
+      "wrapped_delta": 6733,
+      "wrapped_delta_bytes": 41345,
+      "wrapped_negative": 0,
+      "wrapped_tokens": 96326
+    }
+  },
+  "opus_56": {
+    "distribution": {
+      "arg_delta": {
+        "drop_one": [
+          0.00043256,
+          0.00158524
+        ],
+        "equal": 0.00097681,
+        "median": 0.00048412,
+        "pooled": 0.00116461,
+        "positive": 9
+      },
+      "excess": {
+        "drop_one": [
+          0.2593801,
+          0.37416149
+        ],
+        "equal": 0.32103996,
+        "median": 0.32142857,
+        "pooled": 0.32613957,
+        "positive": 9
+      },
+      "hypothetical": {
+        "units_per_excess": 897.87307,
+        "units_plus_six": 901.832227
+      },
+      "multi": {
+        "drop_one": [
+          0.23539593,
+          0.37842004
+        ],
+        "equal": 0.32844323,
+        "median": 0.30555556,
+        "pooled": 0.31239041,
+        "positive": 9
+      },
+      "named_delta": {
+        "drop_one": [
+          0.00524952,
+          0.01202747
+        ],
+        "equal": 0.00938175,
+        "median": 0.00671608,
+        "pooled": 0.00905619,
+        "positive": 9
+      },
+      "supported": {
+        "drop_one": [
+          0.22933795,
+          0.36647399
+        ],
+        "equal": 0.32091586,
+        "median": 0.27777778,
+        "pooled": 0.30216248,
+        "positive": 9
+      },
+      "wrapped_delta": {
+        "drop_one": [
+          0.00684923,
+          0.01545587
+        ],
+        "equal": 0.01216283,
+        "median": 0.00873482,
+        "pooled": 0.01164856,
+        "positive": 9
+      }
+    },
+    "totals": {
+      "all_bytes": 8269758,
+      "all_tokens": 2804380,
+      "arg_bytes": 1828815,
+      "arg_delta": 3266,
+      "arg_delta_bytes": 51213,
+      "arg_negative": 15,
+      "arg_tokens": 609539,
+      "calls": 4958,
+      "d": 3422,
+      "deviation": 2997568,
+      "exact": 0,
+      "excess": 1617,
+      "fallback": 35,
+      "multi": 1069,
+      "multi_bytes": 1871323,
+      "multi_calls": 2686,
+      "multi_out": 3715823,
+      "multi_tokens": 622961,
+      "named_bytes": 1918251,
+      "named_delta": 25397,
+      "named_delta_bytes": 140649,
+      "named_negative": 0,
+      "named_tokens": 631670,
+      "new_bytes": 1777602,
+      "new_tokens": 606273,
+      "output": 14102331,
+      "predicted": 662954,
+      "reason": 0,
+      "residual": 2997568,
+      "sessions": 43,
+      "supported": 1034,
+      "supported_calls": 2601,
+      "supported_excess": 1567,
+      "supported_out": 3660522,
+      "tasks": 9,
+      "text": 3422,
+      "within_two": 0,
+      "wrapped_bytes": 1974407,
+      "wrapped_delta": 32667,
+      "wrapped_delta_bytes": 196805,
+      "wrapped_negative": 0,
+      "wrapped_tokens": 638940
+    }
+  },
+  "opus_56_common": {
+    "distribution": {
+      "arg_delta": {
+        "drop_one": [
+          0.00036086,
+          0.00063276
+        ],
+        "equal": 0.0005727,
+        "median": 0.00048412,
+        "pooled": 0.00044893,
+        "positive": 7
+      },
+      "excess": {
+        "drop_one": [
+          0.21550325,
+          0.32699229
+        ],
+        "equal": 0.3140634,
+        "median": 0.32142857,
+        "pooled": 0.25955525,
+        "positive": 7
+      },
+      "hypothetical": {
+        "units_per_excess": 1453.501505,
+        "units_plus_six": 1457.605472
+      },
+      "multi": {
+        "drop_one": [
+          0.20580744,
+          0.31814787
+        ],
+        "equal": 0.32423553,
+        "median": 0.30555556,
+        "pooled": 0.23684211,
+        "positive": 7
+      },
+      "named_delta": {
+        "drop_one": [
+          0.00443289,
+          0.00788506
+        ],
+        "equal": 0.00787843,
+        "median": 0.00671608,
+        "pooled": 0.00552465,
+        "positive": 7
+      },
+      "supported": {
+        "drop_one": [
+          0.19918492,
+          0.31142644
+        ],
+        "equal": 0.31824298,
+        "median": 0.27777778,
+        "pooled": 0.23084026,
+        "positive": 7
+      },
+      "wrapped_delta": {
+        "drop_one": [
+          0.00577591,
+          0.01029863
+        ],
+        "equal": 0.01031627,
+        "median": 0.00873482,
+        "pooled": 0.00721217,
+        "positive": 7
+      }
+    },
+    "totals": {
+      "all_bytes": 6026660,
+      "all_tokens": 2051533,
+      "arg_bytes": 1109959,
+      "arg_delta": 921,
+      "arg_delta_bytes": 20563,
+      "arg_negative": 14,
+      "arg_tokens": 363238,
+      "calls": 2878,
+      "d": 2166,
+      "deviation": 2232681,
+      "exact": 0,
+      "excess": 747,
+      "fallback": 13,
+      "multi": 513,
+      "multi_bytes": 1129800,
+      "multi_calls": 1260,
+      "multi_out": 2645977,
+      "multi_tokens": 369184,
+      "named_bytes": 1152416,
+      "named_delta": 11334,
+      "named_delta_bytes": 63020,
+      "named_negative": 0,
+      "named_tokens": 373651,
+      "new_bytes": 1089396,
+      "new_tokens": 362317,
+      "output": 10634306,
+      "predicted": 390116,
+      "reason": 0,
+      "residual": 2232681,
+      "sessions": 35,
+      "supported": 500,
+      "supported_calls": 1231,
+      "supported_excess": 731,
+      "supported_out": 2622797,
+      "tasks": 7,
+      "text": 2166,
+      "within_two": 0,
+      "wrapped_bytes": 1179036,
+      "wrapped_delta": 14796,
+      "wrapped_delta_bytes": 89640,
+      "wrapped_negative": 0,
+      "wrapped_tokens": 377113
+    }
+  },
+  "sonnet_56": {
+    "distribution": {
+      "arg_delta": {
+        "drop_one": [
+          0.00084269,
+          0.00127754
+        ],
+        "equal": 0.00152871,
+        "median": 0.00071152,
+        "pooled": 0.00102893,
+        "positive": 11
+      },
+      "excess": {
+        "drop_one": [
+          0.12990106,
+          0.17774823
+        ],
+        "equal": 0.20929868,
+        "median": 0.1826544,
+        "pooled": 0.15270178,
+        "positive": 11
+      },
+      "hypothetical": {
+        "units_per_excess": 1576.866288,
+        "units_plus_six": 1580.257889
+      },
+      "multi": {
+        "drop_one": [
+          0.09227557,
+          0.11566073
+        ],
+        "equal": 0.14675333,
+        "median": 0.15286624,
+        "pooled": 0.10177609,
+        "positive": 11
+      },
+      "named_delta": {
+        "drop_one": [
+          0.00452533,
+          0.00627615
+        ],
+        "equal": 0.00732906,
+        "median": 0.00498063,
+        "pooled": 0.00523209,
+        "positive": 11
+      },
+      "supported": {
+        "drop_one": [
+          0.08977035,
+          0.11326775
+        ],
+        "equal": 0.14434469,
+        "median": 0.14649682,
+        "pooled": 0.09938136,
+        "positive": 11
+      },
+      "wrapped_delta": {
+        "drop_one": [
+          0.00580098,
+          0.00799945
+        ],
+        "equal": 0.00932249,
+        "median": 0.00643707,
+        "pooled": 0.00668474,
+        "positive": 11
+      }
+    },
+    "totals": {
+      "all_bytes": 7786888,
+      "all_tokens": 2584243,
+      "arg_bytes": 2077485,
+      "arg_delta": 2659,
+      "arg_delta_bytes": 24966,
+      "arg_negative": 22,
+      "arg_tokens": 669574,
+      "calls": 5848,
+      "d": 5011,
+      "deviation": 1521047,
+      "exact": 0,
+      "excess": 893,
+      "fallback": 12,
+      "multi": 510,
+      "multi_bytes": 2084705,
+      "multi_calls": 1403,
+      "multi_out": 2243898,
+      "multi_tokens": 671912,
+      "named_bytes": 2124549,
+      "named_delta": 13521,
+      "named_delta_bytes": 72030,
+      "named_negative": 0,
+      "named_tokens": 680436,
+      "new_bytes": 2052519,
+      "new_tokens": 666915,
+      "output": 13918782,
+      "predicted": 694580,
+      "reason": 0,
+      "residual": 1521047,
+      "sessions": 55,
+      "supported": 498,
+      "supported_calls": 1379,
+      "supported_excess": 881,
+      "supported_out": 2215627,
+      "tasks": 11,
+      "text": 5011,
+      "within_two": 0,
+      "wrapped_bytes": 2154121,
+      "wrapped_delta": 17275,
+      "wrapped_delta_bytes": 101602,
+      "wrapped_negative": 0,
+      "wrapped_tokens": 684190
+    }
+  },
+  "sonnet_56_common": {
+    "distribution": {
+      "arg_delta": {
+        "drop_one": [
+          0.00090907,
+          0.0018656
+        ],
+        "equal": 0.0020552,
+        "median": 0.0007297,
+        "pooled": 0.00120922,
+        "positive": 7
+      },
+      "excess": {
+        "drop_one": [
+          0.1508994,
+          0.2655642
+        ],
+        "equal": 0.2578616,
+        "median": 0.27516779,
+        "pooled": 0.18779481,
+        "positive": 7
+      },
+      "hypothetical": {
+        "units_per_excess": 1412.399204,
+        "units_plus_six": 1415.628503
+      },
+      "multi": {
+        "drop_one": [
+          0.10856031,
+          0.17650876
+        ],
+        "equal": 0.18137496,
+        "median": 0.21296296,
+        "pooled": 0.1243282,
+        "positive": 7
+      },
+      "named_delta": {
+        "drop_one": [
+          0.00484527,
+          0.00873035
+        ],
+        "equal": 0.00940012,
+        "median": 0.00810305,
+        "pooled": 0.00598043,
+        "positive": 7
+      },
+      "supported": {
+        "drop_one": [
+          0.10505837,
+          0.17261518
+        ],
+        "equal": 0.17908322,
+        "median": 0.21296296,
+        "pooled": 0.12110355,
+        "positive": 7
+      },
+      "wrapped_delta": {
+        "drop_one": [
+          0.00620822,
+          0.01109014
+        ],
+        "equal": 0.01192297,
+        "median": 0.01026341,
+        "pooled": 0.00762724,
+        "positive": 7
+      }
+    },
+    "totals": {
+      "all_bytes": 4699331,
+      "all_tokens": 1583666,
+      "arg_bytes": 1474896,
+      "arg_delta": 1915,
+      "arg_delta_bytes": 17524,
+      "arg_negative": 14,
+      "arg_tokens": 489145,
+      "calls": 3392,
+      "d": 2791,
+      "deviation": 1164337,
+      "exact": 0,
+      "excess": 637,
+      "fallback": 9,
+      "multi": 347,
+      "multi_bytes": 1481628,
+      "multi_calls": 984,
+      "multi_out": 1696768,
+      "multi_tokens": 491344,
+      "named_bytes": 1507754,
+      "named_delta": 9471,
+      "named_delta_bytes": 50382,
+      "named_negative": 0,
+      "named_tokens": 496701,
+      "new_bytes": 1457372,
+      "new_tokens": 487230,
+      "output": 8889017,
+      "predicted": 506399,
+      "reason": 0,
+      "residual": 1164337,
+      "sessions": 35,
+      "supported": 338,
+      "supported_calls": 966,
+      "supported_excess": 628,
+      "supported_out": 1670736,
+      "tasks": 7,
+      "text": 2791,
+      "within_two": 0,
+      "wrapped_bytes": 1528426,
+      "wrapped_delta": 12079,
+      "wrapped_delta_bytes": 71054,
+      "wrapped_negative": 0,
+      "wrapped_tokens": 499309
+    }
+  }
+}

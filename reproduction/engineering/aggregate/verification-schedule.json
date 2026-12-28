@@ -1,0 +1,806 @@
+{
+  "summary": {
+    "attached": {
+      "grep_after": 0,
+      "grep_before": 4,
+      "no_tools": 12,
+      "through_edit": 37
+    },
+    "choice": {
+      "grep_after": 0,
+      "grep_before": 2,
+      "no_tools": 12,
+      "through_edit": 36
+    },
+    "manual": {
+      "grep_after": 9,
+      "grep_before": 5,
+      "no_tools": 12,
+      "through_edit": 36,
+      "with_grep": 1,
+      "with_grep_smoke": 8,
+      "with_smoke": 4
+    }
+  },
+  "trials": [
+    {
+      "order": 1,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 2,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 3,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "smoke"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 4,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 5,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 6,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 7,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 8,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 9,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 10,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 11,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "grep",
+          "smoke"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 12,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 13,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "grep",
+          "smoke"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 14,
+      "steps": [
+        [
+          "read",
+          "glob",
+          "read"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 15,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "grep"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 16,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "grep"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 17,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "read",
+          "grep"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 18,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 19,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "grep",
+          "smoke"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 20,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "grep",
+          "smoke"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 21,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 22,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 23,
+      "steps": [
+        [
+          "read",
+          "glob",
+          "read"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 24,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read",
+          "smoke"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 25,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "grep"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 26,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 27,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "grep",
+          "smoke"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 28,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 29,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 30,
+      "steps": [
+        [
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "grep",
+          "smoke"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 31,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "grep"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 32,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "smoke",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 33,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke",
+          "grep"
+        ],
+        [
+          "grep"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 34,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 35,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "read",
+          "read",
+          "read",
+          "read"
+        ],
+        [
+          "patch_checked"
+        ],
+        []
+      ]
+    },
+    {
+      "order": 36,
+      "steps": [
+        [
+          "read",
+          "read",
+          "glob"
+        ],
+        [
+          "read",
+          "grep"
+        ],
+        [
+          "patch"
+        ],
+        [
+          "smoke"
+        ],
+        []
+      ]
+    }
+  ]
+}

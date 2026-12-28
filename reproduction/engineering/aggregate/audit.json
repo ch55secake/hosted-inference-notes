@@ -1,0 +1,8 @@
+{
+  "aggregate_equalities": 2197,
+  "main_decisions": 14556,
+  "mismatches": 0,
+  "per_session_equalities": 2880,
+  "sessions": 72,
+  "tool_events": 49145
+}

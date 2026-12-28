@@ -1,0 +1,68 @@
+[
+  {
+    "file": "65-line-correspondence.pdf",
+    "title": "Which Line Numbers Survive an Edit?",
+    "pages": 6,
+    "note": "Track a source line through every shortest edit."
+  },
+  {
+    "file": "66-pending-edits.pdf",
+    "title": "Where Can a Pending Edit Still Apply?",
+    "pages": 6,
+    "note": "Compare edit placement against an ordinary Git merge."
+  },
+  {
+    "file": "67-output-audit.pdf",
+    "title": "Can Local Tool Records Explain a Model Output Counter?",
+    "pages": 6,
+    "note": "Reconcile reported output with local tool records."
+  },
+  {
+    "file": "68-shorter-actions.pdf",
+    "title": "How Much Could Shorter Tool Calls Save?",
+    "pages": 7,
+    "note": "Combine shorter calls and literal quotations from earlier reads."
+  },
+  {
+    "file": "69-native-actions.pdf",
+    "title": "Keeping Individual Tools Visible Behind a Grouped Call",
+    "pages": 6,
+    "note": "Keep individual permissions, results and errors visible."
+  },
+  {
+    "file": "70-repeated-checks.pdf",
+    "title": "When Does a Repeated Check Save Time?",
+    "pages": 5,
+    "note": "Check whether repeating a command repeats its result."
+  },
+  {
+    "file": "71-file-service.pdf",
+    "title": "A Repeated File Is Often a New Page",
+    "pages": 6,
+    "note": "Separate file reuse, requested ranges and measured waiting time."
+  },
+  {
+    "file": "72-next-prompt.pdf",
+    "title": "Predicting the Next Prompt from Completed Tool Results",
+    "pages": 6,
+    "note": "Estimate total and fresh input after a tool result."
+  },
+  {
+    "file": "73-early-warning.pdf",
+    "title": "Can a Coding Agent Warn Before the Next Request?",
+    "pages": 8,
+    "note": "Test delivery before dispatch with an isolated OpenCode client."
+  },
+  {
+    "file": "74-alert-transfer.pdf",
+    "title": "Do Large Input Warnings Transfer Across Coding Agents?",
+    "pages": 6,
+    "note": "Compare warnings across Claude Code and Codex."
+  },
+  {
+    "file": "75-cache-duration.pdf",
+    "title": "What Can Agent Logs Tell Us About Longer Prompt Caching?",
+    "pages": 8,
+    "note": "Calculate how uncertain request times affect a longer cache."
+  }
+]

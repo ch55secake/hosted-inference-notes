@@ -1,0 +1,250 @@
+{
+  "hook": {
+    "calculation": {
+      "max": 166,
+      "median": 66.5,
+      "min": 45,
+      "p90": 91
+    },
+    "finish_before_server": 3,
+    "finish_lead": {
+      "max": 238,
+      "median": -969.5,
+      "min": -18292,
+      "p90": -171
+    },
+    "http.request": 0,
+    "lead": {
+      "max": 173,
+      "median": -1035.0,
+      "min": -18441,
+      "p90": -237
+    },
+    "model.request": 0,
+    "over_10ms": 0,
+    "ready_before_server": 3,
+    "results": {
+      "max": 26808,
+      "median": 3420.0,
+      "min": 98,
+      "p90": 26808
+    },
+    "transitions": 96
+  },
+  "hook_large": {
+    "calculation": {
+      "max": 166,
+      "median": 79.0,
+      "min": 53,
+      "p90": 91
+    },
+    "finish_before_server": 0,
+    "finish_lead": {
+      "max": -665,
+      "median": -5272.5,
+      "min": -17848,
+      "p90": -2207
+    },
+    "http.request": 0,
+    "lead": {
+      "max": -723,
+      "median": -5355.0,
+      "min": -17937,
+      "p90": -2265
+    },
+    "model.request": 0,
+    "over_10ms": 0,
+    "ready_before_server": 0,
+    "results": {
+      "max": 26808,
+      "median": 26808.0,
+      "min": 26808,
+      "p90": 26808
+    },
+    "transitions": 32
+  },
+  "hook_medium": {
+    "calculation": {
+      "max": 129,
+      "median": 64.0,
+      "min": 45,
+      "p90": 82
+    },
+    "finish_before_server": 0,
+    "finish_lead": {
+      "max": -415,
+      "median": -920.5,
+      "min": -12932,
+      "p90": -765
+    },
+    "http.request": 0,
+    "lead": {
+      "max": -478,
+      "median": -993.0,
+      "min": -13061,
+      "p90": -824
+    },
+    "model.request": 0,
+    "over_10ms": 0,
+    "ready_before_server": 0,
+    "results": {
+      "max": 3420,
+      "median": 3420.0,
+      "min": 3420,
+      "p90": 3420
+    },
+    "transitions": 32
+  },
+  "hook_small": {
+    "calculation": {
+      "max": 149,
+      "median": 63.0,
+      "min": 46,
+      "p90": 90
+    },
+    "finish_before_server": 3,
+    "finish_lead": {
+      "max": 238,
+      "median": -232.5,
+      "min": -18292,
+      "p90": -15
+    },
+    "http.request": 0,
+    "lead": {
+      "max": 173,
+      "median": -296.0,
+      "min": -18441,
+      "p90": -75
+    },
+    "model.request": 0,
+    "over_10ms": 0,
+    "ready_before_server": 3,
+    "results": {
+      "max": 98,
+      "median": 98.0,
+      "min": 98,
+      "p90": 98
+    },
+    "transitions": 32
+  },
+  "plain": {
+    "calculation": {
+      "max": 100,
+      "median": 67.0,
+      "min": 48,
+      "p90": 86
+    },
+    "finish_before_server": 0,
+    "finish_lead": {
+      "max": -101,
+      "median": -911.5,
+      "min": -20332,
+      "p90": -173
+    },
+    "lead": {
+      "max": -169,
+      "median": -970.5,
+      "min": -20409,
+      "p90": -239
+    },
+    "over_10ms": 0,
+    "ready_before_server": 0,
+    "results": {
+      "max": 26808,
+      "median": 3420.0,
+      "min": 98,
+      "p90": 26808
+    },
+    "transitions": 48
+  },
+  "plain_large": {
+    "calculation": {
+      "max": 100,
+      "median": 79.0,
+      "min": 62,
+      "p90": 98
+    },
+    "finish_before_server": 0,
+    "finish_lead": {
+      "max": -836,
+      "median": -4804.0,
+      "min": -20332,
+      "p90": -3371
+    },
+    "lead": {
+      "max": -906,
+      "median": -4876.0,
+      "min": -20409,
+      "p90": -3438
+    },
+    "over_10ms": 0,
+    "ready_before_server": 0,
+    "results": {
+      "max": 26808,
+      "median": 26808.0,
+      "min": 26808,
+      "p90": 26808
+    },
+    "transitions": 16
+  },
+  "plain_medium": {
+    "calculation": {
+      "max": 75,
+      "median": 62.5,
+      "min": 48,
+      "p90": 74
+    },
+    "finish_before_server": 0,
+    "finish_lead": {
+      "max": -691,
+      "median": -856.0,
+      "min": -1287,
+      "p90": -798
+    },
+    "lead": {
+      "max": -753,
+      "median": -925.0,
+      "min": -1335,
+      "p90": -862
+    },
+    "over_10ms": 0,
+    "ready_before_server": 0,
+    "results": {
+      "max": 3420,
+      "median": 3420.0,
+      "min": 3420,
+      "p90": 3420
+    },
+    "transitions": 16
+  },
+  "plain_small": {
+    "calculation": {
+      "max": 86,
+      "median": 65.0,
+      "min": 53,
+      "p90": 76
+    },
+    "finish_before_server": 0,
+    "finish_lead": {
+      "max": -101,
+      "median": -184.5,
+      "min": -12827,
+      "p90": -124
+    },
+    "lead": {
+      "max": -169,
+      "median": -257.0,
+      "min": -12883,
+      "p90": -190
+    },
+    "over_10ms": 0,
+    "ready_before_server": 0,
+    "results": {
+      "max": 98,
+      "median": 98.0,
+      "min": 98,
+      "p90": 98
+    },
+    "transitions": 16
+  }
+}

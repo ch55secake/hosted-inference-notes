@@ -1,0 +1,19 @@
+{
+  "boundary": {
+    "carriage_page": 0,
+    "carriage_whole": 2,
+    "declined": 3,
+    "embedded_large": 0,
+    "embedded_small": 1
+  },
+  "native": {
+    "accepted": 168,
+    "at_chunk": 9,
+    "continued": 65,
+    "eligible": 168,
+    "exact": 168,
+    "missing_lf": 32,
+    "negative": 45,
+    "past": 33
+  }
+}

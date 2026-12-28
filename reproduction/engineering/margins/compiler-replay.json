@@ -1,0 +1,16 @@
+{
+  "early": {
+    "bytes": 95928,
+    "compiled": 53
+  },
+  "late": {
+    "bytes": 75435,
+    "compiled": 66
+  },
+  "native": 2024,
+  "synthetic": {
+    "compiled": 1905,
+    "negative": 37,
+    "no_unique_layout": 1017
+  }
+}

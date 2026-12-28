@@ -1,0 +1,15 @@
+{
+  "budget_checks": 11780,
+  "budget_found": 5882,
+  "cases": 2356,
+  "changed_cost": 23,
+  "has_insertion": 1706,
+  "has_multiple_blocks": 1200,
+  "layouts": 32034,
+  "limits": 2,
+  "no_feasible": 2968,
+  "skyline": 250,
+  "trim_checks": 11780,
+  "trim_found": 5498,
+  "unique": 16921
+}

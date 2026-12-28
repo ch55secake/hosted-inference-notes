@@ -1,0 +1,1095 @@
+{
+  "all": {
+    "distribution": {
+      "file.dictionary.independent": {
+        "equal": 0.4524765,
+        "pooled": 0.71253192,
+        "positive": 58,
+        "sessions": 67,
+        "without_project": [
+          0.63348293,
+          0.92487067
+        ]
+      },
+      "file.dictionary.stream3": {
+        "equal": 0.03464751,
+        "pooled": 0.19354393,
+        "positive": 27,
+        "sessions": 67,
+        "without_project": [
+          0.15428792,
+          0.46706152
+        ]
+      },
+      "file.repeat.independent": {
+        "equal": 0.32542523,
+        "pooled": 0.56066124,
+        "positive": 53,
+        "sessions": 67,
+        "without_project": [
+          0.48093871,
+          0.73282691
+        ]
+      },
+      "file.repeat_stream3.stream3": {
+        "equal": 0.12430216,
+        "pooled": 0.25307361,
+        "positive": 53,
+        "sessions": 67,
+        "without_project": [
+          0.2313713,
+          0.39882468
+        ]
+      },
+      "file.stream3.independent": {
+        "equal": 0.45277777,
+        "pooled": 0.64354154,
+        "positive": 66,
+        "sessions": 67,
+        "without_project": [
+          0.56661719,
+          0.85902814
+        ]
+      },
+      "file.stream9.stream3": {
+        "equal": 0.12316631,
+        "pooled": 0.1595988,
+        "positive": 67,
+        "sessions": 67,
+        "without_project": [
+          0.15482101,
+          0.15979634
+        ]
+      },
+      "page.dictionary.independent": {
+        "equal": 0.15493901,
+        "pooled": 0.25560603,
+        "positive": 58,
+        "sessions": 67,
+        "without_project": [
+          0.24007202,
+          0.37182816
+        ]
+      },
+      "page.dictionary.stream3": {
+        "equal": -0.34077293,
+        "pooled": -0.52508197,
+        "positive": 1,
+        "sessions": 67,
+        "without_project": [
+          -0.86995602,
+          -0.48861083
+        ]
+      },
+      "page.repeat.independent": {
+        "equal": 0.02090934,
+        "pooled": 0.04627375,
+        "positive": 30,
+        "sessions": 67,
+        "without_project": [
+          0.03960878,
+          0.09465651
+        ]
+      },
+      "page.repeat_stream3.stream3": {
+        "equal": 0.00185707,
+        "pooled": 0.00611604,
+        "positive": 22,
+        "sessions": 67,
+        "without_project": [
+          0.00383194,
+          0.02489736
+        ]
+      },
+      "page.stream3.independent": {
+        "equal": 0.33465241,
+        "pooled": 0.51189904,
+        "positive": 66,
+        "sessions": 67,
+        "without_project": [
+          0.49415169,
+          0.66407133
+        ]
+      },
+      "page.stream9.stream3": {
+        "equal": 0.10619122,
+        "pooled": 0.13797814,
+        "positive": 67,
+        "sessions": 67,
+        "without_project": [
+          0.13612693,
+          0.13854625
+        ]
+      },
+      "rendered.dictionary.independent": {
+        "equal": 0.14990626,
+        "pooled": 0.2466926,
+        "positive": 58,
+        "sessions": 67,
+        "without_project": [
+          0.23140299,
+          0.36121725
+        ]
+      },
+      "rendered.dictionary.stream3": {
+        "equal": -0.30672826,
+        "pooled": -0.45882822,
+        "positive": 2,
+        "sessions": 67,
+        "without_project": [
+          -0.67840881,
+          -0.43529531
+        ]
+      },
+      "rendered.repeat.independent": {
+        "equal": 0.02043198,
+        "pooled": 0.0449505,
+        "positive": 30,
+        "sessions": 67,
+        "without_project": [
+          0.03841629,
+          0.09393244
+        ]
+      },
+      "rendered.repeat_stream3.stream3": {
+        "equal": 0.00190895,
+        "pooled": 0.00531596,
+        "positive": 44,
+        "sessions": 67,
+        "without_project": [
+          0.00317157,
+          0.02278034
+        ]
+      },
+      "rendered.stream3.independent": {
+        "equal": 0.32483403,
+        "pooled": 0.48362159,
+        "positive": 65,
+        "sessions": 67,
+        "without_project": [
+          0.46684066,
+          0.6194117
+        ]
+      },
+      "rendered.stream9.stream3": {
+        "equal": 0.09589497,
+        "pooled": 0.12844622,
+        "positive": 67,
+        "sessions": 67,
+        "without_project": [
+          0.12552051,
+          0.15301207
+        ]
+      }
+    },
+    "totals": {
+      "file": {
+        "backref": 1557,
+        "dictionary": 14645418,
+        "dictionary_with_key": 14823594,
+        "equal": 4009,
+        "equal_bytes": 101436796,
+        "framed": 180569008,
+        "has_prior": 5568,
+        "independent": 50946240,
+        "items": 9288,
+        "plain": 180531856,
+        "repeat": 22382658,
+        "repeat_stream3": 13564346,
+        "stream3": 18160218,
+        "stream9": 15261869,
+        "streams": 67,
+        "zstd3": 50937083
+      },
+      "page": {
+        "backref": 5368,
+        "dictionary": 9558131,
+        "dictionary_with_key": 9746867,
+        "equal": 499,
+        "equal_bytes": 1517281,
+        "framed": 36553666,
+        "has_prior": 5898,
+        "independent": 12840151,
+        "items": 9288,
+        "plain": 36516514,
+        "repeat": 12245989,
+        "repeat_stream3": 6228959,
+        "stream3": 6267290,
+        "stream9": 5402541,
+        "streams": 67,
+        "zstd3": 12831047
+      },
+      "rendered": {
+        "backref": 5398,
+        "dictionary": 12197060,
+        "dictionary_with_key": 12385796,
+        "equal": 497,
+        "equal_bytes": 1719929,
+        "framed": 41910668,
+        "has_prior": 5898,
+        "independent": 16191345,
+        "items": 9288,
+        "plain": 41873516,
+        "repeat": 15463536,
+        "repeat_stream3": 8316415,
+        "stream3": 8360861,
+        "stream9": 7286940,
+        "streams": 67,
+        "zstd3": 16182096
+      }
+    }
+  },
+  "dev": {
+    "distribution": {
+      "file.dictionary.independent": {
+        "equal": 0.48169152,
+        "pooled": 0.56850593,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.dictionary.stream3": {
+        "equal": -0.02194756,
+        "pooled": 0.05981417,
+        "positive": 5,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.repeat.independent": {
+        "equal": 0.37748869,
+        "pooled": 0.43730456,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.repeat_stream3.stream3": {
+        "equal": 0.07865994,
+        "pooled": 0.15145109,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.stream3.independent": {
+        "equal": 0.49767599,
+        "pooled": 0.54105449,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "file.stream9.stream3": {
+        "equal": 0.12889972,
+        "pooled": 0.15037408,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.dictionary.independent": {
+        "equal": 0.11279529,
+        "pooled": 0.16372002,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.dictionary.stream3": {
+        "equal": -0.25777145,
+        "pooled": -0.35630655,
+        "positive": 0,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.repeat.independent": {
+        "equal": 0.00974898,
+        "pooled": 0.02151724,
+        "positive": 6,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.repeat_stream3.stream3": {
+        "equal": 8.441e-05,
+        "pooled": 0.00241187,
+        "positive": 4,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.stream3.independent": {
+        "equal": 0.28276239,
+        "pooled": 0.38341374,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "page.stream9.stream3": {
+        "equal": 0.10158896,
+        "pooled": 0.12230918,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.dictionary.independent": {
+        "equal": 0.11520391,
+        "pooled": 0.16346818,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.dictionary.stream3": {
+        "equal": -0.25758439,
+        "pooled": -0.34317614,
+        "positive": 0,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.repeat.independent": {
+        "equal": 0.0094418,
+        "pooled": 0.0209181,
+        "positive": 6,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.repeat_stream3.stream3": {
+        "equal": 0.00043931,
+        "pooled": 0.00120658,
+        "positive": 15,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.stream3.independent": {
+        "equal": 0.28719614,
+        "pooled": 0.37719871,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      },
+      "rendered.stream9.stream3": {
+        "equal": 0.08761719,
+        "pooled": 0.10701025,
+        "positive": 21,
+        "sessions": 21,
+        "without_project": []
+      }
+    },
+    "totals": {
+      "file": {
+        "backref": 291,
+        "dictionary": 4790810,
+        "dictionary_with_key": 4827418,
+        "equal": 853,
+        "equal_bytes": 18251186,
+        "framed": 41107661,
+        "has_prior": 1144,
+        "independent": 11102841,
+        "items": 2300,
+        "plain": 41098461,
+        "repeat": 6247518,
+        "repeat_stream3": 4323865,
+        "stream3": 5095599,
+        "stream9": 4329353,
+        "streams": 21,
+        "zstd3": 11100549
+      },
+      "page": {
+        "backref": 1179,
+        "dictionary": 2287628,
+        "dictionary_with_key": 2327148,
+        "equal": 46,
+        "equal_bytes": 164192,
+        "framed": 7846890,
+        "has_prior": 1235,
+        "independent": 2735481,
+        "items": 2300,
+        "plain": 7837690,
+        "repeat": 2676621,
+        "repeat_stream3": 1682592,
+        "stream3": 1686660,
+        "stream9": 1480366,
+        "streams": 21,
+        "zstd3": 2733213
+      },
+      "rendered": {
+        "backref": 1188,
+        "dictionary": 2909932,
+        "dictionary_with_key": 2949452,
+        "equal": 46,
+        "equal_bytes": 185558,
+        "framed": 9045042,
+        "has_prior": 1235,
+        "independent": 3478567,
+        "items": 2300,
+        "plain": 9035842,
+        "repeat": 3405802,
+        "repeat_stream3": 2163842,
+        "stream3": 2166456,
+        "stream9": 1934623,
+        "streams": 21,
+        "zstd3": 3476269
+      }
+    }
+  },
+  "later": {
+    "distribution": {
+      "file.dictionary.independent": {
+        "equal": 0.54607027,
+        "pooled": 0.63208343,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "file.dictionary.stream3": {
+        "equal": 0.13375974,
+        "pooled": 0.19807528,
+        "positive": 19,
+        "sessions": 26,
+        "without_project": []
+      },
+      "file.repeat.independent": {
+        "equal": 0.41671863,
+        "pooled": 0.49855036,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "file.repeat_stream3.stream3": {
+        "equal": 0.21281125,
+        "pooled": 0.26987787,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "file.stream3.independent": {
+        "equal": 0.49047251,
+        "pooled": 0.5412081,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "file.stream9.stream3": {
+        "equal": 0.15486546,
+        "pooled": 0.16499883,
+        "positive": 26,
+        "sessions": 26,
+        "without_project": []
+      },
+      "page.dictionary.independent": {
+        "equal": 0.19651185,
+        "pooled": 0.23691905,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "page.dictionary.stream3": {
+        "equal": -0.4314233,
+        "pooled": -0.49829649,
+        "positive": 1,
+        "sessions": 26,
+        "without_project": []
+      },
+      "page.repeat.independent": {
+        "equal": 0.02647086,
+        "pooled": 0.03309888,
+        "positive": 19,
+        "sessions": 26,
+        "without_project": []
+      },
+      "page.repeat_stream3.stream3": {
+        "equal": 0.00116192,
+        "pooled": 0.00200139,
+        "positive": 8,
+        "sessions": 26,
+        "without_project": []
+      },
+      "page.stream3.independent": {
+        "equal": 0.4176618,
+        "pooled": 0.49070097,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "page.stream9.stream3": {
+        "equal": 0.1376007,
+        "pooled": 0.14538379,
+        "positive": 26,
+        "sessions": 26,
+        "without_project": []
+      },
+      "rendered.dictionary.independent": {
+        "equal": 0.18765391,
+        "pooled": 0.22795022,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "rendered.dictionary.stream3": {
+        "equal": -0.38469556,
+        "pooled": -0.44167479,
+        "positive": 1,
+        "sessions": 26,
+        "without_project": []
+      },
+      "rendered.repeat.independent": {
+        "equal": 0.02588338,
+        "pooled": 0.03233908,
+        "positive": 19,
+        "sessions": 26,
+        "without_project": []
+      },
+      "rendered.repeat_stream3.stream3": {
+        "equal": 0.00132577,
+        "pooled": 0.00159947,
+        "positive": 23,
+        "sessions": 26,
+        "without_project": []
+      },
+      "rendered.stream3.independent": {
+        "equal": 0.39760196,
+        "pooled": 0.46447716,
+        "positive": 25,
+        "sessions": 26,
+        "without_project": []
+      },
+      "rendered.stream9.stream3": {
+        "equal": 0.1214144,
+        "pooled": 0.13045466,
+        "positive": 26,
+        "sessions": 26,
+        "without_project": []
+      }
+    },
+    "totals": {
+      "file": {
+        "backref": 663,
+        "dictionary": 8621787,
+        "dictionary_with_key": 8708155,
+        "equal": 2036,
+        "equal_bytes": 44379987,
+        "framed": 87637761,
+        "has_prior": 2699,
+        "independent": 23434082,
+        "items": 4704,
+        "plain": 87618945,
+        "repeat": 11751012,
+        "repeat_stream3": 7849811,
+        "stream3": 10751367,
+        "stream9": 8977404,
+        "streams": 26,
+        "zstd3": 23429389
+      },
+      "page": {
+        "backref": 2789,
+        "dictionary": 5220919,
+        "dictionary_with_key": 5314935,
+        "equal": 143,
+        "equal_bytes": 655638,
+        "framed": 20712364,
+        "has_prior": 2938,
+        "independent": 6841894,
+        "items": 4704,
+        "plain": 20693548,
+        "repeat": 6615435,
+        "repeat_stream3": 3477596,
+        "stream3": 3484570,
+        "stream9": 2977970,
+        "streams": 26,
+        "zstd3": 6837221
+      },
+      "rendered": {
+        "backref": 2795,
+        "dictionary": 6757395,
+        "dictionary_with_key": 6851411,
+        "equal": 143,
+        "equal_bytes": 742788,
+        "framed": 23779109,
+        "has_prior": 2938,
+        "independent": 8752538,
+        "items": 4704,
+        "plain": 23760293,
+        "repeat": 8469489,
+        "repeat_stream3": 4679687,
+        "stream3": 4687184,
+        "stream9": 4075719,
+        "streams": 26,
+        "zstd3": 8747843
+      }
+    }
+  },
+  "other": {
+    "distribution": {
+      "file.dictionary.independent": {
+        "equal": 0.30012883,
+        "pooled": 0.92487067,
+        "positive": 12,
+        "sessions": 20,
+        "without_project": [
+          0.81136074,
+          0.9355929
+        ]
+      },
+      "file.dictionary.stream3": {
+        "equal": -0.03477355,
+        "pooled": 0.46706152,
+        "positive": 3,
+        "sessions": 20,
+        "without_project": [
+          0.16537624,
+          0.49808895
+        ]
+      },
+      "file.repeat.independent": {
+        "equal": 0.15207717,
+        "pooled": 0.73282691,
+        "positive": 7,
+        "sessions": 20,
+        "without_project": [
+          0.49786044,
+          0.75863385
+        ]
+      },
+      "file.repeat_stream3.stream3": {
+        "equal": 0.05716466,
+        "pooled": 0.39882468,
+        "positive": 7,
+        "sessions": 20,
+        "without_project": [
+          0.22432075,
+          0.41421107
+        ]
+      },
+      "file.stream3.independent": {
+        "equal": 0.35663147,
+        "pooled": 0.85902814,
+        "positive": 20,
+        "sessions": 20,
+        "without_project": [
+          0.77398287,
+          0.87167627
+        ]
+      },
+      "file.stream9.stream3": {
+        "equal": 0.07593734,
+        "pooled": 0.15482101,
+        "positive": 20,
+        "sessions": 20,
+        "without_project": [
+          0.14846057,
+          0.15632662
+        ]
+      },
+      "page.dictionary.independent": {
+        "equal": 0.14514524,
+        "pooled": 0.37182816,
+        "positive": 12,
+        "sessions": 20,
+        "without_project": [
+          0.34495457,
+          0.43220436
+        ]
+      },
+      "page.dictionary.stream3": {
+        "equal": -0.310079,
+        "pooled": -0.86995602,
+        "positive": 0,
+        "sessions": 20,
+        "without_project": [
+          -0.90536576,
+          -0.7617869
+        ]
+      },
+      "page.repeat.independent": {
+        "equal": 0.02539774,
+        "pooled": 0.09465651,
+        "positive": 5,
+        "sessions": 20,
+        "without_project": [
+          0.08302161,
+          0.10923572
+        ]
+      },
+      "page.repeat_stream3.stream3": {
+        "equal": 0.00462207,
+        "pooled": 0.02489736,
+        "positive": 10,
+        "sessions": 20,
+        "without_project": [
+          0.01523987,
+          0.02677433
+        ]
+      },
+      "page.stream3.independent": {
+        "equal": 0.28122472,
+        "pooled": 0.66407133,
+        "positive": 20,
+        "sessions": 20,
+        "without_project": [
+          0.64350032,
+          0.67771605
+        ]
+      },
+      "page.stream9.stream3": {
+        "equal": 0.07019126,
+        "pooled": 0.13854625,
+        "positive": 20,
+        "sessions": 20,
+        "without_project": [
+          0.1244895,
+          0.14112124
+        ]
+      },
+      "rendered.dictionary.independent": {
+        "equal": 0.13727179,
+        "pooled": 0.36121725,
+        "positive": 12,
+        "sessions": 20,
+        "without_project": [
+          0.33400222,
+          0.41129929
+        ]
+      },
+      "rendered.dictionary.stream3": {
+        "equal": -0.25697185,
+        "pooled": -0.67840881,
+        "positive": 1,
+        "sessions": 20,
+        "without_project": [
+          -0.70035642,
+          -0.60928229
+        ]
+      },
+      "rendered.repeat.independent": {
+        "equal": 0.02488485,
+        "pooled": 0.09393244,
+        "positive": 5,
+        "sessions": 20,
+        "without_project": [
+          0.08232188,
+          0.10714248
+        ]
+      },
+      "rendered.repeat_stream3.stream3": {
+        "equal": 0.0042102,
+        "pooled": 0.02278034,
+        "positive": 6,
+        "sessions": 20,
+        "without_project": [
+          0.0142169,
+          0.02468511
+        ]
+      },
+      "rendered.stream3.independent": {
+        "equal": 0.2697555,
+        "pooled": 0.6194117,
+        "positive": 19,
+        "sessions": 20,
+        "without_project": [
+          0.59483632,
+          0.63418431
+        ]
+      },
+      "rendered.stream9.stream3": {
+        "equal": 0.07141138,
+        "pooled": 0.15301207,
+        "positive": 20,
+        "sessions": 20,
+        "without_project": [
+          0.14164743,
+          0.15567694
+        ]
+      }
+    },
+    "totals": {
+      "file": {
+        "backref": 603,
+        "dictionary": 1232821,
+        "dictionary_with_key": 1288021,
+        "equal": 1120,
+        "equal_bytes": 38805623,
+        "framed": 51823586,
+        "has_prior": 1725,
+        "independent": 16409317,
+        "items": 2284,
+        "plain": 51814450,
+        "repeat": 4384128,
+        "repeat_stream3": 1390670,
+        "stream3": 2313252,
+        "stream9": 1955112,
+        "streams": 20,
+        "zstd3": 16407145
+      },
+      "page": {
+        "backref": 1400,
+        "dictionary": 2049584,
+        "dictionary_with_key": 2104784,
+        "equal": 310,
+        "equal_bytes": 697451,
+        "framed": 7994412,
+        "has_prior": 1725,
+        "independent": 3262776,
+        "items": 2284,
+        "plain": 7985276,
+        "repeat": 2953933,
+        "repeat_stream3": 1068771,
+        "stream3": 1096060,
+        "stream9": 944205,
+        "streams": 20,
+        "zstd3": 3260613
+      },
+      "rendered": {
+        "backref": 1415,
+        "dictionary": 2529733,
+        "dictionary_with_key": 2584933,
+        "equal": 308,
+        "equal_bytes": 791583,
+        "framed": 9086517,
+        "has_prior": 1725,
+        "independent": 3960240,
+        "items": 2284,
+        "plain": 9077381,
+        "repeat": 3588245,
+        "repeat_stream3": 1472886,
+        "stream3": 1507221,
+        "stream9": 1276598,
+        "streams": 20,
+        "zstd3": 3957984
+      }
+    }
+  },
+  "reserved": {
+    "distribution": {
+      "file.dictionary.independent": {
+        "equal": 0.43913921,
+        "pooled": 0.75266648,
+        "positive": 37,
+        "sessions": 46,
+        "without_project": [
+          0.65955157,
+          0.92487067
+        ]
+      },
+      "file.dictionary.stream3": {
+        "equal": 0.06048439,
+        "pooled": 0.24570261,
+        "positive": 22,
+        "sessions": 46,
+        "without_project": [
+          0.19539913,
+          0.46706152
+        ]
+      },
+      "file.repeat.independent": {
+        "equal": 0.30165713,
+        "pooled": 0.59503606,
+        "positive": 32,
+        "sessions": 46,
+        "without_project": [
+          0.49844465,
+          0.73282691
+        ]
+      },
+      "file.repeat_stream3.stream3": {
+        "equal": 0.14513882,
+        "pooled": 0.29270949,
+        "positive": 32,
+        "sessions": 46,
+        "without_project": [
+          0.2661494,
+          0.39882468
+        ]
+      },
+      "file.stream3.independent": {
+        "equal": 0.43228075,
+        "pooled": 0.67210079,
+        "positive": 45,
+        "sessions": 46,
+        "without_project": [
+          0.5768729,
+          0.85902814
+        ]
+      },
+      "file.stream9.stream3": {
+        "equal": 0.12054889,
+        "pooled": 0.16319672,
+        "positive": 46,
+        "sessions": 46,
+        "without_project": [
+          0.15482101,
+          0.16364531
+        ]
+      },
+      "page.dictionary.independent": {
+        "equal": 0.17417854,
+        "pooled": 0.28048091,
+        "positive": 37,
+        "sessions": 46,
+        "without_project": [
+          0.26325847,
+          0.37182816
+        ]
+      },
+      "page.dictionary.stream3": {
+        "equal": -0.37866491,
+        "pooled": -0.58722774,
+        "positive": 1,
+        "sessions": 46,
+        "without_project": [
+          -0.86995602,
+          -0.54202335
+        ]
+      },
+      "page.repeat.independent": {
+        "equal": 0.02600428,
+        "pooled": 0.0529757,
+        "positive": 24,
+        "sessions": 46,
+        "without_project": [
+          0.04510279,
+          0.09465651
+        ]
+      },
+      "page.repeat_stream3.stream3": {
+        "equal": 0.00266633,
+        "pooled": 0.00747998,
+        "positive": 18,
+        "sessions": 46,
+        "without_project": [
+          0.00439503,
+          0.02489736
+        ]
+      },
+      "page.stream3.independent": {
+        "equal": 0.35834133,
+        "pooled": 0.54668188,
+        "positive": 45,
+        "sessions": 46,
+        "without_project": [
+          0.52778041,
+          0.66407133
+        ]
+      },
+      "page.stream9.stream3": {
+        "equal": 0.10829225,
+        "pooled": 0.14374769,
+        "positive": 46,
+        "sessions": 46,
+        "without_project": [
+          0.13854625,
+          0.14438369
+        ]
+      },
+      "rendered.dictionary.independent": {
+        "equal": 0.16574864,
+        "pooled": 0.2694651,
+        "positive": 37,
+        "sessions": 46,
+        "without_project": [
+          0.25222308,
+          0.36121725
+        ]
+      },
+      "rendered.dictionary.stream3": {
+        "equal": -0.32916351,
+        "pooled": -0.49927685,
+        "positive": 2,
+        "sessions": 46,
+        "without_project": [
+          -0.67840881,
+          -0.47054062
+        ]
+      },
+      "rendered.repeat.independent": {
+        "equal": 0.02544923,
+        "pooled": 0.05152642,
+        "positive": 24,
+        "sessions": 46,
+        "without_project": [
+          0.04377899,
+          0.09393244
+        ]
+      },
+      "rendered.repeat_stream3.stream3": {
+        "equal": 0.00257987,
+        "pooled": 0.00675319,
+        "positive": 29,
+        "sessions": 46,
+        "without_project": [
+          0.00391325,
+          0.02278034
+        ]
+      },
+      "rendered.stream3.independent": {
+        "equal": 0.34201655,
+        "pooled": 0.51274183,
+        "positive": 44,
+        "sessions": 46,
+        "without_project": [
+          0.49431336,
+          0.6194117
+        ]
+      },
+      "rendered.stream9.stream3": {
+        "equal": 0.09967396,
+        "pooled": 0.13594332,
+        "positive": 46,
+        "sessions": 46,
+        "without_project": [
+          0.13250719,
+          0.15301207
+        ]
+      }
+    },
+    "totals": {
+      "file": {
+        "backref": 1266,
+        "dictionary": 9854608,
+        "dictionary_with_key": 9996176,
+        "equal": 3156,
+        "equal_bytes": 83185610,
+        "framed": 139461347,
+        "has_prior": 4424,
+        "independent": 39843399,
+        "items": 6988,
+        "plain": 139433395,
+        "repeat": 16135140,
+        "repeat_stream3": 9240481,
+        "stream3": 13064619,
+        "stream9": 10932516,
+        "streams": 46,
+        "zstd3": 39836534
+      },
+      "page": {
+        "backref": 4189,
+        "dictionary": 7270503,
+        "dictionary_with_key": 7419719,
+        "equal": 453,
+        "equal_bytes": 1353089,
+        "framed": 28706776,
+        "has_prior": 4663,
+        "independent": 10104670,
+        "items": 6988,
+        "plain": 28678824,
+        "repeat": 9569368,
+        "repeat_stream3": 4546367,
+        "stream3": 4580630,
+        "stream9": 3922175,
+        "streams": 46,
+        "zstd3": 10097834
+      },
+      "rendered": {
+        "backref": 4210,
+        "dictionary": 9287128,
+        "dictionary_with_key": 9436344,
+        "equal": 451,
+        "equal_bytes": 1534371,
+        "framed": 32865626,
+        "has_prior": 4663,
+        "independent": 12712778,
+        "items": 6988,
+        "plain": 32837674,
+        "repeat": 12057734,
+        "repeat_stream3": 6152573,
+        "stream3": 6194405,
+        "stream9": 5352317,
+        "streams": 46,
+        "zstd3": 12705827
+      }
+    }
+  },
+  "zstd": "1.6.0"
+}

@@ -1,0 +1,42 @@
+{
+  "original": {
+    "codepoints": 7037,
+    "o200k_base": 1581,
+    "sha256": "470f2dab638b9b9ac68234113fd7607c8f29c3e9bfd53b884391775d9e5c1fd4",
+    "utf8_bytes": 7105
+  },
+  "original_prefix": {
+    "codepoints": 4562,
+    "o200k_base": 1042,
+    "sha256": "3e9998765adfa384aeca10a95b76509098440d438be81c487c27098e889b2be1",
+    "utf8_bytes": 4598
+  },
+  "reduction": {
+    "o200k_base": 912,
+    "utf8_bytes": 3978
+  },
+  "replacement": {
+    "codepoints": 3095,
+    "o200k_base": 669,
+    "sha256": "91e3a2710b59ca005e1b7615386deb514e98e8b6a2597a4f3ca37f55504f9631",
+    "utf8_bytes": 3127
+  },
+  "replacement_prefix": {
+    "codepoints": 620,
+    "o200k_base": 130,
+    "sha256": "d27acc64bc8802dc9f478df14835cdf20a17274b219a66f7f0e9db466c2db0a0",
+    "utf8_bytes": 620
+  },
+  "suffix": {
+    "codepoints": 2475,
+    "o200k_base": 539,
+    "sha256": "f4a18bfb2a842fabc66fcc09c66dbddac5496e27a410ba00304ca7bc7f2a2cf0",
+    "utf8_bytes": 2507
+  },
+  "tool_array": {
+    "codepoints": 2103,
+    "o200k_base": 485,
+    "sha256": "2033cf0d4c5557f51d75bd3ef51cab0a671900e3e6349eeee326ebfcc6bd8409",
+    "utf8_bytes": 2117
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "all": {
+    "all": {
+      "actual_ceiling": 257231,
+      "all_prefix_ceiling": 257231,
+      "calls": 1480,
+      "floor_unadjusted": 231101,
+      "in_prefix": 3572,
+      "operations": 3909,
+      "other_slots": 335,
+      "qualified": 3574,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 184438
+    },
+    "flow": {
+      "aligned": 3769,
+      "duplicate": 4,
+      "eligible": 3612,
+      "endpoints": 3612,
+      "no_final": 34,
+      "panel": 3574,
+      "sessions": 72,
+      "unavailable": 157
+    },
+    "many": {
+      "actual_ceiling": 220891,
+      "all_prefix_ceiling": 220891,
+      "calls": 924,
+      "floor_unadjusted": 194761,
+      "in_prefix": 3016,
+      "operations": 3353,
+      "other_slots": 335,
+      "qualified": 3018,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 155882
+    },
+    "single": {
+      "actual_ceiling": 36340,
+      "all_prefix_ceiling": 36340,
+      "calls": 556,
+      "floor_unadjusted": 36340,
+      "in_prefix": 556,
+      "operations": 556,
+      "other_slots": 0,
+      "qualified": 556,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 28556
+    }
+  },
+  "dev": {
+    "all": {
+      "actual_ceiling": 65603,
+      "all_prefix_ceiling": 65603,
+      "calls": 371,
+      "floor_unadjusted": 62093,
+      "in_prefix": 966,
+      "operations": 1012,
+      "other_slots": 45,
+      "qualified": 967,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 50631
+    },
+    "flow": {
+      "aligned": 986,
+      "duplicate": 2,
+      "eligible": 986,
+      "endpoints": 986,
+      "no_final": 17,
+      "panel": 967,
+      "sessions": 25
+    },
+    "many": {
+      "actual_ceiling": 56061,
+      "all_prefix_ceiling": 56061,
+      "calls": 227,
+      "floor_unadjusted": 52551,
+      "in_prefix": 822,
+      "operations": 868,
+      "other_slots": 45,
+      "qualified": 823,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 43105
+    },
+    "single": {
+      "actual_ceiling": 9542,
+      "all_prefix_ceiling": 9542,
+      "calls": 144,
+      "floor_unadjusted": 9542,
+      "in_prefix": 144,
+      "operations": 144,
+      "other_slots": 0,
+      "qualified": 144,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 7526
+    }
+  },
+  "later": {
+    "all": {
+      "actual_ceiling": 75275,
+      "all_prefix_ceiling": 75275,
+      "calls": 429,
+      "floor_unadjusted": 72701,
+      "in_prefix": 1138,
+      "operations": 1171,
+      "other_slots": 33,
+      "qualified": 1138,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 59053
+    },
+    "flow": {
+      "aligned": 1154,
+      "duplicate": 2,
+      "eligible": 1143,
+      "endpoints": 1143,
+      "no_final": 3,
+      "panel": 1138,
+      "sessions": 26,
+      "unavailable": 11
+    },
+    "many": {
+      "actual_ceiling": 65721,
+      "all_prefix_ceiling": 65721,
+      "calls": 282,
+      "floor_unadjusted": 63147,
+      "in_prefix": 991,
+      "operations": 1024,
+      "other_slots": 33,
+      "qualified": 991,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 51557
+    },
+    "single": {
+      "actual_ceiling": 9554,
+      "all_prefix_ceiling": 9554,
+      "calls": 147,
+      "floor_unadjusted": 9554,
+      "in_prefix": 147,
+      "operations": 147,
+      "other_slots": 0,
+      "qualified": 147,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 7496
+    }
+  },
+  "other": {
+    "all": {
+      "actual_ceiling": 116353,
+      "all_prefix_ceiling": 116353,
+      "calls": 680,
+      "floor_unadjusted": 96307,
+      "in_prefix": 1468,
+      "operations": 1726,
+      "other_slots": 257,
+      "qualified": 1469,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 74754
+    },
+    "flow": {
+      "aligned": 1629,
+      "duplicate": 0,
+      "eligible": 1483,
+      "endpoints": 1483,
+      "no_final": 14,
+      "panel": 1469,
+      "sessions": 21,
+      "unavailable": 146
+    },
+    "many": {
+      "actual_ceiling": 99109,
+      "all_prefix_ceiling": 99109,
+      "calls": 415,
+      "floor_unadjusted": 79063,
+      "in_prefix": 1203,
+      "operations": 1461,
+      "other_slots": 257,
+      "qualified": 1204,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 61220
+    },
+    "single": {
+      "actual_ceiling": 17244,
+      "all_prefix_ceiling": 17244,
+      "calls": 265,
+      "floor_unadjusted": 17244,
+      "in_prefix": 265,
+      "operations": 265,
+      "other_slots": 0,
+      "qualified": 265,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 13534
+    }
+  },
+  "validation": {
+    "all": {
+      "actual_ceiling": 191628,
+      "all_prefix_ceiling": 191628,
+      "calls": 1109,
+      "floor_unadjusted": 169008,
+      "in_prefix": 2606,
+      "operations": 2897,
+      "other_slots": 290,
+      "qualified": 2607,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 133807
+    },
+    "flow": {
+      "aligned": 2783,
+      "duplicate": 2,
+      "eligible": 2626,
+      "endpoints": 2626,
+      "no_final": 17,
+      "panel": 2607,
+      "sessions": 47,
+      "unavailable": 157
+    },
+    "many": {
+      "actual_ceiling": 164830,
+      "all_prefix_ceiling": 164830,
+      "calls": 697,
+      "floor_unadjusted": 142210,
+      "in_prefix": 2194,
+      "operations": 2485,
+      "other_slots": 290,
+      "qualified": 2195,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 112777
+    },
+    "single": {
+      "actual_ceiling": 26798,
+      "all_prefix_ceiling": 26798,
+      "calls": 412,
+      "floor_unadjusted": 26798,
+      "in_prefix": 412,
+      "operations": 412,
+      "other_slots": 0,
+      "qualified": 412,
+      "stressed": 0,
+      "stressed_targets": 0,
+      "tuple_bytes": 21030
+    }
+  }
+}

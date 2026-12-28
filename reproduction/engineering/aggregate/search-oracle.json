@@ -1,0 +1,187 @@
+{
+  "cases": 4680,
+  "checks": 408,
+  "results": {
+    "all": {
+      "all": {
+        "duplicates": 1413,
+        "eligible": 2062,
+        "free": 331692,
+        "gross": 9443837,
+        "net": 333105,
+        "omit_losses": 227774,
+        "optimal": 9110732,
+        "positive": 1046,
+        "priced": 223233,
+        "requests": 2289,
+        "still_positive": 939,
+        "with_link": 1089
+      },
+      "whole": {
+        "duplicates": 1007,
+        "eligible": 17,
+        "free": 4860,
+        "gross": 170561,
+        "net": 5867,
+        "omit_losses": 3918,
+        "optimal": 164694,
+        "positive": 16,
+        "priced": 3851,
+        "requests": 42,
+        "still_positive": 13,
+        "with_link": 17
+      }
+    },
+    "dev": {
+      "all": {
+        "duplicates": 0,
+        "eligible": 623,
+        "free": 86032,
+        "gross": 2521386,
+        "net": 86032,
+        "omit_losses": 56474,
+        "optimal": 2435354,
+        "positive": 336,
+        "priced": 55072,
+        "requests": 645,
+        "still_positive": 295,
+        "with_link": 349
+      },
+      "whole": {
+        "duplicates": 0,
+        "eligible": 8,
+        "free": 1247,
+        "gross": 36290,
+        "net": 1247,
+        "omit_losses": 728,
+        "optimal": 35043,
+        "positive": 8,
+        "priced": 719,
+        "requests": 11,
+        "still_positive": 6,
+        "with_link": 8
+      }
+    },
+    "large": {
+      "all": {
+        "duplicates": 1413,
+        "eligible": 1457,
+        "free": 220022,
+        "gross": 5998139,
+        "net": 221435,
+        "omit_losses": 148814,
+        "optimal": 5776704,
+        "positive": 725,
+        "priced": 145499,
+        "requests": 1582,
+        "still_positive": 654,
+        "with_link": 758
+      },
+      "whole": {
+        "duplicates": 1007,
+        "eligible": 11,
+        "free": 3111,
+        "gross": 74824,
+        "net": 4118,
+        "omit_losses": 2884,
+        "optimal": 70706,
+        "positive": 10,
+        "priced": 2822,
+        "requests": 27,
+        "still_positive": 8,
+        "with_link": 11
+      }
+    },
+    "later": {
+      "all": {
+        "duplicates": 0,
+        "eligible": 1115,
+        "free": 205901,
+        "gross": 6084188,
+        "net": 205901,
+        "omit_losses": 139740,
+        "optimal": 5878287,
+        "positive": 605,
+        "priced": 137357,
+        "requests": 1428,
+        "still_positive": 547,
+        "with_link": 624
+      },
+      "whole": {
+        "duplicates": 0,
+        "eligible": 4,
+        "free": 1687,
+        "gross": 91672,
+        "net": 1687,
+        "omit_losses": 871,
+        "optimal": 89985,
+        "positive": 4,
+        "priced": 871,
+        "requests": 17,
+        "still_positive": 4,
+        "with_link": 4
+      }
+    },
+    "other": {
+      "all": {
+        "duplicates": 1413,
+        "eligible": 324,
+        "free": 39759,
+        "gross": 838263,
+        "net": 41172,
+        "omit_losses": 31560,
+        "optimal": 797091,
+        "positive": 105,
+        "priced": 30804,
+        "requests": 216,
+        "still_positive": 97,
+        "with_link": 116
+      },
+      "whole": {
+        "duplicates": 1007,
+        "eligible": 5,
+        "free": 1926,
+        "gross": 42599,
+        "net": 2933,
+        "omit_losses": 2319,
+        "optimal": 39666,
+        "positive": 4,
+        "priced": 2261,
+        "requests": 14,
+        "still_positive": 3,
+        "with_link": 5
+      }
+    },
+    "validation": {
+      "all": {
+        "duplicates": 1413,
+        "eligible": 1439,
+        "free": 245660,
+        "gross": 6922451,
+        "net": 247073,
+        "omit_losses": 171300,
+        "optimal": 6675378,
+        "positive": 710,
+        "priced": 168161,
+        "requests": 1644,
+        "still_positive": 644,
+        "with_link": 740
+      },
+      "whole": {
+        "duplicates": 1007,
+        "eligible": 9,
+        "free": 3613,
+        "gross": 134271,
+        "net": 4620,
+        "omit_losses": 3190,
+        "optimal": 129651,
+        "positive": 8,
+        "priced": 3132,
+        "requests": 31,
+        "still_positive": 7,
+        "with_link": 9
+      }
+    }
+  },
+  "sets": 69904
+}

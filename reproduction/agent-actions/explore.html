@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Agent actions · Hosted Inference Notes</title>
+<style>:root {
+  --paper:#f7f6f0; --white:#fffefa; --ink:#172e35; --quiet:#475f63; --border:#ced7d1;
+  --teal:#006c65; --tint:#e1efeb; --burnt:#a45224; --clay:#c57543;
+  --serif:"Iowan Old Style","Charter",Georgia,serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  color:var(--ink); background:var(--paper); font-size:16px; line-height:1.54;
+  font-variant-numeric:tabular-nums;
+}
+* {box-sizing:border-box}
+body,h1,h2,h3,p,ol {margin:0}
+[hidden] {display:none!important}
+a {color:var(--teal);text-underline-offset:.2em}
+a:hover {color:var(--burnt)}
+:focus-visible {outline:3px solid var(--burnt);outline-offset:3px}
+.skip {position:absolute;top:-100px;left:8px;padding:8px;background:var(--white);z-index:10}
+.skip:focus {top:8px}
+.wrap {width:min(1160px,92%);margin:auto}
+header {border-bottom:1px solid var(--border);background:var(--white)}
+.mast,.brand,.over,.pdf,.legend,.barline,.trackhead,.rowname {
+ display:flex;align-items:center;justify-content:space-between;gap:12px
+}
+.mast {padding:20px 0}
+.brand svg {fill:var(--teal);flex:none}
+.brand strong,.brand span {display:block}
+.brand strong {font:600 21px/1.2 var(--serif);letter-spacing:-.025em}
+.brand span,.pdf span,.fine,small,footer,.rail,.basis {color:var(--quiet);font-size:.84rem}
+.brand span {font-size:.76rem;margin-top:3px}
+.pdf {border:1px solid var(--border);border-radius:6px;padding:9px 15px;
+ font-size:.86rem;font-weight:600;text-decoration:none;gap:10px}
+.pdf span {font-weight:400}
+.pdf:hover,button:hover {background:var(--paper);border-color:currentColor}
+.bodygrid {display:grid;grid-template-columns:211px minmax(0,1fr);gap:6%;padding:48px 0 32px}
+aside {align-self:start;position:sticky;top:24px}
+.kicker,.over {font:600 .73rem/1.35 var(--mono);letter-spacing:.11em;color:var(--teal);text-transform:uppercase}
+.series {font:29px/1.2 var(--serif);margin:8px 0 26px;letter-spacing:-.025em}
+nav {display:grid;gap:3px}
+nav a {display:flex;align-items:center;gap:12px;color:var(--quiet);text-decoration:none;
+ font-size:.94rem;font-weight:500;padding:11px;border-radius:6px;white-space:nowrap}
+nav a:hover {background:#f0ede4}
+nav a[aria-current] {font-weight:650;background:var(--tint);color:#005c56}
+i {font:normal .78rem var(--mono)}
+.rail {margin:26px 10px 0;border-top:1px solid var(--border);padding-top:19px}
+.rail p {margin:.42rem 0 1rem}
+main {max-width:890px;min-width:0}
+main:focus {outline:0}
+.over {justify-content:flex-start;gap:9px}
+.over span {margin-right:auto}
+.over a {letter-spacing:0;text-decoration:none;white-space:nowrap}
+h1 {font:normal clamp(2.4rem,4.1vw,3.65rem)/1.05 var(--serif);
+ margin:16px 0 14px;letter-spacing:-.038em;max-width:21em;text-wrap:balance}
+.lead {font-size:1.09rem;color:var(--quiet);max-width:74ch;margin-bottom:27px}
+h2 {font:600 1.56rem/1.22 var(--serif);letter-spacing:-.018em;margin:32px 0 14px}
+h3 {font-size:1rem}
+main p {max-width:82ch;margin:0 0 12px}
+.panel,details {padding:26px 28px;background:var(--white);border:1px solid var(--border);border-radius:10px}
+.panel p:last-child,details p:last-child,article p {margin-bottom:0}
+.controls,.sources,.pairs,.split,.dual,.warnstats,.numeric {
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start
+}
+.three {grid-template-columns:1.1fr .84fr 1.1fr}
+.numeric {grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+label {font-size:.82rem;font-weight:600;display:block;color:var(--quiet)}
+select,textarea,button,input[type=number] {display:block;line-height:1.38;
+ font-family:inherit;font-size:.9rem;font-weight:500;min-width:0;width:100%;min-height:42px;
+ padding:9px;border:1px solid #aebcb7;border-radius:5px;color:var(--ink);background:var(--white);
+ margin-top:6px;text-overflow:ellipsis}
+select,button,input[type=range] {cursor:pointer}
+select {appearance:none;min-height:43px;padding-right:30px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+ background-size:5px 5px;background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%;background-repeat:no-repeat}
+@media(forced-colors:active){select {appearance:auto}}
+input[type=range] {width:100%;display:block;accent-color:var(--teal);margin:12px 0}
+button {display:inline-block;width:auto;padding:9px 16px;color:var(--teal)}
+.action {align-self:end;justify-self:end}
+textarea {font:14px/1.6 var(--mono);resize:vertical;min-height:130px;white-space:pre;overflow:auto}
+.warnstats,.split,.sources {margin:24px 0 22px}
+.warnstats,.split {align-items:center;border-top:1px solid var(--border);padding-top:25px}
+.warnstats {grid-template-columns:.85fr 1.15fr}
+.metric {font:500 clamp(3.25rem,5.6vw,5rem)/1.04 var(--serif);letter-spacing:-.045em;color:var(--teal)}
+.negative {color:var(--burnt)!important}
+.panel h2 {line-height:1.4;font-family:inherit;font-size:1.03rem;font-weight:600;margin:6px 0 0;letter-spacing:0}
+.sideStats {display:grid;grid-template-columns:1fr 1fr;gap:20px 14px}
+.stat span,.stat b,.library small {display:block}
+.stat span {font-size:.82rem;color:var(--quiet)}
+.stat b {font-size:1.34rem;line-height:1.2}
+.track {overflow:hidden;height:11px;background:#e6eae5;border-radius:3px;position:relative}
+.fill {background:var(--teal);height:100%}
+.secondary .fill {background:var(--clay)}
+.barline + .barline {margin-top:7px}
+.barline .track {flex:auto}
+.barline b {width:5.3em;text-align:right;font:normal .83rem var(--mono)}
+.trackhead {font-size:.88rem;margin:14px 0 7px}
+.fine {margin-top:15px;line-height:1.6}
+.pairs,.dual {align-items:stretch}
+.pairs article,.dual article {padding:17px 20px;border-top:2px solid var(--teal);background:var(--tint)}
+.pairs article:first-child {background:#f3ebe0;border-color:var(--clay)}
+article b {font:500 2.1rem/1.25 var(--serif)}
+article h3 {margin:4px 0}
+article p {font-size:.92rem;color:var(--quiet)}
+details {margin-top:21px;padding:15px 21px}
+summary {cursor:pointer;color:var(--teal);font-weight:600}
+summary::marker {font-size:.85rem}
+details[open] summary {margin-bottom:14px}
+output:not([for]),.note {display:block;border-left:3px solid var(--teal);background:var(--tint);padding:12px 16px;
+ margin-top:16px;font-size:.9rem}
+.legend {justify-content:flex-start;flex-wrap:wrap;font-size:.82rem;margin:22px 0 10px}
+.legend span:before {display:inline-block;width:10px;height:10px;content:"";background:var(--teal);margin-right:7px}
+.legend span+span:before {background:var(--clay)}
+.comparison {border-top:1px solid var(--border);padding:15px 0}
+.comparison:last-child {background:var(--tint);padding:14px}
+.comparison:last-child .track {background:#f8fbfa}
+.rowname {margin-bottom:9px}
+.rowname small {text-align:right}
+output[for] {float:right;font-family:var(--mono);color:var(--teal);font-weight:600}
+.readout p {margin:7px 0 0;color:var(--quiet);font-size:.88rem}
+.sliders label+label {margin-top:23px}
+#target .track:after {content:"";position:absolute;top:0;bottom:0;width:2px;left:50%;background:var(--ink)}
+#match p {margin-top:10px;font-size:.93rem}
+.lines {display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+.lines span {padding:5px 9px;background:var(--tint);color:var(--teal);border-radius:4px;font:normal .82rem var(--mono)}
+.lines .uncertain {color:#803810;background:#faecda}
+#evidence {margin:15px 0 22px}
+.slider {margin:23px 0}
+.dual article {border:1px solid var(--border);background:var(--paper);border-radius:6px}
+.dual b {display:block;margin:7px 0;color:var(--teal);font-size:2.8rem}
+#lagResult {margin-top:17px}
+.library {list-style:none;padding:0;border-top:1px solid var(--border)}
+.library a {display:grid;grid-template-columns:32px 1fr auto;gap:12px;align-items:baseline;
+ padding:17px 4px;text-decoration:none;border-bottom:1px solid var(--border)}
+.library a:hover {background:var(--white)}
+.library b {font:500 .9rem var(--mono)}
+.library strong {font:600 1.17rem/1.2 var(--serif);color:var(--ink)}
+.library small {margin-top:4px}
+.library i {white-space:nowrap}
+footer {border-top:1px solid var(--border);margin-top:44px;padding-top:20px}
+@media(max-width:1050px) {
+ .bodygrid {gap:4%;grid-template-columns:180px minmax(0,1fr)}
+ .controls.three {grid-template-columns:1fr 1fr;gap:13px}
+ .controls.three label:last-child {grid-column:1/-1}
+ .panel {padding:21px}
+ .series {font-size:25px}
+}
+@media(max-width:880px) {
+ .bodygrid {display:block;padding-top:0}
+ .kicker,.series,.rail {display:none}
+ aside {position:static}
+ nav {display:flex;overflow:auto;padding:9px 4px;scrollbar-width:thin;
+  margin:0 -4px 24px;border-bottom:1px solid var(--border)}
+ nav a {font-size:.86rem;padding:9px 10px;gap:7px}
+ .mast {padding:14px 0}
+ h1 {max-width:none}
+}
+@media(max-width:650px) {
+ .wrap {width:91%}
+ nav {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;overflow:visible;margin-bottom:18px}
+ nav a {font-size:.83rem;padding:7px 5px;gap:6px}
+ .brand span {letter-spacing:-.02em;white-space:nowrap}
+ .brand {gap:7px}
+ .brand svg {width:23px}
+ .brand strong {font-size:17px}
+ .brand span {font-size:.63rem}
+ .pdf {padding:7px;font-size:.75rem;white-space:nowrap}
+ .pdf span {display:none}
+ .controls,.controls.three,.pairs,.dual,.split,.warnstats,.sources {grid-template-columns:1fr;gap:14px}
+ .numeric {grid-template-columns:1fr 1fr}
+ .sources {grid-template-columns:1fr}
+ .action {justify-self:start}
+ .panel,details {padding:17px}
+ .warnstats,.split {margin:17px 0;padding-top:17px;gap:20px}
+ .metric {font-size:3.32rem}
+ .sideStats {gap:14px}
+ .over {font-size:.68rem;gap:7px}
+ .lead {font-size:1rem;line-height:1.5;margin-bottom:19px}
+ .rowname {display:block}
+ .rowname small {display:block;margin-top:3px;text-align:left}
+ .legend {gap:4px}
+ .legend span {width:100%}
+ .library a {grid-template-columns:25px 1fr;gap:4px}
+ .library i {grid-column:2}
+ .trackhead {font-size:.83rem;flex-wrap:wrap;gap:3px 10px}
+ select,input[type=number],textarea,button {font-size:1rem}
+ h1 {font-size:2.23rem}
+ .sources {margin-top:12px}
+}
+@media(max-width:360px) {
+ .brand svg {display:none}
+ .pdf {font-size:.7rem}
+ .brand strong {font-size:15px}
+ nav a {font-size:.76rem;gap:4px}
+ .panel {padding:13px}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to results</a>
+<header><div class="wrap mast">
+ <div class="brand"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true"><path d="M1 5h25v4H1zm7 10h25v4H8zM1 25h25v4H1z"/></svg>
+ <div><strong>Hosted Inference Notes</strong><span>ch55secake &nbsp; / &nbsp; 28 Dec 2026</span></div></div>
+ <a class="pdf" href="../../pdf/agent-actions.pdf">Collected PDF <span>70 pages</span> ↗</a></div>
+</header>
+<div class="wrap bodygrid">
+ <aside>
+  <div class="kicker">Studies 65–75</div>
+  <p class="series">Agent actions</p>
+  <nav aria-label="Study views">
+   <a href="#warning"><i>01</i>Input warnings</a>
+   <a href="#transfer"><i>02</i>Other clients</a>
+   <a href="#calls"><i>03</i>Shorter calls</a>
+   <a href="#versions"><i>04</i>File versions</a>
+   <a href="#duration"><i>05</i>Cache duration</a>
+   <a href="#papers"><i>06</i>All 11 papers</a>
+  </nav>
+  <div class="rail"><b>Study guide</b>
+   <p>Use the controls to change a comparison. All calculations run locally.</p>
+   <p><a href="EVIDENCE.md">Evidence index ↗</a></p>
+  </div>
+ </aside>
+ <main id="main" tabindex="-1">
+ <noscript>Enable JavaScript for the interactive comparisons, or open the collected PDF above.</noscript>
+ <section id="warning" aria-labelledby="warningTitle">
+  <div class="over"><span>Field replay</span><a href="../../pdf/72-next-prompt.pdf">72 ↗</a><a href="../../pdf/73-early-warning.pdf">73 ↗</a></div>
+  <h1 id="warningTitle">How much warning can a client give?</h1>
+  <p class="lead">OpenCode can estimate the next input after a tool returns. The largest blind spots come when a session resumes or its history has just been compressed.</p>
+  <div class="panel">
+   <div class="controls three">
+    <label>Sessions<select id="sample"><option value="reserved">All 47 comparison sessions</option><option value="later">26 in the main project</option><option value="other">21 in 13 other projects</option></select></label>
+    <label>Fresh input threshold<select class="level" id="threshold"></select></label>
+    <label>Warning rule<select id="rule"><option value="primary">Tools alone</option><option value="ordinary_compact">Tools + compaction</option><option value="time480" selected>Also returns after 8 h</option><option value="time240">Also returns after 4 h</option><option value="time60">Also returns after 1 h</option><option value="time30">Also returns after 30 min</option><option value="extended">8 h + multipart results</option></select></label>
+   </div>
+   <div class="warnstats" aria-live="polite">
+    <div><div class="metric" id="detected"></div><h2 id="reacted"></h2></div>
+    <div class="sideStats" id="sideStats"></div>
+   </div>
+   <div id="cover"></div><p class="fine" id="coverageNote"></p>
+  </div>
+  <h2>What reaches the client in time?</h2>
+  <div class="pairs">
+   <article><b>0 of 96</b><h3>From the terminal</h3><p>The external reader never had its estimate ready at the next HTTP request hook.</p></article>
+   <article><b>96 of 96</b><h3>Inside OpenCode</h3><p>The synchronous observer agreed with the reference before dispatch. Median lookup and counting took 0.702 ms.</p></article>
+  </div>
+  <p class="fine">Timing used generated files, a scripted local receiver and invented counters in OpenCode 2.6.7. A separate guarded plugin preserved all 88 paired request bodies. Only the tool estimate was tested in the client.</p>
+  <details><summary>Try the numerical estimate</summary>
+   <p>The previous decision contributes visible output, reasoning and one measured length per result. Enter counts from a single completed group.</p>
+   <div class="numeric">
+    <label>Previous prompt<input id="prior" type="number" value="40000" min="3" max="100000000"></label>
+    <label>Visible output<input id="visible" type="number" value="340" min="1" max="10000000"></label>
+    <label>Reasoning<input id="reason" type="number" value="140" min="0" max="10000000"></label>
+    <label>Tool results<input id="texts" type="number" value="7800" min="0" max="10000000"></label>
+    <label>Tools<input id="tools" type="number" value="4" min="1" max="128"></label>
+    <label>Of which grep<input id="grep" type="number" value="1" min="0" max="128"></label>
+   </div>
+   <output id="calculation" aria-live="polite"></output>
+   <p class="fine">Growth equals visible output + reasoning + results + 2 + 8 per tool + 1 per grep. The standard fresh estimate adds 3 to growth. Across 7,925 scored continuations, growth matched 7,922 times and fresh input matched 7,017 times. Cache changes can invalidate the fresh estimate.</p>
+  </details>
+ </section>
+ <section id="transfer" aria-labelledby="transferTitle" hidden>
+  <div class="over"><span>Public trajectories</span><a href="../../pdf/74-alert-transfer.pdf">74 ↗</a></div>
+  <h1 id="transferTitle">Which large inputs get missed?</h1>
+  <p class="lead">A warning can catch most large requests and still miss most of their volume. Compare eligible continuations in three Terminal-Bench submissions against the separate OpenCode study.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Estimate<select id="est"><option value="adjusted">Adjusted to client</option><option value="standard">Direct OpenCode formula</option><option value="bytes_plus">Output + calibrated bytes</option><option value="tokens_plus">Output + calibrated tokens</option><option value="results">Results alone</option></select></label>
+    <label>Input beyond cache read<select class="level" id="otherLimit"></select></label>
+   </div>
+   <div class="legend"><span>Share of large requests flagged</span><span>Share of large volume flagged</span></div>
+   <div id="compare" aria-live="polite"></div>
+   <p class="fine">Each row uses eligible adjacent pairs. The shaded OpenCode row uses a different task population and its original formula for the adjusted comparison. Public inputs include writes. Six eligible Codex recipients had missing cache reads, treated as zero reads.</p>
+  </div>
+  <h2>Why volume matters</h2>
+  <p>On Sonnet, 419 pairs had a reported cache read at least 8,192 below the last prompt size. Those pairs contributed 96.93% of the adjusted estimator’s absolute error. A forecast based only on what the tools returned cannot anticipate a large loss of cache reuse.</p>
+  <p class="fine">The public sample contains 200 Sonnet 5.6, 187 Opus 5.6 and 200 GPT-6.3 Astra attempts. No live Claude account was used. The byte and token controls were fitted on development data for the 8,192 threshold.</p>
+ </section>
+ <section id="calls" aria-labelledby="callsTitle" hidden>
+  <div class="over"><span>Fixed actions · projection</span><a href="../../pdf/67-output-audit.pdf">67 ↗</a><a href="../../pdf/68-shorter-actions.pdf">68 ↗</a><a href="../../pdf/69-native-actions.pdf">69 ↗</a></div>
+  <h1 id="callsTitle">What would shorter calls save?</h1>
+  <p class="lead">A compact list can express several operations at once. A patch can quote rows from an earlier read. Here, each expansion must recover the original actions and their order.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Sessions<select id="cohort"><option value="reserved">All 47 comparison sessions</option><option value="later">26 in the main project</option><option value="other">21 in 13 other projects</option></select></label>
+    <label>Patch representation<select id="syntax"><option value="raw_net">Free-form quotation</option><option value="json_best">Best of ordinary and JSON</option><option value="json_delta">Compulsory JSON</option><option value="none">Original patches</option></select></label>
+   </div>
+   <div class="split">
+    <div class="readout" aria-live="polite"><b class="metric" id="share"></b><h2 id="projected"></h2><p id="basis"></p></div>
+    <div class="sliders">
+     <label>Grouping gain realized <output for="groups" id="gOut"></output><input type="range" id="groups" min="0" max="100" value="100"></label>
+     <label>Patch change realized <output for="quotes" id="qOut"></output><input type="range" id="quotes" min="0" max="100" value="100"></label>
+    </div>
+   </div>
+   <div id="target"></div>
+   <div class="note" id="assumptions"></div>
+  </div>
+  <h2>What the replay holds fixed</h2>
+  <p>The denominator includes reasoning and every unaffected decision. The sliders scale the measured differences uniformly. No model generated this alternative syntax. Adoption, approval behavior, retries and repair quality could all change the result.</p>
+  <p>A narrower working version had limited reach. It covered 118 read groups and nine patches in these sessions, worth a projected 0.19% of generated units. Grouped results also have a cost. Escaping the outputs in a JSON array enlarged estimated prompt growth by 1,182,917 units in 5,797 groups.</p>
+ </section>
+ <section id="versions" aria-labelledby="versionsTitle" hidden>
+  <div class="over"><span>Exact line comparison</span><a href="../../pdf/65-line-correspondence.pdf">65 ↗</a><a href="../../pdf/66-pending-edits.pdf">66 ↗</a><a href="../../pdf/71-file-service.pdf">71 ↗</a></div>
+  <h1 id="versionsTitle">Which lines survive an edit?</h1>
+  <p class="lead">A line can move without changing. A duplicate can make its identity ambiguous. This small example finds pairs shared by every shortest sequence of whole-line insertions and deletions.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Example<select id="case"><option value="shift">A new opening line</option><option value="repeat">Two indistinguishable rows</option><option value="change">A replacement</option><option value="edit">Your own short example</option></select></label>
+    <div class="action"><button type="button" id="reverse">Swap versions ⇄</button></div>
+   </div>
+   <div class="sources">
+    <label>Earlier text<textarea rows="6" spellcheck="false" id="old" maxlength="4000"></textarea></label>
+    <label>Later text<textarea rows="6" spellcheck="false" id="new" maxlength="4000"></textarea></label>
+   </div>
+   <div id="match" aria-live="polite"></div>
+   <p class="fine">Up to 80 lines per side. The browser normalizes typed line breaks. A final LF belongs to the preceding row. This example compares exact text, including spaces. It cannot decide whether the code still means the same thing.</p>
+  </div>
+  <h2>How often did it change a decision?</h2>
+  <div id="evidence"></div>
+  <p id="reuse"></p>
+  <details><summary>Vary the local file buffer</summary>
+   <div class="controls"><label>Capacity<select id="capacity"><option value="64">64 KiB</option><option value="256">256 KiB</option><option value="1024" selected>1 MiB</option><option value="4096">4 MiB</option><option value="8192">8 MiB</option></select></label></div>
+   <output id="buffer"></output><p class="fine">Replay assumes an authoritative file version and evicts the least recently used entries. Invalidating only on recorded successful patches would have returned 93 different displays. Timing is an optimistic upper bound over measured hits.</p>
+  </details>
+ </section>
+ <section id="duration" aria-labelledby="durationTitle" hidden>
+  <div class="over"><span>Counterfactual · public data</span><a href="../../pdf/75-cache-duration.pdf">75 ↗</a></div>
+  <h1 id="durationTitle">Would a longer cache pay off?</h1>
+  <p class="lead">Longer retention costs more on every remaining write. See how often earlier text would have to become a cache hit to outweigh that premium.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>When to change<select id="policy"><option value="confirm">Past shortfall + next long gap</option><option value="timer">First long gap</option><option value="elapsed">After a long gap with a shortfall</option><option value="after">After a shortfall</option><option value="always">First request</option></select></label>
+    <label>Candidate overlap<select id="band"><option value="wide">Previous prompt cap</option><option value="narrow">Additional consistency checks</option></select></label>
+   </div>
+   <label class="slider">Share of possible hits realized <output for="recovery" id="recovered"></output><input type="range" min="0" max="100" step="1" id="recovery" value="75"></label>
+   <div class="dual" id="cost" aria-live="polite"></div>
+   <p class="fine">Positive values indicate lower modeled cost. Negative values indicate an increase. Each model has its own normalized base rate. All scenarios charge for lost hits on the switching request and preserve the recorded output.</p>
+  </div>
+  <h2>How uncertain are the event times?</h2>
+  <div class="controls"><label>Assumed maximum lag<select id="lag"><option value="5">5 seconds</option><option value="30" selected>30 seconds</option><option value="120">120 seconds</option><option value="free">Sequential starts only</option></select></label></div>
+  <p id="lagResult"></p>
+  <details><summary>Read the assumptions</summary><p>A shortfall means that the next recorded cache read fell at least 8,192 below the preceding prompt while the prompt size held or grew. The clock window is longer than 5 minutes and at most an hour. A timer requires a preceding prompt of at least 8,192. The confirmed rule needs a shortfall already in the record before using that timer.</p><p>Ordinary input, short writes, long writes, reads and output have relative weights of 1, 1.25, 2, 0.05 and 5 in this illustration. These are public direct API ratios for the studied Claude models. There is no account or subscription estimate. The timing range assumes all possible conversions work. Neither the actual request starts nor the reusable text are known.</p></details>
+ </section>
+ <section id="papers" aria-labelledby="papersTitle" hidden>
+  <div class="over"><span>Collected studies</span><a href="../../pdf/agent-actions.pdf">Full volume ↗</a></div>
+  <h1 id="papersTitle">The eleven papers</h1>
+  <p class="lead">Estimates describe recorded work. Timing tests use a scripted local receiver. The new experiments establish no general 10% reduction in inference or task time.</p>
+  <ol class="library"><li><a href="../../pdf/65-line-correspondence.pdf"><b>65</b><span><strong>Which Line Numbers Survive an Edit?</strong><small>Track a source line through every shortest edit.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/66-pending-edits.pdf"><b>66</b><span><strong>Where Can a Pending Edit Still Apply?</strong><small>Compare edit placement against an ordinary Git merge.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/67-output-audit.pdf"><b>67</b><span><strong>Can Local Tool Records Explain a Model Output Counter?</strong><small>Reconcile reported output with local tool records.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/68-shorter-actions.pdf"><b>68</b><span><strong>How Much Could Shorter Tool Calls Save?</strong><small>Combine shorter calls and literal quotations from earlier reads.</small></span><i>7 pp. ↗</i></a></li>
+<li><a href="../../pdf/69-native-actions.pdf"><b>69</b><span><strong>Keeping Individual Tools Visible Behind a Grouped Call</strong><small>Keep individual permissions, results and errors visible.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/70-repeated-checks.pdf"><b>70</b><span><strong>When Does a Repeated Check Save Time?</strong><small>Check whether repeating a command repeats its result.</small></span><i>5 pp. ↗</i></a></li>
+<li><a href="../../pdf/71-file-service.pdf"><b>71</b><span><strong>A Repeated File Is Often a New Page</strong><small>Separate file reuse, requested ranges and measured waiting time.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/72-next-prompt.pdf"><b>72</b><span><strong>Predicting the Next Prompt from Completed Tool Results</strong><small>Estimate total and fresh input after a tool result.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/73-early-warning.pdf"><b>73</b><span><strong>Can a Coding Agent Warn Before the Next Request?</strong><small>Test delivery before dispatch with an isolated OpenCode client.</small></span><i>8 pp. ↗</i></a></li>
+<li><a href="../../pdf/74-alert-transfer.pdf"><b>74</b><span><strong>Do Large Input Warnings Transfer Across Coding Agents?</strong><small>Compare warnings across Claude Code and Codex.</small></span><i>6 pp. ↗</i></a></li>
+<li><a href="../../pdf/75-cache-duration.pdf"><b>75</b><span><strong>What Can Agent Logs Tell Us About Longer Prompt Caching?</strong><small>Calculate how uncertain request times affect a longer cache.</small></span><i>8 pp. ↗</i></a></li></ol>
+  <p class="fine">Field records come from one workstation, with 25 development sessions and 47 comparison sessions across 14 projects. The earlier 255 repair attempts and 587 public trajectories are different sources of evidence. The same records can contribute to several papers.</p>
+ </section>
+ <footer>Hosted Inference Notes &nbsp;·&nbsp; ch55secake<br>Codex assisted with research, analysis and writing.</footer>
+ </main>
+</div>
+<script id="dataset" type="application/json">{"actions":{"later":{"changed":405,"generated":1599513,"grouping":147532,"json_best":83880,"json_delta":61180,"patches":525,"raw_net":113509,"sessions":26,"view_delta":9408},"other":{"changed":501,"generated":3763474,"grouping":250397,"json_best":52212,"json_delta":-75231,"patches":1444,"raw_net":84538,"sessions":21,"view_delta":4754},"reserved":{"changed":906,"generated":5362987,"grouping":397929,"json_best":136092,"json_delta":-14051,"patches":1969,"raw_net":198047,"sessions":47,"view_delta":14162}},"buffers":{"all":{"bytes":139433395,"calls":6988,"upper_ms":671},"lru_1024":{"bytes":76710242,"calls":2946,"upper_ms":211},"lru_256":{"bytes":53003962,"calls":1633,"upper_ms":61},"lru_4096":{"bytes":80136192,"calls":3224,"upper_ms":219},"lru_64":{"bytes":8989462,"calls":586,"upper_ms":15},"lru_8192":{"bytes":80230875,"calls":3234,"upper_ms":219}},"models":{"astra_63":{"adjusted_16384":{"fn":14,"fp":0,"taken":399179,"tp":19,"volume":1089719},"adjusted_4096":{"fn":41,"fp":6,"taken":7640925,"tp":1105,"volume":8436576},"adjusted_8192":{"fn":28,"fp":3,"taken":2561613,"tp":222,"volume":3412945},"bytes_plus_16384":{"fn":18,"fp":0,"taken":296193,"tp":15,"volume":1089719},"bytes_plus_4096":{"fn":279,"fp":46,"taken":6433505,"tp":867,"volume":8436576},"bytes_plus_8192":{"fn":67,"fp":44,"taken":2186678,"tp":183,"volume":3412945},"results_16384":{"fn":29,"fp":0,"taken":102986,"tp":4,"volume":1089719},"results_4096":{"fn":755,"fp":0,"taken":2847741,"tp":391,"volume":8436576},"results_8192":{"fn":176,"fp":0,"taken":854929,"tp":74,"volume":3412945},"standard_16384":{"fn":14,"fp":0,"taken":399179,"tp":19,"volume":1089719},"standard_4096":{"fn":42,"fp":6,"taken":7636828,"tp":1104,"volume":8436576},"standard_8192":{"fn":28,"fp":2,"taken":2561613,"tp":222,"volume":3412945},"tokens_plus_16384":{"fn":14,"fp":0,"taken":399179,"tp":19,"volume":1089719},"tokens_plus_4096":{"fn":42,"fp":33,"taken":7636835,"tp":1104,"volume":8436576},"tokens_plus_8192":{"fn":28,"fp":19,"taken":2561613,"tp":222,"volume":3412945}},"opencode":{"bytes_plus_16384":{"fn":6,"fp":14,"taken":1914118,"tp":81,"volume":2030011},"bytes_plus_4096":{"fn":87,"fp":38,"taken":9775149,"tp":1100,"volume":10169188},"bytes_plus_8192":{"fn":24,"fp":14,"taken":5643301,"tp":396,"volume":5856544},"results_16384":{"fn":9,"fp":1,"taken":1880654,"tp":78,"volume":2030011},"results_4096":{"fn":214,"fp":4,"taken":9159855,"tp":973,"volume":10169188},"results_8192":{"fn":45,"fp":4,"taken":5464250,"tp":375,"volume":5856544},"standard_16384":{"fn":0,"fp":1,"taken":2030011,"tp":87,"volume":2030011},"standard_4096":{"fn":1,"fp":14,"taken":10165010,"tp":1186,"volume":10169188},"standard_8192":{"fn":2,"fp":6,"taken":5832982,"tp":418,"volume":5856544},"tokens_plus_16384":{"fn":0,"fp":1,"taken":2030011,"tp":87,"volume":2030011},"tokens_plus_4096":{"fn":13,"fp":12,"taken":10115666,"tp":1174,"volume":10169188},"tokens_plus_8192":{"fn":6,"fp":5,"taken":5800153,"tp":414,"volume":5856544}},"opus_56":{"adjusted_16384":{"fn":79,"fp":24,"taken":37059671,"tp":828,"volume":41850390},"adjusted_4096":{"fn":153,"fp":121,"taken":71885147,"tp":5029,"volume":75078048},"adjusted_8192":{"fn":108,"fp":47,"taken":54765317,"tp":2331,"volume":59281301},"bytes_plus_16384":{"fn":53,"fp":104,"taken":37508519,"tp":854,"volume":41850390},"bytes_plus_4096":{"fn":278,"fp":90,"taken":71323436,"tp":4904,"volume":75078048},"bytes_plus_8192":{"fn":109,"fp":102,"taken":54739752,"tp":2330,"volume":59281301},"results_16384":{"fn":825,"fp":0,"taken":2935352,"tp":82,"volume":41850390},"results_4096":{"fn":3951,"fp":1,"taken":21347448,"tp":1231,"volume":75078048},"results_8192":{"fn":1937,"fp":0,"taken":11687940,"tp":502,"volume":59281301},"standard_16384":{"fn":278,"fp":0,"taken":32964132,"tp":629,"volume":41850390},"standard_4096":{"fn":679,"fp":7,"taken":69118787,"tp":4503,"volume":75078048},"standard_8192":{"fn":460,"fp":1,"taken":51299128,"tp":1979,"volume":59281301},"tokens_plus_16384":{"fn":94,"fp":17,"taken":36793824,"tp":813,"volume":41850390},"tokens_plus_4096":{"fn":206,"fp":86,"taken":71651434,"tp":4976,"volume":75078048},"tokens_plus_8192":{"fn":139,"fp":39,"taken":54489695,"tp":2300,"volume":59281301}},"sonnet_56":{"adjusted_16384":{"fn":412,"fp":8,"taken":18653473,"tp":464,"volume":95127258},"adjusted_4096":{"fn":422,"fp":95,"taken":52273537,"tp":3485,"volume":117425865},"adjusted_8192":{"fn":420,"fp":24,"taken":32310701,"tp":1368,"volume":105365777},"bytes_plus_16384":{"fn":389,"fp":33,"taken":19176365,"tp":487,"volume":95127258},"bytes_plus_4096":{"fn":531,"fp":68,"taken":49385745,"tp":3376,"volume":117425865},"bytes_plus_8192":{"fn":412,"fp":65,"taken":32380024,"tp":1376,"volume":105365777},"results_16384":{"fn":827,"fp":0,"taken":1987113,"tp":49,"volume":95127258},"results_4096":{"fn":3363,"fp":0,"taken":9025069,"tp":544,"volume":117425865},"results_8192":{"fn":1604,"fp":0,"taken":4880454,"tp":184,"volume":105365777},"standard_16384":{"fn":478,"fp":0,"taken":17293971,"tp":398,"volume":95127258},"standard_4096":{"fn":794,"fp":3,"taken":47354476,"tp":3113,"volume":117425865},"standard_8192":{"fn":601,"fp":1,"taken":30301922,"tp":1187,"volume":105365777},"tokens_plus_16384":{"fn":397,"fp":12,"taken":18940143,"tp":479,"volume":95127258},"tokens_plus_4096":{"fn":386,"fp":146,"taken":53068885,"tp":3521,"volume":117425865},"tokens_plus_8192":{"fn":399,"fp":42,"taken":32496878,"tp":1389,"volume":105365777}}},"risk":{"later":{"16384_extended":{"captured":3312099,"fn":11,"fp":6,"large":126,"n":2817,"tp":115,"volume":3546035},"16384_ordinary_compact":{"captured":3010666,"fn":14,"fp":6,"large":126,"n":2817,"tp":112,"volume":3546035},"16384_parts":{"captured":1728066,"fn":52,"fp":1,"large":126,"n":2817,"tp":74,"volume":3546035},"16384_primary":{"captured":1706644,"fn":53,"fp":1,"large":126,"n":2817,"tp":73,"volume":3546035},"16384_time240":{"captured":3290677,"fn":12,"fp":6,"large":126,"n":2817,"tp":114,"volume":3546035},"16384_time30":{"captured":3290677,"fn":12,"fp":10,"large":126,"n":2817,"tp":114,"volume":3546035},"16384_time480":{"captured":3290677,"fn":12,"fp":6,"large":126,"n":2817,"tp":114,"volume":3546035},"16384_time60":{"captured":3290677,"fn":12,"fp":9,"large":126,"n":2817,"tp":114,"volume":3546035},"4096_extended":{"captured":8690180,"fn":349,"fp":9,"large":1152,"n":2817,"tp":803,"volume":11315625},"4096_ordinary_compact":{"captured":7911995,"fn":423,"fp":9,"large":1152,"n":2817,"tp":729,"volume":11315625},"4096_parts":{"captured":7054996,"fn":394,"fp":8,"large":1152,"n":2817,"tp":758,"volume":11315625},"4096_primary":{"captured":6556822,"fn":466,"fp":8,"large":1152,"n":2817,"tp":686,"volume":11315625},"4096_time240":{"captured":8192006,"fn":421,"fp":9,"large":1152,"n":2817,"tp":731,"volume":11315625},"4096_time30":{"captured":8192006,"fn":421,"fp":13,"large":1152,"n":2817,"tp":731,"volume":11315625},"4096_time480":{"captured":8192006,"fn":421,"fp":9,"large":1152,"n":2817,"tp":731,"volume":11315625},"4096_time60":{"captured":8192006,"fn":421,"fp":12,"large":1152,"n":2817,"tp":731,"volume":11315625},"8192_extended":{"captured":6222015,"fn":91,"fp":5,"large":457,"n":2817,"tp":366,"volume":7321825},"8192_ordinary_compact":{"captured":5749549,"fn":111,"fp":5,"large":457,"n":2817,"tp":346,"volume":7321825},"8192_parts":{"captured":4586831,"fn":136,"fp":4,"large":457,"n":2817,"tp":321,"volume":7321825},"8192_primary":{"captured":4394376,"fn":154,"fp":4,"large":457,"n":2817,"tp":303,"volume":7321825},"8192_time240":{"captured":6029560,"fn":109,"fp":5,"large":457,"n":2817,"tp":348,"volume":7321825},"8192_time30":{"captured":6029560,"fn":109,"fp":9,"large":457,"n":2817,"tp":348,"volume":7321825},"8192_time480":{"captured":6029560,"fn":109,"fp":5,"large":457,"n":2817,"tp":348,"volume":7321825},"8192_time60":{"captured":6029560,"fn":109,"fp":8,"large":457,"n":2817,"tp":348,"volume":7321825}},"other":{"16384_extended":{"captured":5308947,"fn":25,"fp":3,"large":121,"n":8260,"tp":96,"volume":7570806},"16384_ordinary_compact":{"captured":2744966,"fn":49,"fp":2,"large":121,"n":8260,"tp":72,"volume":7570806},"16384_parts":{"captured":377182,"fn":104,"fp":0,"large":121,"n":8260,"tp":17,"volume":7570806},"16384_primary":{"captured":323367,"fn":107,"fp":0,"large":121,"n":8260,"tp":14,"volume":7570806},"16384_time240":{"captured":5527892,"fn":26,"fp":3,"large":121,"n":8260,"tp":95,"volume":7570806},"16384_time30":{"captured":6837928,"fn":16,"fp":19,"large":121,"n":8260,"tp":105,"volume":7570806},"16384_time480":{"captured":5255132,"fn":28,"fp":3,"large":121,"n":8260,"tp":93,"volume":7570806},"16384_time60":{"captured":6645150,"fn":17,"fp":9,"large":121,"n":8260,"tp":104,"volume":7570806},"4096_extended":{"captured":9079790,"fn":194,"fp":21,"large":850,"n":8260,"tp":656,"volume":12495844},"4096_ordinary_compact":{"captured":6054600,"fn":290,"fp":17,"large":850,"n":8260,"tp":560,"volume":12495844},"4096_parts":{"captured":4123212,"fn":275,"fp":20,"large":850,"n":8260,"tp":575,"volume":12495844},"4096_primary":{"captured":3608188,"fn":350,"fp":17,"large":850,"n":8260,"tp":500,"volume":12495844},"4096_time240":{"captured":8837526,"fn":267,"fp":18,"large":850,"n":8260,"tp":583,"volume":12495844},"4096_time30":{"captured":10159693,"fn":256,"fp":34,"large":850,"n":8260,"tp":594,"volume":12495844},"4096_time480":{"captured":8564766,"fn":269,"fp":18,"large":850,"n":8260,"tp":581,"volume":12495844},"4096_time60":{"captured":9966915,"fn":257,"fp":24,"large":850,"n":8260,"tp":593,"volume":12495844},"8192_extended":{"captured":6584598,"fn":65,"fp":8,"large":277,"n":8260,"tp":212,"volume":9286963},"8192_ordinary_compact":{"captured":3885018,"fn":102,"fp":7,"large":277,"n":8260,"tp":175,"volume":9286963},"8192_parts":{"captured":1628020,"fn":146,"fp":7,"large":277,"n":8260,"tp":131,"volume":9286963},"8192_primary":{"captured":1438606,"fn":162,"fp":7,"large":277,"n":8260,"tp":115,"volume":9286963},"8192_time240":{"captured":6667944,"fn":79,"fp":8,"large":277,"n":8260,"tp":198,"volume":9286963},"8192_time30":{"captured":7990111,"fn":68,"fp":24,"large":277,"n":8260,"tp":209,"volume":9286963},"8192_time480":{"captured":6395184,"fn":81,"fp":8,"large":277,"n":8260,"tp":196,"volume":9286963},"8192_time60":{"captured":7797333,"fn":69,"fp":14,"large":277,"n":8260,"tp":208,"volume":9286963}},"reserved":{"16384_extended":{"captured":8621046,"fn":36,"fp":9,"large":247,"n":11077,"tp":211,"volume":11116841},"16384_ordinary_compact":{"captured":5755632,"fn":63,"fp":8,"large":247,"n":11077,"tp":184,"volume":11116841},"16384_parts":{"captured":2105248,"fn":156,"fp":1,"large":247,"n":11077,"tp":91,"volume":11116841},"16384_primary":{"captured":2030011,"fn":160,"fp":1,"large":247,"n":11077,"tp":87,"volume":11116841},"16384_time240":{"captured":8818569,"fn":38,"fp":9,"large":247,"n":11077,"tp":209,"volume":11116841},"16384_time30":{"captured":10128605,"fn":28,"fp":29,"large":247,"n":11077,"tp":219,"volume":11116841},"16384_time480":{"captured":8545809,"fn":40,"fp":9,"large":247,"n":11077,"tp":207,"volume":11116841},"16384_time60":{"captured":9935827,"fn":29,"fp":18,"large":247,"n":11077,"tp":218,"volume":11116841},"4096_extended":{"captured":17769970,"fn":543,"fp":30,"large":2002,"n":11077,"tp":1459,"volume":23811469},"4096_ordinary_compact":{"captured":13966595,"fn":713,"fp":26,"large":2002,"n":11077,"tp":1289,"volume":23811469},"4096_parts":{"captured":11178208,"fn":669,"fp":28,"large":2002,"n":11077,"tp":1333,"volume":23811469},"4096_primary":{"captured":10165010,"fn":816,"fp":25,"large":2002,"n":11077,"tp":1186,"volume":23811469},"4096_time240":{"captured":17029532,"fn":688,"fp":27,"large":2002,"n":11077,"tp":1314,"volume":23811469},"4096_time30":{"captured":18351699,"fn":677,"fp":47,"large":2002,"n":11077,"tp":1325,"volume":23811469},"4096_time480":{"captured":16756772,"fn":690,"fp":27,"large":2002,"n":11077,"tp":1312,"volume":23811469},"4096_time60":{"captured":18158921,"fn":678,"fp":36,"large":2002,"n":11077,"tp":1324,"volume":23811469},"8192_extended":{"captured":12806613,"fn":156,"fp":13,"large":734,"n":11077,"tp":578,"volume":16608788},"8192_ordinary_compact":{"captured":9634567,"fn":213,"fp":12,"large":734,"n":11077,"tp":521,"volume":16608788},"8192_parts":{"captured":6214851,"fn":282,"fp":11,"large":734,"n":11077,"tp":452,"volume":16608788},"8192_primary":{"captured":5832982,"fn":316,"fp":11,"large":734,"n":11077,"tp":418,"volume":16608788},"8192_time240":{"captured":12697504,"fn":188,"fp":13,"large":734,"n":11077,"tp":546,"volume":16608788},"8192_time30":{"captured":14019671,"fn":177,"fp":33,"large":734,"n":11077,"tp":557,"volume":16608788},"8192_time480":{"captured":12424744,"fn":190,"fp":13,"large":734,"n":11077,"tp":544,"volume":16608788},"8192_time60":{"captured":13826893,"fn":178,"fp":22,"large":734,"n":11077,"tp":556,"volume":16608788}}},"term":{"opus_56":{"baseline":8859019025,"narrow_after":{"better":2,"bounds":{"120":[-0.1225807,-0.11116074],"30":[-0.1145345,-0.11302769],"5":[-0.11302775,-0.11302771],"free":[-0.12626894,-0.09611735]},"convert":3007805,"equal":-0.09724567,"forfeit":13221879,"leave":[-0.11963317,-0.10626754],"switch":87,"writes":40197728},"narrow_always":{"better":1,"bounds":{"120":[-0.1648719,-0.14468823],"30":[-0.15411063,-0.14853884],"5":[-0.14912833,-0.14912828],"free":[-0.17053721,-0.10893977]},"convert":4871887,"equal":-0.17610377,"forfeit":3113829,"leave":[-0.15438762,-0.14667221],"switch":187,"writes":92646312},"narrow_confirm":{"better":2,"bounds":{"120":[-0.07977222,-0.01685152],"30":[-0.05398269,-0.03366366],"5":[-0.04714192,-0.0433897],"free":[-0.09875606,-0.00308336]},"convert":2180916,"equal":-0.02870059,"forfeit":4072120,"leave":[-0.0500461,-0.0377273],"switch":31,"writes":21818127},"narrow_elapsed":{"better":2,"bounds":{"120":[-0.03426652,-0.0286747],"30":[-0.03137345,-0.02986674],"5":[-0.02986674,-0.02986674],"free":[-0.03561664,-0.02823074]},"convert":1306118,"equal":-0.02161799,"forfeit":3831318,"leave":[-0.03340689,-0.01788353],"switch":24,"writes":11073812},"narrow_timer":{"better":1,"bounds":{"120":[-0.14782505,-0.07554411],"30":[-0.122467,-0.09490353],"5":[-0.10974192,-0.10917608],"free":[-0.19564918,-0.02191925]},"convert":4132194,"equal":-0.08873481,"forfeit":6123715,"leave":[-0.1167099,-0.1028029],"switch":95,"writes":59635749},"wide_after":{"better":2,"bounds":{"120":[-0.12258068,-0.11068266],"30":[-0.11445129,-0.11294447],"5":[-0.11294453,-0.1129445],"free":[-0.12626894,-0.09504118]},"convert":3026708,"equal":-0.09721629,"forfeit":13221879,"leave":[-0.11954429,-0.10618041],"switch":87,"writes":40197728},"wide_always":{"better":1,"bounds":{"120":[-0.16416924,-0.14344811],"30":[-0.15332474,-0.14775291],"5":[-0.14834243,-0.14834236],"free":[-0.17014657,-0.10494813]},"convert":5050411,"equal":-0.17571668,"forfeit":3113829,"leave":[-0.15356263,-0.14584942],"switch":187,"writes":92646312},"wide_confirm":{"better":2,"bounds":{"120":[-0.07977222,-0.01672979],"30":[-0.05389951,-0.03366365],"5":[-0.04705874,-0.04330652],"free":[-0.09875606,-0.00308336]},"convert":2199811,"equal":-0.02867123,"forfeit":4072120,"leave":[-0.04995624,-0.03772729],"switch":31,"writes":21818127},"wide_elapsed":{"better":2,"bounds":{"120":[-0.03426652,-0.02859153],"30":[-0.03129027,-0.02978356],"5":[-0.02978356,-0.02978356],"free":[-0.03561664,-0.02814757]},"convert":1325011,"equal":-0.02158864,"forfeit":3831318,"leave":[-0.03331703,-0.01779396],"switch":24,"writes":11073812},"wide_timer":{"better":1,"bounds":{"120":[-0.14712254,-0.07436353],"30":[-0.12168128,-0.09411779],"5":[-0.10895618,-0.10839034],"free":[-0.19535744,-0.0205171]},"convert":4310678,"equal":-0.08834792,"forfeit":6123715,"leave":[-0.11587064,-0.10197165],"switch":95,"writes":59635749}},"sonnet_56":{"baseline":9233159574,"narrow_after":{"better":32,"bounds":{"120":[0.00625538,0.08246127],"30":[0.07296343,0.08146063],"5":[0.08146027,0.08146036],"free":[-0.17722774,0.08416802]},"convert":65498074,"equal":-0.01213322,"forfeit":12058443,"leave":[0.0289828,0.09029196],"switch":84,"writes":88800615},"narrow_always":{"better":43,"bounds":{"120":[-0.01739144,0.07701048],"30":[0.06276819,0.0759812],"5":[0.07598066,0.0759808],"free":[-0.21914554,0.0903976]},"convert":74211146,"equal":-0.07606748,"forfeit":3376980,"leave":[0.02027112,0.08682533],"switch":200,"writes":137399334},"narrow_confirm":{"better":31,"bounds":{"120":[0.02810539,0.12141684],"30":[0.1017378,0.11855546],"5":[0.1151667,0.11611375],"free":[-0.16724281,0.12870041]},"convert":60080509,"equal":0.03669206,"forfeit":2332179,"leave":[0.06619213,0.12326793],"switch":50,"writes":79216030},"narrow_elapsed":{"better":31,"bounds":{"120":[0.02065605,0.09425978],"30":[0.08523265,0.09372981],"5":[0.09372949,0.09372958],"free":[-0.15298111,0.09596639]},"convert":62662443,"equal":0.01132191,"forfeit":9674646,"leave":[0.04236959,0.10091262],"switch":65,"writes":80073605},"narrow_timer":{"better":37,"bounds":{"120":[-0.00691698,0.12544863],"30":[0.08383544,0.11133211],"5":[0.10088073,0.10500695],"free":[-0.24991093,0.15041875]},"convert":67959608,"equal":0.00344785,"forfeit":4132065,"leave":[0.05186278,0.11309006],"switch":89,"writes":102114570},"wide_after":{"better":34,"bounds":{"120":[0.01002806,0.08920061],"30":[0.07814595,0.08819995],"5":[0.08664281,0.08814105],"free":[-0.17722766,0.09096452]},"convert":67061923,"equal":-0.00830522,"forfeit":12058443,"leave":[0.03619004,0.09731123],"switch":84,"writes":88800615},"wide_always":{"better":45,"bounds":{"120":[-0.01250878,0.08573907],"30":[0.06912693,0.08470976],"5":[0.08310685,0.08465072],"free":[-0.21914541,0.09974634]},"convert":76235151,"equal":-0.07105384,"forfeit":3376980,"leave":[0.02959906,0.09590998],"switch":200,"writes":137399334},"wide_confirm":{"better":32,"bounds":{"120":[0.03101181,0.12483509],"30":[0.10559225,0.12197371],"5":[0.1191182,0.12014039],"free":[-0.16724273,0.13192744]},"convert":61016018,"equal":0.03827666,"forfeit":2332179,"leave":[0.07050357,0.12746692],"switch":50,"writes":79216030},"wide_elapsed":{"better":34,"bounds":{"120":[0.0241552,0.10072558],"30":[0.09014164,0.1001956],"5":[0.09863848,0.10013673],"free":[-0.15298102,0.10248938]},"convert":64161533,"equal":0.01488834,"forfeit":9674646,"leave":[0.04927838,0.10764121],"switch":65,"writes":80073605},"wide_timer":{"better":38,"bounds":{"120":[-0.0031443,0.13231019],"30":[0.08964705,0.11940739],"5":[0.10745977,0.1130236],"free":[-0.24991084,0.15664309]},"convert":69839742,"equal":0.0081895,"forfeit":4132065,"leave":[0.06052767,0.12045208],"switch":89,"writes":102114570}}},"versions":{"all_read_eligible":73,"coordinate_full":196,"items":7081,"moved_full":240,"moved_whole":1,"native_full":170,"native_whole":1}}</script>
+<script>"use strict";
+(() => {
+  const id = key => document.getElementById(key);
+  const data = JSON.parse(id("dataset").textContent);
+  const number = value => value.toLocaleString("en-GB", {maximumFractionDigits: 0});
+  const pct = value => (100 * value).toFixed(2).replace("-", "−") + "%";
+  const field = key => id(key).value;
+  const write = (key, text) => { id(key).textContent = text; };
+  const on = (keys, f) => {
+    for (const key of keys.split(" ")) id(key).addEventListener("input", f);
+  };
+  const titles = {sonnet_56:"Claude Code · Sonnet 5.6", opus_56:"Claude Code · Opus 5.6",
+    astra_63:"Codex · GPT-6.3 Astra", opencode:"OpenCode · GPT-6.3 Astra"};
+  const track = value =>
+    `<div class="track" aria-hidden="true"><div class="fill" style="width:${Math.max(0, Math.min(100, 100 * value))}%"></div></div>`;
+  const graph = (value, secondary = false) =>
+    `<div class="barline ${secondary ? "secondary" : ""}">${track(value)}<b>${pct(value)}</b></div>`;
+  const labelled = (label, num, total) =>
+    `<div class="trackhead"><span>${label}</span><b>${number(num)} / ${number(total)}</b></div>${graph(num / total)}`;
+  function navigate() {
+    const views = Array.from(document.querySelectorAll("main > section"));
+    const selected = views.find(s => "#" + s.id === location.hash) || views[0];
+    for (const view of views) view.hidden = view !== selected;
+    for (const link of document.querySelectorAll("nav a")) {
+      if (link.hash === "#" + selected.id) {
+        link.setAttribute("aria-current", "page");
+        const nav = link.parentElement;
+        nav.scrollLeft = Math.max(0, link.offsetLeft - nav.offsetLeft - 36);
+      } else link.removeAttribute("aria-current");
+    }
+    if (location.hash) id("main").focus({preventScroll:true});
+    window.scrollTo(0, 0);
+  }
+  document.querySelector(".skip").addEventListener("click", e => {
+    e.preventDefault(); id("main").focus();
+  });
+  window.addEventListener("hashchange", navigate);
+  for (const select of document.querySelectorAll(".level")) {
+    for (const n of [4096,8192,16384]) select.add(new Option(number(n), String(n), n === 8192, n === 8192));
+  }
+  function warning() {
+    const d = data.risk[field("sample")][field("threshold") + "_" + field("rule")];
+    write("detected", pct(d.tp / d.large));
+    write("reacted", `${number(d.tp)} of ${number(d.large)} large inputs flagged`);
+    const stats = [[number(d.n),"All decisions"],[pct(d.tp / (d.tp + d.fp)),"Alert precision"],
+      [number(d.fp),"False alarms"],[number(d.fn),"Large inputs missed"]];
+    id("sideStats").innerHTML = stats.map(([v,s]) => `<div class="stat"><b>${v}</b><span>${s}</span></div>`).join("");
+    id("cover").innerHTML = labelled("Large input volume flagged", d.captured, d.volume);
+    write("coverageNote", "Volume counts all fresh units on inputs at or above the threshold. Decisions with unusable zero counts stay in the denominator. A return requires a user or synthetic event and a prior prompt at least as large as the threshold.");
+  }
+  function compute() {
+    const fields = ["prior","visible","reason","texts","tools","grep"].map(id);
+    const [p,out,reason,texts,n,g] = fields.map(el => el.valueAsNumber);
+    if (fields.some(el => !el.validity.valid || !Number.isSafeInteger(el.valueAsNumber)) || g > n) {
+      write("calculation", "Enter whole counts in range. The grep count cannot exceed the tool count.");
+      return;
+    }
+    const growth = out + reason + texts + 2 + 8 * n + g;
+    write("calculation", `Estimated growth ${number(growth)} · Next prompt ${number(p + growth)} · Fresh input ${number(growth + 3)}`);
+  }
+  function transfer() {
+    id("compare").innerHTML = Object.keys(titles).map(k => {
+      const row = data.models[k];
+      const d = row[field("est") + "_" + field("otherLimit")] || row["standard_" + field("otherLimit")];
+      return `<div class="comparison"><div class="rowname"><strong>${titles[k]}</strong><small>${number(d.tp)} of ${number(d.tp + d.fn)} large · ${number(d.fp)} false alarms</small></div>` +
+        graph(d.tp / (d.tp + d.fn)) + graph(d.taken / d.volume, true) + "</div>";
+    }).join("");
+  }
+  function calls() {
+    const d = data.actions[field("cohort")];
+    const syntax = field("syntax");
+    id("quotes").disabled = syntax === "none";
+    const groups = +field("groups"), quotes = syntax === "none" ? 0 : +field("quotes");
+    write("gOut", groups + "%"); write("qOut", quotes + "%");
+    const saved = (d.grouping * groups + (d[syntax] || 0) * quotes) / 100;
+    const rate = saved / d.generated;
+    write("share", pct(rate)); id("share").classList.toggle("negative", rate < 0);
+    write("projected", "Projected reduction in generation");
+    write("basis", `${number(Math.abs(saved))} ${rate < 0 ? "extra" : "fewer"} units against ${number(d.generated)} over ${d.sessions} sessions.`);
+    id("target").innerHTML = `<div class="trackhead"><span>Reduction in generation</span><b>10% target</b></div>${track(rate / .2)}`;
+    const msg = syntax === "none" || !quotes ? "No patch savings or label overhead are modeled." :
+      `Labeling every eligible read adds an estimated ${number(d.view_delta)} input units before repeats. The replay contains ${number(d.patches)} completed patches.`;
+    write("assumptions", msg + " Input and generation are counted separately.");
+  }
+
+  // A row includes its terminating LF. Only the numbers of rows reach the result markup.
+  const examples = {
+    shift:["alpha\nbeta\ngamma\n","first\nalpha\nbeta\ngamma\n"],
+    repeat:["start\nx\nx\nend\n","start\nx\nend\n"],
+    change:["one\ntwo\nthree\n","one\nTWO\nthree\n"]
+  };
+  function matching(a, b) {
+    const n = a.length, m = b.length;
+    const grid = () => Array.from({length:n + 1}, () => new Uint16Array(m + 1));
+    const left = grid(), right = grid();
+    for (let i = 0; i < n; ++i) for (let j = 0; j < m; ++j)
+      left[i + 1][j + 1] = a[i] === b[j] ? left[i][j] + 1 : Math.max(left[i][j + 1], left[i + 1][j]);
+    for (let i = n - 1; i >= 0; --i) for (let j = m - 1; j >= 0; --j)
+      right[i][j] = a[i] === b[j] ? right[i + 1][j + 1] + 1 : Math.max(right[i + 1][j], right[i][j + 1]);
+    const ranks = Array.from({length:left[n][m]}, () => []);
+    for (let i = 0; i < n; ++i) for (let j = 0; j < m; ++j)
+      if (a[i] === b[j] && left[i][j] + 1 + right[i + 1][j + 1] === ranks.length)
+        ranks[left[i][j]].push(`${i + 1} → ${j + 1}`);
+    return ranks;
+  }
+  function match() {
+    const lines = key => field(key).match(/[^\n]*\n|[^\n]+$/g) || [];
+    const a = lines("old"), b = lines("new");
+    if (a.length > 80 || b.length > 80) {
+      write("match", "Use at most 80 lines per version."); return;
+    }
+    const ranks = matching(a, b);
+    const certain = ranks.filter(v => v.length === 1).flat();
+    const options = ranks.filter(v => v.length > 1).flat();
+    const list = (v, cls) => v.length ? `<div class="lines">${v.slice(0,50).map(pair =>
+      `<span class="${cls}">${pair}</span>`).join("")}${v.length > 50 ? `<span>+${v.length - 50} more</span>` : ""}</div>` : "";
+    const changes = a.length + b.length - 2 * ranks.length;
+    id("match").innerHTML = `<strong>${certain.length} forced pairs · ${ranks.length} matched lines · ${changes} insertions or deletions</strong>` +
+      list(certain, "forced") + (options.length ? "<p>Possible pairs with competing matches</p>" + list(options, "uncertain") : "");
+  }
+  function setExample() {
+    const pair = examples[field("case")];
+    if (pair) [id("old").value, id("new").value] = pair;
+    match();
+  }
+  function versions() {
+    const d = data.versions;
+    id("evidence").innerHTML = labelled("Same version", d.native_full, d.items) +
+      labelled("Same text at the same address", d.coordinate_full, d.items) +
+      labelled("Allow forced movement", d.moved_full, d.items);
+    write("reuse", `Allowing movement adds ${d.moved_full - d.native_full} fully covered reads over the same-version rule. Whole decisions covered remain at ${d.moved_whole} of ${d.all_read_eligible} eligible read-only decisions.`);
+    const all = data.buffers.all, row = data.buffers["lru_" + field("capacity")];
+    write("buffer", `${number(row.calls)} of ${number(all.calls)} reads · ${pct(row.bytes / all.bytes)} of file bytes · At most ${(row.upper_ms / 1000).toFixed(3)} seconds saved on timed hits.`);
+  }
+  function duration() {
+    const recovered = +field("recovery");
+    write("recovered", recovered + "%");
+    const ranges = [];
+    id("cost").innerHTML = ["sonnet_56","opus_56"].map(key => {
+      const row = data.term[key], d = row[field("band") + "_" + field("policy")];
+      const penalty = 39 * d.forfeit + 15 * d.writes;
+      const rate = (39 * d.convert * recovered / 100 - penalty) / row.baseline;
+      const needed = (row.baseline / 10 + penalty) / (39 * d.convert);
+      const name = titles[key].split(" · ")[1];
+      const [low, high] = d.bounds[field("lag")];
+      ranges.push(`${name} ranges from ${pct(low)} to ${pct(high)}`);
+      const condition = needed <= 1 ? `Reaching 10% requires ${pct(needed)} of possible hits.` : "Even full conversion falls short of 10%.";
+      return `<article><h3>${name}</h3><b class="${rate < 0 ? "negative" : ""}">${pct(rate)}</b><p>${condition}</p><p>${d.switch} attempts switch. With full conversion the equal-task average is ${pct(d.equal)}.</p></article>`;
+    }).join("");
+    write("lagResult", "With full conversion, " + ranges.join(". ") + ". These intervals vary request start times and hold conversion at 100% regardless of the slider above.");
+  }
+  on("sample threshold rule", warning);
+  on("prior visible reason texts tools grep", compute);
+  on("est otherLimit", transfer);
+  on("groups quotes cohort syntax", calls);
+  on("old new", () => { id("case").value = "edit"; match(); });
+  on("case", setExample);
+  id("reverse").addEventListener("click", () => {
+    [id("new").value, id("old").value] = [field("old"), field("new")];
+    id("case").value = "edit"; match();
+  });
+  on("capacity", versions);
+  on("policy band recovery lag", duration);
+  warning(); compute(); transfer(); calls(); versions(); setExample(); duration(); navigate();
+})();
+</script>
+</body>
+</html>

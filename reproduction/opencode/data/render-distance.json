@@ -1,0 +1,33 @@
+{
+  "byte_shortfall": {
+    "max": 2665,
+    "median": 450.5,
+    "min": -13
+  },
+  "cases_with_no_hit": 3,
+  "cases_with_omissions": 4,
+  "first_hit_shortfall": {
+    "max": 2086,
+    "median": 269,
+    "min": -13
+  },
+  "omitted_coordinates": 10,
+  "only_insertions": 5,
+  "possible_coordinates": 1,
+  "possible_new_hits": 1,
+  "reclaimable_bytes_in_all_clipped": {
+    "max": 634,
+    "median": 441,
+    "min": 324
+  },
+  "reclaimable_bytes_in_omission_cases": {
+    "max": 630,
+    "median": 413.0,
+    "min": 376
+  },
+  "required_bytes": {
+    "max": 3079,
+    "median": 847.0,
+    "min": 399
+  }
+}

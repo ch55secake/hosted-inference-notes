@@ -1,0 +1,54 @@
+{
+  "opus_56": {
+    "common_complete": {
+      "at_most_10": 8,
+      "at_most_20": 46,
+      "main_decisions": 10913,
+      "max": 519,
+      "mean_one_over_n": 0.035250353197180284,
+      "mean_one_over_n_pct": 3.52504,
+      "median": 37.0,
+      "min": 6,
+      "pooled_one_step_pct": 1.64941,
+      "sessions": 180
+    },
+    "retained": {
+      "at_most_10": 8,
+      "at_most_20": 46,
+      "main_decisions": 11128,
+      "max": 519,
+      "mean_one_over_n": 0.03519552841916575,
+      "mean_one_over_n_pct": 3.51955,
+      "median": 36,
+      "min": 6,
+      "pooled_one_step_pct": 1.68045,
+      "sessions": 187
+    }
+  },
+  "sonnet_56": {
+    "common_complete": {
+      "at_most_10": 10,
+      "at_most_20": 35,
+      "main_decisions": 11777,
+      "max": 291,
+      "mean_one_over_n": 0.03389363569586325,
+      "mean_one_over_n_pct": 3.38936,
+      "median": 45.0,
+      "min": 5,
+      "pooled_one_step_pct": 1.5284,
+      "sessions": 180
+    },
+    "retained": {
+      "at_most_10": 10,
+      "at_most_20": 39,
+      "main_decisions": 13041,
+      "max": 291,
+      "mean_one_over_n": 0.032986551894025204,
+      "mean_one_over_n_pct": 3.29866,
+      "median": 47.0,
+      "min": 5,
+      "pooled_one_step_pct": 1.53362,
+      "sessions": 200
+    }
+  }
+}

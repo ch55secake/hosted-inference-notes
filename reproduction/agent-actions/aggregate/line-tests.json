@@ -1,0 +1,42 @@
+{
+  "alphabet_2": {
+    "ambiguous": 13718,
+    "embeddings": 111175,
+    "examples": 16129,
+    "forced": 16774,
+    "matches": 51144,
+    "rows": 81534,
+    "states": 131713
+  },
+  "alphabet_3": {
+    "ambiguous": 9894,
+    "embeddings": 35725,
+    "examples": 14641,
+    "forced": 11760,
+    "matches": 25548,
+    "rows": 51546,
+    "states": 115243
+  },
+  "cli": {
+    "accepted": 1,
+    "declined": 21,
+    "limits": 3
+  },
+  "large": 5,
+  "random": {
+    "examples": 4200,
+    "forced": 62437,
+    "matches": 110648,
+    "rows": 174006,
+    "states": 1302127
+  },
+  "terminators": {
+    "ambiguous": 2,
+    "embeddings": 9,
+    "examples": 7,
+    "forced": 1,
+    "matches": 3,
+    "rows": 8,
+    "states": 24
+  }
+}

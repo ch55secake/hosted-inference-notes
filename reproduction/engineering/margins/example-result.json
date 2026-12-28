@@ -1,0 +1,1 @@
+{"status":"compiled","patch":"*** Begin Patch\n*** Update File: unit.txt\n@@\n group\n-item\n+new\n*** End Patch\n","source_sha256":"9bba9c1d17710f9a390614eca98d79fd4949f0632831fb81a123728effe500e0","result_sha256":"7bebb83007a8adfc21e6ac6adf322e67d4c4a21a7849f3964bb8f32f8562f077","patch_bytes":77,"groups":1,"context_rows":1,"context_bytes":7}

@@ -1,0 +1,8 @@
+(version 1)
+(allow default)
+(deny network*)
+(allow network-inbound network-outbound (local ip "localhost:*") (remote ip "localhost:*"))
+(deny file-read-data (subpath (param "USERHOME")))
+(allow file-read-data (subpath (param "TRIAL")))
+(deny file-write*)
+(allow file-write* (subpath (param "TRIAL")) (literal "/dev/null"))

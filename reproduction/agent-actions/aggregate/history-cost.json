@@ -1,0 +1,142 @@
+{
+  "1_120": {
+    "count_us": {
+      "max": 692,
+      "median": 95.0,
+      "min": 81,
+      "p90": 108
+    },
+    "elapsed_us": {
+      "max": 5003,
+      "median": 907.0,
+      "min": 378,
+      "p90": 1437
+    },
+    "exact": 360,
+    "expected": 360,
+    "fetch_us": {
+      "max": 4901,
+      "median": 790.0,
+      "min": 248,
+      "p90": 1341
+    },
+    "http": 360,
+    "model": 360,
+    "n": 360,
+    "server": 360,
+    "withheld": 0
+  },
+  "1_8": {
+    "count_us": {
+      "max": 692,
+      "median": 125.0,
+      "min": 93,
+      "p90": 632
+    },
+    "elapsed_us": {
+      "max": 958,
+      "median": 435.0,
+      "min": 378,
+      "p90": 932
+    },
+    "exact": 24,
+    "expected": 24,
+    "fetch_us": {
+      "max": 489,
+      "median": 299.5,
+      "min": 248,
+      "p90": 392
+    },
+    "http": 24,
+    "model": 24,
+    "n": 24,
+    "server": 24,
+    "withheld": 0
+  },
+  "33_96": {
+    "count_us": {
+      "max": 176,
+      "median": 94.0,
+      "min": 81,
+      "p90": 102
+    },
+    "elapsed_us": {
+      "max": 5003,
+      "median": 932.0,
+      "min": 629,
+      "p90": 1199
+    },
+    "exact": 192,
+    "expected": 192,
+    "fetch_us": {
+      "max": 4901,
+      "median": 844.0,
+      "min": 529,
+      "p90": 1100
+    },
+    "http": 192,
+    "model": 192,
+    "n": 192,
+    "server": 192,
+    "withheld": 0
+  },
+  "97_120": {
+    "count_us": {
+      "max": 126,
+      "median": 95.0,
+      "min": 84,
+      "p90": 105
+    },
+    "elapsed_us": {
+      "max": 2024,
+      "median": 1435.0,
+      "min": 1181,
+      "p90": 1688
+    },
+    "exact": 72,
+    "expected": 72,
+    "fetch_us": {
+      "max": 1898,
+      "median": 1340.5,
+      "min": 1091,
+      "p90": 1593
+    },
+    "http": 72,
+    "model": 72,
+    "n": 72,
+    "server": 72,
+    "withheld": 0
+  },
+  "9_32": {
+    "count_us": {
+      "max": 121,
+      "median": 96.0,
+      "min": 86,
+      "p90": 110
+    },
+    "elapsed_us": {
+      "max": 731,
+      "median": 546.0,
+      "min": 419,
+      "p90": 644
+    },
+    "exact": 72,
+    "expected": 72,
+    "fetch_us": {
+      "max": 636,
+      "median": 448.5,
+      "min": 318,
+      "p90": 549
+    },
+    "http": 72,
+    "model": 72,
+    "n": 72,
+    "server": 72,
+    "withheld": 0
+  },
+  "per_profile_results": [
+    80400,
+    80400,
+    80400
+  ]
+}

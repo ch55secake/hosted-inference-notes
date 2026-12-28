@@ -1,0 +1,98 @@
+[
+  {
+    "addedBytes": 190,
+    "files": 42,
+    "matched": true,
+    "sourceBytes": 204930,
+    "stagedBytes": 7902,
+    "task": "go_wrapper"
+  },
+  {
+    "addedBytes": 158,
+    "files": 9,
+    "matched": true,
+    "sourceBytes": 55960,
+    "stagedBytes": 4617,
+    "task": "go_braces"
+  },
+  {
+    "addedBytes": 171,
+    "files": 11,
+    "matched": true,
+    "sourceBytes": 102434,
+    "stagedBytes": 4890,
+    "task": "rs_flags"
+  },
+  {
+    "addedBytes": 158,
+    "files": 8,
+    "matched": true,
+    "sourceBytes": 71579,
+    "stagedBytes": 4530,
+    "task": "rs_ranges"
+  },
+  {
+    "addedBytes": 167,
+    "files": 4,
+    "matched": true,
+    "sourceBytes": 32497,
+    "stagedBytes": 4137,
+    "task": "rs_timers"
+  },
+  {
+    "addedBytes": 161,
+    "files": 3,
+    "matched": true,
+    "sourceBytes": 124087,
+    "stagedBytes": 4031,
+    "task": "rs_source"
+  },
+  {
+    "addedBytes": 150,
+    "files": 4,
+    "matched": true,
+    "sourceBytes": 45023,
+    "stagedBytes": 4114,
+    "task": "go_increment"
+  },
+  {
+    "addedBytes": 145,
+    "files": 6,
+    "matched": true,
+    "sourceBytes": 32604,
+    "stagedBytes": 4295,
+    "task": "go_schedule"
+  },
+  {
+    "addedBytes": 173,
+    "files": 4,
+    "matched": true,
+    "sourceBytes": 103087,
+    "stagedBytes": 4136,
+    "task": "go_precision"
+  },
+  {
+    "addedBytes": 163,
+    "files": 11,
+    "matched": true,
+    "sourceBytes": 29054,
+    "stagedBytes": 4789,
+    "task": "go_sizes"
+  },
+  {
+    "addedBytes": 162,
+    "files": 13,
+    "matched": true,
+    "sourceBytes": 103669,
+    "stagedBytes": 5061,
+    "task": "rs_columns"
+  },
+  {
+    "addedBytes": 180,
+    "files": 2,
+    "matched": true,
+    "sourceBytes": 13378,
+    "stagedBytes": 3946,
+    "task": "rs_headers"
+  }
+]

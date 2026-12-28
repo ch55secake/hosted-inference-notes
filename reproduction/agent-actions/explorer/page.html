@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Agent actions · Hosted Inference Notes</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to results</a>
+<header><div class="wrap mast">
+ <div class="brand"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true"><path d="M1 5h25v4H1zm7 10h25v4H8zM1 25h25v4H1z"/></svg>
+ <div><strong>Hosted Inference Notes</strong><span>ch55secake &nbsp; / &nbsp; 28 Dec 2026</span></div></div>
+ <a class="pdf" href="@@PDF@@agent-actions.pdf">Collected PDF <span>70 pages</span> ↗</a></div>
+</header>
+<div class="wrap bodygrid">
+ <aside>
+  <div class="kicker">Studies 65–75</div>
+  <p class="series">Agent actions</p>
+  <nav aria-label="Study views">
+   <a href="#warning"><i>01</i>Input warnings</a>
+   <a href="#transfer"><i>02</i>Other clients</a>
+   <a href="#calls"><i>03</i>Shorter calls</a>
+   <a href="#versions"><i>04</i>File versions</a>
+   <a href="#duration"><i>05</i>Cache duration</a>
+   <a href="#papers"><i>06</i>All 11 papers</a>
+  </nav>
+  <div class="rail"><b>Study guide</b>
+   <p>Use the controls to change a comparison. All calculations run locally.</p>
+   <p><a href="EVIDENCE.md">Evidence index ↗</a></p>
+  </div>
+ </aside>
+ <main id="main" tabindex="-1">
+ <noscript>Enable JavaScript for the interactive comparisons, or open the collected PDF above.</noscript>
+ <section id="warning" aria-labelledby="warningTitle">
+  <div class="over"><span>Field replay</span><a href="@@72@@">72 ↗</a><a href="@@73@@">73 ↗</a></div>
+  <h1 id="warningTitle">How much warning can a client give?</h1>
+  <p class="lead">OpenCode can estimate the next input after a tool returns. The largest blind spots come when a session resumes or its history has just been compressed.</p>
+  <div class="panel">
+   <div class="controls three">
+    <label>Sessions<select id="sample"><option value="reserved">All 47 comparison sessions</option><option value="later">26 in the main project</option><option value="other">21 in 13 other projects</option></select></label>
+    <label>Fresh input threshold<select class="level" id="threshold"></select></label>
+    <label>Warning rule<select id="rule"><option value="primary">Tools alone</option><option value="ordinary_compact">Tools + compaction</option><option value="time480" selected>Also returns after 8 h</option><option value="time240">Also returns after 4 h</option><option value="time60">Also returns after 1 h</option><option value="time30">Also returns after 30 min</option><option value="extended">8 h + multipart results</option></select></label>
+   </div>
+   <div class="warnstats" aria-live="polite">
+    <div><div class="metric" id="detected"></div><h2 id="reacted"></h2></div>
+    <div class="sideStats" id="sideStats"></div>
+   </div>
+   <div id="cover"></div><p class="fine" id="coverageNote"></p>
+  </div>
+  <h2>What reaches the client in time?</h2>
+  <div class="pairs">
+   <article><b>0 of 96</b><h3>From the terminal</h3><p>The external reader never had its estimate ready at the next HTTP request hook.</p></article>
+   <article><b>96 of 96</b><h3>Inside OpenCode</h3><p>The synchronous observer agreed with the reference before dispatch. Median lookup and counting took 0.702 ms.</p></article>
+  </div>
+  <p class="fine">Timing used generated files, a scripted local receiver and invented counters in OpenCode 2.6.7. A separate guarded plugin preserved all 88 paired request bodies. Only the tool estimate was tested in the client.</p>
+  <details><summary>Try the numerical estimate</summary>
+   <p>The previous decision contributes visible output, reasoning and one measured length per result. Enter counts from a single completed group.</p>
+   <div class="numeric">
+    <label>Previous prompt<input id="prior" type="number" value="40000" min="3" max="100000000"></label>
+    <label>Visible output<input id="visible" type="number" value="340" min="1" max="10000000"></label>
+    <label>Reasoning<input id="reason" type="number" value="140" min="0" max="10000000"></label>
+    <label>Tool results<input id="texts" type="number" value="7800" min="0" max="10000000"></label>
+    <label>Tools<input id="tools" type="number" value="4" min="1" max="128"></label>
+    <label>Of which grep<input id="grep" type="number" value="1" min="0" max="128"></label>
+   </div>
+   <output id="calculation" aria-live="polite"></output>
+   <p class="fine">Growth equals visible output + reasoning + results + 2 + 8 per tool + 1 per grep. The standard fresh estimate adds 3 to growth. Across 7,925 scored continuations, growth matched 7,922 times and fresh input matched 7,017 times. Cache changes can invalidate the fresh estimate.</p>
+  </details>
+ </section>
+ <section id="transfer" aria-labelledby="transferTitle" hidden>
+  <div class="over"><span>Public trajectories</span><a href="@@74@@">74 ↗</a></div>
+  <h1 id="transferTitle">Which large inputs get missed?</h1>
+  <p class="lead">A warning can catch most large requests and still miss most of their volume. Compare eligible continuations in three Terminal-Bench submissions against the separate OpenCode study.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Estimate<select id="est"><option value="adjusted">Adjusted to client</option><option value="standard">Direct OpenCode formula</option><option value="bytes_plus">Output + calibrated bytes</option><option value="tokens_plus">Output + calibrated tokens</option><option value="results">Results alone</option></select></label>
+    <label>Input beyond cache read<select class="level" id="otherLimit"></select></label>
+   </div>
+   <div class="legend"><span>Share of large requests flagged</span><span>Share of large volume flagged</span></div>
+   <div id="compare" aria-live="polite"></div>
+   <p class="fine">Each row uses eligible adjacent pairs. The shaded OpenCode row uses a different task population and its original formula for the adjusted comparison. Public inputs include writes. Six eligible Codex recipients had missing cache reads, treated as zero reads.</p>
+  </div>
+  <h2>Why volume matters</h2>
+  <p>On Sonnet, 419 pairs had a reported cache read at least 8,192 below the last prompt size. Those pairs contributed 96.93% of the adjusted estimator’s absolute error. A forecast based only on what the tools returned cannot anticipate a large loss of cache reuse.</p>
+  <p class="fine">The public sample contains 200 Sonnet 5.6, 187 Opus 5.6 and 200 GPT-6.3 Astra attempts. No live Claude account was used. The byte and token controls were fitted on development data for the 8,192 threshold.</p>
+ </section>
+ <section id="calls" aria-labelledby="callsTitle" hidden>
+  <div class="over"><span>Fixed actions · projection</span><a href="@@67@@">67 ↗</a><a href="@@68@@">68 ↗</a><a href="@@69@@">69 ↗</a></div>
+  <h1 id="callsTitle">What would shorter calls save?</h1>
+  <p class="lead">A compact list can express several operations at once. A patch can quote rows from an earlier read. Here, each expansion must recover the original actions and their order.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Sessions<select id="cohort"><option value="reserved">All 47 comparison sessions</option><option value="later">26 in the main project</option><option value="other">21 in 13 other projects</option></select></label>
+    <label>Patch representation<select id="syntax"><option value="raw_net">Free-form quotation</option><option value="json_best">Best of ordinary and JSON</option><option value="json_delta">Compulsory JSON</option><option value="none">Original patches</option></select></label>
+   </div>
+   <div class="split">
+    <div class="readout" aria-live="polite"><b class="metric" id="share"></b><h2 id="projected"></h2><p id="basis"></p></div>
+    <div class="sliders">
+     <label>Grouping gain realized <output for="groups" id="gOut"></output><input type="range" id="groups" min="0" max="100" value="100"></label>
+     <label>Patch change realized <output for="quotes" id="qOut"></output><input type="range" id="quotes" min="0" max="100" value="100"></label>
+    </div>
+   </div>
+   <div id="target"></div>
+   <div class="note" id="assumptions"></div>
+  </div>
+  <h2>What the replay holds fixed</h2>
+  <p>The denominator includes reasoning and every unaffected decision. The sliders scale the measured differences uniformly. No model generated this alternative syntax. Adoption, approval behavior, retries and repair quality could all change the result.</p>
+  <p>A narrower working version had limited reach. It covered 118 read groups and nine patches in these sessions, worth a projected 0.19% of generated units. Grouped results also have a cost. Escaping the outputs in a JSON array enlarged estimated prompt growth by 1,182,917 units in 5,797 groups.</p>
+ </section>
+ <section id="versions" aria-labelledby="versionsTitle" hidden>
+  <div class="over"><span>Exact line comparison</span><a href="@@65@@">65 ↗</a><a href="@@66@@">66 ↗</a><a href="@@71@@">71 ↗</a></div>
+  <h1 id="versionsTitle">Which lines survive an edit?</h1>
+  <p class="lead">A line can move without changing. A duplicate can make its identity ambiguous. This small example finds pairs shared by every shortest sequence of whole-line insertions and deletions.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>Example<select id="case"><option value="shift">A new opening line</option><option value="repeat">Two indistinguishable rows</option><option value="change">A replacement</option><option value="edit">Your own short example</option></select></label>
+    <div class="action"><button type="button" id="reverse">Swap versions ⇄</button></div>
+   </div>
+   <div class="sources">
+    <label>Earlier text<textarea rows="6" spellcheck="false" id="old" maxlength="4000"></textarea></label>
+    <label>Later text<textarea rows="6" spellcheck="false" id="new" maxlength="4000"></textarea></label>
+   </div>
+   <div id="match" aria-live="polite"></div>
+   <p class="fine">Up to 80 lines per side. The browser normalizes typed line breaks. A final LF belongs to the preceding row. This example compares exact text, including spaces. It cannot decide whether the code still means the same thing.</p>
+  </div>
+  <h2>How often did it change a decision?</h2>
+  <div id="evidence"></div>
+  <p id="reuse"></p>
+  <details><summary>Vary the local file buffer</summary>
+   <div class="controls"><label>Capacity<select id="capacity"><option value="64">64 KiB</option><option value="256">256 KiB</option><option value="1024" selected>1 MiB</option><option value="4096">4 MiB</option><option value="8192">8 MiB</option></select></label></div>
+   <output id="buffer"></output><p class="fine">Replay assumes an authoritative file version and evicts the least recently used entries. Invalidating only on recorded successful patches would have returned 93 different displays. Timing is an optimistic upper bound over measured hits.</p>
+  </details>
+ </section>
+ <section id="duration" aria-labelledby="durationTitle" hidden>
+  <div class="over"><span>Counterfactual · public data</span><a href="@@75@@">75 ↗</a></div>
+  <h1 id="durationTitle">Would a longer cache pay off?</h1>
+  <p class="lead">Longer retention costs more on every remaining write. See how often earlier text would have to become a cache hit to outweigh that premium.</p>
+  <div class="panel">
+   <div class="controls">
+    <label>When to change<select id="policy"><option value="confirm">Past shortfall + next long gap</option><option value="timer">First long gap</option><option value="elapsed">After a long gap with a shortfall</option><option value="after">After a shortfall</option><option value="always">First request</option></select></label>
+    <label>Candidate overlap<select id="band"><option value="wide">Previous prompt cap</option><option value="narrow">Additional consistency checks</option></select></label>
+   </div>
+   <label class="slider">Share of possible hits realized <output for="recovery" id="recovered"></output><input type="range" min="0" max="100" step="1" id="recovery" value="75"></label>
+   <div class="dual" id="cost" aria-live="polite"></div>
+   <p class="fine">Positive values indicate lower modeled cost. Negative values indicate an increase. Each model has its own normalized base rate. All scenarios charge for lost hits on the switching request and preserve the recorded output.</p>
+  </div>
+  <h2>How uncertain are the event times?</h2>
+  <div class="controls"><label>Assumed maximum lag<select id="lag"><option value="5">5 seconds</option><option value="30" selected>30 seconds</option><option value="120">120 seconds</option><option value="free">Sequential starts only</option></select></label></div>
+  <p id="lagResult"></p>
+  <details><summary>Read the assumptions</summary><p>A shortfall means that the next recorded cache read fell at least 8,192 below the preceding prompt while the prompt size held or grew. The clock window is longer than 5 minutes and at most an hour. A timer requires a preceding prompt of at least 8,192. The confirmed rule needs a shortfall already in the record before using that timer.</p><p>Ordinary input, short writes, long writes, reads and output have relative weights of 1, 1.25, 2, 0.05 and 5 in this illustration. These are public direct API ratios for the studied Claude models. There is no account or subscription estimate. The timing range assumes all possible conversions work. Neither the actual request starts nor the reusable text are known.</p></details>
+ </section>
+ <section id="papers" aria-labelledby="papersTitle" hidden>
+  <div class="over"><span>Collected studies</span><a href="@@PDF@@agent-actions.pdf">Full volume ↗</a></div>
+  <h1 id="papersTitle">The eleven papers</h1>
+  <p class="lead">Estimates describe recorded work. Timing tests use a scripted local receiver. The new experiments establish no general 10% reduction in inference or task time.</p>
+  <ol class="library">@@LIST@@</ol>
+  <p class="fine">Field records come from one workstation, with 25 development sessions and 47 comparison sessions across 14 projects. The earlier 255 repair attempts and 587 public trajectories are different sources of evidence. The same records can contribute to several papers.</p>
+ </section>
+ <footer>Hosted Inference Notes &nbsp;·&nbsp; ch55secake<br>Codex assisted with research, analysis and writing.</footer>
+ </main>
+</div>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

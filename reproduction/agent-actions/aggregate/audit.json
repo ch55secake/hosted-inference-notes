@@ -1,0 +1,23 @@
+{
+  "failed": {},
+  "totals": {
+    "absolute_error": 0,
+    "completed_steps": 1097,
+    "eligible": 458,
+    "error_over_two": 0,
+    "exact": 458,
+    "fallback": 1,
+    "hypothetical_difference": 17072,
+    "multiple": 423,
+    "no_tools": 255,
+    "observed": 40937,
+    "other_actions": 384,
+    "output": 174185,
+    "predicted": 40937,
+    "reasoning": 87894,
+    "round_trips": 422,
+    "runs": 255,
+    "single": 35,
+    "unfinished": 0
+  }
+}

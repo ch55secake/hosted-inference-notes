@@ -1,0 +1,86 @@
+[
+  {
+    "n": 51,
+    "title": "How Much of a Long Coding Session Can an Opening Hint Reach?",
+    "pdf": "../../pdf/51-session-openings.pdf",
+    "pages": 7
+  },
+  {
+    "n": 52,
+    "title": "Do Three Source Hints Scale to Full Repositories?",
+    "pdf": "../../pdf/52-repository-scale.pdf",
+    "pages": 8
+  },
+  {
+    "n": 53,
+    "title": "How Much Tool Output Can a Coding Agent Refer to Again?",
+    "pdf": "../../pdf/53-repeated-evidence.pdf",
+    "pages": 9
+  },
+  {
+    "n": 54,
+    "title": "Which Lines Should a Coding Agent Keep After Compaction?",
+    "pdf": "../../pdf/54-retained-lines.pdf",
+    "pages": 10
+  },
+  {
+    "n": 55,
+    "title": "Do Better Checkpoint Excerpts Prevent Source Lookups?",
+    "pdf": "../../pdf/55-repair-continuations.pdf",
+    "pages": 8
+  },
+  {
+    "n": 56,
+    "title": "Can an Editor Return a Verified Check in the Same Decision?",
+    "pdf": "../../pdf/56-checking-edits.pdf",
+    "pages": 9
+  },
+  {
+    "n": 57,
+    "title": "Will an Agent Check Its Edit Without Being Asked?",
+    "pdf": "../../pdf/57-optional-inspection.pdf",
+    "pages": 8
+  },
+  {
+    "n": 58,
+    "title": "When a Patch Changes Its Own Context",
+    "pdf": "../../pdf/58-patch-context.pdf",
+    "pages": 8
+  },
+  {
+    "n": 59,
+    "title": "Can an Exact Patch Produce Two Different Files?",
+    "pdf": "../../pdf/59-exact-placements.pdf",
+    "pages": 9
+  },
+  {
+    "n": 60,
+    "title": "Can Search Previews Replace the Next Read?",
+    "pdf": "../../pdf/60-search-expansion.pdf",
+    "pages": 6
+  },
+  {
+    "n": 61,
+    "title": "How Much Context Makes a Patch Unambiguous?",
+    "pdf": "../../pdf/61-context-margins.pdf",
+    "pages": 8
+  },
+  {
+    "n": 62,
+    "title": "When Does a Coding Tool Actually Start?",
+    "pdf": "../../pdf/62-tool-clocks.pdf",
+    "pages": 7
+  },
+  {
+    "n": 63,
+    "title": "Can a Display Diff Recover the File It Describes?",
+    "pdf": "../../pdf/63-display-diffs.pdf",
+    "pages": 8
+  },
+  {
+    "n": 64,
+    "title": "Can an Agent Replay an Earlier Edit from the Final Checkout?",
+    "pdf": "../../pdf/64-session-replay.pdf",
+    "pages": 14
+  }
+]

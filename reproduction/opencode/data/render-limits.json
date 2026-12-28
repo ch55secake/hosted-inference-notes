@@ -1,0 +1,10 @@
+{
+  "blocked_only_by_tokens": 1,
+  "byte_feasible_endpoints": 1,
+  "byte_fit": 1,
+  "extra_tokens_at_earliest_raw": 20,
+  "extra_tokens_at_earliest_trimmed": 20,
+  "fits_all": 0,
+  "no_byte_fit": 9,
+  "omitted": 10
+}
